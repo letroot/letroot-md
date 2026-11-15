@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-14",
+  "updated_at": "2026-11-15",
   "exclusions": [
     "show-notes/pleros-podcast",
     "show-notes/CHT-1st-Century",
@@ -1742,6 +1742,24 @@
         "outcome-led-product-strategy"
       ],
       "summary": "The Needs Stack traces a requested feature to the customer's larger outcome, revealing higher-level competitors and opportunities to solve the end goal more directly."
+    },
+    {
+      "date": "2026-11-15",
+      "concept_lane": "Money/judgment/risk",
+      "source_paths": [
+        "show-notes/my-first-million/09-mohnish-pabrai-on-warren-buffett-charlie-munger-and-100-baggers.md"
+      ],
+      "source_folders": [
+        "show-notes/my-first-million"
+      ],
+      "concept_tags": [
+        "selective-decision-making",
+        "inactivity-as-judgment",
+        "compounding",
+        "thesis-based-patience",
+        "avoid-low-conviction-tinkering"
+      ],
+      "summary": "Pabrai's Buffett example shows that a small number of high-impact choices can drive long-term results; founders should maintain a sound, evidence-based decision rather than constantly switching for the feeling of activity."
     }
   ]
 }
