@@ -10,8 +10,6 @@ type: solo
 
 ## Preservation in the Newness of Life (Part 1)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, in this episode we are starting a new subject matter and that is preservation in the newness of life. You recall that we have been studying the newness of life for a while and in the very last subject of study that we had, we were looking at healing in the newness of life.
 
 Now, we are looking at preservation in the newness of life. To help us have an understanding of the context of this study, we'd like to take us back to a number of things we have already seen. For instance, we have studied particularly on God's purpose for our life and how it is by growth we are able to fulfill that purpose that God has for us. But what we saw is that this growth happens on our mind particularly to the hidden man of the mind.

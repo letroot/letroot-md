@@ -10,11 +10,7 @@ type: solo
 
 ## Our Supernatural Nature in Christ (Part 4)
 
-Welcome to the Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word taught today.
-
-## The Supernatural Nature in Christ
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's Word, transforming you to fulfill God's purpose for your life. We're continuing our study on our supernatural nature in Christ.
+Welcome back to the Pleros podcast. This is your daily dose of God's Word, transforming you to fulfill God's purpose for your life. We're continuing our study on our supernatural nature in Christ.
 
 I recall that what we have been studying of recent are the realities of the newness of life and we have been studying that because we saw that it is when we feed on the truths of the new creation, on the truths of the newness of life, that we are going to be able to fulfill God's purpose for our life. So we've been studying one after the other what are the realities of the new life and therefore the realities of the new creation that we ought to walk in. Now the first thing we did was to examine the external realities of the new life where we saw healing, preservation and favor in the newness of life. Now we've turned our attention to the internal realities of this life where we are seeing the different attributes of the nature that we have in Christ.
 

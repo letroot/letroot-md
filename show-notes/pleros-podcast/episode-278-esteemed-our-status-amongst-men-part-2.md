@@ -10,11 +10,7 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 2)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Introduction to the Pleros Podcast
-
-Welcome to Pleros podcast. This is your daily doses of God's word transforming you to fulfill God's purpose for your life. We began a new series in the last episode looking at esteemed our status amongst men and this is such an important subject matter because it affects our confidence and our attitude in the pursuit of God's purpose. It affects our confidence personally to pursue God's purpose. Then it also affects our attitude amongst men in our interactions and relationships with people in the pursuit of God's purpose.
+This is your daily doses of God's word transforming you to fulfill God's purpose for your life. We began a new series in the last episode looking at esteemed our status amongst men and this is such an important subject matter because it affects our confidence and our attitude in the pursuit of God's purpose. It affects our confidence personally to pursue God's purpose. Then it also affects our attitude amongst men in our interactions and relationships with people in the pursuit of God's purpose.
 
 As we go further, you're going to appreciate how a lot of people have been significantly affected in the extent of what they see possible through them of what they believe they can do or what they believe they should pursue because of the estimation that they have of themsel. And this is not a truth that is ignored by scripture and left to maybe motivational speakers or you know just general encouragement and exhortation. This is an issue that goes down to doctrine that goes down to metaphysical beliefs that goes down to what is existentially true about us. How do we see ourself? Not as a matter of hyping ourel, you know, whining ourself into it, but as a matter of who we truly are, what truly is our status amongst men. How do we see oursel with respect to others? How do we how do we view ourself in comparison?
 
@@ -78,8 +74,4 @@ They are gloring in the new creation. They are gloring in the shared reality of 
 
 ## Closing Charge
 
-For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about how you've heard to walk in it.
-
-To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_HOG.
-
-For now, stay blessed and keep walking in his purpose.
+For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.

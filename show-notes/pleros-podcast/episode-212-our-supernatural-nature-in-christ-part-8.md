@@ -10,14 +10,6 @@ type: solo
 
 ## Our Supernatural Nature in Christ (Part 8)
 
-Welcome to the Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word taught today.
-
-## The Supernatural Nature in Christ
-
-Kind: captions Language: en Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
-
-## The Love Nature by the Spirit
-
 We've already established that a few things, you recall, you know, to fulfill God's purpose, it requires spiritual growth, which happens on our mind, and then we have to grow in the in a particular reality, which is the reality of the newness of life. And since that point, we've been looking at all the realities of the new life in Christ. We started with the external realities like healing, preservation, and favor. Then we moved on to looking at the internal realities of the new life like our righteous nature, our love nature, and presently we're looking at our supernatural nature.
 
 Now, one very important conclusion we have made is that the supernatural Sorry, all the realities of the new life are powered by the spirit. And it's that understanding that has helped us to appreciate our supernatural nature. And the reason why this detail is important that they are powered by the spirit relative to what we're studying is because many people may not deny the supernatural, but they may never want to view the supernatural as being a matter of a nature that is in us. And it's understandable.
@@ -112,6 +104,4 @@ So, when we run through the four gospels for now, Matthew, Mark, and Luke, we ca
 
 We'll pick it up subsequently where we'll start to see the book of John, take us to the beginning to Acts, and then we can come back and start laying down a clear frame work from what the Lord has taught on the supernatural. All right. Thank you. God bless you.
 
-Fulfill God's purpose, and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp, and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.
+Fulfill God's purpose, and see you on the next one.

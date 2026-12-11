@@ -1,6 +1,6 @@
 ---
 title: "developing the inner man (Part 1)"
-date: 
+date:
 tags: [podcast, pleros]
 url: "https://www.youtube.com/watch?v=..."
 type: solo
@@ -9,9 +9,8 @@ type: solo
 # developing the inner man (Part 1)
 
 ## developing the inner man (Part 1)
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
-Let's get right into it. All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at a new subject matter today and that is developing the inner man.
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at a new subject matter today and that is developing the inner man.
 
 So you know we've seen some things already and we are simply building on the things that we have studied. All right, we've examined the Eden man where we saw that the hidden man is what determines whether we fulfill God's purpose or not and not necessarily our nature, the state of our spirit man. Of course, not necessarily our bodies as well should be in health though and it should be fit. But at the core, what affects our fulfillment of God's purpose is the state of our eating man.
 
@@ -85,9 +84,4 @@ So is based on what he has been depositing that is able to bring out good things
 
 So our words and actions are a product of the deposits we are making on our heart. Now in the next episode, we bring in this seed concept more into our explanation to understand how we develop the inner man. All right. So we'll see that there's much to say about the seed there.
 
-We're going to probably go to Genesis 1 as well and see how man sinned at the beginning. For all of that, see you on the next episode. Thank you. We trust you were blessed by today's episode.
-
-Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
-
-## Closing Remarks and Community Invitation
-Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.
+We're going to probably go to Genesis 1 as well and see how man sinned at the beginning. For all of that, see you on the next episode. Thank you.

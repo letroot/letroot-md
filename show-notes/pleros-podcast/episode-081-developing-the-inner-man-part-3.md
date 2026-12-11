@@ -10,8 +10,6 @@ type: podcast
 
 ## Developing the Inner Man (Part 3)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at the subject matter developing the inner man or developing the Eden man. And it's because we have seen that what determines our work, pursuit, and fulfillment of God's purpose is our inner man or our Eden man.
 
 ## The Importance of the Inner Man
@@ -81,5 +79,3 @@ But in this case, it speaks of a tree of life and a tree of knowledge of good an
 So he's talking about nonphysical or material realities and that is not strange to Genesis 1 and Genesis 2 all the way to 11. There's a lot of you know figurative language and descriptions used in Genesis 1 to Genesis 11. For example, a serpent talking which we know is not what we is not how things are ordinarily. So this is one of such right where he's using a figurative description tree of knowledge. That means he wants to talk about knowledge but he's using the description of a tree to speak of it.
 
 See verse 15. He will later tell them of every tree of the garden you may eat but of the tree of knowledge of good and evil you will not eat. The day you eat of it you die. So let's break it down this way. You can eat all the natural trees. also one of the spiritual trees or non-natural trees which is the tree of life. You can eat that one but you are not to eat of the tree of knowledge of good and evil. So we're going to in the next episode look at what is this idea of trees that have to do with knowledge and have to do with nonphysical or material realities all about and how do they play into what the Lord was saying about making a tree good and the fruit good in terms of our life, our conduct and our words. It's so important to developing the inner man because it's going to take us somewhere very important in the next episode. See you on that one. Fulfill God's purpose.
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

@@ -10,16 +10,6 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 20)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Recap: What We Share in Christ
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on esteemed our status amongst men. We've seen a whole lot of things already and we are presently sort of winding down the study. We started out by seeing how one of the clear intentions of the gospel is to show us what we have in common as believers, what we have in common amongst ourselves, Jews or Gentiles, slave or free, male or female, to show us the fellowship of the mystery, the fellowship that we share or have in God's purpose.
 
 And it is something Paul was kind of excited about from his words and from the kind of emphasis he makes about it in several places. Then we further saw in Ephesians 4, this is particularly in Ephesians 2, but in Ephesians 4, Paul mentioned how we should keep the unity of the spirit. We should maintain the shared reality, the shared identity of the spirit which we all have unity. That's what he means by unity in that sense.
@@ -107,13 +97,3 @@ and in the new humanity and with that said, we're going to examine all these min
 ## Wrapping Up
 
 We have seen most of them, and we start to conclude. So, if we are all equal, what about responsibilities? How do we reckon our esteem personally? And how do we reckon our esteem towards others and the esteem of others as well when we relate with them? So, for now, thank you. God bless you fulfill God's purpose and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_hog.
-
-For now, stay blessed and keep walking in his purpose.

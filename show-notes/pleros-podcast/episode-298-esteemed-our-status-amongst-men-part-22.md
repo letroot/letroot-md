@@ -10,16 +10,6 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 22)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Where We Are in the Study of Our Status
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on esteemed our status amongst men. We've already seen a number of things. We've seen how that when we're in the newness of life, we have certain realities that vital to our spiritual growth. The realities we have in the new life affect not just our spiritual growth, but also our walk in God's purpose.
 
 And for that reason, we've been studying the different realities in the new life we have in Christ. We've seen the character we have in Christ, character of love and righteousness. We've seen the abilities that we have, supernatural abilities and the realities in the supernatural like healing, preservation, and favor. But recently, we've been looking at the status that we have in newness of life, our status before God, our status over darkness, and currently we're looking at our status amongst men and it's such an important one.
@@ -111,13 +101,3 @@ In that case, there will definitely be problems because it will be like walking 
 ## Closing Thoughts
 
 For now, thank you. God bless you fulfill God's purpose and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_hog.
-
-For now, stay blessed and keep walking in his purpose.

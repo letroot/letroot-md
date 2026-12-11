@@ -10,8 +10,6 @@ type: solo
 
 ## The Newness of Life (Part 4)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life and we are studying already the newness of life and we have made quite some progress in this examination. We are seeing that this subject matter the newness of life you could also say the new creation is about the most important subject matter for us to examine in God's word.
 
 I know like preachers have this tendency to say anything they're talking about at the moment is the most important. I guess I would have been guilty of it because I'm very sure I would have said maybe knowing your purpose is the most important. And I think you get the point when I say knowing your purpose on earth is the most important thing. And then I go on to say the new creation is the most important. I'm still within the same line. Right?
@@ -79,7 +77,3 @@ And yet the same law was functioning differently for some other people. This is 
 I haven't seen that word newness what we need to focus on is the word life and the is that though the word life is zoh and this is not to make undue offense but zoh does not mean the life of god and I'm going to explain that in during next episode. So, Zoe is a very generic word for life. In fact, Zoe is where we get the word zoo or zoologology because it's referring to a particular kind of life. And in the next episode, we are going to unpack it. You know, you can talk about life as you know life is living things and of course we have plants and animals as living things.
 
 When you're saying zoo zoo different from botney where you're talking about plants we talking about some kind a particular kind of life usually animates right with the possibility of certain kinds of animation we are going to look at that because that word extends beyond just the internal conditions of an animate life or external conditions as well for now we keep looking at iness of life see you on the next one fulfill God's purpose thank.
-
-## Outro and Conclusion
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

@@ -10,10 +10,6 @@ type: solo
 
 ## Authority: Our Status Over Darkness (Part 11)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
-
-## Welcome Back and Recap
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority as status over darkness.
 
 ## The Reality of Darkness
@@ -106,8 +102,4 @@ So, casting down logic, the kind of logic people hold, and every item that exalt
 
 ## Looking Ahead to Worldview
 
-So, I'm going to get back into this the core effect that the enemy has on people, which is in their worldview or belief system, beyond the fundamental salvific one, and see how we are to deal with this because it affects our character, supernatural, and every other thing. So, for now again, thank you. God bless you for fulfilling God's purpose and see you on the next one. We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org.
-
-For now, stay blessed and keep walking in His purpose.
+So, I'm going to get back into this the core effect that the enemy has on people, which is in their worldview or belief system, beyond the fundamental salvific one, and see how we are to deal with this because it affects our character, supernatural, and every other thing. So, for now again, thank you. God bless you for fulfilling God's purpose and see you on the next one.

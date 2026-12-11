@@ -10,8 +10,6 @@ type: solo
 
 ## Favour in the Newness of Life (Part 10)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are still looking at favor in the newness of life. And we've already established that there is such a thing as favor. Luke 2:52, you know, Jesus grew in wisdom and stature in favor with God and men. Luke 2:40, you know, the child grew and became strong in spirit filled with wisdom and the grace of God or favor of God was on him. So something was distinct about him that they could observe. All right. Also we saw Acts 2:47. The church was praising God and having favor with all the people. And the Lord added to the church daily those who were being saved. All right. So there is such a thing as favor.
 
 ## What Favor Means
@@ -67,7 +65,3 @@ And it's all fine, you know. And we shouldn't, it shouldn't be, if we feel bad a
 With this settled that there is such a thing as favor in the newness of life. It works by the spirit in us and also works by the ministry of angels, you know, where they have all these orchestrations, these arranged circumstances that we just step into, our steps are ordered. With this in mind we are going to start to look at instances of the working of God's favor. In the next episode we will make references to certain texts. Okay, let me show us a few texts just now. Look at Psalm 5:12 and then we'll now start looking at active working of the favor of God. We've already seen some like Joseph, Jacob. We'll see more instances and more places to expect. Also, we'll take our time to explain the intersection between the working of God's favor and something like wealth because it's one area where it can be seriously abused.
 
 So look at Psalm 5:12. It says, "For you, O Lord, will bless the righteous with favor. You will surround him as a shield." All right, so there is such a reality and we'll get into it much more from the next session. For now, you are blessed. Fulfill God's purpose and see you on the next one.
-
-## Closing
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Pleros_hq. For now, stay blessed and keep walking in his purpose.

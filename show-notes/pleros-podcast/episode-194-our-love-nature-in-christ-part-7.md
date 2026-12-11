@@ -10,9 +10,7 @@ type: solo
 
 ## Our Love Nature in Christ (Part 7)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to the Pleros podcast.
+Welcome back to the Pleros podcast.
 
 ## Love as an Internal Reality
 
@@ -165,7 +163,3 @@ We are called to walk in love, and that's our walk in righteousness. So, we'll t
 We have to put it on. We'll get to all of that later. So, you have a love nature, walk in love.
 
 God bless you. Thank you. For few God's purposes, and see you on the next one.
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at Plurals_Hub. For now, stay blessed and keep walking in His purpose.

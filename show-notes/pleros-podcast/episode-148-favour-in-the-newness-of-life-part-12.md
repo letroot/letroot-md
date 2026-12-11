@@ -10,10 +10,6 @@ type: solo
 
 ## Favour in the Newness of Life (Part 12)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Review: Favour in the Newness of Life
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're still looking at the subject matter, favour in the newness of life.
 
 We have seen that there are several realities in the new life we have in Christ. One of it is the new character we have, the authority that we have as believers, so many other things that we have not yet gotten to. We have seen healing in the newness of life. We have seen preservation in the newness of life. Presently, we're looking at favour in the newness of life. And one thing we want to establish is, as a matter of truth, it is crystal clear in God's word that there is such a thing as favour in the newness of life, which is an active working of God's goodness, a generous, benevolent working of God's goodness for a person's good and pleasure, as well as for that person's fulfillment of God's purpose.
@@ -107,7 +103,3 @@ Now, again, it also acknowledges how external constraints can affect people. We'
 So, when it comes to money, wealth, prosperity, our natural welfare, God wants our natural welfare. God does not necessitate wealth or prosperity. God does not oppose it. It's up to us by our ambition to choose what we want to pursue. It's expected that we go for natural well-being as a minimum. The general instruction that leads to both our natural welfare as well as to prosperity or wealth is productivity. Our ambition can determine where we get to and that is our choice. Sometimes external conditions can constrain people notwithstanding whatever situation you find yourself, you should be productive.
 
 Now, time has run on us and we still have a couple of things to see about what God's word says on wealth because there's a lot of rebuke of wrong motives and wrong practices in the pursuit of wealth as well as wrong management of wealth which will lead to wrong consumption of wealth. And we're going to look at that in the next episode as we continue our teaching on favour and less of life. What I just want us to establish right now is that there are three important things that affect our walk in the natural and that is internal factors, productivity, external ones, the condition of the world you find yourself and then would add thirdly God's favour which we should walk in as well. And is on that note we're going to wrap up. We continue and see what God's word says, the rebuking he gives against how people relate with wealth and how we should take it to that to then freely walk in in our natural assignments, in the favour of God and in the favour of God for all areas of our lives as we conclude this study. God bless you fulfill God's purpose. See you on the next one.
-
-## Outro
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Pleros_HQ. For now, stay blessed and keep walking in his purpose.

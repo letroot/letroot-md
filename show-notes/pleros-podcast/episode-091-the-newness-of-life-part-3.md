@@ -1,6 +1,6 @@
 ---
 title: "the newness of life (Part 3)"
-date: 
+date:
 tags: [podcast, pleros]
 url: "https://www.youtube.com/watch?v=..."
 type: solo
@@ -9,8 +9,6 @@ type: solo
 # the newness of life (Part 3)
 
 ## the newness of life (Part 3)
-
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 All right, welcome back to the Pleros podcast. This is still your daily dose of God's word transforming you to fulfill God's purpose for your life. Now we have looking at subject matter the knownness of life and it's such an important one and I think the foundation we have laid in the I'm sorry episodes we have had of the podcast would really help you understand why is that important. It's so important that in Ephesians 4 when Paul is talking about the entity of the doctrine, he simply zooms into this as what accounts for our growth and our work. That's how central the truth of the knownness of life or the new creation is.
 
@@ -98,6 +96,4 @@ And I'm going to explain. But you are raised into a new kind of life. Not just y
 
 ## Closing and Community Information
 
-Thank you. Fulfill God's purpose. >> We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
-
-Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.
+Thank you. Fulfill God's purpose.

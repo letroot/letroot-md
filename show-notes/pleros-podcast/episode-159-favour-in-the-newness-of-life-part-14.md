@@ -9,9 +9,7 @@ url: https://www.youtube.com/watch?v=V1zRnEAuyGQ
 
 ## Favour in the Newness of Life (Part 14)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
-
-Let's get right into it. All right, welcome to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, in we're continuing our teaching on favor in the newness of life and we hope to put to conclusion what we are looking at relative to favor and wealth, prosperity, money, natural well-being.
+All right, welcome to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, in we're continuing our teaching on favor in the newness of life and we hope to put to conclusion what we are looking at relative to favor and wealth, prosperity, money, natural well-being.
 
 The reason is we've been on that for a while and we want to put everything together and conclusively so that we can have a thorough going understanding of how they interact. All right, so first thing we'll do is to remind us that there is such a reality as favor which is in this life that God offered to man from inception which is available today and will be consummated at the end. We saw favor in the life of the Lord Jesus Luke 2:52. Also Luke 2:40 as well and it was described as something that was increasing or growing.
 
@@ -108,7 +106,3 @@ But, others may want more and it's okay, but we can't say God is demanding that 
 Where there are difficulties, the generosity of the saints ought to step in. That is what is scripturally taught. Again, time has run on us in this particular episode, but I believe we have covered the bases now. From origin and even after sin, there are internal factors, external factors, and the favor of God that are at play when it comes to our natural well-being, productivity, sorry, natural well-being, prosperity, wealth, etc.
 
 And we must know the limits and the bounds that the scripture gives on these matters. We're going to wrap it up hopefully on the next episode so that we can go back to seeing favor in all areas of our life beyond just provision, but we're setting these ones clear because it's an area where greed can overwhelm truth. Very important. All right, on that note, God bless you, fulfill God's purpose, and see you on the next one.
-
-We trust you were blessed by today's episode. Stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma. org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.

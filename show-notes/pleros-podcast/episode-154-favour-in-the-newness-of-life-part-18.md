@@ -10,13 +10,11 @@ type: solo
 
 ## Favour in the Newness of Life (Part 18)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## Favour in the Newness of Life
 
-Let's get right into it. Welcome back to the Pleros Podcast. We intend to conclude our study on favor in the nowness of life in this particular episode. We've come a long way in this study.
+Welcome back to the Pleros Podcast. We intend to conclude our study on favor in the nowness of life in this particular episode. We've come a long way in this study.
 
 We've seen that there is such a thing as favor. It's right from the person of the Lord Jesus, from the church, as well as from the people of Israel. In the case of the Lord Jesus, it was said in Luke chapter 2:52 that he increased in wisdom and stature, as well as in favor with God and with men. And also earlier in verse 40, it was mentioned that the child grew, became strong in spirit, filled with wisdom, and the grace of God was on him.
 
@@ -152,9 +150,7 @@ All right, on that note, thank you so much. It's been a while looking at favor a
 
 It works with productivity. And then, where there are external difficulties, generosity is not a room for laziness or trying to force God's hand to do anything. It's rather working with how God has instructed us to work in this world across all areas of our lives. On that note, God bless you.
 
-Thank you. Fulfill God's purpose and see you on the next one. 
+Thank you. Fulfill God's purpose and see you on the next one.
 ## Closing Charge
 
 All right that'll be it for now. Thank you. Fulfill God's purpose and see you on the next one.
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Pleros_HQ. For now, stay blessed and keep walking in his purpose.

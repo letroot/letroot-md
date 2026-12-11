@@ -10,8 +10,6 @@ type: solo
 
 ## Favour in the Newness of Life (Part 14)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## Review of Favour in the Newness of Life
@@ -107,11 +105,3 @@ Now, we must admit some people don't want the strain, the stress, the demand, th
 Again, time has run on us in this particular episode, but I believe we have covered the bases now. From origin and even after sin, there are internal factors, external factors, and the favour of God that are at play when it comes to our natural well-being, prosperity, wealth, etc. And we must know the limits and the bounds that the scripture gives on these matters. We're going to wrap it up hopefully on the next episode so that we can go back to seeing favour in all areas of our life beyond just provision, but we're setting these ones clear because it's an area where greed can overwhelm truth. Very important.
 
 On that note, God bless you, fulfil God's purpose, and see you on the next one.
-
-## Outro
-
-We trust you were blessed by today's episode. Stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfil it.
-
-Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at @pleroma_org. For now, stay blessed and keep walking in his purpose.

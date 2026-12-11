@@ -10,7 +10,7 @@ type: solo
 
 ## Our Righteous Nature in Christ (Part 21)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it. Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
+Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## Recap of Our Righteous Nature Study
 
@@ -95,5 +95,3 @@ So, it tells us Romans 6 says that my old man has been crucified with Christ, bo
 Now, if your conduct has not changed, you must recognize that your nature already has, and that's our starting point. Moving forward, we're going to see what we now have and what that means for our conduct going forward. Your nature has already changed, and it's a call for your conduct to change. You should no longer walk. Your nature has already changed, and it's a call for your conduct to change.
 
 So, recognize a past that has been addressed. But, now, what has happened from salvation, and what should it mean moving forward? That's what we're going to be seeing from the next episode. But, for now, thank you. God bless you. Fulfill God's purpose, and see you on the next one.
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleroma community channel on WhatsApp, and follow us on all our social media handles @pleroma_org. For now, stay blessed and keep walking in his purpose.

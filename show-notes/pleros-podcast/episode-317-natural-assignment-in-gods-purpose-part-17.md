@@ -10,16 +10,6 @@ type: solo
 
 ## Natural Assignment in God's Purpose (Part 17)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Coming to a Close: Recap of Natural Assignment
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 In this episode, we continue our study on natural assignment in God's purpose. We are coming to a close on this teaching, but we need to address some vital questions that remain. So just to quickly remind us, we've already seen that we do have a natural assignment in God's purpose. And that when we examine the truths of who we are in Christ, of what we have in Christ, the truths of the new creation, the realities of the newness of life, the end point of it all is spiritual growth in those realities so that we can fulfill God's purpose.
@@ -105,13 +95,3 @@ We're going to pick it up from here as we'll be wrapping up in the next episode.
 For now, thank you.
 
 God bless you. Fulfill God's purpose and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_org.
-
-For now, stay blessed and keep walking in his purpose.

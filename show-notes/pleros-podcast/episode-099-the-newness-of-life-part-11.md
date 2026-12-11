@@ -113,7 +113,3 @@ So two things we have identified that have not been removed in this present worl
 ## What is Available to Us Now?
 
 But what then is available for us to walk in? We know immortality is not yet available. and incorruption of matter is not yet available because it's only going to happen as Christ coming. But are there other things that are available? What is available in the external conditions of our world and the internal conditions, you know, of our lives in this newness of life. We'll look at that more in the next episode. Thank you.
-
-## Closing Remarks
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

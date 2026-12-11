@@ -10,9 +10,7 @@ type: solo
 
 ## Favour in the Newness of Life (Part 3)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## The Subject of Favour in the Newness of Life
 
@@ -93,7 +91,3 @@ Now, when we talk about favor, it's also the same way where we can speak of havi
 And I trust that now as we are getting into the more substantial part — because I've tried to use the episode to just establish the case for it and also the warnings around it — we are still going to do that, to say there is no guarantee of wealth when we speak of favor in the newness of life. There is some correlation. And yes, it plays a role. We are not talking about wealth in the newness of life. That is a completely different subject matter. And preachers are not sent to make people wealthy. They are sent to cause people to fulfill God's purpose, and in their walk in that, some will be wealthy. It's of course not going to mean some are cursed to be poor. But we must be careful because again, these things are a matter of how you define the terms. We're going to leave that for another episode where we have more time to be able to get into it and draw some important lines about how we see favor in the newness of life.
 
 All right, thank you for now and see you on the next episode. Fulfill God's purpose.
-
-## Outro
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Pleros_hq. For now, stay blessed and keep walking in his purpose.

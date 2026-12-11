@@ -10,16 +10,6 @@ type: solo
 
 ## Natural Assignment in God's Purpose (Part 14)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Where We Are in the Study
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life.
 
 In this episode, we continue our study on natural assignment in God's purpose. We've already come a long way and we've settled what God's purpose is. We've seen that in God's purpose, we do have a natural assignment and we are presently concerned with the questions that come from that. If we do have a natural assignment in God's purpose and it's something we can say is God's design from the beginning, we have had to answer questions like, why is natural assignment part of God's purpose? We've also had to answer the question, what perspective, what mentality, what mindset, what disposition are we meant to have towards our natural pursuits? And having done that, we looked at knowing what natural assignment to do, and I want to put our attention now on how we should pursue our natural assignment.
@@ -89,13 +79,3 @@ The first thing we are told is about godliness. We're going to come to 1 Timothy
 For now, thank you.
 
 God bless you. Fulfill God's purpose and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_org.
-
-For now, stay blessed and keep walking in his purpose.

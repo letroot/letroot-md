@@ -10,10 +10,6 @@ type: solo
 
 ## Our Righteous Nature in Christ (Part 7)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Review: Internal Realities of the New Life in Christ
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. In this episode, we continue our study on our righteous nature in Christ. And as we have said, this study is a continuation of our examination on the newness of life.
 
 We've seen that the life that God wants us to have is not only the life within, but a life without. That is, there are external realities as well as internal realities to the new life in Christ. It's like talking about the life of a sea creature. So, you are speaking about the life in the sea, but the things peculiar to that creature as well. So, when we talk about the new life that we have in Christ, it's not just the life internally, the nature that we have, but also the external realities that pertain to the life God has brought us to.
@@ -77,5 +73,3 @@ If we try to use the framework of light and darkness, we know by reasoning that 
 ## Closing
 
 But, time has really run on us in this episode, so I'm going to take a pause here. We are going to build on it from the next episode, and by that point we start to understand what the Bible calls righteousness. And I'll take you through a good number of texts that will show you that this point we are leading to is used to define righteousness in an objective manner. For now, God bless you. Thank you. Fulfill God's purpose and see you on the next one.
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp. And follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in His purpose.

@@ -1,6 +1,6 @@
 ---
 title: "Faith Stand (Part 7)"
-date: 
+date:
 tags: [podcast, pleros]
 url: "https://www.youtube.com/watch?v=..."
 type: solo
@@ -9,7 +9,6 @@ type: solo
 # Faith Stand (Part 7)
 
 ## Faith Stand (Part 7)
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akin. It is going to be an enlightened time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word, taught to be. Let's get right into it.
 
 Welcome back to the Pleros Podcast. This is your Daily Dose of God's Word. It tries for me to fulfill God's purpose for your life. Every time we are trying to remind you what God's purpose is and equip you with what you need in the knowledge of God's Word, to be able to fulfill all that the Lord wants you to do.
 
@@ -79,6 +78,3 @@ Now, but we talked about the mouth. Very important part of its time. So with the
 Now, what we want to get to on a study of faith stand is one more issue in the principle of faith, which is the issue of persistence. The persistence of faith is a core issue in the principle of faith and is a core issue in prayer, which is in strange things. We are told that this faith stands happens in prayer. So it's not strange that this act of persistence happens in faith as well as in prayer. And if you do not understand it, you are not going to have an effective walk of faith. We have people whose attitude in faith is, "I'm going to try it out." And that attitude is completely not the idea that we find from God's word ought to be when one is walking in faith.
 
 So we are going to get to that in the next episode. And with that, we'll start to hang down on our study on faith and prepare for another subject matter. So see you on the next one. We'll be looking more at the issue of the persistence of faith. See you then.
-
-## Conclusion
-We trust you are blessed by today's episode. Do stay in faith about what you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, His purpose and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleros_org. For now, stay blessed and keep walking in His purpose.

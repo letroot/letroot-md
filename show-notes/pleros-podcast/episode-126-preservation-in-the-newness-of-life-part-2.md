@@ -10,8 +10,6 @@ type: solo
 
 ## Preservation in the Newness of Life (Part 2)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at preservation in the newness of life. You would recall that we have been studying the newness of life as a whole and presently having examined healing in the newness of life.
 
 We want to see preservation which has to do with how we relate with the cosmos in this new life. The reason why this is important is because walking in everything available in the new life that we have determines whether we fulfill God's purpose for our life. What we are meant to grow in as new creations or sorry what we are meant to grow in to the end that we fulfill God's purpose is in the reality of the new creation or the reality of the new life that we have. And that's why we have been studying this subject.

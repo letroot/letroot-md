@@ -10,10 +10,6 @@ type: solo
 
 ## Our Supernatural Nature in Christ (Part 11)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## The Supernatural Nature in Christ
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at our supernatural nature in Christ. We have been looking at this subject matter under the heading of the newness of life. You recall that we said to fulfill God's purpose, we need spiritual growth. And what we are to grow in is the new life that Christ has given us. And we identified that this new life has external and internal realities.
 
 We've seen the external realities. that presently we are studying the internal realities. Now we've said that there is righteousness or a righteous nature as part of the internal realities we have in Christ. There's the love nature we have and now we're seeing our supernatural nature. One conclusion we made about every reality of the new life is that they are powered by the Spirit.
@@ -23,7 +19,6 @@ And one of the things the Lord told us when he began to explain to his disciples
 So when he says believe me for the sake of the works, he adds in verse 12, most assuredly I say to you, or verily verily, using the KJV, most assuredly I say to you,
 
 ## Miraculous Works and the Message
-
 
 he who believes in me, the works I do, he will do also and greater works than these will he do because I go to my father. So the Lord is definitely telling us here that the individual or individuals that believe on him will be able to do miraculous works, supernatural works. In fact, one of the ways he described is John 15 and verse 24. He said, "If I have done among them the works which no one else did, they would have no sin. But now they have seen and also hated both me and my father." These are talking about extraordinary works, miraculous works.
 
@@ -35,7 +30,6 @@ Now we have believed the gospel since he has gone to the Father he has given us 
 
 ## The Indwelling Spirit and a Supernatural Nature
 
-
 And when we talk about the giving of the Spirit in this sense when he went to the Father he explained to us in John 14:17 that he will give the Spirit not just to be with us but to be in us. So we are talking about the indwelling of the Spirit. This is a nature issue. We are one spirit with the Lord. Therefore the grounds upon which we function in the supernatural as we understand from what the Lord is teaching is because we have a supernatural nature.
 
 Now, there were folks who did the supernatural by the delegation of the power of the Spirit and the name of the Lord Jesus to them. And he's saying they would now be able to do the supernatural beyond delegation, beyond the reality of the Spirit being with them prior to the fulfillment of redemption, but now by the Spirit of God being in them, that is by a supernatural nature, they would be able to do supernatural works. Now haven't seen that because the Lord mentioned that the works I do he will do also because I go to the Father.
@@ -43,7 +37,6 @@ Now, there were folks who did the supernatural by the delegation of the power of
 We said let us look at the interaction between the Spirit and the Lord because something must be similar about what is happening through him by the Spirit and what will be happening through us by the Spirit when he goes to the Father because we will do the works he does also and greater. It's as though there will be a replication of the reality he has with us. And that's why we saw
 
 ## The Spirit in the Birth and Baptism of Jesus
-
 
 the very first reality or interaction of the Spirit with the Lord Jesus was at his birth. And we have argued that this is comparable to the new birth. Not in terms of what it means for all the parties here because for the Lord incarnation is humility. You may even say humiliation. But for us the new birth is glorification.
 
@@ -58,7 +51,6 @@ You could read Luke 4:1, he returned in the power of the Spirit. He was led. Luk
 We saw text like Luke 6. We've already seen all of those.
 
 ## The Spirit in Jesus’ Ministry, Delegation, and Teaching
-
 
 He even delegated that power to his disciples. Luke 9 and verse one. But our focus recently has been on the teachings of the Lord on the Spirit. Not the things he did by the Spirit, but what he taught about the Spirit. So again, just to recap, we have seen the Spirit at his birth, the Spirit at his baptism, the Spirit in his ministry, the Spirit in his delegation to his disciples.
 
@@ -77,7 +69,6 @@ It's going to be important later on. Then I'll take us back to John because that
 By the time we read the text preceding it, it was about prayer. It was about receiving for individual cases. So the idea of gift-giving your heavenly father will also give the Holy Spirit to those who ask him. As the context of this discussion seem to go beyond receiving the Holy Spirit which happens automatically at the instance of faith as we would abundantly see in scripture, seems to have to do with how the working of the things of the Spirit as well would be. But let's put that aside for now but you should note that in Luke 11 and in verse 13 now for now we turn our attention to what the Lord thought about the Spirit or the interaction of the Spirit and the Lord Jesus in John's gospel in John 1 is the first time this time around is John the Baptist speaking it talks about wherever he sees the Holy Ghost coming upon is the one who baptized with the Holy Ghost and he was referencing the person of Jesus in this instance as that person but I mentioned we could look at John chapter one not being born of blood and verse 13 nor the will of flesh but of god
 
 ## Born of Water and the Spirit
-
 
 whether we are speaking about the Lord Jesus there or those who believe in him. You know verse 12 has said as many as received him to them he gave the rights to become children of God to those who believe in his name who were born not of blood nor of the will of flesh of the will of man but of God very likely in the parallel there but whichever case whether he's the Lord or he's talking about those who receive then is pointing to a birth by god which would be by the Spirit again showing this issue of birth by the Spirit being a thing something we saw with the regeneration that happened at incarnation and that we can also see happening to believers particularly John 3 we make this issue of the role of the Spirit at birth clearer and I'm talking about spiritual birth here clearer you find in John chapter 3 and in verse 2 when Nicodemus came to the Lord the man came to Jesus by night and said to him rabbi we know you are a teacher come from God and no one can do these signs that you do except God is with him and the next thing he tells him he answered and said to him so it's very likely there's a lingering question here that how can I do this signs or how can I have God be with me to do these signs?
 
@@ -113,7 +104,6 @@ Now I want to go please to John 4. Our time is almost running so I'll go to John
 
 ## The Living Water Jesus Gives
 
-
 So the water flows from him or he gives this water and then we receive or we drink of it. All right. Now there's a way the water then flows from us as he's going to show us soon. But to be clear, originally when they speak of the flow of the water is from him to us, then from us outwards. So he says, "And I'll give you living water." In verse 13, he answered the woman and said, "Whoever drinks of this water will thirst again.
 
 But whoever drinks of the water that I shall give him will never thirst. He's going to be satisfied. But the water that I shall give him will become in him a fountain of water springing up into everlasting life." So it has this ongoing effect. It's still flowing. It's springing forth or springing up into everlasting life.
@@ -121,10 +111,3 @@ But whoever drinks of the water that I shall give him will never thirst. He's go
 All right, we're going to wrap it there. One thing is clear. We are starting to see the teaching coalesce at least to one point that the Lord Jesus gives the Spirit. There's a work he needs to do to then cause the flow of the Spirit to give us the Spirit and then we can receive and it can then flow from us. This is an important detail that will be very necessary down the line, but take note of it.
 
 In the next session, we'll go further in what John teaches on the Spirit or what the Lord teaches on the Spirit in the book of John and then we would wrap up. For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.
-
-## Closing Charge
-
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleros_org.
-
-For now, stay blessed and keep walking in his purpose.

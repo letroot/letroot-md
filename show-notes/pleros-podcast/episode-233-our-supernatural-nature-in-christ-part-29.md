@@ -10,7 +10,7 @@ type: solo
 
 ## Our Supernatural Nature in Christ (Part 29)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akin. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode we consider our study on our supernatural nature in Christ. We are particularly looking at the whole matter of tongues. How did we arrive at this new phenomenon called tongues? What was it all about in scripture? What are we meant to do with it?
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode we consider our study on our supernatural nature in Christ. We are particularly looking at the whole matter of tongues. How did we arrive at this new phenomenon called tongues? What was it all about in scripture? What are we meant to do with it?
 
 ## Reviewing Our Supernatural Nature in Christ
 
@@ -70,8 +70,4 @@ It means tongues in itself is directed to God and cannot be beneficial to man vi
 
 You should rather seek to prophesy. It seems very consistent throughout 1 Corinthians 14 that Paul sees tongues as non-human language which no one understands. And which even has devotional purpose. That is to serve in our devotion. Well, there are more things to say on this but our time has run out in this episode. I'm going to pick it up from here saying why then did God give us tongues, something that seems so strange, is entirely new, that didn't happen before then. What's the point of it? Why was it given? Why is it beneficial in this devotional way? Why is it also beneficial for ministry? What is great high about having tongues that was not present before? Why do we have it by God's sovereign desire? His own will.
 
-He's the one that chose to He could have chosen not to. These are the questions we must ask and answer. And we're going to do that in the next episode and we'll see precisely why we have tongues, why it should be sought as the primary outward manifestation in the baptism of the Holy Ghost today so that we can fully walk in all God has as we should. For now, thank you. God bless you for fulfilling God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, His purpose and how to fulfill it.
-
-## Tongues and the Resurrection Age
-
-Whilst on our website, don't forget to join the pleroma community channel on WhatsApp. And follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in His purpose.
+He's the one that chose to He could have chosen not to. These are the questions we must ask and answer. And we're going to do that in the next episode and we'll see precisely why we have tongues, why it should be sought as the primary outward manifestation in the baptism of the Holy Ghost today so that we can fully walk in all God has as we should. For now, thank you. God bless you for fulfilling God's purpose and see you on the next one.

@@ -10,8 +10,6 @@ type: podcast
 
 ## Developing the Inner Man (Part 5)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are still looking at developing the inner man and we have seen that the hidden man or the inner man is what determines whether we fulfill God's purpose or not. The state of your hidden man or inner man is the final actual determinant of your fulfillment of God's purpose.
 
 So you only enter into God's purpose by believing the gospel and then you are changed to a new creation. You have the life of God in you. But beyond that is that you need to grow and develop in the light of what has happened to you via redemption in the light of the fact that you're a new creation. That ontological change where you have moved out of darkness into light where you have moved out of death you know into life you need to develop in it so that you are able to fulfill all of God's purpose for you.
@@ -93,5 +91,3 @@ So of course on the salvific level your words place you in salvation or keep you
 She's a tree of life to those who take hold of her and happy are those who retain her. Because the point of this tree and its fruit is not just the first instance of eating it unto salvation, but the contin continued instances or the continued stand of partaking of that tree for your growth and your work. And how do we eat of the tree again? Your stomach is satisfied by the fruit of your mouth, by the produce of your lips.
 
 You are filled by words, by speaking, you partake either of death or life. Whichever one you agree with, you eat his fruits by speaking. So it's by our words, by our speaking that this happens. Oh, I hope you see this. All right. So developing the inner man, you're going to see happens by speaking. Making the tree good is fruit good happens by words. We'll continue here in the next one. Fulfill God's purpose.
-
-We trust you were blessed by today's episode. Do stay in faith about how you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_hog. For now, stay blessed and keep walking in his purpose.

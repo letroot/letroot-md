@@ -10,10 +10,6 @@ type: solo
 
 ## Our Righteous Nature in Christ (Part 11)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Review: The Nature We Have in Christ
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at our righteous nature in Christ and it's part of our study on the newness of life. We've already seen the external realities of the new life and we have looked at the things that are available in those external realities such as healing, preservation, and favor. But now we're paying attention to the internal realities of the newness of life and in this sense we refer to the nature that we have.
 
 We could speak of the nature of a fish, namely the life of the fish in water. So we have spoken about the life in water, which is the external realities of the newness of life. Now we are speaking of the nature of the particular fish in question, which is who are we who have this new life. And we have said that the primary thing we can say about who we are, the nature we have, is that we have a righteous nature and this is so important. We have a righteous nature.
@@ -109,5 +105,3 @@ Now, primarily our moral expression should always be of life. You know, we shoul
 ## Looking Ahead: Righteousness as Nature vs Righteousness as Status
 
 And it's on this premise that we're going to end on this episode. We're going to continue in the next one. Now saying, since we have seen righteousness is life, what's the relationship between righteousness as a nature and righteousness as a status? We'll see that in the next episode. For now, thank you. God bless you and fulfill God's purpose. See you on the next one.
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.

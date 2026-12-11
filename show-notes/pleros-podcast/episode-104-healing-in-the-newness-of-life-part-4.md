@@ -1,6 +1,6 @@
 ---
 title: "healing in the newness of life (Part 4)"
-date: 
+date:
 tags: [podcast, pleros]
 url: "https://www.youtube.com/watch?v=..."
 type: solo
@@ -9,8 +9,6 @@ type: solo
 # healing in the newness of life (Part 4)
 
 ## healing in the newness of life (Part 4)
-
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 Welcome back to the PlaySt. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at healing the newness of life. And what we have been striving to do is to establish the reality of healing as present in the newness of life.
 
@@ -89,7 +87,3 @@ So, and by the power of the spirit they could heal the sick. It means healing is
 If we are unaware like the folks in Romans 6 who were not walking in the spirit in terms of their character but were grateful for the freedom from sin's consequences it will be the same thing. We are unaware of what is available in the spirit available in the newness of life and we might be missing out on walking in it. Let me wrap up here for now.
 
 Luke 9 and verse one he called the 12 disciples together give them power which would be the power of the spirit and authority over all demons and to cure diseases. and he sent them to preach the gospel and to heal the sick. Amen. So there is healing for the physical body in the spirit and in the newness of life that we have today. We're going to continue from there in the next episode. See you there.
-
-## Conclusion
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp. And follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

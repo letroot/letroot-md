@@ -10,10 +10,6 @@ type: solo
 
 ## Our Supernatural Nature in Christ (Part 19)
 
-Welcome to Pleros podcast. You are about to be blessed  by the teaching ministry of Pastor Akin. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Introduction
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue in this episode our study on our supernatural nature in Christ. We have identified that one of the realities of the new life we have in Christ is our supernatural nature. And that's because every reality of the new life is powered by the spirit.
 
 And the Lord Jesus pointed out to us in John 14 that when he gives the spirit, one of the things that would happen is we who believe in him will be able to do supernatural or miraculous works. And if we carefully study that text, we see that the people he was speaking to were already doing supernatural or miraculous works. But now he's saying that on account of the spirit that he would send and that would be in them, they'll be able to do supernatural or miraculous works.
@@ -104,8 +100,4 @@ It's that important. He says, "You shall receive power, verse 8, when or after t
 
 All right, on that note, we wrap it up. Thank you. God bless you. We continue in the next episode.
 
-Fulfill God's purpose. See you on the next one.  We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.  To learn more of God's word, visit pleroma.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp. And follow us on all our social media handles  at pleroma_org.
-
-For now, stay blessed and keep walking in his purpose.
+Fulfill God's purpose. See you on the next one.

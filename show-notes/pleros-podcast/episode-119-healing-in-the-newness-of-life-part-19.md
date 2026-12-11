@@ -10,12 +10,7 @@ type: solo
 
 ## Healing in the Newness of Life (Part 19)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
-
-
-## Healing and the Newness of Life
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the knowledge of life, and if you've been following this subject matter, I hope it has been blessing you.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the knowledge of life, and if you've been following this subject matter, I hope it has been blessing you.
 
 Now, the reason we're studying this subject matter is just as the tagline, you might see of this podcast is, is to help you fulfill God's purpose. Right? We've seen that fulfilling God's purpose requires growth. That growth happens on our mind, particularly to the hidden man of our mind.
 
@@ -36,7 +31,6 @@ So, when we have this mindset that there are things available not yet to be effe
 Effect what is already available to you." But what else is available in that newness of life? We have seen that in this life that he has given on to us, healing is definitely available. Healing is available in the newness of life. And we've gone through the whole work of establish that.
 
 So, I'm not really going to do that again in this particular episode. Healing is available in the same spirit that is going to effect immortality in our body. Healing is available in the kingdom, you know, and as a proof of the kingdom that is to be fulfilled. Now, with the clarity of healing being available to us, our real question is how do we effect that healing?
-
 
 ## Natural Healing Within God's Design
 
@@ -59,7 +53,6 @@ It says, "According to your faith be it unto you." We saw that also in the case 
 Another instance we'll say we saw it is Matthew 17, which is actually where we have been having a lot of discussion from because all the other all the other instances I mentioned, Jesus was not teaching faith. He was referencing faith. He wasn't Now, there are teachable there are lessons we could have in those teachable moments from those texts, from those narratives, but he wasn't instructing, exhorting on faith. He was simply referencing the presence or absence of the same.
 
 People's unbelief or people's faith for most of the instances. But in Matthew 17, he did teach faith. He first referenced it. He told them, "You have faithless and perverse generation.
-
 
 ## What Jesus Actually Taught About Faith
 
@@ -131,7 +124,6 @@ And Jesus, immediately, to ensure he doesn't go into unbelief, says, "Do not be 
 
 This is a matter of your reckoning or consciousness. Circumstances, events, time, wrong information can mess with your faith reckoning, even though your faith conviction is a settled fact. You can believe there is God, and he heals, and his healing is available, and so on. But, whilst you are standing in faith, things can rock your boat, can affect your stand in where you are in the spectrum of faith.
 
-
 ## Conviction, Stand, and Wavering
 
 And that's what we saw happen with Abraham. Abraham was not weak in faith. And the word weak there is a very interesting word. The word astheneo, I believe, is to be without strength.
@@ -148,8 +140,4 @@ Okay. So, this is so important. We shouldn't, at the instance of our conviction,
 
 Very, very important. When we understand faith is a spectrum, we have an understanding of what happened in Matthew 17. We'll explain that better in the next episode when we look at the process of unbelief, which is the hardening of the heart. All right.
 
-Thank you very much. See you on that one. For now, fulfill God's purpose, and I pray for you, be healed. We trust you were blessed by today's episode.
-
-Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp, and follow us on all our social media handles at pleroma_org.
-
-For now, stay blessed, and keep walking in his purpose.
+Thank you very much. See you on that one. For now, fulfill God's purpose, and I pray for you, be healed.

@@ -10,9 +10,7 @@ type: solo
 
 ## Our Love Nature in Christ (Part 8)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We continue our study on our love nature in Christ.
+Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We continue our study on our love nature in Christ.
 
 And we've already established that as a matter of the new life we have, we have the love of God in us. Now, when this life is spoken of, it could be spoken of in two ways. It could be spoken of as a reality that we are under, as a place that we abide in, but it could also be spoken of as a reality that is in us. So the new life we have can be spoken of as a reality we are under or a reality that is in us.
 
@@ -123,7 +121,3 @@ If anyone has complained against another, even as Christ forgave you, so you mus
 It holds everything together. So love is thought as the expression of our righteous nature because it's the most fundamental part of righteousness. Relational righteousness is the most fundamental part of righteousness. On this note, we're going to wrap up.
 
 We continue in the next episode and we see 1 Corinthians 13 on the expression of love before we come to how we walk in love. For now, God bless you. Thank you. Fulfill God's purpose and see you on the next one.
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
-
-Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp, and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

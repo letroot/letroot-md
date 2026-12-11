@@ -10,16 +10,6 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 19)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Recap of Our Shared Identity in Christ
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are still looking at esteemed our status amongst men and as we are starting to wind down, we have been looking at the contradiction to what God's intention for our status is, what God's intention for our worth as humans and as believers is. Remember we started by looking at how Paul said what his teaching about what Christ has done is to help us see the fellowship of the mystery, what we all have in common as being in the faith of Christ and it's supposed to serve as a lesson for the world, the spiritual and natural world.
 
 Then in Ephesians 4 he makes the same point again that all of us who have been called into the body of Christ should walk worthy of the calling that we are called and we should do so in lowliness and gentleness with long suffering, bearing with one another in love and endeavoring to keep the unity of the spirit in the bond of peace. So we are supposed to maintain the shared identity we have as a basis of our peace. All right, to keep the unity of the spirit, the shared, the united, the joined identity that we have as the basis of our peace.
@@ -99,13 +89,3 @@ But for now, that's much of what we can say on this. Paul doesn't reduce the val
 ## Looking Ahead
 
 God bless you for fulfilling God's purpose and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_hog.
-
-For now, stay blessed and keep walking in his purpose.

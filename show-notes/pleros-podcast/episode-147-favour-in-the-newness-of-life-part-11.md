@@ -10,10 +10,6 @@ type: solo
 
 ## Favour in the Newness of Life (Part 11)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Favour as a Fundamental Reality of the New Life
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at the subject matter, favour in the newness of life.
 
 We have established some things already. We have seen that to fulfill God's purpose, we must grow in the realities in the newness of life. One of which we have now seen is favour. We've said it's arguably the fundamental external reality of the new life that we have in Christ. And that's because the reality that would have been independent of sin and death. Unlike healing requires that there is a contradiction of sickness and disease as a result of the reign of death. Unlike preservation as well, we need corruption and instances of things going wrong that we should be preserved from. But favour is baked into God's purpose itself and would have been independent of sin. So it's something not to take lightly, something to understand and acknowledge.
@@ -89,7 +85,3 @@ Now of course when you say the Father feeds the birds of the air, I'm sure you h
 ## Looking Ahead: Favour and Wealth
 
 Now time has run on us and we're just starting this looking at how favour intersects with money, wealth, prosperity. So that when we draw the boundaries right, we are now able to speak freely on walking in favour, looking at the different instances, knowing what to expect, what not to expect, how to interact with it, and how not to go over the cliff on this matter. All right, for now, thank you. God bless you. Fulfill God's purpose and see you on the next one.
-
-## Outro
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Pleros_HQ. For now, stay blessed and keep walking in his purpose.

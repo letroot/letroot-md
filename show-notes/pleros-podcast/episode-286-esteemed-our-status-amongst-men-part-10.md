@@ -10,7 +10,7 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 10)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
+Welcome back to Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## Esteem and Our Relationships
 
@@ -85,5 +85,3 @@ So in man's awakening you know to what is righteous to what is true to what is g
 this is important because like we said and we are about to get into it in more detail when you get into the weeds in the law of Moses and further down the Old Testament text, even some of the text in the New Testament as well, you are seeing instructions in the light of truth trying to move humanity forward in terms of what is already God's set intention and what is God's truth from the start. Ontological and moral truth shows the equality of humanity across gender, race, and class. But then sin is not allowing folks act that way. Now God truly is working through the process to get us to act that way.
 
 This much we have seen and we are now in the tail end of looking at what about this controversies the real controversies which we have not yet gotten into about maybe the way one gender is spoken of. What about controversies about the way one race is spoken of like Genesis and chapter 9 maybe? Then what about controversies about the way certain class of people like slaves are spoken of in scripture. Of course, it's impossible on a podcast to get into all of that and we won't be able to get into all of it. We'll be able to make the primary case to govern how we read this text as we examine a few of the instances. For now, again, thank you. God bless you. Fulfill God's purpose and see you on the next one.
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Pleros. For now, stay blessed and keep walking in his purpose.

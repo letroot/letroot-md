@@ -10,9 +10,7 @@ type: solo
 
 ## Our Love Nature in Christ (Part 16)
 
-Welcome to the Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at our love nature in Christ.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at our love nature in Christ.
 
 ## Love as an Internal Reality
 
@@ -56,4 +54,4 @@ Now I want to talk about love in our assignments as well let's quickly run to 2 
 
 ## Growing and Abounding in Love
 
-If we do have the love nature the question is how do we grow and walk in love we already have that nature it cannot leave us unconcerned about love but it's not enough that we're just concerned about love we repent when we don't walk in love we must be more concerned about growing, abounding, increasing in love like Paul prayed in Philippians 1 9 that your love would abound more and more in knowledge and in all discernment we're going to come to that in the next episode how do we grow and walk in love we already seen we have the nature we have seen what is all about what it means how is the fulfillment of the law how is this relational righteousness we have seen the expression of it now how do we grow and walk in love we'll see that in the concluding episodes we are going to have before we move on to another study thank you God bless you fulfill God's purpose and see you on the next one we trust you were blessed by today's episode do stay in faith about all you've heard to walk in it to learn more of God's word visit pleros.org you will find answers to your questions on the gospel, God, His purpose and how to fulfill it whilst on our website don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleros_org for now stay blessed and keep walking in His purpose
+If we do have the love nature the question is how do we grow and walk in love we already have that nature it cannot leave us unconcerned about love but it's not enough that we're just concerned about love we repent when we don't walk in love we must be more concerned about growing, abounding, increasing in love like Paul prayed in Philippians 1 9 that your love would abound more and more in knowledge and in all discernment we're going to come to that in the next episode how do we grow and walk in love we already seen we have the nature we have seen what is all about what it means how is the fulfillment of the law how is this relational righteousness we have seen the expression of it now how do we grow and walk in love we'll see that in the concluding episodes we are going to have before we move on to another study thank you God bless you fulfill God's purpose and see you on the next one

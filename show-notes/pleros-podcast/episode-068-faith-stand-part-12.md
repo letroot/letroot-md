@@ -72,4 +72,4 @@ There are so many other things we have not seen or like it's not like we have no
 
 So from here we'll be moving to another subject matter which is study on the inner man or hidden man and it's going to really bless you and I trust it to help you to fulfill God's purpose for your life. Thank you for learning and listening along. You know, I'm really hopeful to hear reports of your growth and your walk in God's purpose for your life. God bless you and see you on the next one.
 
-*We trust you were blessed by today's episode. Do stay in faith about how you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_hog. For now, stay blessed and keep walking in his purpose.*
+*

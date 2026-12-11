@@ -10,9 +10,7 @@ type: solo
 
 ## Favour in the Newness of Life (Part 4)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## Favour as a Reality in the Newness of Life
 
@@ -101,5 +99,3 @@ This is so important in our understanding of favor because we are seeing here th
 So for now we have gone as far to establish there is such a thing as favor in the newness of life. It works by the Spirit of God and the ministry of angels, and it was meant to be at work right from the inception. It is part of what is available in the newness of life.
 
 Going forward we want to look more at what the ministry of angels entails. We have seen a general take on angels from Psalm 103, Hebrews 1. We're going to see more texts on their origin and their function and other texts that point to that. Then before we get to how does it really work — favor in the newness of life — in what circumstances does it work? What can it do? And also what can't favor in the newness of life do? We'll see that as we continue on the next episode. For now, God bless you. Fulfill God's purpose. See you on the next one.
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Pleros_hog. For now, stay blessed and keep walking in his purpose.

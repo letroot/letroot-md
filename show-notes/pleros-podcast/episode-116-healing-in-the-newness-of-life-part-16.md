@@ -10,12 +10,7 @@ type: solo
 
 ## Healing in the Newness of Life (Part 16)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
-
-
-## Healing Is Available in the Newness of Life
-
-Let's get right into it. Welcome back to the Pleros podcast. At least it's your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the newness of life and we have come a long way.
+Welcome back to the Pleros podcast. At least it's your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the newness of life and we have come a long way.
 
 We are presently looking at how to effect healing, which we have seen is by faith. We've already established the reality of healing as available today in the newness of life. Immortality, which is the end goal for our body, is not It is not yet effected. Sorry.
 
@@ -35,10 +30,6 @@ He said, "You have not found such great faith not in Israel." The Syrophoenician
 
 He says, "According to your faith be it unto you." So, very clearly you part of what the Lord taught that he was teaching man's responsibility in effecting what God has made available. And this is God's design. This is God's own prerogative to make it that way. And we shouldn't claim God's prerogative to simply determine at which instance when these things happen when he has shown by his word his prerogative for us to be responsible to receive what he has made available in or by redemption, what he has made available in the newness of life, what he has made available in the kingdom, what he has made available in the spirit.
 
-
-## Faith and the Responsibility to Receive
-
-
 ## The Faith of the Minister, Recipient, and Third Party
 
 Any of them would still be communicating the same truth. Healing is available and it is effected by faith. And we've also seen that the faith that effects healing can be the faith of the minister, the recipient, and even third parties. It was the centurion's faith that was at work, at play for his servant.
@@ -56,7 +47,6 @@ How long shall I bear with you? Bring him to me." I mean, there is no doubt he's
 And he asked his father, saying, "How long has this been happening to him?" And he said, "From childhood." He said it has been happening from childhood. And often he's thrown both into the fire and into the water to destroy him. But if you can do anything, have compassion on us and help us. And look at the Lord's response here.
 
 The Lord tries to teach him or train him. He says, "If you can believe, he turns it on him. He's moving it to the recipient or the third party. He's moving it to the father of the child.
-
 
 ## The Tension Between Belief and Unbelief
 
@@ -120,6 +110,4 @@ What's going on exactly? It's when we resolve that that we fully have a clear un
 
 It's also going to lead us to see things like what doubt is, what it means when you have little faith, and then how we can exercise faith for our healing today. All right. Thank you. God bless you.
 
-Fulfill God's purpose and be healed. We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.
+Fulfill God's purpose and be healed.

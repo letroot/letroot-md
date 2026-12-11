@@ -10,9 +10,7 @@ type: solo
 
 ## Our Love Nature in Christ (Part 11)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to the Pleros podcast.
+Welcome back to the Pleros podcast.
 
 This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We continue our study on our love nature in Christ. And we have already seen thus far that love is one of the realities of the new life we have in Christ.
 
@@ -151,7 +149,3 @@ We're not the people given to that by nature. Rather, we're people given to you 
 So, we're going to leave it at that for now relative to love and then we'll pick it up we'll keep looking at the expressions of love in other regards. We are going to go to Matthew 5 where we stopped before now seeing that how to undo enemies. I've already commented on it a bit, but we'll see it again.
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit plerose.org.
-
-You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plerose community channel on WhatsApp and follow us on all our social media handles at plerose_org. For now, stay blessed and keep walking in His purpose.

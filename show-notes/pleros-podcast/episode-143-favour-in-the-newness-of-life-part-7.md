@@ -5,12 +5,10 @@ tags: [podcast, pleros]
 url: "https://www.youtube.com/watch?v=cb4n_wBYYhk"
 type: solo
 ---
-	
+
 # Favour in the Newness of Life (Part 7)
 
 ## Favour in the Newness of Life (Part 7)
-
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're continuing our study on favor in the newness of life. What we've done over the earlier episodes is to establish that there is such a reality as favor that is in the newness of life. And we did that with two major texts, and we're still going to show all that particularly from the Old Testament in later episodes, but the two starting texts to establish that there is even such a thing at all as favor is Luke 2 and verse 52 that says and Jesus increased or grew in wisdom and stature and in favor with God and men.
 

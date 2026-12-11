@@ -10,20 +10,11 @@ type: solo
 
 ## Healing in the Newness of Life (Part 20)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-
-## Healing Is Effected by Faith
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're still looking at healing in the newness of life.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're still looking at healing in the newness of life.
 
 And we have established a number of things already. We have settled the fact that healing is available in the newness of life. That no life we're talking about is the life that God intended for man at the beginning and that will be fully affected at the end. The reason why we call it no now is because man's rejection of that life made the default setting of our world sin. and death and therefore what is no in this life is that life.
 
 So is now the no life we have the newness of life that we're supposed to walk in. Now with that in mind we need to establish all right if healing is available in that life today to be affected you know there are things that are available that will only be affected at the end by the Lord but healing is available and it's to be affected by men we see that anybody can affect that healing in their body or for others for example it can be the minister's faith it can be the recipient's faith it can be a third party's faith then our real question then is this healing is affected how by faith how does this faith work. So we are dealing with understanding faith that affects healing. And one of the things that should have become clear by now is that the faith that affects healing is not merely the conviction that God can heal is rather the reckoning of it or you might say the strengthening in faith until the work is done.
-
-
-## Faith, Degrees, and Unbelief
-
 
 ## Abraham and the Refusal to Waver
 
@@ -99,7 +90,6 @@ There is the possibility of something corrupting your faith or you have a convic
 
 That same word unbelief when he says he could do no mighty because of their unbelief and so on and so forth. Some of those cases we can argue it was because of their rejection of him because if you read Mark's account it just seems like they rejected him. We can even almost question that did they come out to be minister and some might say they came out to be a minister but they were in unbelief where in their mind they like they were just there probably to test or to snare to mock whichever one is the case or maybe even both. We can have an understanding of how unbelief works.
 
-
 ## The Evil Heart of Unbelief
 
 So when Jesus says because of your unbelief, we can have an understanding of what must have been at play from seeing how unbelief works generally both for conviction and for reckoning or consciousness. In Hebrews chapter 3 and verse 12, we see this word unbelief used. And I want you to pay attention. He says, "Beware, brethren, lest there be in any of you an evil heart of unbelief." So he's saying that one can have a mind that is evil and that is the mind of unbelief.
@@ -136,8 +126,4 @@ It can be because of experiences. So you are complaining. So people one time can
 
 At that point you are seeing this can affect your faith for healing because that's what happened in Matthew 17. And I'll show you one more thing in the next episode about how that happened in Matthew 17 as well. There's an important word there. So for now, God bless you.
 
-Thank you for taking out the time. Fulfill God's purpose and build. Amen. We trust you were blessed by today's episode.
-
-Do stay in faith about how you've heard to walk in it. To learn more of God's word, visit plose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-For now, stay blessed and keep walking in his purpose.
+Thank you for taking out the time. Fulfill God's purpose and build. Amen.

@@ -10,9 +10,9 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 14)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on esteemed our status amongst men.
+Welcome back to Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on esteemed our status amongst men.
 
-Esteemed our status amongst men. 
+Esteemed our status amongst men.
 
 ## Our Status Amongst Men
 
@@ -22,7 +22,7 @@ And we need to know our status before God, our status over darkness. But as crit
 
 Everybody drops this sense of superiority based on their or inferiority based on their natural differences and we work with the lowliness of equality. So everybody recognizes that they have the same worth and therefore they esteem themselves as in that way. They recognize that they share the same body, same spirit, same hope of their calling. One Lord, one faith, one baptism, one God and father above all above all through all and in you all. Then James comments on this. Paul does so as well again in Galatians 3, Colossians 3, 1 Corinthians 7.
 
-So many text we could look at. This is not just their later innovation. This is God's truth from inception. Genesis 1. He reveals his purpose to man. He wants man to be in his image and his likeness. So as we are reading the redemptive account, we are saying God made man in his likeness to be in his image. We can also say God made man in his image. Even though by time we have the proper understanding of that from the text itself Genesis 1 but as it is well appreciated as by the apostles we get that fuller understanding that being in these images to share in his very life and nature. 
+So many text we could look at. This is not just their later innovation. This is God's truth from inception. Genesis 1. He reveals his purpose to man. He wants man to be in his image and his likeness. So as we are reading the redemptive account, we are saying God made man in his likeness to be in his image. We can also say God made man in his image. Even though by time we have the proper understanding of that from the text itself Genesis 1 but as it is well appreciated as by the apostles we get that fuller understanding that being in these images to share in his very life and nature.
 
 ## Gender, Race, and Class
 
@@ -30,19 +30,19 @@ So we see that across gender race and class God desire this equality for humanit
 
 The worth of both genders yet is the same. So racial is majorly a difference in our physical features, color of our skin, you know, the looks that we have. Maybe the texture of our hair and all those type of things which is physical differences based on geographic geography over time that has influenced how we how we look. So that one is a very superficial one much different from gender. Class is kind of similar is difference either in economic or social class. So is usually the way productivity has defined or humans now define social class usually after the economy as well.
 
-So these are real questions. These are real issues that we face differences that we face but that shouldn't define how we see other human beings. The way we see ourselves in the new creation should affect the way we see ourselves in the natural humanity as well. 
+So these are real questions. These are real issues that we face differences that we face but that shouldn't define how we see other human beings. The way we see ourselves in the new creation should affect the way we see ourselves in the natural humanity as well.
 
 ## Sin and Human Inequality
 
 All right. So, and we have started to see that the scripture doesn't expose the lesser weight of females or the lesser weight of one race or lesser weight of another class. Right from inception, that's clear. We clarify text that I used to say like Genesis 2, Genesis 3. But we're also honest that upon the inception of sin, we start to see humanity go gaga. Like we can see that for gender with polygamy like in Genesis 4. We see that spill over a lot of times when we get to class as we see slavery.
 
-We see how women were treated as property. We saw that earlier for slaves in the last episode. We're going to still see it for females especially how it's quite bad what was going on. 
+We see how women were treated as property. We saw that earlier for slaves in the last episode. We're going to still see it for females especially how it's quite bad what was going on.
 
 ## God’s Ideal and Human Regulations
 
 And we might find ourselves dissatisfied with the level of regulation that was happening versus God's own ideal. And we should actually be so dissatisfied because our Lord himself was we saw that in Matthew chapter 19 as well as Mark chapter 10. You know he says can a man put away his wife for any cause and he says how can you like don't you understand the value of the person that in the beginning he said that he made them male and female and that they are joined together. that they should not be put as he said but Moses said you can you know and you can already see the issue of estimation and value going on in that conversation it's like oh Moses because of the hardness of your heart the state you were in you can say gave the regulation but now there's a problem you can say the Lord gave the regulation you can say Moses gave the regulation so we are seeing two sides which is man's reception of God's truth based on prevailing circumstances based on existing context While God will still state his truth, we'll still find that the regulations would work in this way that they are now context-based.
 
-And we still have that issue today where we have to take God's truth and apply to a given context like Ephesians 5, you know, says to do Ephesians 5 from about verse 8 downwards. You are once darkness, now you're light in the Lord. Walk of light. The fruit of the light is in all goodness, righteousness, and truth. Finding out was accepted the Lord. So you are now applying that truth, God's goodness, righteousness truth to a given context and the context can become a real struggle to what is then been being said. 
+And we still have that issue today where we have to take God's truth and apply to a given context like Ephesians 5, you know, says to do Ephesians 5 from about verse 8 downwards. You are once darkness, now you're light in the Lord. Walk of light. The fruit of the light is in all goodness, righteousness, and truth. Finding out was accepted the Lord. So you are now applying that truth, God's goodness, righteousness truth to a given context and the context can become a real struggle to what is then been being said.
 
 ## Slavery and Class in Scripture
 
@@ -50,13 +50,13 @@ And this is what we start to say about class when we read through scripture how 
 
 So you see now it goes all the way. You may take them as inheritance for your children and they shall be your permanent slaves. But regarding your brethren, children of Israel, you shall not rule over one another with reg. We'll see a better regulation for the children of Israel in Deuteronomy chapter 15 verse 12. Deuteronomy 15 and verse 12 and verse 13. It says, "If your brother, a Hebrew man or a Hebrew man, is sold to you and serves you six years, then in the seventh year you shall let him go free.
 
-And when you send him away free from you, you shall not let him go away empty-handed." 
+And when you send him away free from you, you shall not let him go away empty-handed."
 
 ## Regulations for Hebrew Servants
 
 So this is particularly applicable to the to their to their you know those who are of their same ethnicity that are Hebrews here. and you shall supply him liberally from your flock, from your threshing floor, from your vine press, from what the Lord your God has blessed you with, and you shall give it to him. So, of course, this kind of economic system does not reflect God's ideal and truth where we are meant to be in his image and likeness. The way we should therefore develop our practices should reflect that, you know, to be ordered if we are of the same weight and what another person holds another as a property.
 
-And whilst this is not like the slave trade like 100 years ago, you know, this is still a bad economic system. Slave trade is worse, but this is a bad economic system that doesn't reflect God's truth ideal. 
+And whilst this is not like the slave trade like 100 years ago, you know, this is still a bad economic system. Slave trade is worse, but this is a bad economic system that doesn't reflect God's truth ideal.
 
 ## The Limits of Regulation
 
@@ -70,17 +70,17 @@ This is a situation that we see in scripture and it's not best for us to even tr
 
 And we should even question ourselves today. Are there areas where we are functioning that way at our level instead of receiving all the way at God's own level because it does happen that's the case. So we just have to accept the situation because we're going to see that it get worse. There are just all kinds of things that happen that reflect the system, the class system as a result of sin and the weak regulations. Permit me to say carefully. So the weak divine regulations, not the weak divine truth, the divine truth is clear, but the divine regulations are weaker than the truth for certain reasons. the people that are being dealt with is one reason.
 
-The man's own reception is another reason. 
+The man's own reception is another reason.
 
 ## God’s Truth and Man’s Reception
 
 Now we it will be a one of the bad ways to say is like God is progressively revealing things. No, he completely revealed his truth. But man is not is progressively receiving it. He's progressively adjusting with it. And that's what we see as those regulations, man's reception, man's adjustment with what he had completely revealed. So this is not on his side. This is on man's reception side. It's not like oh in his wisdom he said I'm going to slow it down for you. No, it is on man's side that man is receiving as such.
 
-Right? So it's on man's side. I know to still go with the th says the lord and as such what the things Moses said but it's on man's side. 
+Right? So it's on man's side. I know to still go with the th says the lord and as such what the things Moses said but it's on man's side.
 
 ## Inheritance and Human Reception
 
-Look at the example of the daughters of Zelophehad. they would have not had their property remained with them until they went to ask and that's a reflection of God's truth. They had the right and now they set a regulation you say this is not the perfect idea you know but you can understand that the regulation is even moving forward from what would have ordinarily obtained because they went to act so you are seeing man receiving in his context and with all his struggles with the state of his heart as well with the concerns of his world of God's own perfect truth and functioning that way and things we have to do better in how we receive 
+Look at the example of the daughters of Zelophehad. they would have not had their property remained with them until they went to ask and that's a reflection of God's truth. They had the right and now they set a regulation you say this is not the perfect idea you know but you can understand that the regulation is even moving forward from what would have ordinarily obtained because they went to act so you are seeing man receiving in his context and with all his struggles with the state of his heart as well with the concerns of his world of God's own perfect truth and functioning that way and things we have to do better in how we receive
 
 ## The Female Servant in Exodus
 
@@ -88,7 +88,7 @@ so let's look at another example Exodus chapter 21 and in verse 7 to 11. And if 
 
 And if he takes another wife, he shall not diminish her food, clothing, married rights, and it does not do any of these three for her, then she shall go free without paying money. Now, this looks like a better deal for the people involved. But it is still a weak revelation relative to God's ideal. And that's something that is obvious by reading the Old Testament text as much as it is by reading the New Testament text. And we can accept that it is weak. It's not the ideal. is a lot of man's reception more than God's preference.
 
-Man's own struggle in receiving, more than God's own desire. 
+Man's own struggle in receiving, more than God's own desire.
 
 ## Distinguishing Truth from Context-Specific Judgment
 
@@ -98,6 +98,4 @@ And they are not a matter of God slowing down the reception. Is about man’s ow
 
 What is the truth that leads to the judgment? So those will be two separate things. Life is right, death is wrong. Humans are of same value and worth. Those are the things that are truth. But we'll start to see regulations that will not be perfect. Oh, if someone kills someone, you can kill the person, you know, and they're like, why? Oh, because of life. You can get why in this situation. But being in such a world where this happens is already unfortunate. It's just an unfortunate situation.
 
-But that's even a better case than some regulations that are weak to fully bring the outcome of life of fairness that maybe that is God's own best desire, but that man struggled with in making forward progress. again for now. Thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
-
-Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Pleros_hog. For now, stay blessed and keep walking in his purpose.
+But that's even a better case than some regulations that are weak to fully bring the outcome of life of fairness that maybe that is God's own best desire, but that man struggled with in making forward progress. again for now. Thank you. God bless you. Fulfill God's purpose and see you on the next one.

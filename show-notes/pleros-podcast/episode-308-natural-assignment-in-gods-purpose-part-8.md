@@ -10,16 +10,6 @@ type: solo
 
 ## Natural Assignment in God's Purpose (Part 8)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Why Every Truth Matters for Fulfilling God's Purpose
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on natural assignment in God's purpose. And I trust that some of the details we've made clear have been established in your heart, because we are trying to build on them.
 
 Now, we've already settled that every truth about who we are in Christ is meant to equip us, is meant to train us, to perfect us to the end that we fulfill God's purpose for our life. The very reason why we exist, why we have our life and our breath, is for God's purpose.
@@ -111,11 +101,3 @@ The sense here is, when we realize what we are doing is going to be judged and r
 Now we're going to look at other texts on this, especially Luke chapter 12, where you will see the possibility of not being fully fruitful in the will of God, and how that also applies to our natural assignment.
 
 For now, thank you. God bless you. Fulfill God's purpose, and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleros_org.
-
-For now, stay blessed and keep walking in his purpose.

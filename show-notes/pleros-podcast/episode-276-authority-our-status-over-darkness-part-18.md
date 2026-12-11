@@ -10,10 +10,6 @@ type: solo
 
 ## Authority: Our Status Over Darkness (Part 18)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Introduction to the Pleros Podcast
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at and concluding our study on authority. Our status over darkness. Authority.
 
 Our status over darkness. So we're going to run a quick recap on things we have seen and then make the final emphasis we need to make at this point in this study. We have seen first the reality of darkness that we live in a world of contradictions seen in beliefs in nature and in morality or character. So there's the reality of darkness could also call it the reality of sin the reality of death and we have we have given a classification of the effects of darkness you know across seven categories. We said there is darkness seen in it fundamental sific beliefs.
@@ -120,8 +116,4 @@ Glory to God. You're free. Walk in that freedom. Receive the knowledge of the wo
 
 ## Closing Charge
 
-For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-For now, stay blessed and keep walking in his purpose.
+For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.

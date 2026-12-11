@@ -10,10 +10,6 @@ type: solo
 
 ## Faith Stand (Part 9)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Faith at the Center of Christian Life
-
 All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at faith stand—and I could say welcome back to faith stand. This is how you are transformed to fulfill God's purpose. And I will be right because we are really at the center of the Christian faith. We are discussing what is at the heart of it because that's exactly how you got saved: by faith.
 
 But now we're talking about how you grow and how you walk in all that God wants you to do; it is by faith. Faith is at the center of the Christian life. If you misunderstand it, you are going to miss out on certain things that should be part of your life.
@@ -106,4 +102,4 @@ And so this very important principle of faith is necessary. Very likely in the n
 
 For now, have a good one and see you on the next.
 
-*We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_hog. For now, stay blessed and keep walking in his purpose.*
+*

@@ -9,9 +9,7 @@ url: https://www.youtube.com/watch?v=g8OMJ2hOrd0
 
 ## Preservation in the Newness of Life (Part 5)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life.
+Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life.
 
 ## Recap of Preservation in the Newness of Life
 
@@ -131,8 +129,4 @@ In their hands they shall bear you up lest you dash your foot against a stone. A
 
 And for now, it is very clear in God's word that there is such a thing as preservation in the newness of life. It's not to be ignored. It's meant to be acknowledged. We are meant to be in faith for it and we are meant to walk in it.
 
-All right, thank you. God bless you. Fulfill God's purpose. We trust you were blessed by today's episode.
-
-Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit plurals. org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
-
-Whilst on our website, don't forget to join the Plurals community channel on WhatsApp. And follow us on all our social media handles at plurals_org. For now, stay blessed and keep walking in his purpose.
+All right, thank you. God bless you. Fulfill God's purpose.

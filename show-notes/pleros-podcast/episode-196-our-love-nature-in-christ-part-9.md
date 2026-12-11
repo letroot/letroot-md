@@ -10,9 +10,7 @@ type: solo
 
 ## Our Love Nature in Christ (Part 9)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are continuing our study on our love nature in Christ.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are continuing our study on our love nature in Christ.
 
 And we've already established some things such as or including the fact that we have internal realities in the newness of life. One of which is the love nature. 1 John 3 and verse 14 tells us that you know we know we have passed from death to life because we love the brethren. If anyone hates his brother in death we know that no murderer has life abiding in him.
 
@@ -140,6 +138,4 @@ Now in those case in those texts where it says be all things, believes all thing
 
 But for now, it is clear love is the most emphatic expression of righteousness. It's relational, and we're expected to walk that way. God bless you. Thank you.
 
-Fulfill God's purpose. And see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp, and follow us on all our social media handles at Plurose_hog. For now, stay blessed and keep walking in his purpose.
+Fulfill God's purpose. And see you on the next one.

@@ -10,8 +10,6 @@ type: podcast
 
 ## Developing the Inner Man (Part 2)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at developing the inner man. We are doing that on the back of what we've studied on the Eden man which is of course on the back of everything we have been looking at on the podcast.
 
 ## Developing the Inner Man: Where Growth Happens
@@ -111,9 +109,3 @@ And really when we say that we are saying the seed principle is another way of t
 And this is classic biblical description or metaphor. You find that right from the beginning the seed concept has been used ceaselessly to explain how we relate with spiritual things. And we're going to see that because we're going to the Old Testament text from the next episode. We look at the dynamics that were at play in the tree of life and the tree of knowledge of good and evil and then we move forward you know in our study to then see how we develop the inward man.
 
 So the state of your hidden man right now is a function of the seed you have been sewing on your heart or the deposit you have been making on your heart. The seed you have been sewing on your heart or the deposit you have been making on your heart. And it's not just information you hear is what you do with it as well. We'll see that on the next one. Thank you.
-
-## Conclusion and Outro
-
-We trust you were blessed by today's episode. Do stay in faith about how you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
-
-Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

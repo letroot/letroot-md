@@ -10,10 +10,6 @@ type: solo
 
 ## Authority: Our Status Over Darkness (Part 13)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Introduction to the Pleros Podcast
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, our status over darkness. Authority, our status over darkness. We have seen the reality of darkness, which we explained is the same as the reality of death.
 
 And we have also seen the effects of darkness. We have spent a lot of time focusing on that seeing that when darkness and death took its reign in this world the primary effect of it of it is seen in the fundamental salvific beliefs that we hold you know where we now find as a result of the reign of darkness people hold contrary beliefs to truth redemption to the truth of God's existence and things that have damning effects that we ought to be concerned about. So this is the first effect of darkness. The second effect of darkness we saw is the spiritual nature that man had as a result of the reign of sin dead and darkness. The third effect we spoke about is the physical nature of darkness upon the world keeping the world or plunging the world into a state of mortality and corruption.
@@ -102,8 +98,4 @@ He has to be given the right to. And that's why we must not only know our freedo
 
 ## Closing Charge
 
-For now, once again, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-For now, stay blessed and keep walking in his purpose.
+For now, once again, thank you. God bless you. Fulfill God's purpose and see you on the next one.

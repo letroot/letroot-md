@@ -144,8 +144,4 @@ Do this and you will live. And in wanting to justify himself, said to Jesus, who
 
 But righteousness is not always relational. And it's on this note I'll say love is relational righteousness. And righteousness encompasses relational and non-relational righteousness. We'll explain and talk about this more in the next episode.
 
-For now, thank you. God bless you. Fulfill God's purpose and see you on next one. We trust you are blessed by today's episode.
-
-Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma. org. You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it.
-
-Whilst on our website, don't forget to join the pleroma community channel on WhatsApp. And follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in His purpose.
+For now, thank you. God bless you. Fulfill God's purpose and see you on next one.

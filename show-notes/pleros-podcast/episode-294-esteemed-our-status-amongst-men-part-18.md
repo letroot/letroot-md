@@ -10,16 +10,6 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 18)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
-
-## God’s Intention for Humanity
-
 Welcome back to Pleros podcast.
 
 This is your daily dose of God's word who are transforming you to fulfill God's purpose for your life.
@@ -28,7 +18,7 @@ In this episode, we continue our study on Esteemed: Our Status Amongst Men.
 
 We established that God's intention is for all humanity to have the same worth, value, and weight in his sight to be esteemed the same as being in his likeness and also in his image.
 
-And for this reason, we ought to glory in that fact. All of us as believers whether we are glorying in the exaltation he gives us with respect to our natural standing or we are glorying in the humiliation he gives us with respect to our natural standing whichever case we are meant to glory in the fact that in God's intention we're of equal worth and esteem with all other humans in natural humanity and all other saints in the new humanity and with that in mind we have been studying what Does scripture teach on this issue of the fellowship we have in the mystery of God's purpose? How we are called to keep the unity of the spirit in the bond of peace recognizing that we have the same body, same spirit, same hope of our calling, same Lord, same faith, same baptism, same God, father of all who's above all and you realizing that we are all sons of God by faith in Christ Jesus. Realizing that as many as of us as have been baptized into Christ have put on Christ. Realizing that there is neither Jew nor Greek, slave nor free, male nor female, but we're all one in Christ Jesus. 
+And for this reason, we ought to glory in that fact. All of us as believers whether we are glorying in the exaltation he gives us with respect to our natural standing or we are glorying in the humiliation he gives us with respect to our natural standing whichever case we are meant to glory in the fact that in God's intention we're of equal worth and esteem with all other humans in natural humanity and all other saints in the new humanity and with that in mind we have been studying what Does scripture teach on this issue of the fellowship we have in the mystery of God's purpose? How we are called to keep the unity of the spirit in the bond of peace recognizing that we have the same body, same spirit, same hope of our calling, same Lord, same faith, same baptism, same God, father of all who's above all and you realizing that we are all sons of God by faith in Christ Jesus. Realizing that as many as of us as have been baptized into Christ have put on Christ. Realizing that there is neither Jew nor Greek, slave nor free, male nor female, but we're all one in Christ Jesus.
 
 ## Seemingly Contradictory Texts
 
@@ -62,7 +52,7 @@ That is this is what I can tell you. this is what you're choosing to receive.
 
 And it is not him slowing the process down, is man himself slowing the process down, receiving as such and all. Even to date, if we watch how humanity grapples with God's ideal and intention both within the church and out of it, it still shows that God has to sometimes fight or struggle with our hardness of our ability to receive to the degree of things that we have already accepted and insisted to be the case. It happens in the natural in social economic systems in government systems.
 
-It also happens in the church unfortunately but still does in some cases and that's to make us realize despite how much of his truth has been said his intention and ideal that we have to find out what is acceptable the lord and many times we move forward sometimes it be backwards and forward again and on. 
+It also happens in the church unfortunately but still does in some cases and that's to make us realize despite how much of his truth has been said his intention and ideal that we have to find out what is acceptable the lord and many times we move forward sometimes it be backwards and forward again and on.
 
 ## Reading 1 Corinthians 11 in Context
 
@@ -94,7 +84,7 @@ They have put on Christ himself directly.
 
 So by time we start to read some things that I said later in this text, we have to be patient.
 
-We have to slow down a little bit to understand in what context is he speaking in what way is he speaking. 
+We have to slow down a little bit to understand in what context is he speaking in what way is he speaking.
 
 ## The Marital Context
 
@@ -118,7 +108,7 @@ So there is your man or your woman when we are speaking of the marital context w
 
 All right?
 
-So there will be women that don't have their own man as there are men that won't have their own woman and there won't be a man that is superior their head that's not going to apply to them. 
+So there will be women that don't have their own man as there are men that won't have their own woman and there won't be a man that is superior their head that's not going to apply to them.
 
 ## The Woman and Her Own Husband
 
@@ -150,7 +140,7 @@ In Titus 2:5 he said be discreet chased homemakers good obedient to their own me
 
 So both the example were shown as being of the word of God. Titus 25 being from the Old Testament text is not submission to every man is to their own man which is to their husband.
 
-And if that is the context of 1 Corinthians 11:3, we have to be careful how we read going forward. 
+And if that is the context of 1 Corinthians 11:3, we have to be careful how we read going forward.
 
 ## Marriage and Congregational Worship
 
@@ -178,7 +168,7 @@ So the woman is not the glory of the man.
 
 The woman is in the image of God. What is applicable here is the wife being in the glory of the man, the husband in the context of that how their relationship functions.
 
-The marital union and we're going to get to it. Unless the marital union is used as blanket lordship in a domineering way at is not leadership is fine. Lordship over the wife the female that one is married to right but it is not universal male lead at all that is being pointed out here by Paul. 
+The marital union and we're going to get to it. Unless the marital union is used as blanket lordship in a domineering way at is not leadership is fine. Lordship over the wife the female that one is married to right but it is not universal male lead at all that is being pointed out here by Paul.
 
 ## Head Covering and Culture
 
@@ -202,7 +192,7 @@ It was taken that way. But in their cultures that have been shameful to lack tha
 
 So when he makes all this point is show that in your congregational worship don't ignore the culture you have of reflecting submission within marital union right don't ignore that context you'll be somewhat similar to saying today maybe in a culture there's a way people greet their parents and now people realize oh we are all in the image and likeness of God we are all brothers in Christ and then they say there's no need for me to honor my parents that way and it's like come on there's still the hierarchy of your parents being your leaders and therefore your parent deserving your honor in this way is the same way I've taught you are all in the image and likeness of God but there is still the fact that there is the husband as being the head of the wife you know as Christ is the head of the church and therefore you should still show that regard in how you do things as you have always done in your culture that seems to be the whole point of this conversation that's most probably what is going on and yes most strongly the case every other thing would have to go against the entire online theology, go against the entire intention of God already seen in scripture.
 
-It would be like negating clear texts of scripture like Genesis 1:26 27 amongst others. 
+It would be like negating clear texts of scripture like Genesis 1:26 27 amongst others.
 
 ## The Image and Glory of God
 
@@ -210,7 +200,7 @@ When you say verse 7, for the man indeed ought not to cover his essence is the g
 
 The woman here is functioning as the church as the husband is functioning as Christ which is the point of verse 7 and which was what Genesis 2 was reflecting that idea seen in marital union. Something Paul will say in Ephesians 5 as well that text speaks about the ministry of Christ and the church which would have been the mystery of God and his children that he was trying to establish or God as our husband and Yahweh as our husband and his people as being his wife. Something he would say about Israel as well.
 
-So that's the whole point that's at play here. And that's why he's trying to show this hierarchy here within marital union. 
+So that's the whole point that's at play here. And that's why he's trying to show this hierarchy here within marital union.
 
 ## Mutual Dependence in the Lord
 
@@ -222,7 +212,7 @@ So the woman not to show authority on her head that she's under someone like we 
 
 We are under God. We are not saying we are our own god like Adam and Eve fell into that sin. He's saying within marital union that ought to be reflected. Nevertheless, neither is the man dependent from man woman dependent from the man in the lord. And he's showing that yes desperate desire and marital union they are all mutually dependent on each other in the lord. For as a woman came from man so man came from man but all things are from God.
 
-And this is to now show that beyond this scope I'm speaking to, there is this value and ontological worth of these two entities both the husband and the wife as well as both the males and the females in Christ in the Lord and from God. Very very important. There's the same word that they have from God in theirity and in the Lord in the new creation. Very important to notice that in verse 11 and 12. 
+And this is to now show that beyond this scope I'm speaking to, there is this value and ontological worth of these two entities both the husband and the wife as well as both the males and the females in Christ in the Lord and from God. Very very important. There's the same word that they have from God in theirity and in the Lord in the new creation. Very important to notice that in verse 11 and 12.
 
 ## Equality and Order
 
@@ -234,14 +224,4 @@ And that's what would be the most probable of the plausible understanding of thi
 
 For now, thank you.
 
-God bless you. Feel God's purpose and see you on the next one. 
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_hog.
-
-For now, stay blessed and keep walking in his purpose.
+God bless you. Feel God's purpose and see you on the next one.

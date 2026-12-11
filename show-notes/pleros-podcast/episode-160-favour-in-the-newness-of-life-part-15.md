@@ -9,9 +9,7 @@ url: https://www.youtube.com/watch?v=LRj46v-VZik
 
 ## Favour in the Newness of Life (Part 15)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
-
-Let's get right into it. All right, welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're still looking at favor in the newness of life.
+All right, welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're still looking at favor in the newness of life.
 
 Presently, we are seeing the interaction between favor, which is God's supernatural power for good, with things like provision, money, wealth, finances, prosperity, et cetera. And the reason we have taken quite some time on this is because if we do not rightly draw the boundaries on this on this particular in this particular area, we are likely to see people run off inadvertently maybe or sometimes intentionally with the great with greed and making a mess of biblical truths. So, there is truly such a thing as favor, which is the benevolent gracious working of God's goodness, you know, for a person's pleasure or their fulfillment of God's purpose. We see first in the life of the Lord Jesus, Luke chapter 2 and verse 52 as well as 40.
 
@@ -135,8 +133,4 @@ That's how the heavenly Father feeds them alongside His favor. Very important. Y
 
 Favor across different instances awesomely. We'll be seeing the example of Hagar in Genesis 16. We'll get to Joseph, Jacob, Joseph, etc. You know, all the way down and see how God's favor works in our lives across different areas including our spiritual assignment, our natural assignment, our relationships.
 
-For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by episode.
-
-Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma. org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
-
-Whilst on our website, don't forget to join the pleroma community channel on WhatsApp. And follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.
+For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.

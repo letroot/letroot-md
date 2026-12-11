@@ -10,7 +10,7 @@ type: solo
 
 ## Our Righteous Nature in Christ (Part 20)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it. Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
+Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## Review of Our Righteous Nature Study So Far
 
@@ -85,7 +85,3 @@ So that old man, that flesh, it says has been crucified with his passions and de
 We had once walked in darkness and there will be things for you to address as a result. It will differ for different people, but there is no one who will not inevitably walk that way or has not inevitably walked that way and therefore must recognize that nature with its desires as dead and gone. Those who are Christ's have crucified is not saying a work you did. He's talking about a redemptive reality. They have crucified the flesh with his passions and desires. So if we live in the spirit, we are no longer in the flesh, let us also walk in the spirit. We have already crucified. And what Christ has done, it's been crucified the flesh with his passions and desires. We must recognize the desires of sin as part of the nature we used to have. So when we see those desires today, there's something we ought to do to them. They come from a nature. They might have left traces, but there's a way to address them.
 
 I will continue on this in the next episode. For now, thank you. God bless you. Fulfill God's purpose, and see you on the next one.
-
-## Closing
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleroma community channel on WhatsApp. And follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.

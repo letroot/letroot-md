@@ -10,16 +10,6 @@ type: solo
 
 ## Natural Assignment in God's Purpose (Part 16)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truth of God's word taught today. Let's get right into it.
-
-## Recap: Natural Assignment in God's Purpose
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life.
 
 We are looking at our natural assignment in God's purpose. We've seen that God wants us to grow spiritually so that we can fulfill his purpose for our life. So every truth of God's word that brings about knowledge, conviction, growth in our consciousness of the truths of scripture is so that we will be armed, equipped, strengthened to fulfill his purpose for our lives. And we've seen what God's purpose is, sonship. But now we are concerned with the inheritance or the heir part of sonship, the inheritance God gives to us. We see that God does give us a natural inheritance and a spiritual inheritance, a natural assignment and a spiritual assignment.
@@ -95,13 +85,3 @@ We're going to see the question of ambition as we start to wrap up. What does Go
 For now, thank you.
 
 God bless you. Fulfill God's purpose and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_org.
-
-For now, stay blessed and keep walking in his purpose.

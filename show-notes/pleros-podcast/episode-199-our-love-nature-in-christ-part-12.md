@@ -10,9 +10,7 @@ type: solo
 
 ## Our Love Nature in Christ (Part 12)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to the Pleros podcast.
+Welcome back to the Pleros podcast.
 
 This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our study on our new nature in Christ. We've already seen that at the instance of salvation, we have been brought into a new life, into the newness of life, and we could we could think of this life in both its external realities as well as its internal one.
 
@@ -178,8 +176,4 @@ If he sins against you seven times in a day and seven times in a day returns to 
 
 And there's also a pretext that leads to even repent, forgive, and where the person's repentance does not change your love for them, but can affect the state of the relationship, the reconciled state of the relationship. We're going to look at all of that as we proceed in the next episode. For now, thank you.
 
-God bless you. Fulfill God's purpose, and see you on the next one. We trust you were blessed by today's episode.
-
-Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it.
-
-Whilst on our website, don't forget to join the pleroma community channel on WhatsApp, and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in His purpose.
+God bless you. Fulfill God's purpose, and see you on the next one.

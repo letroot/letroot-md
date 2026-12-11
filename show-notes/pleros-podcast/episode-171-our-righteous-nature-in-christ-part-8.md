@@ -10,10 +10,6 @@ type: solo
 
 ## Our Righteous Nature in Christ (Part 8)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Review: External and Internal Realities of the New Life in Christ
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We're looking at the subject matter our righteous nature in Christ and what we've tried to do in the earlier episodes is to settle that in the newness of life that we have in Christ. We do not only have external realities, but also internal ones. And just like we talk about the life of any creature animal, we will talk about the external conditions of the life that they have as well as the internal conditions regarding their nature or describing their nature. And it's the same thing that is true of the new creation. So, we could speak of the new creation as having a kind of life, but also there is an external world that defines the life that we have. So, if you're talking about a blue whale or any other kind of whale, you are saying the specific things that define that particular animal, that particular creature, but also their life is in water, which is the external conditions or realities of that life.
 
 So, I won't spend quite some time on the podcast looking at the external realities of the newness of life. We saw healing, preservation, and favor in the newness of life. We are looking now into the internal realities of this life we have in Christ. And we said in Romans chapter 6 when Paul spoke about the newness of life, his focus was on the internal realities. Though we did study and see that when this life is spoken of generally in God's word it extends to an external world, external realities that would eventually find their consummation, their end, their fruition, their complete state at the coming of the Lord, yet the internal reality was heavily focused on as well in God's word.
@@ -91,7 +87,3 @@ If God's nature is life or light, what ought to be done is what is of life and l
 And there's so much on park here, but I'm going to leave us with one text so that we have a form of closure at this point and it's a very important one. Galatians chapter 3 and in verse 21. Paul says this in verse 21, is the law then against the promises of God? Certainly not. For if there had been a law given which could have given life, truly righteousness would have been by the law. That means what is right is life. If the law could have given life for people to express it, then righteousness would have simply be fulfilled by the law. But the law simply stated what is of life but did not give life.
 
 What the scriptures consider to be objectively right is whatever is of life or whatever is of light. We're going to explain this in subsequent episodes, but for now, thank you. God bless you. Fulfill God's purpose. And if you are confused, please be patient. Next or subsequent episodes will make it clearer. See you on the next one.
-
-## Outro
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleros_org. For now, stay blessed and keep walking in his purpose.

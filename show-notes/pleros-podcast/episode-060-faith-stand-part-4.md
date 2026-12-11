@@ -38,7 +38,7 @@ We cannot have faith for you, but we can supply the knowledge, inspiration, and 
 
 ## The Principle of the Heart and Mouth
 
-What makes for growth is the faith stand—the act of reckoning and presenting yourself as you are in Christ. Colossians 2:6 tells us that as we received Christ Jesus, so we should walk in Him. To understand how to walk in Him, we must look at the principle of faith found in Romans 10. 
+What makes for growth is the faith stand—the act of reckoning and presenting yourself as you are in Christ. Colossians 2:6 tells us that as we received Christ Jesus, so we should walk in Him. To understand how to walk in Him, we must look at the principle of faith found in Romans 10.
 
 Romans 10:9 states that if you confess with your mouth and believe in your heart that God raised Jesus from the dead, you will be saved. With the heart—meaning the mind—one believes, and with the mouth, confession is made. When the truth is preached and you understand it, you affirm it personally. That affirmation, in whatever form it takes, is what saves you.
 

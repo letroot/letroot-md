@@ -10,10 +10,6 @@ type: solo
 
 ## Authority: Our Status Over Darkness (Part 7)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Welcome Back and Recap
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our teaching on authority as status over darkness. Authority status over darkness. We have established that there's the reality of darkness and we did so by contrasting it with the newness of life.
 
 Because when Paul spoke about the newness of life, Romans 6:4 which we have been studying for quite a while, we saw that he did that on the heels of his discussion on the oldness of death where he was talking about the reign of sin and death. And then we saw that we could compare death with darkness. So that's essentially what we noticed from that. So if you go to Romans 5:12, it says to Romans sin entered the world and death by sin and thus death spread upon all men because all had sinned. So we see this reign of death said unto the law sin was in the world was not imputed where there was no law.
@@ -96,8 +92,4 @@ Righteousness need to walk in the light in our conduct. We have freedom thirdly 
 
 ## Closing Charge
 
-For now, thank you. God, God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-For now, stay blessed and keep walking in his purpose.
+For now, thank you. God, God bless you. Fulfill God's purpose and see you on the next one.

@@ -10,10 +10,6 @@ type: solo
 
 ## Our Righteous Nature in Christ (Part 13)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Review: Establishing Our Righteous Nature in Christ
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We're looking at the subject matter our righteous nature in Christ. And we've been studying this a while. We've done a couple of things. First is to establish that there is such a thing as a righteous nature in the new life we have in Christ.
 
 We saw that there are external realities of the newness of life, as well as internal realities of that life. So, we've already examined the external realities. Our focus is on the internal ones. And in the internal realities, we are speaking essentially to the divine nature that we are now partakers of. 2 Peter 1:4 says, "Whereby are given unto us exceeding great and precious promises that by these we might be partakers of the divine nature." And the word partakers means we are fellow sharers or we have in common. Not that we have a portion of it. It means we have in common the divine nature. It's like speaking about our common humanity.
@@ -119,5 +115,3 @@ We are going to get into all of this in the subsequent session, but I think now 
 ## Looking Ahead: Righteousness as Status
 
 We'll come back to this in the next episode and see what righteousness as a status is all about before we get back to righteousness as nature and finish this study. All right. For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.

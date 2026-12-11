@@ -10,10 +10,6 @@ type: solo
 
 ## Authority: Our Status Over Darkness (Part 15)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Introduction to the Pleros Podcast
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, our status over darkness. And we are getting to the tail end of this study. We've seen already that there is the reality of darkness.
 
 ## The Reality of Darkness
@@ -114,8 +110,6 @@ You need your mind to be enlightened. And so, we're going to switch and put much
 
 ## Closing Charge
 
-For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you are blessed by today's episode. Do stay in faith about how you've heard to walk in it.
+For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.
 
-To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel. God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-For now, stay blessed and keep walking in his purpose.
+You will find answers to your questions on the gospel. God, his purpose, and how to fulfill it.

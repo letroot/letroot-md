@@ -10,16 +10,6 @@ type: solo
 
 ## Natural Assignment in God's Purpose (Part 10)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## A Podcast Tilted Toward Fulfilling God's Purpose
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at natural assignment in God's purpose, and we have settled that there is such a reality as natural inheritance, or natural assignments, or a natural allotment in God's purpose.
 
 Now, we generally began by reminding ourselves that this podcast has been tilted towards helping us fulfill God's purpose, which we are persuaded, I should say, is the bias of scripture. That is, God made us wanting us to know why we are here and helping us, equipping us with all that is needed for us to fulfill the purpose for which we are here.
@@ -119,11 +109,3 @@ Another way we could say it is, God's ambition is maximum ambition, because it d
 And from here we're going to be seeing: what then am I supposed to do? How do I know what natural pursuit, what natural assignment has been given to me that I'm supposed to have? We'll see important details going forward. How do I fulfill it? What are the things I need to fulfill the assignment given to me? And then we'll conclude with our pursuit of our natural assignment.
 
 For now, thank you. God bless you to fulfill God's purpose, and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's work, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleros_org.
-
-For now, stay blessed and keep walking in his purpose.

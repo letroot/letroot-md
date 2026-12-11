@@ -10,8 +10,6 @@ type: solo
 
 ## Favour in the Newness of Life (Part 2)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 We have begun a new subject matter from the last episode which is favour in the newness of life. Again, favour in the newness of life. And I'm going to start the way I did the last one by sort of like putting out some warnings or guard rails or like preempting some errors that people might want to make from this and addressing them. Maybe some caveats before we go any further. This is not money in the newness of life. This is not wealth in the newness of life. This is not prosperity in the newness of life.
@@ -70,6 +68,4 @@ Like I said in another episode, whilst the truth of angels is a revelatory one, 
 
 But once again, there is favour in the newness of life. We'll explain it better as we go forward.
 
-For now, God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about how you've heard to walk in it. To learn more of God's word, visit plerose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at plerose_hq.
-
-For now, stay blessed and keep walking in his purpose.
+For now, God bless you. Fulfill God's purpose and see you on the next one.

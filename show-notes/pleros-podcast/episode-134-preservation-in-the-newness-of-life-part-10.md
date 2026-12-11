@@ -9,8 +9,6 @@ url: https://www.youtube.com/watch?v=xSwrMNPbGhQ
 
 ## Preservation in the Newness of Life (Part 10)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We're still in our study on preservation in the newness of life. And it's an important subject matter that affects our walk seriously, and so we should treat it that way.
 
 ## Everything Needed Is Already Given
@@ -105,4 +103,4 @@ We must learn to exercise faith for preservation in prayer as we do in our comma
 
 So we can in prayer daily exercise faith for healing, faith for preservation and then at the instance of needs we can give a command of faith as well. They work in tandem. We'll see more on this in the next episode as we start to wind down completely the teaching on preservation in the newness of life.
 
-Thank you very much. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp. And follow us on all our social media handles at Pleros_HQ. For now, stay blessed and keep walking in His purpose.
+Thank you very much.

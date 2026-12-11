@@ -28,7 +28,7 @@ Paul then tells us that in the gospel, both the righteousness of God and the wra
 
 ## Evidence Through Observation and Reason
 
-For Paul to claim the gospel is truth, he must provide evidence, and he does so in verse 19. He states that what may be known of God is manifest in them because God has shown it to them. This "manifestation" happens in the mind because the senses can observe what God has displayed. Since the creation of the world, His invisible attributes are clearly seen, being understood by the things that are made. 
+For Paul to claim the gospel is truth, he must provide evidence, and he does so in verse 19. He states that what may be known of God is manifest in them because God has shown it to them. This "manifestation" happens in the mind because the senses can observe what God has displayed. Since the creation of the world, His invisible attributes are clearly seen, being understood by the things that are made.
 
 The natural world around us bears witness and leads to the conclusion of the reality of God. Paul highlights that we use our senses for observation ("clearly seen") and our minds for reasoning ("being understood"). Just as you cannot look at a green shirt and honestly claim it is another color, you cannot witness the evidence of the natural world and logically deny the reality of God. The evidence of His eternal power and Godhead is present for all to see.
 

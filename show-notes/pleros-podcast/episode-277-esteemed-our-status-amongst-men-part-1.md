@@ -10,10 +10,6 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 1)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Introduction to the Pleros Podcast
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming it to fulfill God's purpose for your life. In this episode, we begin a new study titled esteemed esteemed our status amongst men. Esteemed our status amongst men. And to make sense of this particular study would give a quick overview of the things we have seen on the Pleros podcast.
 
 We've we started out with the theme the leaders of God's word helping you fulfill God's purpose and the overarching direction of the Pleros podcast is to help you fulfill God's purpose. So we took some time to see the gospel as the truth. Then to explain what God's purpose is within the gospel and having done that we were concerned with how do we fulfill God's purpose. It requires spiritual growth, transformation, renewing our mind. So we did a lot of study on the hidden man and inner man to help us understand where exactly spiritual growth happens in the human life.
@@ -94,6 +90,4 @@ And there's a lot to unpack on this that we're going to be unfolding as we conti
 
 ## Closing Charge
 
-Thank you. God bless you fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-For now, stay blessed and keep walking in his purpose.
+Thank you. God bless you fulfill God's purpose and see you on the next one.

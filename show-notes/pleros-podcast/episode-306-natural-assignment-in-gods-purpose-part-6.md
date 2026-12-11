@@ -10,16 +10,6 @@ type: solo
 
 ## Natural Assignment in God's Purpose (Part 6)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akin.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Everything Terminates in Walking in Purpose
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 In this episode, we continue our study on natural assignment in God's purpose. We've already seen that there is such a thing as a natural assignment or a natural inheritance in God's purpose. And we saw that everything we'll be looking at on the podcast terminates in our walk, our pursuit of God's purpose.
@@ -109,13 +99,3 @@ You might ask the question, if it's about him, why should I then do it? Well, th
 Well, we're going to wrap it up there for now. Thank you. God bless you. Fulfill God's purpose. We'll be getting into what he says about how we're supposed to do it, which is where many important questions about our pursuit of our natural assignment come in, the level of ambition we can have. Does it demand a level of ambition? All of that we'll see in the coming episodes.
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_org.
-
-For now, stay blessed and keep walking in his purpose.

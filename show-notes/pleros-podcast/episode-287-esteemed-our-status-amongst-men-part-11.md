@@ -10,7 +10,7 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 11)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word  taught today. Let's get right into it. Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming it to fulfill God's purpose for your life. We continue our study on esteemed our status amongst men.
+Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming it to fulfill God's purpose for your life. We continue our study on esteemed our status amongst men.
 
 ## A Righteous Estimation of People
 
@@ -73,6 +73,3 @@ So as far as the Old Testament text goes, yes, as you read further, you're going
 ## God’s Design and Human Sin
 
 Absolutely yes. What are we going to attribute that to God's design? No, man's fall, man's sin or the reign of sin, their darkness in the world. Rather, we are going to see amidst that God's own contestation to bring man to walk in the way that he desires. Now, from the next one, we'll be going to looking at race and class. Is there a basis for racial inequality from the Old Testament text before we get into the new and see the texts that are there and we start to bring this teaching to his hand as we appreciate how God expects us to relate amongst ourselves. All right, for now, thank you. God bless you. Feel God's purpose and see you on the next one.
-
-We trust you were blessed by today's episode. Do stay in faith about how you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles  at Plurose_HOG. For now, stay blessed and keep walking in his purpose.
-

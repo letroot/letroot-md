@@ -9,9 +9,7 @@ url: https://www.youtube.com/watch?v=iSvIbIyeunI
 
 ## Preservation in the Newness of Life (Part 7)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## Review of Preservation in the Newness of Life
 
@@ -116,7 +114,3 @@ And he struck Peter by the side and raised him up saying, "Arise quickly. " So w
 But one thing is the word of God is replete with emphatic mention of God's power preserving God's power delivering. And the question is how do we walk in this preserving power of God available in the newness of life? We'll see what the Lord taught. We'll see the several narrative and examples that we can also induce from.
 
 We'll see clear deductions we can make as well from the things that the Lord and the apostles taught us about how to walk in preservation in the newness of life. On that note, God bless you. fulfill God's purpose. See you on the next one.
-
-We trust you were blessed by today's episode. Do stay in faith about how you've heard to walk in it. To learn more of God's word, visit pleose. org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_HOG. For now, stay blessed and keep walking in his purpose.

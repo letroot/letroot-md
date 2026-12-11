@@ -10,12 +10,6 @@ type: solo
 
 ## Our Supernatural Nature in Christ (Part 9)
 
-Welcome to the Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word taught today.
-
-## The Supernatural Nature in Christ
-
-Kind: captions Language: en Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
-
 We have seen that part of the realities we have in the newness of life is a supernatural nature. And we arrived at this by understanding that the realities of the newness of life are powered by the spirit. When Paul spoke about the newness of life from Romans 6:4, he would go on to talk about the newness of the spirit from Romans 7:6 as what we have been called into. So, in Romans 6:4 it says we have been brought to the newness of life out of the state of death.
 
 In Romans 7:6 talking about being brought out of the system of law. In our missions we have been called to serve in the newness of the spirit. So, one thing is certain, all the realities of the new life are powered by the spirit. We can even see from Romans 6:4 where it says when it tells us that as Christ was raised from the dead by the glory of the Father, even so we should walk in the newness of life.
@@ -90,6 +84,4 @@ We'll quickly take a look at that again and we'll wrap it up We also saw texts i
 
 There's supernatural power, Matthew 12:28, the spirits casting out demons, and there's supernatural utterance, is the spirit that heads how you speak, and your very speaking is said to be by the spirit. So, very clearly, there's the Lord telling us there will be the working of the spirit in us. When we get to the book of John, things open up a lot more about the working of the supernatural truths, and we got to pay attention to that. But for now, thank you.
 
-God bless you. Fulfill God's purpose, and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp, and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in His purpose.
+God bless you. Fulfill God's purpose, and see you on the next one.

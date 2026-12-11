@@ -10,16 +10,6 @@ type: solo
 
 ## Natural Assignment in God's Purpose (Part 7)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Recap: Growing in the Realities of the New Life
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on natural assignment in God's purpose.
 
 We've been seeing how every truth of the new man in Christ is to the end that he walks in God's purpose and fulfills it. So we started the podcast with a lot of teachings on the reality of God's purpose, how to fulfill it, how we require spiritual growth to fulfill God's purpose. And we saw what we are meant to grow in, after seeing that growth happens on our mind, right? Particularly on the hidden man of the mind, or the inner man of the mind.
@@ -111,11 +101,3 @@ So we should be able to see our natural assignment both ways. We might do one th
 This is an important biblical perspective to how we approach a natural pursuit, as a matter of God's allotment, assignment, or inheritance to us. We're going to pick it up from here, because we'll see examples of other people, what this means for us, and it will lead us into what is expected of us, where do we start from, when do we start, how do we pursue it, the character traits that should be present with us, those that shouldn't be present, what level of ambition we should have, on and on.
 
 So thank you. God bless you. Fulfill God's purpose, and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's work, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleros_org.
-
-For now, stay blessed and keep walking in his purpose.

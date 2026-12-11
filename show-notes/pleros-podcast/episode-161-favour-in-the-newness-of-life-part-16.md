@@ -9,9 +9,7 @@ url: https://www.youtube.com/watch?v=AAK2xTiuzuo
 
 ## Favour in the Newness of Life (Part 16)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
-
-Let's get right into it. Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, in this particular episode, we're continuing our study on favor in the newness of life, and I believe we've come a long way if you've been following, and now we're rounding off, you know, what we have seen is that there's such a reality as favor in the life God intended for man at the at the beginning.
+Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, in this particular episode, we're continuing our study on favor in the newness of life, and I believe we've come a long way if you've been following, and now we're rounding off, you know, what we have seen is that there's such a reality as favor in the life God intended for man at the at the beginning.
 
 ## Favour in Jesus and the Church
 
@@ -126,7 +124,3 @@ So, he was hospitable to them. Eventually, they broke information to him about h
 In Genesis 26, we see Isaac he was led by God to remain in that land and not to go to Egypt and he was going to prosper there. So, this is one instance where the leading of the spirit works in favor for someone. So, favor we can see work in different regards for preservation, for provision, for Yeah, for provision concerning the direction of one's natural assignment. We can see favor at work.
 
 Noah's case was preservation for the fulfillment of God's purpose generally for humanity, Genesis chapter 3 as well. We're going to pick it up from here. We'll be looking at the case of Jacob next and Jacob has quite some things to say, including the ministry of angels as we'll see. Thank you for God's purpose and see you on the next one.
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma. org.
-
-You will find answers to your questions on the gospel, God, His purpose and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in His purpose.

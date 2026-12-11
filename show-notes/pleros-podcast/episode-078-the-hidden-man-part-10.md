@@ -1,6 +1,6 @@
 ---
 title: "the hidden man (Part 10)"
-date: 
+date:
 tags: [podcast, pleros]
 url: "https://www.youtube.com/watch?v=..."
 type: solo
@@ -10,9 +10,7 @@ type: solo
 
 ## the hidden man (Part 10)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
->> All right, welcome back to the Pleros podcast. This is Haki and this is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at the hidden man and this is our last episode on the hidden man. From here we'll now look at developing the hidden man. Something Paul was praying for the saints in Ephesus and something which is also was also instructed by Peter.
+All right, welcome back to the Pleros podcast. This is Haki and this is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at the hidden man and this is our last episode on the hidden man. From here we'll now look at developing the hidden man. Something Paul was praying for the saints in Ephesus and something which is also was also instructed by Peter.
 
 Now we said the essence of this study is to help us zoom in like in a very definite and final way to where we need to address in our lives for us to fulfill God's purpose. So it's one thing that we have pointed out what God's purpose is. Is one thing that we have shown the road map of God's purpose. Another thing that we have shown the need for growth to fulfill God's purpose is also one thing that we have we have seen that that growth happens on the mind and we looked at the different aspects of the mind before zooming down to yeah we looked at different aspect of mind we made an emphasis on one of the aspects of the mind which is still what we're examining and then we saw how that part of our mind is developed is not just by receiving knowledge or agreeing with it is by faith stand now I haven't done that much we Coming back and zooming on this part what we can call the hidden man, what we can call the inner man, what we can call the spirit of the mind, we can also call it the soul of the mind.
 
@@ -84,4 +82,4 @@ The Lord is not just talking about what we are reasoning on our heart. He's talk
 
 It's talking about the spirit of the mind, the soul of the mind as bringing forth the expressions of our life and it's calling for us to renew it with good things. This is very important. So it's not just a teaching of the apostles Peter and Paul is a teaching of the Lord Jesus as well. We'll pick it up from here in the next one when we look at developing the inner man. Thank you.
 
->> We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.
+ 

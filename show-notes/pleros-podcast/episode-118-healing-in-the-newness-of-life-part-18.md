@@ -10,12 +10,7 @@ type: solo
 
 ## Healing in the Newness of Life (Part 18)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
-
-
-## Immortality Later, Healing Now
-
-Let's get right into it. Well, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at a very important subject matter, healing in the newness of life, and I trust I have been following and receiving we are examining this subject matter because we have established certain things already.
+Well, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at a very important subject matter, healing in the newness of life, and I trust I have been following and receiving we are examining this subject matter because we have established certain things already.
 
 First is we are here, we exist to fulfill God's purpose, and second is we can only fulfill that purpose by growth. And we've recognized that this growth happens on our mind, we might say particularly the hidden man. But moving from that, our concern has then been what are we to grow in, which is the third point, and we have arrived at the conclusion that we are to grow in the newness of life. Now, with that said, the next question is what are the realities of the newness of life?
 
@@ -30,7 +25,6 @@ All right. So, healing Well, I'm sorry, immortality and incorruption are not ava
 And that's precisely what has led us up to the study of healing. Immortality may not be available to our body, but something else might be. And how we arrived at understanding that healing is available to our body is by seeing exactly how immortality itself will be effected in our body. Remember we saw several texts where we understood that immortality will be effected in our body by the spirit.
 
 It is by the spirit of God that immortality will be effected in our body. Romans 8:11 says that. 2 Corinthians 5:4 into five. 2 Corinthians chapter 5 verse 4 and 5 says that as well. Even Ephesians 1:13 and 14, Ephesians 4:30 etc. So, a number of texts clearly submits to us that it is by the spirit that immortality will be effected in our bodies.
-
 
 ## The Spirit and the Reality of Healing
 
@@ -58,7 +52,6 @@ So, healing is in the newness of life. That's basically what we are saying. In t
 
 If we say redemption has effected healing, you are just not seeing it or something, then we start to create layers that the face of Christ does not expect if can trust passions on the faith as well, you know, can create dissonance on the mind of people, can just cause confusion generally because healing is only made available in redemption, it is not effected by redemption. It is to be effected by us as we walk in the newness of life. All right, just like a new nature and new character was made available in redemption, you know, by what the Lord has done, but we are to walk in it, we are supposed to effect it in our walk. All right, that's very important.
 
-
 ## The Place of Natural Healing
 
 Now, having settled the reality of supernatural healing by the spirits that is in the newness of life, we have to clarify very quickly because of some things that are can be injurious to people's understanding and practices. We have to clarify the place of natural healing in our walk as believers. And in God's word, we have no reason whatsoever not to embrace natural healing. Now, of course, we are not to idolize the things that God has created for our good as whilst in our hearts we are anti-God, right?
@@ -74,7 +67,6 @@ That's settled, you know. So, what then is the place of supernatural healing? Su
 It's also a response to sickness and disease when or if it shows up. All right, it's a defense against sickness and disease. It's a response to sickness and disease if it is present or it shows up. And sometimes it might be the only solution in line.
 
 Now, why I said that is because when we say it's a response, it's a joint response alongside what we do in the natural. So, depending on where people are hearts and how they receive, some sometimes you could have like a condition and you need healing for the same, and I mean, you could walk in faith and immediately be healed. You could take us some few hours and you could be healed. Some days and you could be healed.
-
 
 ## Healing as Defense and Response
 
@@ -112,9 +104,7 @@ Okay? The faith of the minister, the recipient, the person who has the sickness,
 
 How is faith effected practically for healing? And I believe God that as we do listen, we are going to receive God's healing power and be made whole. All right, thank you. That will be the end of it here.
 
-Fulfill God's purpose and be healed. Amen. We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.
+Fulfill God's purpose and be healed. Amen. 
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the knownness of life because we recognize that every reality in the knownness of life is important to our walk in God's purpose. We are going to need it in this world, in this age more so.
 
@@ -222,6 +212,4 @@ And go all the way back off faith into unbelief. When the Lord says of little fa
 
 So, at this juncture, we've established faith is effective in this faith is on a spectrum. There's a tension that can happen between faith and unbelief, you know, between believing and doubting, and we'll now give the right exhortation and instruction for us to stay in faith to receive our healing, to effect healing in our bodies. All right. On that note, thank you so much.
 
-God bless you. Fulfill God's purpose and be healed. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp, and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in His purpose.
+God bless you. Fulfill God's purpose and be healed.

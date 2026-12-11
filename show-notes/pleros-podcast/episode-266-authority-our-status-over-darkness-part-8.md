@@ -10,10 +10,6 @@ type: solo
 
 ## Authority: Our Status Over Darkness (Part 8)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Welcome Back and Recap
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, our status over darkness. Authority, our status over darkness. We have established the reality of darkness as the reality that beset the world upon man's rejection of God's truth, purpose, and nature.
 
 We've seen that it can be described also as the reality of death. And that's why when Paul speaks of walking in the newness of life, he's showing that something has changed with respect to our status with darkness. So if he says you are now to walk in the newness of life, he's saying there's a reality of death or darkness before. Now your standing with this has changed. Number one, you are free from it.
@@ -84,8 +80,4 @@ They have been made whole by God's power. But we have to be careful to recognize
 
 ## Closing Charge
 
-For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-For now, stay blessed and keep walking in his purpose.
+For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.

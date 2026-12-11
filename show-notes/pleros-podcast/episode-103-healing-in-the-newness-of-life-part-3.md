@@ -1,6 +1,6 @@
 ---
 title: "healing in the newness of life (Part 3)"
-date: 
+date:
 tags: [podcast, pleros]
 url: "https://www.youtube.com/watch?v=..."
 type: solo
@@ -9,8 +9,6 @@ type: solo
 # healing in the newness of life (Part 3)
 
 ## healing in the newness of life (Part 3)
-
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the newness of life. And we have begun to see a couple of things on that. You recall that we got to this teaching on the newness of life because we realize to fulfill God's purpose for our life, we must grow. And that growth happens on our mind particularly with the Eden man.
 
@@ -93,7 +91,3 @@ He said, "But if I cast out demons by the spirit of God, surely the kingdom of G
 That's how we are going to be said to have in to inherit. That's how we're going to be said to inherit the kingdom of God to come. That is where there's the fully effected life of God. Is the spirit of God that will do that at the end. But also that spirit presently we saw with the Lord Jesus was active. He said, "I cast out demons by the spirit of God. Surely the kingdom of God has come upon you."
 
 This is so important. And we are starting to see the connection between the life that the Lord has given onto us and that will be fully affected at the end and the presence of healing as available in this present age. And we're going to continue on this in the very next episode. See you there.
-
-## Conclusion
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

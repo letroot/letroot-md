@@ -1,6 +1,6 @@
 ---
 title: "the hidden man (Part 1)"
-date: 
+date:
 tags: [podcast, pleros]
 url: "https://www.youtube.com/watch?v=..."
 type: solo
@@ -9,10 +9,6 @@ type: solo
 # the hidden man (Part 1)
 
 ## the hidden man (Part 1)
-
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## New Series: The Hidden Man
 
 Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
@@ -109,7 +105,3 @@ Do not let your adornment be merely outward. So in encouraging them that they sh
 So he's saying there's a hidden man. If you're using the NKJV, it says there's a "hidden person." I want you to adorn or dress up that hidden person. I don't want you to focus only on the outward person. I want you to adorn the hidden person.
 
 And so we're going to begin studying that hidden man from the next episode. Catch you on that one.
-
-## Conclusion
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp, and follow us on all our social media handles at Pleros_hog. For now, stay blessed and keep walking in his purpose.

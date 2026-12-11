@@ -10,10 +10,6 @@ type: solo
 
 ## Fellowship: Our Status Before God (Part 2)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastel Akim. It is going to be an enlightening time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word, taught to be. Let's get right into it.
-
-## Welcome and Recap
-
 Welcome back to the Pleros podcast. This is your Delidus of God's Word, transforming you to fulfill God's purpose for your life, where in a new study on the podcast, and that is, fellowship our status before God, fellowship our status before God. And as you already could tell, the general theme and direction of the podcast, which we believe is the general theme and direction of the scriptures, of God himself, is his purpose, right? And we have seen what God's purpose is from our study, of course, about the texts of scripture. We have seen that God's purpose is sonship.
 
 He wants us to be not just his child, but also his hairs. That is why he made us. That is why we exist. He wants to enjoy the fellowship with us as he is very own, as his children. And being his children, he also wants us to function as hairs of what he also has created.
@@ -84,6 +80,4 @@ And I'm privileged to exist in this world. We appreciate the beauty of what he h
 
 So we should have that clear recognition of the police of the creator distinct from the creation and being of God in that regard. But this sets us hope for our status before God because it's interesting that God knowing that is our creator and we are creatures. Yet wants us to relate with him in a way that is quite mind-boggling. He calls us to fellowship with him and that would need to be unpacked because that's now our status before him. By making us his children, he has called us to fellowship and fellowship is a matter of what we share with him first before we even get into the interaction we have with him and even how we happen to have that interaction.
 
-We are yees in respect to us. All of these are more we are going to unpack as we continue our study on fellowship, our status before God. For now, thank you, God bless you for few girls' proposals and see you on the next one. We trust you are blessed by today's episode. Do stay in faith about how you've heard to walk in it.
-
-To learn more of God's word, visit Pleros.hog. You will find answers to your questions on the gospel, God is purpose and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on water and follow us on all our social media handles at Pleros.hog. For now, stay blessed and keep walking in East Popus.
+We are yees in respect to us. All of these are more we are going to unpack as we continue our study on fellowship, our status before God. For now, thank you, God bless you for few girls' proposals and see you on the next one.

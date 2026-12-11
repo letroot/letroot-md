@@ -10,10 +10,6 @@ type: solo
 
 ## Authority: Our Status Over Darkness (Part 4)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Welcome Back and Recap
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, our status over darkness. We have established that when we enter into the newness of life, we do so coming from the wholeness of death. We do so coming from the reign of sin and death.
 
 So when Paul speaks of the fact that in the resurrection of Jesus we have been brought to walk in the newness of life Romans 6:4 he does that on the background of things he had said from Romans chapter 5 where he spoke about how death entered the world by one man's sin. You know, Romans 6:4 says, "Therefore, we're buried with him through baptism into death, that just as Christ was raised from the dead by the glory of the father, even so we should walk in the newness of life." So, there's the reign of death that beset the world and that demands the consequence or that has in itself the consequence of the second death which the Lord Jesus has suffered on our behalf and we were now united in that. We have been recorded as partakers of that and as a result we have now entered into the newness of life when we have faith in him. So this reign of death can also be described as darkness. We have seen text that speak to that effect. Matthew chapter 4 you see that connection made between death and darkness between light and life. Questly see that again Matthew chapter 4 then Luke chapter 1 and verse 79 as well.
@@ -98,8 +94,6 @@ There's the ordinary cause of death and darkness and they are involved in that a
 
 ## Closing Charge
 
-For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you are blessed by today's episode. Do stay in faith about how you've heard to walk in it.
+For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.
 
-To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel. God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-For now, stay blessed and keep walking in his purpose.
+You will find answers to your questions on the gospel. God, his purpose, and how to fulfill it.

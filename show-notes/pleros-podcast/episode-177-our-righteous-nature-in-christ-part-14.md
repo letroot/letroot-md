@@ -10,10 +10,6 @@ type: solo
 
 ## Our Righteous Nature in Christ (Part 14)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Review: Continuing Our Study on Righteousness
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're still continuing our study on our righteous nature in Christ. We've seen a number of things. We are making progress to conclude on the status of righteousness.
 
 Now, this study began by saying that we have a righteous nature as part of the reality of the newness of life that we have. That is, earlier much of our study on the newness of life was the external realities in the life of God, but now our focus has switched to the internal realities that we have in the life of God. That is, we are not just looking at the life we are in externally. We're looking at the life that is in us.
@@ -91,7 +87,3 @@ So, today when we speak of God justifying us, it's true we can use the legal sen
 ## Conclusion
 
 So for now, thank you. God bless you. Righteousness is life. Life is right, death is wrong. God's role as judge, as a matter of who he is, the status he has as creator, as sovereign is why righteousness is also spoken about as status. It becomes more emphatic with the law of Moses and we will now reckon what redemption in Christ has done when gives us a righteous nature in the light of our status. What did redemption do to our status relative to the law, relative to God as judge and in how we now have this righteous nature today. All right, thank you so much. God bless you. Fulfill God's purpose and see you on the next one.
-
-## Outro
-
-We trust you were blessed by today's episode. Do stay in faith and walk in all you've heard. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleros_org. For now, stay blessed and keep walking in his purpose.

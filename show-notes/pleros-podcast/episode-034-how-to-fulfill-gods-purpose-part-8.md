@@ -18,7 +18,7 @@ The gospel gives us a sense of purpose and confidence that our labor is valuable
 
 ## Engaging in the Spiritual Assignment
 
-Beyond the natural, we have a vital spiritual assignment. Because we are born of God, His Spirit is at work in us to will and to do of His good pleasure, giving us the desire to propagate the gospel. One of the first ways to put that desire to work is through prayer. We pray for God's kingdom to be manifest on earth and for the light of the gospel to reach those in darkness. 
+Beyond the natural, we have a vital spiritual assignment. Because we are born of God, His Spirit is at work in us to will and to do of His good pleasure, giving us the desire to propagate the gospel. One of the first ways to put that desire to work is through prayer. We pray for God's kingdom to be manifest on earth and for the light of the gospel to reach those in darkness.
 
 There is so much contradiction and evil in the world that can only be solved through the redemption found in Jesus. It is not just by behavioral modification that people are made right; they need the gospel. Therefore, we should pray for the spread of the gospel and combat the darkness spread by the enemy.
 
@@ -26,7 +26,7 @@ In addition to prayer, we should preach and publicize the gospel by every means 
 
 ## Developing Spiritual Stature
 
-To fulfill these assignments effectively, we must focus on how to grow. What does it take for us to get to the point where we are as effective as we ought to be? Consider the example of someone meant to carry heavy loads; if they lack the stature, they must hit the gym and build themselves up through training. 
+To fulfill these assignments effectively, we must focus on how to grow. What does it take for us to get to the point where we are as effective as we ought to be? Consider the example of someone meant to carry heavy loads; if they lack the stature, they must hit the gym and build themselves up through training.
 
 It is the same with God’s purpose. When we recognize the weight of what we are called to do, we must realize that we need training, discipline, and discipleship. The Bible describes this as the "perfecting of the saints" in Ephesians chapter 4. We need to be perfected until we come to the unity of the faith and the knowledge of the Son of God.
 

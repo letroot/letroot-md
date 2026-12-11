@@ -9,9 +9,8 @@ type: solo
 # The Hidden Man (Part 6)
 
 ## The Hidden Man (Part 6)
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
-Let's get right into it. All right, welcome back to the Pleros podcast. This is still your daily dose of God's word committed to transforming you to fulfill God's purpose for your life. We're looking at the subject matter, the hidden man.
+All right, welcome back to the Pleros podcast. This is still your daily dose of God's word committed to transforming you to fulfill God's purpose for your life. We're looking at the subject matter, the hidden man.
 
 And it's an important one because as we have said in final analysis, it is the state of your hidden man or inner man that determines if you are fulfilling and would fulfill God's purpose. If you are walking in God's purpose right now, it's because of the state of your man. If you are strong or weak in terms of your prayer life, strong or weak in terms of your walk in your character and nature, if you are strong or weak in terms of how you carry out your natural assignment as well as your spiritual assignments, is all a matter of the state of the strength or the state of the weakness of your Eden man. So it's very important that we understand this.
 
@@ -119,8 +118,4 @@ So you put that off and you put the new man on. What is the spirit of the mind? 
 
 So it's telling us that there's a part of our mind that has visible effect which is what causes our conduct. And that part of our mind is the reckoning part of our mind. It has visible effects. So he calls us the spirit of the mind.
 
-Not our human spirit, but the spirit of the mind. We'll talk about this more on the next one. See you there. We trust you are blessed by today's episode.
-
-Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-For now, stay blessed and keep walking in his purpose.
+Not our human spirit, but the spirit of the mind. We'll talk about this more on the next one. See you there.

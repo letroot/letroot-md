@@ -10,8 +10,6 @@ type: solo
 
 ## Favour in the Newness of Life (Part 8)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word for transforming you to fulfill God's purpose for your life. We're continuing our teaching on favor in the newness of life. And it's a very important one, going to be helpful in your walk in God's purpose.
 
 ## Review of Favour in the Newness of Life
@@ -107,9 +105,3 @@ I'll wrap up with one more text and that would be Matthew chapter 5. So, when th
 Notice that He makes His sun to rise on the evil and the good and sends rain on the just and unjust. He says, "Be good to everybody like God is good to everyone." Which means we must notice that God does not limit his goodness to only those who are his. The only thing limited is their choice to receive God's purpose and have his spirit. There can be the working of the ministry of angels in favor of even those who are not saints. And it will be even weird to them how some events are arranged. And you might find them use phrases like the universe conspiring, the stars aligning. And it is the working of angels just like there can be the working of demons if people yield themselves to it as well.
 
 We're going to stop here for now and continue on the next episode. So, God bless you, fulfill God's purpose, and see you on the next one.
-
-## Outro
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. While still on our website, don't forget to join the Pleros community channel on WhatsApp. And follow us on all our social media handles at Pleros_Hub. For now, stay blessed and keep walking in His purpose.

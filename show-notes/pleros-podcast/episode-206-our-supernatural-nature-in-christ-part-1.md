@@ -10,19 +10,13 @@ type: solo
 
 ## Our Supernatural Nature in Christ (Part 1)
 
-
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this particular episode, we are starting a new subject matter and that is our supernatural nature in Christ.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this particular episode, we are starting a new subject matter and that is our supernatural nature in Christ.
 
 Again, we are looking at our supernatural nature in Christ. Now, you recall that the general thrust of this podcast has been to help us fulfill God's purpose. We have already identified precisely what God's purpose is as he has revealed it to us in his word. And we have submitted that God's purpose is sonship.
 
 That is God wants us as his child as well as his heirs. And as children of God, he wants us to fellowship with him, to walk in his nature and character in our relationships, you know, and engagements on earth. Also, he wants us to carry out the assignments that he has allotted to us as his heirs, especially our spiritual and natural assignments. Now, with these in mind about God's purpose for our lives, we have begun studying how we fulfill that purpose.
 
-
-
 ## The Supernatural Reality of the New Life
-
 
 We said it takes spiritual growth to fulfill God's purpose. And we have seen how growth happens. It happens on the mind because our nature is already our spirit is already in a complete, perfect, and divine state. So, spiritual growth happens on our mind.
 
@@ -32,10 +26,7 @@ It's another thing entirely that you are growing in the light of that conviction
 
 James 1 as well. Could be a hearer of the word who has seen himself in a mirror and is persuaded of it, yet you might not be standing on it and walking in it. So, the fact that you have conviction does not automatically translate to growth and walk in that conviction. So, having seen spiritual growth and seen I haven't seen how it happens, our concern was what exactly are we supposed to grow in?
 
-
-
 ## The Newness of Life in Romans 6
-
 
 What knowledge are we supposed to have as our conviction and, you know, as our stand? So, we need to know what we meant to know, what we are meant to be persuaded of, what we are meant to hold as conviction, but more than that, what we are meant to be strengthened in. With that question hanging in the air, we gave one answer to the question. What we are meant to grow in is the reality of the life that God offered to man at the beginning and has been brought back to us at redemption.
 
@@ -45,10 +36,7 @@ And you might want to see that. Romans chapter 6. When Paul was answering a ling
 
 Well, it shows the nature of God's grace. It works so absolutely that it not only addresses sin completely, but also affects our very nature. Affects our very person. So, that nature we had on that sin is equally affected, not just sins as conduct itself.
 
-
-
 ## Healing and Preservation in the New Life
-
 
 So, in Romans 6:1 it says, "What shall we say then? Shall we continue in sin that grace may abound?" Remember, grace it wasn't understood to abound because man was under sin and had sins. So, the natural question is, do we stay there for grace to continue abounding? But his answer is not possible because the grace that abounded not only addressed sin completely and entirely, but also affected, you might want to say the sin nature of the flesh.
 
@@ -58,10 +46,7 @@ So, what Christ has done is to bring us into this entirely new life that he want
 
 You may recall that we saw part of the external realities of this new life includes healing for our bodies, which at the end is going to be immortality for our bodies. Then, also it includes preservation in this cosmos, which at the end is going to mean incorruption of the cosmos. It will no longer be in this corrupt and sick state that it presently is in. Then, we also saw part of the external realities of the new life is the favor of God especially ministered through angels, even though it also works by the spirit of God at work in us.
 
-
-
 ## Favor and Angelic Ministry
-
 
 Okay, so we saw that healing, preservation, and favor are external realities of the new life in Christ or the life that God offered to man at the beginning. Then, we began to look at the internal realities of this new life. There are other things to look at about the new life besides the external realities and internal, I'll get to that later. But, we have been looking at the internal realities of this new life and we have seen our righteous nature in Christ, and we're using the word nature specifically to show that these internal realities are the very constitution that we have.
 
@@ -71,10 +56,7 @@ It is our very makeup and our very constitution. The word for nature means exact
 
 Where we are designed by nature to do the things that are of God's nature and which is life, of God's nature and which is life, light, truth, order. We are to do things that are primary existentially. Having seen that we proceeded in our study to see our love nature in Christ and that's what we just examined. Now, presently we are looking at our supernatural nature in Christ.
 
-
-
 ## Internal Realities of the New Life
-
 
 Our supernatural nature in Christ. And what I want us to notice is when he speaks of the newness of life in Romans chapter 6 and verse 4, we would understand that he's talking about a life we have by the spirit. So, when he talks about us being dead to sin and alive to God where we are no longer slaves of sin but we are now slaves of righteousness. As we read forward, we realize he's talking about what we have because of God's spirit in us.
 
@@ -84,10 +66,7 @@ The oldness of death is a nature issue. It's a state. It's an ontological issue.
 
 It's not a system that the Gentiles were under by default, but it's a system that the Jews found themselves under based on the covenant that was still well, well-intentioned. You know, it was supposed to exemplify God's true purpose. We don't want to get into that. We saw it on there.
 
-
-
 ## The Spirit as the Power of the New Life
-
 
 All right, just me to and Christ, you get more details on that if you take the Pleros's Perfecting Course on the website pleroma.org. But because of the complexity now at this stage, maybe later on the podcast, who knows. So, there's the newness of life we've come into and it is powered by the newness of the spirit. There's the oldness of death and one can walk in it under the system of the oldness of the letter, which is described as a bondage here.
 
@@ -97,10 +76,7 @@ When we speak about the newness of life, it is powered by the spirit. Everything
 
 We saw that from right from when we saw the external realities of the new life, healing, we saw it done by the spirit because the immortality that will happen to our bodies will be by the spirit. Romans 8 and verse 11. But if the spirit of him that raised Jesus Christ from the dead dwells in you, he that raised Christ from the dead will also give life to your mortal bodies by spirit dwells in you and life here is actually about immortality. So, he's going to quicken our mortal bodies.
 
-
-
 ## Faith and the Expression of Supernatural Life
-
 
 Give life is one word, zoopureo, which is to make alive, you know, to give life to our mortal bodies or make alive our mortal bodies by the spirit that dwells in us. So, the reality of the new life is so that it is powered by the spirit. Healing happens by the spirit. You know, incorruption in matter for which we have preservation in this age is also powered by the spirit alongside the ministry of angels.
 
@@ -110,10 +86,7 @@ It happens by the spirit. It's because we have received the spirit that we now h
 
 1 John 3:15, "He who hates his brother is a murderer. And you know that no murderer has eternal life abiding in him." 1 John 3:17, it says the love of God abides in us when we show compassion towards others. But he says the man who doesn't show compassion, how does the love of God abide in him? So, eternal life abides in us, love of God abides in us.
 
-
-
 ## Growing in Supernatural Consciousness
-
 
 1 John 3:9 says the seed of God abides in us. And again, that's pointing to the spirit as we're going to shortly see because later on it's going to say God abides in us. 1 John 3:23 and 24. This is his commandment that we should believe on the name of his son Jesus Christ and love one another as he gave us commandments.
 
@@ -123,10 +96,7 @@ Is a presupposition here if you understand the framework of doctrine given by th
 
 So, he's saying the person abides in God and God in the person. And by this we know that he abides in us, God abides in us by his spirit that he has given us. So, at the instance of faith, God abides in us, his spirit is in us. So, when we say eternal life abides in us, the love of God abides in us, the seed of God abides in us, we can say God abides in us, but he is now explaining that when we say God abides in us, it does so by his spirit that he has given to us.
 
-
-
 ## Walking in the Supernatural Nature
-
 
 So, we're saying that everything about the new life we have is powered by the spirit. The newness of life is powered by the newness of the spirit. It's powered by the spirit of God in us. And one of the things we're going to understand, powered by the spirit in us, is the supernatural.
 
@@ -136,10 +106,7 @@ He says, "He that believes in me, the works I do, he will do also. And greater w
 
 If you ask anything in my name, I will do it." Okay. Now, verse 15, "If you love me, keep my commandment." That's very similar to the Shema prayer, to love the Lord your God, keep my commandment. that? He says, "I'll pray the Father and he will give you another Comforter or Helper, that he may abide with you forever, the Spirit of truth, whom the world cannot receive because it neither sees him nor knows him, but you know him, for he dwells with you and will be in you." So, we can submit that the reason why we'll be able to do the miraculous works, either those and greater, is because he's going to the Father.
 
-
-
 ## Faith and the Expression of Supernatural Life
-
 
 That's what he told us. And what happens when he goes to the Father? He gives the Spirit. When he goes to the Father, this is repeated over and again.
 
@@ -147,6 +114,4 @@ You could see this in verse 26, the Comforter or Helper, the Holy Spirit, whom t
 
 When we have the Spirit given to us, Spirit abiding in us, we do not only do righteousness and love, but also the supernatural. All right. God bless you. Thank you.
 
-Fulfill God's purpose and see you on the next one. We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org.
-
-You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in His purpose.
+Fulfill God's purpose and see you on the next one.

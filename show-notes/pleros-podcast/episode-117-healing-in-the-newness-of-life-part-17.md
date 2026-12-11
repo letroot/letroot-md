@@ -10,12 +10,7 @@ type: solo
 
 ## Healing in the Newness of Life (Part 17)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-
-## The Place of Healing in the Newness of Life
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the newness of life.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the newness of life.
 
 And you may recall that is in the light of God's purpose that we are examining this subject matter. That is we have seen that for us to fulfill God's purpose, we need to grow. And this growth happens on our minds and is what enables us to be able to fulfill the purpose that God has for us. But what we are meant to grow in is the newness of life.
 
@@ -27,11 +22,9 @@ It ought to be our primary and joint response to sickness and disease. Also, it 
 
 It became clear to us by examining the teaching and the ministry of the Lord that healing was affected by him and received by people by faith. The Lord himself ministered healing and people received healing from him by faith. We've looked at all those examples. I don't think we want to go back there.
 
-
 ## The Lord's Teaching on Faith
 
 Now, our focus is on what exactly is this faith that the Lord was speaking about. So, what we did was separate the commentaries or narratives about faith from the actual teaching on faith. And we saw that there are just two instances that are recorded that the Lord taugh on faith. He must have thought of faith way more than that.
-
 
 ## Mark 11 and Matthew 17
 
@@ -56,7 +49,6 @@ And if the Lord could say that then we should be aware that he might get to say 
 But when they came back and asked why could we not cast it out said because of your unbelief. And the interesting thing here is when he says oh faithless and perverse generation that word faithless is a pistol. And when he says because of your unbelief is aist is literally saying the same thing. He did not he didn't change his tone afterwards.
 
 It's still the same thing. You are faithless. You are perverse. It's because of your unbelief.
-
 
 ## Why Unbelief Can Exist in Ministers
 
@@ -116,8 +108,4 @@ It wasn't in fear before. Now he became afraid. I don't know if you recall the t
 
 All of these tying together. Time has run on me in this episode. We are going to continue on the next one. But we are saying there's a tension in faith or a spectrum of faith that we need to understand when we seek to walk by faith to receive healing.
 
-All right. See you on the next one. Fulfill God's purpose and be healed. We trust you were blessed by today's episode.
-
-Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-For now, stay blessed and keep walking in his purpose.
+All right. See you on the next one. Fulfill God's purpose and be healed.

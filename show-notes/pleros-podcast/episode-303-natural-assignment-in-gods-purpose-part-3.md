@@ -10,16 +10,6 @@ type: solo
 
 ## Natural Assignment in God's Purpose (Part 3)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akin.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Where We Are in the Journey
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 We're continuing our study on natural assignment in God's purpose, natural assignment in God's purpose. This is so important because we began the podcast with the concern to find out God's purpose, right after we saw the place of the gospel in our life. The gospel is meant to reveal to us the truth, and we took time to understand the different answers to the question of truth that the gospel gives. Is there really God? How is there anything at all? Why is there contradiction in our world? The only resolution to that contradiction, and has that resolution actually happened? All of those questions.
@@ -97,13 +87,3 @@ But for now, let it be clear to you that you have a natural assignment in God's 
 For now, thank you.
 
 God bless you. Fulfill God's purpose and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_org.
-
-For now, stay blessed and keep walking in his purpose.

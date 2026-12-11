@@ -10,16 +10,6 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 24)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Concluding the Study
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are concluding our study on esteemed our status amongst men today. We in this episode we want to tie all the knots. Of course can look into everything. There will be more materials on this on the pleros.org platform. Especially we are doing SOGP. You find more things along this line on the matters we'll be discussing.
 
 ## The Fellowship of the Mystery
@@ -103,13 +93,3 @@ All humanity in his likeness. You are his saints, you are in his image. You are 
 ## Closing Thoughts
 
 Thank you. God bless you. Fulfill God's purpose see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_hog.
-
-For now, stay blessed and keep walking in his purpose.

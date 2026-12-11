@@ -10,10 +10,6 @@ type: solo
 
 ## Favour in the Newness of Life (Part 13)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Review: Favour in the Newness of Life
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are still looking at favour in the newness of life, and hopefully we conclude this study soon. What we are seeing now is how favour relates with wealth, provision, etc. I want to be clear on that, but before we get to that, let's see some things we have already studied earlier.
 
 First, we have seen there is such a thing as favour that is available in the new life that we have in Christ. And we established that from Luke chapter 2 and verse 52, where it was said about the Lord that he grew in wisdom and stature, and in favour with God and men. And Luke 2:40 tells us that the child grew, right? That was when he was 12. The child grew and became strong in spirit. He was filled with wisdom, and the grace of God was upon him. As at that point, it was seen that something was special or distinct about him. The grace of God was on him. But by the time he had grown further, we're looking at possibly the age of 30 at this point. In Luke 2:52, it said that he increased in wisdom, in stature, and in favour. So, we see that verb increased used for wisdom and stature, then also used for favour. Increased in favour with God and men.
@@ -81,7 +77,3 @@ You'll see other text where people also like to draw what they might call abunda
 The Bible does not put any pressure on having wealth in any excessive definition. That one is up to people and relative to their willingness to take the risk, their ambition to go after certain things which God's word does not enforce. It's your will. You decide if you want to. All right? You can use this world without misusing it. You can choose to pursue things, take some risks, and whether by ambition or by circumstances, you might have beyond just your natural well-being to even excess, and God's word is not against that. But, God's word does not mandate that. God's word mandates your natural well-being, and it gives you its favour to accomplish that. If you're ambitious, his favour will also work with you in that regard, but that is up to you to decide.
 
 All right, we'll wrap it up here for now. We'll continue in the next episode. God bless you for fulfilling God's purpose, and see you on the next one.
-
-## Outro
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp, and follow us on all our social media handles at Pleros_HQ. For now, stay blessed and keep walking in his purpose.

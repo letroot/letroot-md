@@ -9,9 +9,7 @@ url: https://www.youtube.com/watch?v=g649UW34Z6s
 
 ## Preservation in the Newness of Life (Part 9)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this particular episode, we continue our study on preservation in the newness of life. We have already seen that it's an important subject matter, and the context of our study has been how we fulfill God's purpose. We know that to fulfill God's purpose, we need growth. We have seen what we are to grow in is the newness of life, but this life itself must then be studied and examined to know the things that are available in this life for us.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this particular episode, we continue our study on preservation in the newness of life. We have already seen that it's an important subject matter, and the context of our study has been how we fulfill God's purpose. We know that to fulfill God's purpose, we need growth. We have seen what we are to grow in is the newness of life, but this life itself must then be studied and examined to know the things that are available in this life for us.
 
 ## The Framework of the Newness of Life
 
@@ -78,5 +76,3 @@ I'll look at one more text before we wrap up, and that's Philemon and 22. So, we
 Preservation is effected by the command of faith. We've seen instances of that. Preservation is effected by prayer. And we can just have as much confidence when we pray as an instance when we give the command of faith. And there's a connection there. We're going to look at it in the next episode between our prayer and command of faith that we ought to give as at any instance. All right. Thank you so much.
 
 God bless you. For few God's purpose, see you on the next one.
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in His purpose.

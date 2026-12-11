@@ -10,9 +10,7 @@ type: solo
 
 ## Healing in the Newness of Life (Part 22)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## Healing in the Newness of Life
 
@@ -139,7 +137,3 @@ But what we don't do is not enough. Ensuring we don't expose ourselves to negati
 ## Closing Charge
 
 Thank you again for your time and God bless you. Fulfill God's purpose, and I pray for you, healed. Amen.
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
-
-Whilst on our website, don't forget to join the Pleros community channel on WhatsApp, and follow us on all our social media handles at Pleros_HQ. For now, stay blessed and keep walking in his purpose.

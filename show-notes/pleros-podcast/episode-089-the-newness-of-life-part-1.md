@@ -1,6 +1,6 @@
 ---
 title: "the newness of life (Part 1)"
-date: 
+date:
 tags: [podcast, pleros]
 url: "https://www.youtube.com/watch?v=..."
 type: solo
@@ -10,9 +10,7 @@ type: solo
 
 ## the newness of life (Part 1)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
-
->> All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now in this particular episode we are starting a new subject matter which is called the newness of life. Now in this particular subject matter to help you understand it I'm going to kind of help us situate it in the framework of everything that we have been looking at.
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now in this particular episode we are starting a new subject matter which is called the newness of life. Now in this particular subject matter to help you understand it I'm going to kind of help us situate it in the framework of everything that we have been looking at.
 
 ## Understanding Our Purpose and Nature
 
@@ -106,6 +104,6 @@ The greatest emphasis of Bible teaching is who we are in Christ, the new creatio
 
 It says, "Therefore, we were buried with him through baptism into death. that just as Christ was raised from the dead by the glory of the father, even so we should walk in the newness of life. So he's saying we have entered into a new life. We have entered into a new life and we should walk in it. We should walk in the newness of life.
 
-So welcome to a new subject matter and it's going to really impact you greatly. I know. See you on the next episode. Fulfill God's purpose. 
+So welcome to a new subject matter and it's going to really impact you greatly. I know. See you on the next episode. Fulfill God's purpose.
 
->> We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit plear rose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp, and follow us on all our social media handles at Plurose_hog. For now, stay blessed and keep walking in his purpose.
+ 

@@ -9,9 +9,7 @@ url: https://www.youtube.com/watch?v=fujZakdSLPM
 
 ## Preservation in the Newness of Life (Part 4)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
-
-Let's get right into it. All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at the subject matter, preservation in the newness of life.
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at the subject matter, preservation in the newness of life.
 
 ## Recap of the Newness of Life
 
@@ -53,7 +51,7 @@ So, in not finding fruits on it raises the question of the tree being an unfruit
 
 There's also other theological questions that can arise there, but let's stick with the fact that it's a simple narrative. And what we see is that there's authority by faith with words over the cosmos, over matter, over creation. So, he spoke and said, "Let no fruit grow on you ever again. " Immediately, the fig tree withered away.
 
-Of course, Matthew records immediately. When we read Mark's account, he said it happened by the next day they saw that it had begun to wither. So, the disciples saw it and they marveled saying, "How the fig tree wither away so soon? >> >> And the Lord answered, "I surely I say to you, if you have faith.
+Of course, Matthew records immediately. When we read Mark's account, he said it happened by the next day they saw that it had begun to wither. So, the disciples saw it and they marveled saying, "How the fig tree wither away so soon?  And the Lord answered, "I surely I say to you, if you have faith.
 
 " So, we are coming to how is this done, but we'll leave with that for later. If you have faith and no doubt, you will not only do what's done to the to the fig tree, but also say to this mountain, "Be removed and be cast in the sea. " And it will be done. What whatever you ask in prayer, believe it, you will receive.
 
@@ -99,7 +97,4 @@ Pray that his eyes was opened and then he sees that they have the ministry of an
 
 And we'll start to look at some the Old Testament text on this matter as well. But there is no doubt running into the New Testament text that there is such a thing as preservation available by God's power. And we can rightly say available in the known as of life. We'll wrap it up there for now.
 
-Thank you. See you on the next one, fulfill God's purpose. We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, >> >> visit pleroma. org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, >> >> don't forget to join the pleroma community channel on WhatsApp, and follow us on all our social media handles at pleroma_org.
- For now, stay blessed and keep walking in his purpose.
+Thank you. See you on the next one, fulfill God's purpose.

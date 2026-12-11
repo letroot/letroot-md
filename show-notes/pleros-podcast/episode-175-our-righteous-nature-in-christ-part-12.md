@@ -10,10 +10,6 @@ type: solo
 
 ## Our Righteous Nature in Christ (Part 12)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Review: Our Righteous Nature in Christ
-
 All right, welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're still looking at our righteous nature in Christ.
 
 And what we have seen is when we speak about the newness of life, we are not only talking about external realities, but also internal realities. We studied what the external realities are. Now our attention is on the internal realities. The very first thing we can say about the internal realities of the new life we have in Christ is we have a new righteous nature.
@@ -141,5 +137,3 @@ Usually when legal justice or a juridical system is being put forth, this is so 
 So what God wanted is a state, condition, and nature of righteousness. And he has judged, because he chooses to have that rule, brings in this status and juridical system. It is a rule he chooses to have relative to this matter of righteousness. And it's with this premise we're going to wrap up because we're going to take it up from there.
 
 Again, righteousness is primarily a matter of nature and then status becomes secondary to that. For now, God bless you. Thank you. Fulfill God's purpose and see you on the next one.
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. While on our website, don't forget to join the Pleros community channel on WhatsApp. And follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.

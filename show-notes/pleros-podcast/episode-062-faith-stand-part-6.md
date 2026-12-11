@@ -42,4 +42,4 @@ Jesus taught us to pray to avoid entering temptation (Mark 14:38). Paul echoes t
 
 Effective prayer involves standing fast in your identity. It involves the reinforcement of who you are. This can happen through specific affirmation or by praying in the Spirit, which edifies and builds you up (1 Corinthians 14:4).
 
-You must be deliberate about this reinforcement. The world constantly reinforces its own reality; as believers, we must actively reinforce our reality in Christ through the abundance of our hearts and the confession of our mouths. Stay in faith, and keep walking in His purpose.
+You must be deliberate about this reinforcement. The world constantly reinforces its own reality; as believers, we must actively reinforce our reality in Christ through the abundance of our hearts and the confession of our mouths.

@@ -10,10 +10,6 @@ type: solo
 
 ## Faith Stand (Part 10)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Faith in God's Word Transforms
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at faith stand. We hope to start to wind it down, probably end it in this episode. Who knows? But then we've seen a lot. We've seen that when we say God's word transforms you to fulfill God's purpose, we could as well say faith in God's word transforms you to fulfill God's purpose.
 
 Faith in God's word transforms you to fulfill God's purpose because the knowledge of God's word does not transform you to fulfill God's purpose. The knowledge of God's word enlightens you. You know another way of saying this is like that text in 2 Corinthians chapter 3 that talks about we with unveiled face are beholding the glory of the Lord and are being transformed, which I think is about the second time that word "transformed" is used.
@@ -82,4 +78,4 @@ And when the Lord saw that, He said, "O woman, great is your faith!" And I think
 
 But we have run out of time for this episode. Please be persistent in faith. We're going to talk better on faith. I don't think we can be done yet in the next episode. Maybe we have one or two more. Thank you.
 
-*We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.*
+*

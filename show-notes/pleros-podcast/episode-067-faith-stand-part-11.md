@@ -10,10 +10,6 @@ type: solo
 
 ## Faith Stand (Part 11)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Faith Stand Transforms
-
 Welcome back to the Pleros podcast. This is still your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at the subject matter faith stand. I hope you'll be learning from this particular subject or series that we've been having on faith. And a lot has been said already.
 
 I said we could present it this way that faith stand is what transforms you to fulfill God's purpose. Yes. And that will be absolutely right because the response to all the knowledge that we receive in God's word is faith stand. I could teach on anything across the entire spectrum of Bible doctrine. I could teach on eschatology. I could teach theology proper. That means I could teach on the last days. I could be teaching on God as the subject matter. We're understanding the person, nature, etc. of God. I could teach sin and its implications, just about anything whatsoever.
@@ -88,4 +84,4 @@ Now, how do you use your words? How do you use your words? You can speak in unde
 
 And that part is what I will wrap up on faith in the next episode. I'll focus on you can do it by understanding in prayer. And I want to show you some text and some things. That's what we are called to do. The word should not depart out of your mouth. Ensure you are determining the cause of your life by your words. Do not ignore this. Don't let no one fool you. It's still true that our words are directing the orchestrations behind the scenes, determining the cause of events of our lives. So, please maintain your faith stand. See you on the next one. Thank you.
 
-*We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp, and follow us on all our social media handles at Plurose_hog. For now, stay blessed and keep walking in his purpose.*
+*

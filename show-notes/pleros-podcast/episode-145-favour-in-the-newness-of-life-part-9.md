@@ -10,8 +10,6 @@ type: solo
 
 ## Favour in the Newness of Life (Part 9)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
 Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are still examining the subject matter, favor in the newness of life. And we've already come a long way. You remember we are studying this out of our concern to fulfill God's purpose. And we are saying that every detail of what is available to us in the new life in Christ is necessary and important for our fulfillment walk and fulfillment of God's purpose.
 
 So we began identifying all the things we have in the new life. We have seen that there's healing, there's preservation. Now we're looking at favor in the newness of life. And this is something that can be easily dismissed for many reasons. There are those who have the concern that people have abused the truth of God's power and miraculous for selfish, greedy and covetous ends. And there is no doubt that this has actually happened and for that many people foreclose the working of God in the natural or for natural things and in doing that sometimes even affect spiritual things as well, the working of God's power and our positive spiritual assignment etc. But there is such a thing as favor. But we need to understand what it is and in what context it does work as well as in what context it does not work.
@@ -87,7 +85,3 @@ Now we also see in Proverbs 22. Proverbs 22 and verse 29, a very popular text. "
 So this is one ground of favor which is favor by God's spirit at work in us. The attractiveness on our persona and character by our growth and walk in the spirit. There's the place of the distinctiveness and effectiveness we have for our spiritual assignment which is the grace given unto us for our measure or our part. Then we have also seen examples on the leading of the spirit. So the example of Jacob when he was led by God on what to do whilst walking which made events turn out to his favor, about Isaac being led to stay in the land etc. So by God's spirit, the working of God's spirit in us we can walk in favor.
 
 But from the last episode we started to see the case of the ministry of angels as well. So I just wanted to add some details to favor by the working of God's spirit in us and then we'll go back from the next episode talking about favor by the ministry of angels before we get into seeing examples and instances and context where favor works and how it applies to all areas of our life. All right. Thank you. God bless you. Fulfill God's purpose and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Pleros_hq. For now, stay blessed and keep walking in his purpose.

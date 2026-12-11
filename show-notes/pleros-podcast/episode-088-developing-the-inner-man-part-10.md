@@ -10,10 +10,6 @@ type: podcast
 
 ## Developing the Inner Man (Part 10)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Introduction and Recap of God's Purpose
-
 Welcome back to the Pleros podcast. This is daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we'll be concluding on our teaching developing the Hinaman. We'll be retrating the number of things that we have said and making some emphasis on some other things that we've said.
 
 You recall that what led us to this juncture in our study is the understanding of God's purpose. That is we have seen what God's purpose is. We have seen the road map of God's purpose. We've seen the need for growth to be able to fulfill God's purpose. So is not enough. We know his purpose and how to go about it. But we need to be capable of carrying out that will that he has for us.
@@ -98,4 +94,4 @@ And for us when we know we have our convictions we can pray in the spirit streng
 
 This is a pattern we find in God's word right from the old testament text the lord asked them to have corporate prayers twice daily around the tabernacle when the temple was there they did this around the temple and it continued when the lord was around even afterwards you see that they went to prayer the hour of prayer by following corporate prayer prayers like for example the pleos prayer watch which you can join by joining our community you can go to the website you join the community you can join the prayer watch three times daily you know when you join corporate prayers it strengthens even your own personal times of devotion and faith stand as well.
 
-We're going to wrap it up here for now I'm sure it's clear how to develop the inner man is by faith stand in prayer thank you see you on the next one >> we trust you were blessed by today's episode do stay in faith about all you've heard to walk in it to learn more of God's word. Visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp, and follow us on all our social media handles at Plurose_hog. For now, stay blessed and keep walking in his purpose.
+We're going to wrap it up here for now I'm sure it's clear how to develop the inner man is by faith stand in prayer thank you see you on the next one

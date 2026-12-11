@@ -1,6 +1,6 @@
 ---
 title: "the newness of life (Part 8)"
-date: 
+date:
 tags: [podcast, pleros]
 url: "https://www.youtube.com/watch?v=..."
 type: solo
@@ -9,8 +9,6 @@ type: solo
 # the newness of life (Part 8)
 
 ## the newness of life (Part 8)
-
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're presently looking at the subject matter the newness of life and I believe it's been blessing you. We're taking it a notch further and well reaching the conclusive phase but we have some important details to look at on this subject matter.
 
@@ -103,5 +101,3 @@ So zoo zoo zun is not a kind of life beyond bios is a kind of life under bios. I
 So there can there can be divine zoe like there can be human zo like there can be dog zo like there can be cat zoe. There are things a dog can do an eagle can do which is also a kind of zoe that a man cannot do. Right? So there's the kind of sights that a dog has. There's a sense of smell that a dog has that a man does not have. And there are things that pertain to divinity in terms of senses that are also not present with created beings. And that's the point we ought to draw out when we talk about Zoea.
 
 Surprisingly, time has run out on this one. But we already concluding. So there are some points I want to make. We have seen that this life Zoe is not just the internal conditions of a being or entity but also the external conditions of how that being functions. So there are two things that make for that. We want to zoom in and see what exactly are the things that are found within these zoh the divine zoh that we have and we'll talk about that from the next episode. See you there.
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

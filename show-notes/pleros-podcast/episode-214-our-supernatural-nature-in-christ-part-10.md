@@ -10,10 +10,6 @@ type: solo
 
 ## Our Supernatural Nature in Christ (Part 10)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## The Newness of Life Is Powered by the Spirit
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on our supernatural nature in Christ, our supernatural nature in Christ. And it's part of our study on the newness of life. Where we have seen external realities of the new life like healing, preservation, and favor. And where we have now been taking a look at internal realities of the new life like righteousness, love, and now our supernatural nature.
 
 It's very important that we do pay attention in this session because we're getting further in the study. We've seen that every reality of the new life is powered by the Spirit. In fact, being in the new life is a matter of the work of the Spirit. Romans 6:4 says that Christ was raised from the dead by the glory of the Father. Even so, we should walk in newness of life.
@@ -31,7 +27,6 @@ The hardest thing to be is just to be awesome many times as a believer. Whether 
 We must seek to be awesome. Now, in John 14 and verse 11,
 
 ## The Works Jesus Did and Greater Works
-
 
 the Lord said, "Believe me that I am in the Father and the Father in me or else, believe me for the sake of the works themselves." All right? Again, we've settled that. I don't want to go back there. The works are definitely miraculous works. Definitely miraculous and supernatural works.
 
@@ -93,7 +88,4 @@ Or we are born of God by the Spirit. And this is an important detail we must kee
 
 ## Closing Charge
 
-
-episodes. But for now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode.
-
-Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp, and follow us on all our social media handles at pleros_org. For now, stay blessed and keep walking in his purpose.
+episodes. But for now, thank you. God bless you. Fulfill God's purpose and see you on the next one.

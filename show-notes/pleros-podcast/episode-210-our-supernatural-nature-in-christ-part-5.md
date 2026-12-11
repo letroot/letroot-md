@@ -10,11 +10,7 @@ type: solo
 
 ## Our Supernatural Nature in Christ (Part 5)
 
-Welcome to the Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word taught today.
-
-## Every Reality of the New Life Is Powered by the Spirit
-
-Let's get right into it. Welcome to the Pleros podcast. This is your daily dose of God's Word, transforming you to fulfill God's purpose for your life. We are continuing our study on our supernatural nature in Christ.
+Welcome to the Pleros podcast. This is your daily dose of God's Word, transforming you to fulfill God's purpose for your life. We are continuing our study on our supernatural nature in Christ.
 
 You may recall that this study is under our examination of the newness of life and we've already seen that there are external realities as well as internal realities in the newness of life. Now we examine the external realities such as healing, preservation and favor in the newness of life and afterwards we began our study on the internal realities. We have already seen our righteous nature, our love nature and presently we're examining our supernatural nature in Christ. The way we started this particular study is by seeing that every reality of the new life is powered or enabled by the Spirit.
 

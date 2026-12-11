@@ -12,15 +12,9 @@ type: solo
 
 ---
 
-
-
 # Our Love Nature in Christ (Part 5)
 
-
-
 ## Our Love Nature in Christ (Part 5)
-
-
 
 We continue our study on our love nature in Christ. We have established that we do have a love nature as part of the internal realities of the new life we have in Christ. Now, we saw that it takes spiritual growth in the new life we have for us to fulfill God's purpose. So, we began examining every reality that we do have in this new life so that we can grow and walk in them.
 

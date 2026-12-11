@@ -10,16 +10,6 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 23)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Esteem Without Pride
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on esteemed our status amongst men. We're already seeing that this truth of our esteem or our worth found in God's word is very critical to our walk with God and his purpose. It affects how we take our place, how we stand with confidence to do all that we're supposed to do.
 
 This is not about pride or arrogance. This is not about being rude, unruly, which is a detail we're going to come to the place of recognizing order in institutions, organization, having respect, honor, even socially, just generally. But we have to be wholesome like we often say because one truth is not to be contradiction of the order. They all work together. There's a kind of honor and respect you can have that is at the expense of a righteous estimation and it's going to damage your walk with God.
@@ -115,13 +105,3 @@ That one will not be marriage anymore. But when you have an organization institu
 ## Closing Thoughts
 
 For now, thank you. God bless you for your God's purpose and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_hog.
-
-For now, stay blessed and keep walking in his purpose.

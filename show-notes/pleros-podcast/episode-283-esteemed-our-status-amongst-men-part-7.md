@@ -10,7 +10,7 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 7)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor [name unclear]. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word  taught to be. Let's get right into it. Welcome back to Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our study on esteemed status amongst men.
+Welcome back to Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our study on esteemed status amongst men.
 
 Esteemed. Now, we're seeing that the different realities of the new life are very important for us to recognize if we're going to walk fully in God's purpose.
 
@@ -56,6 +56,4 @@ And Adam said, "This is now the bone of my bones. So, just like me, the flesh of
 
 And so, the need for a helpmeet here is something for us to think about. Man's need for a help, man's need for an ezer, is something for us to think about. Now, if you read this text overnight, you'll see that the man needs an ezer, that is the woman. But, if you are reading across scripture, you start to notice the understanding of the ezer as God, and then you have a better appreciation of man needs man needs God's help, and is in the revelation of the two sides of him, of humanity, knowing about God's help. And even in this marital union, when we say we need God's help, God is the one that will be the man, the husband, which is a mystery that Paul speaks about in Ephesians chapter 5. So, all of this revelation going on here about male and female with respect to marital union is to teach man about the same thing he was told earlier, the fact that he needs life, the fact that he needs help, that he needs God's help. But they are we are going to pick it up in the next episode because time has run on us.
 
-For now, thank you and God bless you, but it's pretty clear. The scripture speaks about the quality of humanity. Now we are seeing that here is talking about the issue of marital union and the revelations therein. Revelation therein and I will be speaking more to that in the next episode. Fulfill God's purpose. See you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit [website unclear]. You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. While you're still  on our website, don't forget to join the Pleroma community channel on WhatsApp. And follow us on all our social media handles at  pleroma_org. For now, stay blessed and keep walking in His purpose.
+For now, thank you and God bless you, but it's pretty clear. The scripture speaks about the quality of humanity. Now we are seeing that here is talking about the issue of marital union and the revelations therein. Revelation therein and I will be speaking more to that in the next episode. Fulfill God's purpose. See you on the next one.

@@ -10,7 +10,7 @@ type: solo
 
 ## Our Righteous Nature in Christ (Part 19)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it. All right, welcome to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
+All right, welcome to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## Recap: The Reality of a Righteous Nature
 
@@ -121,7 +121,3 @@ It's on that note we're going to end this session. What we want to do now is sin
 But, when he sees us with that which he sees as right, having the life of God, he sees in us and then he judges us as such. So, yeah, we're righteous, we have the state of righteousness, we could say it's a gift of righteousness, it is by grace that we have come to have that nature that we've been brought out of death and will not suffer the consequences of the reign of sin and death, which is the second death by what Christ has done.
 
 So, we'll be focusing going forward on the nature of righteousness and how we walk in it, that will be our concern for the rest of this study and I trust by that you'll know how to walk fully in all God desires you should. For now, God bless you. Thank you. Fulfill God's purpose and see you on next one.
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.

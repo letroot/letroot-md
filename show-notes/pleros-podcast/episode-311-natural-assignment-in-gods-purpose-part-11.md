@@ -10,16 +10,6 @@ type: solo
 
 ## Natural Assignment in God's Purpose (Part 11)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Recap: From Spiritual Growth Back to God's Purpose
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on natural assignment in God's purpose.
 
 Now, we've been studying a lot on the fact that God wants us to fulfill his purpose for our lives. How we need spiritual growth to fulfill that purpose, how spiritual growth happens on our mind, what we are supposed to grow in is the reality of the newness of life, or the new creation. And having seen all of those details, we are now back to the very pursuit of God's purpose. What are the assignments he has given unto us to fulfill? And the very first assignment we are taking a look at is our natural assignment.
@@ -113,11 +103,3 @@ So if you say, what natural assignment does God expect me to do? We don't have a
 We're going to build on top of that when we talk about what natural assignment I should do. Start from where you are. Take advantage of opportunities that come to you. We're going to build on that, with two extra points that will be important for us to note about this.
 
 For now, thank you. God bless you. Fulfill God's purpose, and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at pleros_org.
-
-For now, stay blessed and keep walking in his purpose.

@@ -10,10 +10,7 @@ type: solo
 
 ## Healing in the Newness of Life (Part 21)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. All right.
-
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. All right.
 
 ## Healing as a Present Reality
 
@@ -27,11 +24,9 @@ It will be fully affected at the end. But things like immortality which is avail
 
 All right? There are things that can be affected today. Now, one very clear one when we speak about our body that is available to our body is healing is overwhelming in God's word that we see that healing is available and can be affected today by and by people. And I may even say at this juncture of this teaching that healing is available to both believers and unbelievers because God is good to the just and the unjust.
 
-
 ## Faith Receives What God Has Made Available
 
 So what he has made available in redemption or by redemption. What is available in theness of life is available to everyone and anyone can receive by faith. Faith is a receiver is not an order and faith can be walked in by both believers and unbelievers. Now of course when you receive him by redemption it should be the more reason why you should believe in the redemption in Christ Jesus but there is no hindrance to anyone receiving what God has made available.
-
 
 ## Walking in Healing as a Right
 
@@ -62,7 +57,6 @@ So, in that Matthew 17 account, it was the minister's faith. We see instances li
 He told her your faith has made you whole. Right? We might have this idea that well it's just God in his discretion doing things as light. But Jesus did not teach that.
 
 So why should we be teaching such a thing? It's not right to say what he did not say. It wasn't a discretionary issue. She was in faith and she did she did receive.
-
 
 ## The Spectrum of Faith and the Duty to Help
 
@@ -121,7 +115,3 @@ And you'll see many instance of that like where Paul will say some people are go
 It is faith that affects healing and that faith is on a spectrum. We have to do that work of strengthening our faith and until we see no let me put it this way of strengthening our faith to live in that healing power to live in the healing in the newness of life but also to see healing affected in our bodies as well. That's what we start to get to from ends forth is faith is on a spectrum. How do we stay in faith?
 
 How are we strengthened in faith? See you on the next one for that. Fulfill God's purpose and I pray for you be healed. Amen.
-
-We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
-
-Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

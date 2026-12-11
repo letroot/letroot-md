@@ -9,9 +9,7 @@ url: https://www.youtube.com/watch?v=mY29Ykw7Gmc
 
 ## Our Righteous Nature in Christ (Part 2)
 
-Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akin. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are continuing the new study we began in the last episode, which is our righteous nature in Christ.
+Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are continuing the new study we began in the last episode, which is our righteous nature in Christ.
 
 ## Recap of Purpose and Redemptive Truth
 
@@ -127,8 +125,4 @@ So, by nature, he's saying we are righteous, and we have to stand beside ourselv
 
 And there's much to unpack about distinguishing our righteous nature from speaking about ourselves as righteous in the sense of justification. There's a question to ask about what is righteousness objectively, or what exactly How exactly do we understand what our nature does? Moral objectivity as opposed to moral subjectivity. All these very important details are going to be examined as we continue our study on our righteous nature in Christ.
 
-For now, thank you. God bless you. Fulfill God's purpose, and see you on the next one. We trust you were blessed by today's episode.
-
-Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma. org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
-
-Whilst on our website, don't forget to join the pleroma community channel on WhatsApp, and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.
+For now, thank you. God bless you. Fulfill God's purpose, and see you on the next one.

@@ -10,7 +10,7 @@ type: solo
 
 ## Fellowship: Our Status Before God (Part 12)
 
-Welcome to Pleros podcast. by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
+Welcome to Pleros podcast. by the teaching ministry of Pastor Akim.
 
 ## Recap of Our Status Before God
 
@@ -130,6 +130,4 @@ This is how we fellowship with God. And as a number that will bring this episode
 
 We'll see more details later. Thank you. God bless you.
 
-Fulfill God's purpose and see you on the next one.  We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. While still on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org.
-
-For now, stay blessed and keep walking in his purpose.
+Fulfill God's purpose and see you on the next one.

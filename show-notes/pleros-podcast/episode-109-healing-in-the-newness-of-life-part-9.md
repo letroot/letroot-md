@@ -1,6 +1,6 @@
 ---
 title: "Healing in the Newness of Life (Part 9)"
-date: 
+date:
 tags: [podcast, pleros]
 url: "https://www.youtube.com/watch?v=..."
 type: solo
@@ -10,17 +10,13 @@ type: solo
 
 ## Healing in the Newness of Life (Part 9)
 
-Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
-
-Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking this time around at the healing and the newness of life.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking this time around at the healing and the newness of life.
 
 We're continuing, you know, on our study and we have seen that what we are meant to grow in to fulfill God's purpose is the newness of life and all the realities there in. And the very first one we're looking at is healing. The reason is we're trying to kind of go from the external realities of the newness of life to the internal. So we are regarding healing and preservation as kind of external realities.
 
 We are starting with healing because of his primary you know the way it relates with all of us as human beings in a very primary way. We all we all need healing you know we all need to walk in healing and walk in health. And it's also you know because of how relatable it is we can use it to explain other things. So that's why we are starting from here.
 
-
 ## Recap of What Is Available to Our Body
-
 
 Now what we saw about the newness of life is that all the realities of the life God intended for man at the beginning which will be fully affected at the end is available to us right now except immortality of our body and incorruption of matter. All the realities, all the realities, all the realities of the life God intended for man at the beginning which would be fully affected at the end is available to us right now except for the immortality of our body and the incorruption of matter. We have done study on that in earlier episodes. So if that's the case that our body cannot have immortality until the coming of the lord as scripture says and matter cannot have incorruption until the coming of the lord what then is available to our body also what is available to us relative to matter relative to the cosmos now we are focusing on our body first so we saw how immortality will beffected in us we concluded that it's going to happen by the spirit Romans 8:11 you know 2 Corinthians 5:4 and verse life is going to happen by the spirit, by the power of the spirit.
 
@@ -32,9 +28,7 @@ Very important. So if the kingdom has come onto us, there will be healing. When 
 
 All right? I mean, we could go on and on about that. The fact that the same spirit that effects immortality, the same spirit is clearly from scripture said to effect healing. Such as there's Acts 10:38, how God anointed Jesus Christ of Nazareth with the Holy Ghost and with power.
 
-
 ## Gifts of Healing in 1 Corinthians 12
-
 
 That is the power of that spirit. He went about doing good and healing all that were oppressed of the devil. Now another important text I mentioned by the way I don't think I've dwelt on it well enough is 1 Corinthians chapter 12 talking about the gifts of the spirit talking about the gifts of healing. Ching with that text like I did mention in an earlier episode is people try to make the availability of healing discretionary.
 
@@ -46,9 +40,7 @@ So you know words of knowledge will sort of be discretionary. There's not every 
 
 But that qualification of healing seems to move it away from discretionary to settled available given for our receiving. Now that said, let's just get back to what we're looking at. So healing is affected by the spirit the same way immortality and incorruption will be affected by the spirit at the lord's coming. Now in the last episode we began to see I think we first clarified that redemption makes available healing.
 
-
 ## Natural Healing as Man's Responsibility
-
 
 It has not affected it affecting it is our own responsibility. How we are to affect it is what we're going to begin to see probably from the later part of this episode. But presently we want to settle this issue of the place of natural healing. And I know we did that from the last episode and we said that natural healing is a responsibility put on man.
 
@@ -60,9 +52,7 @@ And that is not anti- good by any means. You know, there are people who like to 
 
 You know, that's not just proper thinking. The natural world is God's world. It's been messed up by sin and death. But I mean there is good in it in its corrupt state that should be announced for good.
 
-
 ## Supernatural Healing's Primary Role as Defense
-
 
 All right? And so you must have that mindset to embrace it. Now I said but we're talking about supernatural. Supernatural is primarily meant to play the role of defense.
 
@@ -74,9 +64,7 @@ The realities that God makes available written in the Old Testament text are rea
 
 So when we see the realities available in God or in his life, we shouldn't shy away from them even if they are so written in the Old Testament text. Now in Exodus 15:26, the Lord is recorded as speaking by Moses or by the author. It says in verse 26, "If you diligently heed the voice of the Lord your God and do what is right in his sight, give yes to his commandments and keep all his statutes, I will put none of this disease on you." Now, for one reading it through the lens of the New Testament of faith, keeping the commandments is faith in redemption. All right?
 
-
 ## Keeping the Commandments and the Promises
-
 
 And of course, faith in redemption leads to keeping the commandment of love as an ongoing reality. Now, think about it. If you have to keep the commandments, you have to use your entire lifetime to prove that you have kept the commandments even if it's love. Then the promises availing you will then not be able to avail you at all in this lifetime.
 
@@ -108,4 +96,4 @@ And she heard about Jesus healing the sick and she went saying that if she touch
 
 So we are walking in the newness of life to fulfill God's purpose. We cannot ignore understanding healing, building ourselves for it and effecting it in our work. And now that we have settled all these different things, I think we are ready to talk about effecting healing supernaturally in our work. Walking in the newness of life relative to healing and that's what we're going to speak on from the very next episode.
 
-Please see you there for now. Fulfill God's purpose and be healed. Amen. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_hog. For now, stay blessed and keep walking in his purpose.
+Please see you there for now. Fulfill God's purpose and be healed. Amen.

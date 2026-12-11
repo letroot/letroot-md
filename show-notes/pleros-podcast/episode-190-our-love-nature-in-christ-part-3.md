@@ -12,15 +12,9 @@ type: solo
 
 ---
 
-
-
 # Our Love Nature in Christ (Part 3)
 
-
-
 ## Our Love Nature in Christ (Part 3)
-
-
 
 We're continuing our study on our love nature in Christ. And this study is a continuation of our general examination of the newness of life. You may recall that from the start of the podcast, we had set the tone towards our fulfillment of God's purpose. That is, we said upon salvation, what God desires for each and every one of us is that we fulfill his purpose for our lives.
 

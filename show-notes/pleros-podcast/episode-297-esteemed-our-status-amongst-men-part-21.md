@@ -10,16 +10,6 @@ type: solo
 
 ## Esteemed: Our Status Amongst Men (Part 21)
 
-Welcome to Pleros podcast.
-
-You are about to be blessed by the teaching ministry of Pastor Akim.
-
-It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
-
-We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Why This Teaching Matters
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study, esteemed our status amongst men. We have seen how God tells us our worth, our value, not just ours, the value of all people, both within the faith and outside the faith, and how he expects us to see ourselves in that light and see other people in that light as well.
 
 We've said this teaching of truth is important to our confidence to stand in and walk in God's purpose, but also important to how we relate, interact, and treat other people, people of other gender, race, class, or even beliefs as well. Because when we see other people as being in the likeness of God, understanding the value of humanity as we are supposed to, we are not going to treat them as less than us. Even if we might recognize that they are different, different in beliefs and might argue different in nature, we are not going to treat them as less because we understand that the difference is a point of love, a point of compassion, a point of desire for them to even be just like us.
@@ -111,13 +101,3 @@ The scripture holds male and females as having equal worth before God and where 
 ## Looking Ahead
 
 We're going to come back to whatever marital union and how do we walk in our estimation for ourselves and in relationship with others. For now thank you. God bless you for few gospel purpose and see you on the next one.
-
-## Closing
-
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleros.org.
-
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp.
-
-And follow us on all our social media handles at Pleros_hog.
-
-For now, stay blessed and keep walking in his purpose.

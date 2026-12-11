@@ -10,10 +10,6 @@ type: solo
 
 ## Our Supernatural Nature in Christ (Part 13)
 
-Welcome to Pleros podcast. You are about to be blessed  by the teaching ministry of Pastor A. Akin. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-## Introduction
-
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill your purpose for your life. In this episode, we continue our study on our supernatural nature in Christ. We've been looking at the different realities that we have in the newness of life. And we've already seen some external realities that we have in the newness of life like healing, preservation, and favor. And since then, our focus has been on the internal realities that we have in the newness of life. For instance, as we've looked at our righteous nature in Christ, our love nature in Christ, and we are proceeding or we have since gone on to see our supernatural nature in Christ.
 
 ## New Life Realities Powered by the Spirit
@@ -92,7 +88,7 @@ So, he has this rule as the giver of the spirit. And this is a rule that is reco
 
 ## Receiving the Spirit
 
-So, when the spirit is given, we are then supposed to receive the spirit.   But, we are going to notice that there a number of receptions of the spirit and that not every receiving the spirit is the same, but there is one giving of the spirit. Let's see some other texts that we'll talk about the giving of the spirit. Acts chapter 2 33. Then a very important one, Titus chapter 3 and then we'll wrap it up for now on this episode.
+So, when the spirit is given, we are then supposed to receive the spirit. But, we are going to notice that there a number of receptions of the spirit and that not every receiving the spirit is the same, but there is one giving of the spirit. Let's see some other texts that we'll talk about the giving of the spirit. Acts chapter 2 33. Then a very important one, Titus chapter 3 and then we'll wrap it up for now on this episode.
 
 ## Acts 2:33 and the Promise of the Spirit
 
@@ -106,8 +102,4 @@ But then, the receiving of the spirit, what is that about? The spirit they pour 
 
 ## Closing Charge
 
-For now, thank you. God bless you. Fulfill God's purpose, and see you on the next one.  We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
-
-To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp, and follow us on all our social media handles  at pleroma_org.
-
-For now, stay blessed and keep walking in His purpose.
+For now, thank you. God bless you. Fulfill God's purpose, and see you on the next one.
