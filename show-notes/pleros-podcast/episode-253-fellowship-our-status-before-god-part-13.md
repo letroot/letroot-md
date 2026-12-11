@@ -12,27 +12,27 @@ Welcome to Pleros podcast. You are about to be blessed by the teaching ministry 
 
 ## Welcome back to the Pleros podcast
 
-Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our study on fellowship our status before God. And um we want to make some things clearer that we have already been looking at. Want to make sure that they are not rushed and that um we not only have understanding clarity, but also the effect and impact of the truth that we've been seeing about fellowship our standing or status before God.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our study on fellowship our status before God. And we want to make some things clearer that we have already been looking at. Want to make sure that they are not rushed and that we not only have understanding clarity, but also the effect and impact of the truth that we've been seeing about fellowship our standing or status before God.
 
-## Now, we've already seen that um the first reality that we ought...
+## Now, we've already seen that the first reality that we ought...
 
-Now, we've already seen that um the first reality that we ought to that ought to dawn on us when we enter into God's purpose or when we're in the newness of life is the reality of a new status. So, ever before we probably come to a clearer understanding of the nature that we have that we are no longer in the flesh, but in the spirit that we are dead to sin and alive unto God. Ever before we come into understanding of having a supernatural nature ever before we or maybe appreciate that healing is available in the newness of life, favor, preservation, all these things are available in the new life in Christ. Before that, the first thing that ought to dawn on us is hope. I'm saved.
+Now, we've already seen that the first reality that we ought to that ought to dawn on us when we enter into God's purpose or when we're in the newness of life is the reality of a new status. So, ever before we probably come to a clearer understanding of the nature that we have that we are no longer in the flesh, but in the spirit that we are dead to sin and alive unto God. Ever before we come into understanding of having a supernatural nature ever before we or maybe appreciate that healing is available in the newness of life, favor, preservation, all these things are available in the new life in Christ. Before that, the first thing that ought to dawn on us is hope. I'm saved.
 
-I'm now a child of God. Uh God is now my father. I have this new status and standing before God.
+I'm now a child of God. God is now my father. I have this new status and standing before God.
 
 ## So, the realities of our status are the first things that ought...
 
 So, the realities of our status are the first things that ought to dawn on us even before we talk about our nature, abilities, and the like. And we saw that our status before God will not be well appreciated if we don't go the way back to examine the status that we had that humanity had at inception or at creation, and then the status that we had on that scene. So, the status that we have as creation, I should say, which is ongoing, and then the status that we had on that scene, which is past.
 
-## So, in in as as creatures, we have this status before God...
+## So, in as creatures, we have this status before God...
 
-So, in in as as creatures, we have this status before God where we see him as creator, and we are creatures, and this is an a permanent standing that we have before God. We would always be in awe of him. It's what inspires our worship of him. Um we know it's not enough to simply reckon God as creator because there are many people who do and don't accept his redemptive truth and his purpose, but it's such an important step that there is that reckoning of God as such. It's something Paul himself pointed out in Romans chapter 1, and you can see him saying, "Oh, there are those who believe the gospel." And then on the other hand, he says, "There are those who accept the reality of God and his nature." Before he now brings in the necessity of redemption later on, particularly in chapter 2.
+So, in as creatures, we have this status before God where we see him as creator, and we are creatures, and this is an a permanent standing that we have before God. We would always be in awe of him. It's what inspires our worship of him. We know it's not enough to simply reckon God as creator because there are many people who do and don't accept his redemptive truth and his purpose, but it's such an important step that there is that reckoning of God as such. It's something Paul himself pointed out in Romans chapter 1, and you can see him saying, "Oh, there are those who believe the gospel." And then on the other hand, he says, "There are those who accept the reality of God and his nature." Before he now brings in the necessity of redemption later on, particularly in chapter 2.
 
 ## So, it's very important that we have this reckoning of God as...
 
 So, it's very important that we have this reckoning of God as creator. We see him as order, as holy, as beyond, as self-existent, in simply in a class of his own, unlike any other, absolutely unlike any other. And in that sense, there's the horror that is in us. And when we say horror, we're talking about reverence. We're talking about fear in the positive sense, you know, not fear in the negative sense of hurt or harm, but fear of weight, of what.
 
-But even there's the fear that is godly in terms of his position as as judge, being the creator, being God, being sovereign, and oh, this is the all just all rights God, and he's bound to do justice. And this fear of God is part of our walk with God. It's even a necessity in our walk in righteousness. If you take away the fear of God, which is fear of his justice, you know, the the fact that he's just by nature and he would do justice by necessity, see? If you take it out of your walk with God, um yeah, I'm going to have a good walk with God. You are not going to walk with him as you ought to do.
+But even there's the fear that is godly in terms of his position as judge, being the creator, being God, being sovereign, and oh, this is the all just all rights God, and he's bound to do justice. And this fear of God is part of our walk with God. It's even a necessity in our walk in righteousness. If you take away the fear of God, which is fear of his justice, you know, the fact that he's just by nature and he would do justice by necessity, see? If you take it out of your walk with God, yeah, I'm going to have a good walk with God. You are not going to walk with him as you ought to do.
 
 ## So, we ought to be aware that justice will be done
 
@@ -58,7 +58,7 @@ And that we now have that is in Christ Jesus our Lord bearing the consequences o
 
 Text like Romans 5:1 tell us "Being justified by faith we have peace with God through our Lord Jesus Christ through whom we have access by faith to stand in this grace." So you can see all the different angles of our of our status before God come up. One of it is the judicial one. We have been justified by faith. We have peace with God as relational. So being justified, if the judge should justify you, it doesn't mean the judge is cool with the person.
 
-That would be a separate issue. From standpoint of justice he has done his work. Um if he has personal beef with the person, it's going to be a separate issue. But in this case, he says, "We have peace with God." But he goes on to say, "It is such that we have access." All right.
+That would be a separate issue. From standpoint of justice he has done his work. If he has personal beef with the person, it's going to be a separate issue. But in this case, he says, "We have peace with God." But he goes on to say, "It is such that we have access." All right.
 
 ## So, do you see the judicial part or the juridical part resolved
 
@@ -66,7 +66,7 @@ So, do you see the judicial part or the juridical part resolved? But you also se
 
 ## Now we can relate
 
-Now we can relate. You can see that word access is for um being brought to relate with God in Ephesians 2:18. It says, "For through him," talking about the Lord Jesus, "we have access by one spirit unto the Father." And that by one spirit is what takes us into the subject fellowship. We have access by one spirit to the Father.
+Now we can relate. You can see that word access is for being brought to relate with God in Ephesians 2:18. It says, "For through him," talking about the Lord Jesus, "we have access by one spirit unto the Father." And that by one spirit is what takes us into the subject fellowship. We have access by one spirit to the Father.
 
 ## So, the card by which we have access, it says it's the...
 
@@ -86,9 +86,9 @@ We are those who have in common koinonus, the divine nature. It's not just seen 
 
 ## So, the grace of God is with your spirit is one of...
 
-So, the grace of God is with your spirit is one of Paul's complimentary clues only expanded in both expanded and expounded in 2 Corinthians 13:9 and verse 14. So, when he says, "The grace of our Lord is with your spirit," you could see it in the complimentary close um uh of Galatians, of several of his letters, then even Romans. Then now you are seeing it here and it says, "The grace of our Lord Jesus Christ is the love of God, is the fellowship of the Spirit." So, that grace with your spirit is is affirming the truth of redemption. You have fellowship with God. You are partakers of His nature.
+So, the grace of God is with your spirit is one of Paul's complimentary clues only expanded in both expanded and expounded in 2 Corinthians 13:9 and verse 14. So, when he says, "The grace of our Lord is with your spirit," you could see it in the complimentary close of Galatians, of several of his letters, then even Romans. Then now you are seeing it here and it says, "The grace of our Lord Jesus Christ is the love of God, is the fellowship of the Spirit." So, that grace with your spirit is affirming the truth of redemption. You have fellowship with God. You are partakers of His nature.
 
-Don't forget that. Don't forget what is yours. Sometimes you see in the introduction of the letters, you you will say things like grace, peace, sometimes mercy from God and our Lord Jesus Christ. Again, this is all redemptive truth proclaimed.
+Don't forget that. Don't forget what is yours. Sometimes you see in the introduction of the letters, you will say things like grace, peace, sometimes mercy from God and our Lord Jesus Christ. Again, this is all redemptive truth proclaimed.
 
 ## So, what redemption has accomplished including the reality of the new creation...
 
@@ -98,17 +98,17 @@ So, what redemption has accomplished including the reality of the new creation i
 
 So, ontological fellowship leads to relational fellowship. It says, by one spirit we have access to the Father. The question we have been answering is where? We know we have access to who do we have access to? The Father. Where do we have access to him? Because of course, if you just have a light reading of scripture, you can already tell that you can already tell that God is in heaven.
 
-## Now, in any sense you have to put it in in quote...
+## Now, in any sense you have to put it in quote...
 
-Now, in any sense you have to put it in in quote because you need to explain. You just just a light reading, you know, our Father who art in heaven. You see all these texts. You know, particularly it takes like First Kings 8 where Solomon was praying, "Hear from heaven your dwelling place and answer." So, you see all those texts and you're like, "Huh, God is in heaven.
+Now, in any sense you have to put it in quote because you need to explain. You just a light reading, you know, our Father who art in heaven. You see all these texts. You know, particularly it takes like First Kings 8 where Solomon was praying, "Hear from heaven your dwelling place and answer." So, you see all those texts and you're like, "Huh, God is in heaven.
 
 ## So, if I have access to him, is he coming down from...
 
-So, if I have access to him, is he coming down from heaven to me or is am I going up to heaven to him?" And then you need to explain the concept of heaven. Now, to explain the concept of heaven, we have then had to see a number of things, right? We have had to see how the the Bible audience understood heaven. And now, we said the understanding of heaven was first natural. It's almost how we understand ideas generally. We have to relate for there's such a thing as love, but you have to or anger, but you have to relate something in natural like when someone when something is boiling, when something is hot, when someone is breathing hard to this emotion called anger that is metaphysi- that is is This one is physical, but now in this case heaven as a metaphysical reality, you look for something physical to relate it with.
+So, if I have access to him, is he coming down from heaven to me or is am I going up to heaven to him?" And then you need to explain the concept of heaven. Now, to explain the concept of heaven, we have then had to see a number of things, right? We have had to see how the Bible audience understood heaven. And now, we said the understanding of heaven was first natural. It's almost how we understand ideas generally. We have to relate for there's such a thing as love, but you have to or anger, but you have to relate something in natural like when someone when something is boiling, when something is hot, when someone is breathing hard to this emotion called anger that is metaphysi- that is This one is physical, but now in this case heaven as a metaphysical reality, you look for something physical to relate it with.
 
 ## All right, so that's how the concept of heaven is understood
 
-All right, so that's how the concept of heaven is understood. Now, we know that as language develops, when you have fully developed um ideas or metaphysical realities, you can use those to also as metaphors to explain even physical things. Like people say, "Oh, that experience was heavenly." They know you're talking about something pleasurable. Um in the same way they have now come to speak about the metaphysical concept of heaven. But initially, you define things starting with the natural to explain what is beyond that you are trying to go for.
+All right, so that's how the concept of heaven is understood. Now, we know that as language develops, when you have fully developed ideas or metaphysical realities, you can use those to also as metaphors to explain even physical things. Like people say, "Oh, that experience was heavenly." They know you're talking about something pleasurable. In the same way they have now come to speak about the metaphysical concept of heaven. But initially, you define things starting with the natural to explain what is beyond that you are trying to go for.
 
 ## So, there is the physical heaven that they understood the best to...
 
@@ -138,11 +138,11 @@ Then God's own authority self-existentially before creation at all called heaven
 
 ## Now, that one requires some explanation because when we ask the question,...
 
-Now, that one requires some explanation because when we ask the question, what happens after people die? Do they go to heaven? What happens when we say people go to hell or they they went to Abraham's bosom at the time. Where are we talking about? We are discussing matters that pertain to this fourth description of heaven, a spiritual world created by God where there are known places in that spiritual world, known activities in that spiritual world, known conditions in that spiritual world like people being bound with eternal darkness um as 2 Peter 2:4 says. You know, in that spiritual world we are discussing matters like that. Before we come to the church as God's dwelling place, which is what we have been saying.
+Now, that one requires some explanation because when we ask the question, what happens after people die? Do they go to heaven? What happens when we say people go to hell or they went to Abraham's bosom at the time. Where are we talking about? We are discussing matters that pertain to this fourth description of heaven, a spiritual world created by God where there are known places in that spiritual world, known activities in that spiritual world, known conditions in that spiritual world like people being bound with eternal darkness as 2 Peter 2:4 says. You know, in that spiritual world we are discussing matters like that. Before we come to the church as God's dwelling place, which is what we have been saying.
 
 ## So, I'm going to pause at that
 
-So, I'm going to pause at that. We just wanted to make this clearer. We'll pick it up from here to make it better. Um for now, thank you.
+So, I'm going to pause at that. We just wanted to make this clearer. We'll pick it up from here to make it better. For now, thank you.
 
 ## God bless you to fulfill God's purpose and see you on the...
 

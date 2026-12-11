@@ -36,19 +36,19 @@ our heart and mouth is how we do the word. We saw Psalm 1 all the way to verse 5
 
 to people who were saints throughout this material. There wasn't any question of speaking to unbelieving folks. He had acknowledged their faith in Ephesians chapter 1 and in verse 15 he said wherefore after your faith in Lord Jesus and your love unto all the saints I say not to give thanks for you making mention of you. So he sub that first 
 
-prayer was for them to have knowledge in God's word. You know um he called it the enlightenment of their mind. Then the second prayer in Ephesians 3:14 was now for them to grow in the light of what they know. So it's not enough that we know. It's important that we grow from that knowledge that we have. All right. 
+prayer was for them to have knowledge in God's word. You know he called it the enlightenment of their mind. Then the second prayer in Ephesians 3:14 was now for them to grow in the light of what they know. So it's not enough that we know. It's important that we grow from that knowledge that we have. All right. 
 
 So he's saying Christ will dwell in your heart. That's talking about you coming to the perfect man. Which means this inner man will come to a state of being the perfect man. You know the measure of the stature again that word is a word for growth of the fullness of Christ which would make no sense if we was talking 
 
-about our spirit since we already told in our spirit that we are complete in Christ. We have the fullness of Christ. We are one spirit with the Lord. There are still ways to pass it out but let's not bother about that. So let's just focus on what we are looking at now. We we move to Romans 12. So I want to show some things 
+about our spirit since we already told in our spirit that we are complete in Christ. We have the fullness of Christ. We are one spirit with the Lord. There are still ways to pass it out but let's not bother about that. So let's just focus on what we are looking at now. We move to Romans 12. So I want to show some things 
 
 here. Romans 12 and verse 2. It says be not conformed to the world. So your inner man or hidden man might stay worldly. It might stay worldly if you do not intentionally address it. But be transformed by the renewing of your mind. You got to be transformed by the renewing of your mind. That word renewing is the word that's 
 
 ## Discussion Point 3
 
-anosis I believe. So it means refreshing you know of your mind. And again it has this idea of like bathing. It's similar to the idea of adoning yourself which is like what you do to your outward man every day. You you beautify freshen up your outward man and you dress it up. So you have to do this regularly. 
+anosis I believe. So it means refreshing you know of your mind. And again it has this idea of like bathing. It's similar to the idea of adoning yourself which is like what you do to your outward man every day. You beautify freshen up your outward man and you dress it up. So you have to do this regularly. 
 
-Remember if you think about transformation from the physical sense like someone that is trying to um transform their themselves physically in terms of their weight, you know, or in terms of their stature, let's just say in terms of their stature. So someone might be of a small stature and wants to develop his or her stature and the person 
+Remember if you think about transformation from the physical sense like someone that is trying to transform their themselves physically in terms of their weight, you know, or in terms of their stature, let's just say in terms of their stature. So someone might be of a small stature and wants to develop his or her stature and the person 
 
 eats the gym but it's not enough to eat the gym. You'll be instructed about what to eat, how to sleep, etc. Now they do things daily. That's like renewing. They do things daily to bring about that transformation. It's just the same way, right? There are things you do daily. There's a renewing of your mind. There's what you do daily 
 
@@ -62,7 +62,7 @@ to stand beside yourself. There are just two words there. The word para and the 
 
 to God as living sacrifice. You are a devoted person to him. For you have his life, a living sacrifice. You are holy. You are acceptable to God. This is your reasonable worship. Do not be conformed to this world. Be transformed by this instruction I gave you. The renewing of your mind. This act of presenting yourself, refreshing yourself, doing 
 
-everything you're supposed to do daily that you may able to to prove to put to work that which is the good, acceptable, perfect will of God. If we understand that the will of God as the scripture teaches is sunship and we have the the spirit of sunship in us. Romans 8:15 then we are putting to work the will of God by putting 
+everything you're supposed to do daily that you may able to prove to put to work that which is the good, acceptable, perfect will of God. If we understand that the will of God as the scripture teaches is sunship and we have the spirit of sunship in us. Romans 8:15 then we are putting to work the will of God by putting 
 
 to work the spirit in us which only happens because we have been transformed. So we are able to show what is possible as a result of redemption and receiving the life of God because we have been transformed by the renewing of our mind. Brothers and sisters, here is my charge to us. You need to develop your inner man or hidden 
 
@@ -108,7 +108,7 @@ to set before him. So he's showing the attitude we should have in prayer. And he
 
 yet because of his opportunity or persistence, he will rise and give him as many as he needs. So he's saying when you go about praying these things do not give up be persistent be shameless oh you are affirming or in this case you are praying it doesn't matter you are persisting in faith whichever way you are doing it you are persisting 
 
-in faith you know I am dead to sin I'm alive to God sin does not reign over me I do not obey it is lost cuz I'm dead to sin alive to God now in this case you would be praying do not lead me into temptation deliver me from evil I'm I'm not I'm separated from it I do not go into temptation 
+in faith you know I am dead to sin I'm alive to God sin does not reign over me I do not obey it is lost cuz I'm dead to sin alive to God now in this case you would be praying do not lead me into temptation deliver me from evil I'm not I'm separated from it I do not go into temptation 
 
 I'm delivered from evil so but there's a persistence to it and on the premise of that parable it then says so I say to you ask and it will be given to you. So that ask is qualified by the opportunity of persistence he has spoken about earlier knock and it will be open to you for everyone who asks receives 
 

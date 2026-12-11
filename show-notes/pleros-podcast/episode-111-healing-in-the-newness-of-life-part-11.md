@@ -52,7 +52,7 @@ We looked at how [[Immortality]] is going to be affected in our body. We saw it 
 
 So our question then is what is available in the [[Spirit]] for our bodies today before [[Immortality]] is affected in our bodies and we saw that from the ministry of the Lord [[Jesus]] as well as the [[Church]] [[Healing]] is available to our bodies today in the [[Spirit]] in the [[Newness of Life]] for us to walk in. So having established that fact that [[Healing]] is available we took time out to see what about [[Natural Healing]] because what we're talking about as available in life is [[Healing]] by the [[Power of God]]. 
 
-This is [[Supernatural Healing]]. It's not natural. It's not [[Healing]] by the chemistry or biology of this world. It's [[Healing]] by something spiritual or supernatural. And we saw clearly from God's word that it is the [[Wisdom of God]] for for us to embrace [[Natural Healing]]. God put the [[Cosmos]] under man's management for good. 
+This is [[Supernatural Healing]]. It's not natural. It's not [[Healing]] by the chemistry or biology of this world. It's [[Healing]] by something spiritual or supernatural. And we saw clearly from God's word that it is the [[Wisdom of God]] for us to embrace [[Natural Healing]]. God put the [[Cosmos]] under man's management for good. 
 
 You know, [[Healing]] is good. It's of life and it's something that we should aness the [[Cosmos]] for. It's like when we set up order to ensure people are not affected by harm or evil. We shouldn't say, "Oh, let's do without that. Let's just brave things and take as much risks as necessary. Maybe traffic lights being set up in places etc. 
 
@@ -86,7 +86,7 @@ And we can let that slide because you will not run out of instances where it is 
 
 We cannot care about people receiving the [[Healing Power of God]] and simply tell them is [[God's Discretion]]. I understand the concerns about maybe people being disappointed. It's better than not receiving or expecting the [[Healing]] that is available for us. Trying nothing and not being disappointed. I don't think that's better than going for what is available. 
 
-If you don't meet up to it one time, you could press in another time. But you should be in [[Faith]] about what is available to you. And I know I'm using a very general tone and we'll press in in a much firmer way soon but I want it to be well clear the foundation that I'm laying. Now let's see another instance of the Lord of [[Healing]] being affected and how [[Matthew Chapter 8]]. 
+If you don't meet up to it one time, you could press in another time. But you should be in [[Faith]] about what is available to you. And I know I'm using a very general tone and we'll press in a much firmer way soon but I want it to be well clear the foundation that I'm laying. Now let's see another instance of the Lord of [[Healing]] being affected and how [[Matthew Chapter 8]]. 
 
 ## The Centurion and the Syrophoenician Woman
 
@@ -104,7 +104,7 @@ So, I think it's becoming pretty clear that there is no question that [[Faith]] 
 
 Verse 25 said she came and worshiped and said Lord help me and he said it is not good to take the children's bread and give it to the little dogs. And this is just the mindset of the Jew that the Lord was reflecting and there's all sort of debates about why it could be he's deliberately setting up a teachable moment which I think is the most likely reason why this whole scenario happened that he's setting up a teachable moment. All right. 
 
-And he told that well this is the right of the Jews because you know it is via them that God is depicting the [[Covenant]] people or his family and you you don't have the right now of course now those of us who are of [[Faith]] are in the category of the children who have the right to this [[Bread of Healing]]. So when we speak of give us this day our [[Daily Bread]] [[Healing]] is a [[Defense]] and an active response to sickness and disease. We can speak of it in that sense. 
+And he told that well this is the right of the Jews because you know it is via them that God is depicting the [[Covenant]] people or his family and you don't have the right now of course now those of us who are of [[Faith]] are in the category of the children who have the right to this [[Bread of Healing]]. So when we speak of give us this day our [[Daily Bread]] [[Healing]] is a [[Defense]] and an active response to sickness and disease. We can speak of it in that sense. 
 
 We are always in [[Faith]] for [[Healing]] as a daily prayer you know found in the Lord's pattern of prayer often called the Lord's prayer. So he says it's not good to take the children's breath pray to the dogs and she said yes Lord yet even the little dogs eat the crumbs which fall from the master's table. She was so convinced that she had a right to be healed from [[Jesus]] that she was going to persist no matter what thrown at her. She was sitting. She had the right. And [[Jesus]] answered and said to her, "Oh woman, great is your [[Faith]]. Let it be to you as you desire." And her daughter was healed from the hour. You could see the role of [[Faith]] here again. 
 

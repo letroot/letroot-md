@@ -18,29 +18,29 @@ Authority. Our status over darkness. Now when we speak of the newness of life wh
 
 ## Let's see Romans chapter 6
 
-Let's see Romans chapter 6. Romans 6. This is a continuation on the things we are looking at in the newness of life. You remember that in the new life we have in Christ, we've seen that we have a new character, the character of love and righteousness. We have um new abilities, a supernatural ability in Christ.
+Let's see Romans chapter 6. Romans 6. This is a continuation on the things we are looking at in the newness of life. You remember that in the new life we have in Christ, we've seen that we have a new character, the character of love and righteousness. We have new abilities, a supernatural ability in Christ.
 
-We have external realities of the new life which are rooted in the new abilities that we have like healing, preservation and favor in the newness of life. But then there are um things that are true about us as new creations or things that are true about us in the newness of life that are not a matter of character and are also not a matter of nature. They're a matter of the status that we have because we are in a new life. So we're seeing the status we have before God fellowship. But now we're looking at status relative to something else. by seeing our status relative to darkness and also the persons or the personalities that are found in darkness.
+We have external realities of the new life which are rooted in the new abilities that we have like healing, preservation and favor in the newness of life. But then there are things that are true about us as new creations or things that are true about us in the newness of life that are not a matter of character and are also not a matter of nature. They're a matter of the status that we have because we are in a new life. So we're seeing the status we have before God fellowship. But now we're looking at status relative to something else. by seeing our status relative to darkness and also the persons or the personalities that are found in darkness.
 
 ## In Romans chapter 6, when Paul explains that we're in the newness...
 
 In Romans chapter 6, when Paul explains that we're in the newness of life, he does so by telling us how we were once under sin and by redemption we have been brought into the newness of life. I'm going to read from Romans 6 and in verse two or from verse one it says, "What shall we say then? Shall we continue in sin that grace may abound? He says certainly not. How shall we who died to sin live any longer therein?
 
-So he's showing a relationship with sin. So we could also say authority about um sorry yeah authority our status over sin because he's showing a relationship that we have with sin here. How shall we who died to sin live any longer in it? So we used to live in sin. Or do you not know that as many of us as were baptized into Christ were baptized into his death.
+So he's showing a relationship with sin. So we could also say authority about sorry yeah authority our status over sin because he's showing a relationship that we have with sin here. How shall we who died to sin live any longer in it? So we used to live in sin. Or do you not know that as many of us as were baptized into Christ were baptized into his death.
 
-Therefore we were buried with him through baptism into death that just as Christ was raised from the dead by the glory of the father even so we should walk in the newness of life. So by the work of redemption we are now in the new life and we are meant to walk in that new life. Now verse five and six also you know would would would help to show us realities that are old that have now been made new. It says if we have been united together in the likeness of his death suddenly we shall be in the likeness of his resurrection knowing this that our old man was crucified with him that the body of sin might be done away with that we should no longer be slaves of sin.
+Therefore we were buried with him through baptism into death that just as Christ was raised from the dead by the glory of the father even so we should walk in the newness of life. So by the work of redemption we are now in the new life and we are meant to walk in that new life. Now verse five and six also you know would help to show us realities that are old that have now been made new. It says if we have been united together in the likeness of his death suddenly we shall be in the likeness of his resurrection knowing this that our old man was crucified with him that the body of sin might be done away with that we should no longer be slaves of sin.
 
 ## Now, understandably when we read Romans 6, much of our focus and...
 
-Now, understandably when we read Romans 6, much of our focus and attention would be on our character in Christ where we are contrasting the character that we used to have with the character that we now have. We're seeing that we were once the old man, now we are new men. Um, we were once slaves of sin, now we are slaves of righteousness. Um, we were once in sin or living in sin, now we are dead to sin. Um, another way we could say it is that sin once had dominion.
+Now, understandably when we read Romans 6, much of our focus and attention would be on our character in Christ where we are contrasting the character that we used to have with the character that we now have. We're seeing that we were once the old man, now we are new men. We were once slaves of sin, now we are slaves of righteousness. We were once in sin or living in sin, now we are dead to sin. Another way we could say it is that sin once had dominion.
 
-And this is an important word in our study where we are looking at authority. When Romans chapter 6:14 says, "For sin shall not have dominion over you, for you are not under the law, but under grace." So sin once had dominion over us. Um, there's the idea of sin having dominion over, but now he's saying something has changed. She no longer has dominion over. And that's a very important picture to see.
+And this is an important word in our study where we are looking at authority. When Romans chapter 6:14 says, "For sin shall not have dominion over you, for you are not under the law, but under grace." So sin once had dominion over us. There's the idea of sin having dominion over, but now he's saying something has changed. She no longer has dominion over. And that's a very important picture to see.
 
 ## So when we moved from the oldness of death into the newness...
 
-So when we moved from the oldness of death into the newness of life, one of the ways we're going to see this described is that we moved from darkness into light. Now from the standpoint of character, we have seen the um the words darkness and light used. If you recall in our study on our righteous nature in Christ in Ephesians chapter 5 and in verse 8, Paul said, "You were once darkness, now you are light in the Lord. Walk as children of light." So we were once darkness, now we are light. Walk as children of light, for the fruit of the light is in all goodness, righteousness, and truth.
+So when we moved from the oldness of death into the newness of life, one of the ways we're going to see this described is that we moved from darkness into light. Now from the standpoint of character, we have seen the words darkness and light used. If you recall in our study on our righteous nature in Christ in Ephesians chapter 5 and in verse 8, Paul said, "You were once darkness, now you are light in the Lord. Walk as children of light." So we were once darkness, now we are light. Walk as children of light, for the fruit of the light is in all goodness, righteousness, and truth.
 
-You know, finding out that which is acceptable to the Lord. Now we we've seen that Ephesians 5:8 downwards. But where we want to see darkness from is from this idea of authority or dominion. Sin shall not have dominion over you. Not darkness from the standpoint of our character.
+You know, finding out that which is acceptable to the Lord. Now we've seen that Ephesians 5:8 downwards. But where we want to see darkness from is from this idea of authority or dominion. Sin shall not have dominion over you. Not darkness from the standpoint of our character.
 
 And an important text in this regard we need to go we need to go to. So when you say I'm in the newness of life, I have entered into God's purpose. I have a relationship with God as my father. What were you what did you come out from? What were you under that you have now been set free from to enter into this new life and into this reality of fellowship with the father.
 
@@ -50,7 +50,7 @@ So the redemption Christ has accomplished he describes it this way. We have been
 
 He rather says we have been delivered from the from the authority. The word power there is the word exusia in the Greek. So he's not as concerned about ability as he is about authority as he is about dominion. All right. We have been delivered from the authority of darkness and have been conveyed or translated into the kingdom of the son of his love.
 
-Already you know the word kingdom is about the dominion of a king, the reign of a king. So this entire uh text is about authority. It's about dominion. Is about reign. All right?
+Already you know the word kingdom is about the dominion of a king, the reign of a king. So this entire text is about authority. It's about dominion. Is about reign. All right?
 
 And he says, "You were once under the reign of death or darkness or evil. Now you have been delivered from the same and have been translated into the kingdom, a new reign, into the kingdom of the son of his love in whom that son of the Christ, you have redemption." So via the one who has accomplished redemption, you have been set free from sin, death, and darkness. And now you are in a new reign of life and light. You know who we have redemption through his blood, the forgiveness of sins. All right?
 
@@ -66,7 +66,7 @@ In Matthew's account when the Lord Jesus began his ministry, Matthew references 
 
 So he's saying with reference to the Lord that is that light that has come to shine in a world of darkness. Those who sat in darkness have seen a great light. Those who sat in the region and the shadow of death. So he calls darkness this darkness what it is casting on people. So it's a darkness of death.
 
-He's casting this shadow of death. Uh he says light has done. So that shadow will be gone. They are no longer under that shadow that darkness of death. They are now walking in full bright light.
+He's casting this shadow of death. He says light has done. So that shadow will be gone. They are no longer under that shadow that darkness of death. They are now walking in full bright light.
 
 All right. And he's saying via what the Lord is going to do in his ministry, the preaching, teaching, the message is going to be bringing forth. They are going to now be walking a light. They are going to be delivered from that state of darkness because they are going to be receiving the truth of the work of redemption he will accomplish. This idea is also seen in Luke and we could add some details to it in Luke.
 

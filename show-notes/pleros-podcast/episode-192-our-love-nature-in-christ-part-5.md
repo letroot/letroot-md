@@ -66,7 +66,7 @@ We saw Romans 13 and verse 8, "Owe no one anything but to love one another. " He
 
 We can see that the law is fulfilled in love. Another text that shows this to us, Matthew 22, he said, "Upon these hang all the law and prophets. " That's an important detail. Then we have Matthew 7.
 
-Matthew chapter 7 and in verse 12, it says, "Therefore, whatever you want men to do to you," which is the assumption that you want men to do good or life to you, "do also to them, for this is the law and the prophets. " It's not a statement that you you are supposed to stretch beyond the assumption you're expected to make. Now, someone might like some ungodly or evil thing to be done to them. It doesn't mean they should do the same to others, but it's based on the general assumption that we always want people to do good or life to us and it's on that premise he says we should do the same to them and that is the law and prophet.
+Matthew chapter 7 and in verse 12, it says, "Therefore, whatever you want men to do to you," which is the assumption that you want men to do good or life to you, "do also to them, for this is the law and the prophets. " It's not a statement that you are supposed to stretch beyond the assumption you're expected to make. Now, someone might like some ungodly or evil thing to be done to them. It doesn't mean they should do the same to others, but it's based on the general assumption that we always want people to do good or life to us and it's on that premise he says we should do the same to them and that is the law and prophet.
 
 So, love defines God's truth and all moral truth in this sense I mean love defined God's moral truth is why Paul is saying Colossians chapter 3 in Colossians chapter 3 and verse 14 that love is the bond of perfection or perfectness. It's what holds everything together. So, we could indeed separate righteousness and love and the ground upon which we can do that is what we want to see now. How do we define love?
 
@@ -82,7 +82,7 @@ He says the priesthood, the glory, the covenants and so on. So, I mean with the 
 
 So, you face this problem with a good number of them because it's not a covenant imposing faith, and faith of course can't be imposed, it's persuasion. It's a covenant demanding the work that should come from faith. Let's just leave that. We're seeing those things on our righteousness.
 
-I want us to see what is love by looking at at Luke chapter 10 25. So, we have seen we have a law nature. Love is the fulfillment of the law. So, you could almost say love fulfills righteousness to a very good degree.
+I want us to see what is love by looking at Luke chapter 10 25. So, we have seen we have a law nature. Love is the fulfillment of the law. So, you could almost say love fulfills righteousness to a very good degree.
 
 Yet, I'm saying we can distinguish righteousness and love, and we'll look at why that distinction should be made. In Luke 10 and verse 25, it reads, "And behold, a certain lawyer stood up and tested him. " That is, tested the Lord saying, "Teacher, what shall I do to inherit eternal life? " And he said to him, "What is written in the law?
 
@@ -114,13 +114,13 @@ It's towards whole humanity. Love is relational righteousness. It is seeking to 
 
 So, when we say oh love is affection, love is care, you start to have circular definition. What is care and affection? Now, interestingly, the Hebrew and the Greek word for love are ahebo and agape are words that show a feeling on the inside, but they do not necessarily explain what is at play. So, you see aheeb is about affection and agape is about like a rush from the inside.
 
-So, the way you feel, that good feeling you have, you know, compassion, that rush of compassion towards someone, but but it doesn't help us to define love indeed. What love is is the desire to do life towards people. The desire and of course the action of doing life towards another person. That is what love is.
+So, the way you feel, that good feeling you have, you know, compassion, that rush of compassion towards someone, but it doesn't help us to define love indeed. What love is is the desire to do life towards people. The desire and of course the action of doing life towards another person. That is what love is.
 
 You can say to do good what is good or to do right what is right. It is still life. So, love is to do right life towards people. Whatever is life or whatever is for the furtherance of life for someone is what love is.
 
 And love also follows the same trajectory as righteousness does where there is moral truth, moral intention, moral judgment or instruction, then moral expression and moral outcome. So, there are times where because you want the life of someone, what you might do to the person might be painful, but it's because you actually want them to be in life. It is that desire for life for the person that makes you do that. Isn't it?
 
-There are situations like that. If you have to push someone that is probably unconsciously walking towards fire, you hit the person hard to get the person out of the way of of entering into the fire. You know, it's all just all seeing it without having the context and I think it's harsh, but it's because you seek life for the person. I have done that.
+There are situations like that. If you have to push someone that is probably unconsciously walking towards fire, you hit the person hard to get the person out of the way of entering into the fire. You know, it's all just all seeing it without having the context and I think it's harsh, but it's because you seek life for the person. I have done that.
 
 You know, it's also true when people have to go through maybe taking medication that is very bitter or do something that is very unpleasant for the sake of their health. It's out of seeking life that that moral judgment that looks not like life that seems to be harsh is done for the sake of life. Well, I don't want to leave it there for now. Love is relational righteousness.
 

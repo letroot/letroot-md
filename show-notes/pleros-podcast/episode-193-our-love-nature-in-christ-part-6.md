@@ -26,7 +26,7 @@ How we now are instruments of righteousness and we should present ourselves as s
 
 And 1 John 3 points that out very clearly and even leads us to see how love is part of this life. 1 John 3:14 to 17. We have been looking at the text in this teaching lot in 1 John 3:14. It says in 13 it says, "Do not mind if the word hates you.
 
-We know we have passed from death to life because we love the brethren. He who does not love his brother abides in death." We could argue for the unique love of the saints in this text and that that kind of love that pertains to the saints will not be seen by those who are not saved. That's one thing to to note from the text as well.
+We know we have passed from death to life because we love the brethren. He who does not love his brother abides in death." We could argue for the unique love of the saints in this text and that that kind of love that pertains to the saints will not be seen by those who are not saved. That's one thing to note from the text as well.
 
 You see a lot of emphasis on your love towards the saints in the epistle of Paul. Notwithstanding also intends to talk about us having the love nature generally. So verse 15 it says whereby his brother is a murderer.
 
@@ -54,7 +54,7 @@ It's a part of our very makeup. The very nature we have is righteous. The very n
 
 Now, we've also added that love is the fulfillment of the law. And this is important because of what we studied on righteousness where we saw the relationship between righteousness and the law. How the law was instructing righteousness but did not make righteous for one to be able to walk in those instructions of righteousness.
 
-And it will lead Paul to say in um Galatians 3:21, "Is the law against the promise of God? Certainly not giving you the instructions is not against the promise of making you able to walk in the instructions." They are not against each other. But are there been a law that could have given life?
+And it will lead Paul to say in Galatians 3:21, "Is the law against the promise of God? Certainly not giving you the instructions is not against the promise of making you able to walk in the instructions." They are not against each other. But are there been a law that could have given life?
 
 Righteousness would have been by the law. So was the law righteous? No.
 
@@ -102,9 +102,9 @@ He who does not practice righteousness not of God nor is he who does not love hi
 
 Is the big deal is at the heart of righteousness. In fact, look at the case I mentioned now about cheating. Someone could try to push you to cheat and say you are walking in love when you do that.
 
-Now, that of course is not it's not true. That that's an unrighteous thing. It's not what is of truth.
+Now, that of course is not it's not true. That's an unrighteous thing. It's not what is of truth.
 
-It's not what is original. You you shouldn't do that, right? But that will be someone gaslighting you.
+It's not what is original. You shouldn't do that, right? But that will be someone gaslighting you.
 
 The person is trying to gaslight you into thinking that what you are going to be doing in that case is walking in love like it's relational righteous seeking life for the other person. But no, it's not. What is original is truth, order and life.
 
@@ -120,7 +120,7 @@ Their nose are raised up. Their face is hardened. Their mood is moody.
 
 Their general attitude is just off and weird. is non relational and in that sense it looks like oh yeah I'm walking righteously non-reational righteousness but that is unrighteous if your walk in righteousness does not include walking in love and this is why love becomes an emphasis when righteousness is spoken of that love is even the goal so we walk in non relational righteousness but we are not walking in righteousness or in the law if we are not walking in love in relational righteousness in having in mind the furtherance life for other people. So Colossians 3:14 says, "Above all these things, put on love, which is the bond of perfection." If you're using K, put on charity, which is the bond of perfection.
 
-You are not living right and you are not living like God and you are not walking in righteousness if you are not walking in love. It's quite interesting. People will go to text that says be perfect like your father is perfect. a text that was teaching on walking in love towards all kinds of people including people that you are not likely to like but if you think all that righteousness is is non relational like God is keeping a record I don't want to ever go wrong and so you start getting angry at people you feel are making you go wrong then you already not walk in righteousness because love is a very huge and central part it is the central part of righteousness it is the central part of righteousness So, we're going to wrap it up here.
+You are not living right and you are not living like God and you are not walking in righteousness if you are not walking in love. It's quite interesting. People will go to text that says be perfect like your father is perfect. a text that was teaching on walking in love towards all kinds of people including people that you are not likely to like but if you think all that righteousness is non relational like God is keeping a record I don't want to ever go wrong and so you start getting angry at people you feel are making you go wrong then you already not walk in righteousness because love is a very huge and central part it is the central part of righteousness it is the central part of righteousness So, we're going to wrap it up here.
 
 Love is at the heart of righteousness. It is relational righteousness is the biggest deal in righteousness and God expects us to pay attention to it. In the coming episodes, we'll see the expressions of love across the New Testament text particularly before we get to seeing how we do walk in love to fulfill God's purpose.
 

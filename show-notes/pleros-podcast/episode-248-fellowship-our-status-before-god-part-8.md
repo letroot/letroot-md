@@ -22,9 +22,9 @@ But if we're not careful, we are slipping over into idolatry. Because what ought
 
 So, we can notice right from that that we need to understand what is status we have as children of God is all about, our status before God. And for us to appreciate that, we took a journey backwards to the initial status humanity had or humanity has before God, which is the status we have as creatures to a creator. And that leaves us in all of in Romans 1:20 to 21, etc.
 
-## So, we we also have that glorification of him as God, where...
+## So, we also have that glorification of him as God, where...
 
-So, we we also have that glorification of him as God, where we are in all of who made us and the majesty of the personal made of the creation. Um but then, following from our status at creation or our status as creatures, we see that there's a subsequent status that we had before God, which is our status under sin. In this case, we're under sin, we're guilty before God, you know, um we are the standing that was not right.
+So, we also have that glorification of him as God, where we are in all of who made us and the majesty of the personal made of the creation. But then, following from our status at creation or our status as creatures, we see that there's a subsequent status that we had before God, which is our status under sin. In this case, we're under sin, we're guilty before God, you know, we are the standing that was not right.
 
 ## So, by nature, we were of death and darkness
 
@@ -32,11 +32,11 @@ So, by nature, we were of death and darkness. Before the sight of justice, we we
 
 ## So, under sin, across the board ontologically, judicially or juridically, and then...
 
-So, under sin, across the board ontologically, judicially or juridically, and then relationally, we were not in good standing with God. Um but then, in redemption, which Romans 3 shows, in redemption, this is fixed. Romans 3 was more focused on the judicial or juridical part. This was fixed, now we have um we have a right standing before justice, we are now considered right. And this is not only from the standpoint of the It's from two standpoints when we speak about justification. The demands of the condition we had been fully met. Right?
+So, under sin, across the board ontologically, judicially or juridically, and then relationally, we were not in good standing with God. But then, in redemption, which Romans 3 shows, in redemption, this is fixed. Romans 3 was more focused on the judicial or juridical part. This was fixed, now we have we have a right standing before justice, we are now considered right. And this is not only from the standpoint of the It's from two standpoints when we speak about justification. The demands of the condition we had been fully met. Right?
 
 ## So, the consequences have been fully born and so we are justified,...
 
-So, the consequences have been fully born and so we are justified, but also the fact that our nature has changed uh very person is now seen as right in the face of justice. So, in that sense, the consequences of sin, death, darkness has been fully born, fully dealt with, and we have now been made right by nature. So, before justice, we are seen as those who the due of and the due consequences of our life has been addressed and also those who by nature are now right.
+So, the consequences have been fully born and so we are justified, but also the fact that our nature has changed very person is now seen as right in the face of justice. So, in that sense, the consequences of sin, death, darkness has been fully born, fully dealt with, and we have now been made right by nature. So, before justice, we are seen as those who the due of and the due consequences of our life has been addressed and also those who by nature are now right.
 
 ## So, that's an important detail, but Romans 3 will not exhaust that...
 
@@ -44,31 +44,31 @@ So, that's an important detail, but Romans 3 will not exhaust that even though i
 
 ## Verse 19 says, "To wit that God was in Christ reconciling the...
 
-Verse 19 says, "To wit that God was in Christ reconciling the world to himself, not imputing their trespasses onto them and has committed onto us the word of reconciliation." So, yeah, he was reconciling us to himself and we are saying he's making us new creation ontologically, he's reconciling us to himself relationally, you know, because he has done something judicially for God made him who knew no sin to be sin for us that we might be the righteousness of God in him. So, the consequences has been born, he has made him sin that you know sin. Thou might be the righteousness of God in him. He's He's both the standing we have judicially and then the nature we have we are seen as right, you know, by nature before God.
+Verse 19 says, "To wit that God was in Christ reconciling the world to himself, not imputing their trespasses onto them and has committed onto us the word of reconciliation." So, yeah, he was reconciling us to himself and we are saying he's making us new creation ontologically, he's reconciling us to himself relationally, you know, because he has done something judicially for God made him who knew no sin to be sin for us that we might be the righteousness of God in him. So, the consequences has been born, he has made him sin that you know sin. Thou might be the righteousness of God in him. He's both the standing we have judicially and then the nature we have we are seen as right, you know, by nature before God.
 
 ## So, on and on and on we could go about that
 
-So, on and on and on we could go about that. Um but we're saying that the real issue is beyond what happens uh judicially. Uh and it is also we could say even though carefully beyond what happens ontologically because if you stop then it doesn't have a relational effect then there's a problem. If your nature is changed, you're a child of God and you don't cry about father. You are not walking with God in that way.
+So, on and on and on we could go about that. But we're saying that the real issue is beyond what happens judicially. And it is also we could say even though carefully beyond what happens ontologically because if you stop then it doesn't have a relational effect then there's a problem. If your nature is changed, you're a child of God and you don't cry about father. You are not walking with God in that way.
 
-You are not releasing uh such familiar terms. You'd be like someone born by another but you know, didn't know the let's say it's for some reason the child never grew up knowing the parents. It might take a while for them to see their status as the child of the person or to function in their status as the child of that person.
+You are not releasing such familiar terms. You'd be like someone born by another but you know, didn't know the let's say it's for some reason the child never grew up knowing the parents. It might take a while for them to see their status as the child of the person or to function in their status as the child of that person.
 
 ## So, if they knew someone else to be their father and then...
 
 So, if they knew someone else to be their father and then eventually now found out that oh, this other person is their father and they have all these rights and privileges with this person, it might take them a while to renew their mind to walk in the consciousness of who they are now, right? Away from who they used to see themselves as. So, and this is a big issue for loads of believers because there's a way they have always seen themselves before God, so unworthy. God is a judge, not father. You know, that's the picture they used to have, which is still true that he's judge, I mean, but the God that is judge is also our father now in Christ.
 
-## So, they they have always had that perception and they carried on
+## So, they have always had that perception and they carried on
 
-So, they they have always had that perception and they carried on. They keep going on like that. If they tell them about the new creation, they don't see the seriousness of it that they are truly partakers of the divine nature. God wants them to recognize that they are in this ontological fellowship with him as regards having his life and nature. Um and it's something John was pointing out 1 John 1:1-3 that the very life that was from the beginning is manifested through out the person of Jesus and now wants you to have fellowship with us have that same life that we have, you know, and and what fellowship do we have?
+So, they have always had that perception and they carried on. They keep going on like that. If they tell them about the new creation, they don't see the seriousness of it that they are truly partakers of the divine nature. God wants them to recognize that they are in this ontological fellowship with him as regards having his life and nature. And it's something John was pointing out 1 John 1:1-3 that the very life that was from the beginning is manifested through out the person of Jesus and now wants you to have fellowship with us have that same life that we have, you know, and what fellowship do we have?
 
 Our fellowship is with the Father and the Son. We have the same reality that Father and the Son has. They give that reality to us. 2 Corinthians 13:14, the grace of our Lord Jesus Christ was given freely. There is the love of God. It's God's love that he gave him freely and caused him to give this to us freely and it's the fellowship of the Spirit.
 
 ## So, God's love in the giving of Jesus is to cause us...
 
-So, God's love in the giving of Jesus is to cause us to have the fellowship of the Spirit to share the same reality with him. You see, 1 Corinthians 1:9 says he has called us into fellowship um of his Son, a fellowship with his Son, Jesus Christ. So, we have been brought into this shared reality. And we have fellowship with God. When you use the word "partakers of divine nature", it means we having common the the divine nature. Not that the divine nature is like a cake being shared and we having part of it. That would be a different word.
+So, God's love in the giving of Jesus is to cause us to have the fellowship of the Spirit to share the same reality with him. You see, 1 Corinthians 1:9 says he has called us into fellowship of his Son, a fellowship with his Son, Jesus Christ. So, we have been brought into this shared reality. And we have fellowship with God. When you use the word "partakers of divine nature", it means we having common the divine nature. Not that the divine nature is like a cake being shared and we having part of it. That would be a different word.
 
 ## I think it should be like "middle course" or something if that's...
 
-I think it should be like "middle course" or something if that's the word in the Greek. But, what we're saying we have uh we are partakers of divine nature, it's not like a share of a cake. It's like having in common, like having common humanity. Someone else is human, you're human. You don't have a share of humanity. You have the whole of humanity. It's like the person goes on and shared.
+I think it should be like "middle course" or something if that's the word in the Greek. But, what we're saying we have we are partakers of divine nature, it's not like a share of a cake. It's like having in common, like having common humanity. Someone else is human, you're human. You don't have a share of humanity. You have the whole of humanity. It's like the person goes on and shared.
 
 ## So, we have God's nature wholly given unto us and that's why...
 
@@ -78,9 +78,9 @@ One was my nature where you have fellowship with me and ontologically. And I'm d
 
 ## Romans 5:1 talks about our justification leads to peace with God, reconciliation,...
 
-Romans 5:1 talks about our justification leads to peace with God, reconciliation, which is relational, and then access into this grace wherein we stand. And we see that this access into the grace wherein we stand is an access to fellowship with God when we open up the word access across from Romans 5:2 says, "Through whom also we have access by faith into this grace in which we stand and rejoice in hope of the glory of God." So, the new we stand in we have access into it by faith. But, what does that reality include? A reality of fellowship with God, access to to God, to relate with him. Not just justification before it.
+Romans 5:1 talks about our justification leads to peace with God, reconciliation, which is relational, and then access into this grace wherein we stand. And we see that this access into the grace wherein we stand is an access to fellowship with God when we open up the word access across from Romans 5:2 says, "Through whom also we have access by faith into this grace in which we stand and rejoice in hope of the glory of God." So, the new we stand in we have access into it by faith. But, what does that reality include? A reality of fellowship with God, access to God, to relate with him. Not just justification before it.
 
-All right. You see Ephesians chapter 2 and in verse 16 say, um and that he might reconcile them both, both Jews and Gentiles, to God in one body through the cross, thereby putting to death the enmity. And he came and preached peace to you who were far off and to you who were near.
+All right. You see Ephesians chapter 2 and in verse 16 say, and that he might reconcile them both, both Jews and Gentiles, to God in one body through the cross, thereby putting to death the enmity. And he came and preached peace to you who were far off and to you who were near.
 
 ## So, it's reconciliation, peace, our having a relationship with God, there's no...
 
@@ -106,9 +106,9 @@ All right. We see this also come up in the book of Hebrews. Hebrews talks about 
 
 Where is God who we access?" Is it up? Is it sideways? Is it where exactly? Is there a place? Is it in church, in the building?
 
-## So, where is his home where we we relate with him
+## So, where is his home where we relate with him
 
-So, where is his home where we we relate with him? One of it, he says, Hebrews 4:16, "Therefore, let us come boldly." Again, you see that boldness to the throne of grace. And that's on account of what our Lord has done. He has borne the consequence of sin and death. Let us come boldly to the throne of grace that we obtain mercy and find grace to help at the time of need. This That first one can be read in a salvific sense, but also um we'll see it as a permanent reality of our interaction with God.
+So, where is his home where we relate with him? One of it, he says, Hebrews 4:16, "Therefore, let us come boldly." Again, you see that boldness to the throne of grace. And that's on account of what our Lord has done. He has borne the consequence of sin and death. Let us come boldly to the throne of grace that we obtain mercy and find grace to help at the time of need. This That first one can be read in a salvific sense, but also we'll see it as a permanent reality of our interaction with God.
 
 ## Hebrews 10 and in verse 19
 
@@ -116,7 +116,7 @@ Hebrews 10 and in verse 19. Again, on the on account of bearing the consequence 
 
 ## So, that's by redemption the sacrifice is made by the new and...
 
-So, that's by redemption the sacrifice is made by the new and living way. And it's quite an interesting word there new and living way. The the the the first word I think new there can be argued to be the slaying and then made alive.
+So, that's by redemption the sacrifice is made by the new and living way. And it's quite an interesting word there new and living way. The first word I think new there can be argued to be the slaying and then made alive.
 
 ## So, the new and living way which he has consecrated for us...
 
@@ -128,7 +128,7 @@ So, we are not conscious of our unworthiness of evil, of sinfulness. We are cons
 
 ## So, where do we have access to
 
-So, where do we have access to? How do we relate with him? Where is the building we go? Where is the house we go to to talk to him? Where is the father's house? Where is the holiest? These and more we answer in the next episode.
+So, where do we have access to? How do we relate with him? Where is the building we go? Where is the house we go to talk to him? Where is the father's house? Where is the holiest? These and more we answer in the next episode.
 
 ## For now, thank you
 

@@ -12,11 +12,11 @@ Welcome to Plar Rose podcast. You are about to be blessed by the teaching minist
 
 All right, welcome back to the Polaros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are still looking at developing the inner man and we have seen that the hidden man or the inner man is what determines whether we fulfill God's purpose or not. The state of your hidden man or inner man is the final actual determinant of your fulfillment of God's purpose.
 
-So you only enter into God's purpose by believing the gospel and then you are changed to a new creation. You have the life of God in you. But beyond that is that you you need to grow and develop in the light of what has happened to you via redemption in the light of the fact that you're a new creation. That ontological change where you have moved out of darkness into light where you have moved out of death you know into life you need to develop in it so that you are able to fulfill all of God's purpose for you.
+So you only enter into God's purpose by believing the gospel and then you are changed to a new creation. You have the life of God in you. But beyond that is that you need to grow and develop in the light of what has happened to you via redemption in the light of the fact that you're a new creation. That ontological change where you have moved out of darkness into light where you have moved out of death you know into life you need to develop in it so that you are able to fulfill all of God's purpose for you.
 
 ## The Necessity of Growth in God's Purpose
 
-Now if we recall God's purpose is sunship. So you are a child of God and and hear of God. It means that you need to need to fellowship with God but you need to walk in your nature and character. That takes growth. So that's one part of God's purpose. You need to walk in your nature and character to fulfill all the Lord wants you to. That takes growth.
+Now if we recall God's purpose is sunship. So you are a child of God and hear of God. It means that you need to need to fellowship with God but you need to walk in your nature and character. That takes growth. So that's one part of God's purpose. You need to walk in your nature and character to fulfill all the Lord wants you to. That takes growth.
 
 Second thing you need to you need to carry out your assignment. Again that takes growth. It is out of your soul as Paul says in Ephesians 6 and Colossians 3 that you are able to carry out your natural assignment. He said you should serve the Lord out of your heart or out of your souls. Okay? You know, you should do your natural assignment as to the Lord.
 
@@ -26,7 +26,7 @@ You have that reckoning, that consciousness that this is what the Lord has given
 
 I've been focusing our attention on what the Lord Jesus said. Matthew chapter 12 as well as Matthew 15. The Lord was speaking about a particular aspect of our mind just as we have seen Peter Paul talk about and he said make the tree good, the fruit to be good. Make the tree bad, the fruit to be bad out of the abundance of the heart.
 
-And the Lord used the heart in a dynamic way as well. That's why we studied the mind of man. He used the heart for where we reason. He used the uh he used the heart for yes where people doubt as well. So all of this is about reasoning. But there's a particular part of the heart he spoke of as a deposit. What you have been storing up there.
+And the Lord used the heart in a dynamic way as well. That's why we studied the mind of man. He used the heart for where we reason. He used the he used the heart for yes where people doubt as well. So all of this is about reasoning. But there's a particular part of the heart he spoke of as a deposit. What you have been storing up there.
 
 Not just where you are thinking or reasoning, not just your memory, a place where you have been storing up something. And that is the consciousness or the reckoning part of our heart which we call which scriptures explain to us as the hidden man or the inner man. Okay. So he says it's out of that place that you have your words as well as your conduct.
 
@@ -34,21 +34,21 @@ Matthew 15 will show us is not just about our words. He said it's not what enter
 
 ## The Biblical Concept of the Seed and the Tree
 
-Having said that we are presently studying. Why is he using this seed concept? The tree good the fruit will be good. The tree bad the fruit will be bad. Why is he using this seed concept to describe this reality is because it is about the primary concept the scripture uses in explaining how we live and walk as humans um also also as believers. All right. And it is rooted all the way in the beginning of scripture.
+Having said that we are presently studying. Why is he using this seed concept? The tree good the fruit will be good. The tree bad the fruit will be bad. Why is he using this seed concept to describe this reality is because it is about the primary concept the scripture uses in explaining how we live and walk as humans also as believers. All right. And it is rooted all the way in the beginning of scripture.
 
 We could see it first in Genesis 1. It says let the earth bring forth fruit trees that bring forth fruit. So there's the seed from the earth bringing forth fruit trees that bring forth fruit. And this idea of trees coming from seeds and then bringing forth fruits goes on into Genesis 2 and particularly when it starts talking about trees that are not physical trees and it talks about the tree of life and the tree of knowledge of good and evil and knowledge clearly is of the mind.
 
-So it's strange to us that the idea of a tree is being used for knowledge but is is just a metaphor that is the knowledge on someone's mind is is being described with the concept of a tree. That means the knowledge on the person's mind has a seed that brings forth a tree that brings forth fruits that the person can partake of. And this is not only true of the tree of knowledge of good and evil is also true of the tree of life that it's about knowledge.
+So it's strange to us that the idea of a tree is being used for knowledge but is just a metaphor that is the knowledge on someone's mind is being described with the concept of a tree. That means the knowledge on the person's mind has a seed that brings forth a tree that brings forth fruits that the person can partake of. And this is not only true of the tree of knowledge of good and evil is also true of the tree of life that it's about knowledge.
 
 Whilst the tree of life is focusing on what the fruit is about, the dynamics of that tree is that it's about knowledge as well. Sorry, it's about knowledge. You remember that the tree of knowledge of good and evil has its fruits to be death. Right? So you could have said the tree of death. But what the tree in itself is about is about knowledge. Okay?
 
 ## Wisdom as the Tree of Life
 
-Now we are looking at Proverbs 3 or we looked at I'm sorry Proverbs 3 in the last episode explaining this concept to us. in Proverbs and in chapter 3. Proverbs 3 says that wisdom is the tree of life. You remember that we started seeing it all the way from Proverbs 3:13 all the way to 18. Then when you got to verse to those who take take hold of her and happy are all who retain her.
+Now we are looking at Proverbs 3 or we looked at I'm sorry Proverbs 3 in the last episode explaining this concept to us. in Proverbs and in chapter 3. Proverbs 3 says that wisdom is the tree of life. You remember that we started seeing it all the way from Proverbs 3:13 all the way to 18. Then when you got to verse to those who take hold of her and happy are all who retain her.
 
 And we then have to look at what is wisdom really all about. Then we saw Proverbs sell wisdom, instruction and understanding. So what makes a man have wisdom is that he has received the truth by instruction. So buy the truth and do not sell the wisdom you have gotten via instruction which you understood. Okay? So when someone teaches you something, I could explain it in a clearer way.
 
-Let's say you know nothing about how maybe how a car is made. Let's just use that. just about anything you know about how a car is made. you you have no you have no you have no knowledge about you have no understanding of it no knowledge about it and I sit you down and begin to explain to you step by step and you're like wow from the instruction I've given to you the teaching I've given to you you then understand how it works what I've done is just tell you the truth about how the kai is made so I've given you the truth by instruction your understanding has brought you to clarity which is what wisdom is so wisdom is gotten by instruction by understanding ing the teaching that is given to you but what you are being taught itself is the truth.
+Let's say you know nothing about how maybe how a car is made. Let's just use that. just about anything you know about how a car is made. you have no you have no you have no knowledge about you have no understanding of it no knowledge about it and I sit you down and begin to explain to you step by step and you're like wow from the instruction I've given to you the teaching I've given to you you then understand how it works what I've done is just tell you the truth about how the kai is made so I've given you the truth by instruction your understanding has brought you to clarity which is what wisdom is so wisdom is gotten by instruction by understanding ing the teaching that is given to you but what you are being taught itself is the truth.
 
 ## The Seed of Truth and Human Free Will
 
@@ -60,7 +60,7 @@ The problem is not having that tree. The problem is accepting it that is do you 
 
 There's a truth swn on man's hearts and because of man's free will, man has contrary truth as well, contrary beliefs as well that can come up on his heart, which would then give us the tree of knowledge of good and evil. There's some explanation we could do there on why it is called the tree of knowledge of good and evil. So but we will just say is the tree of contrary philosophies where you are redefining what good and evil is.
 
-The tree of life itself is a definition of good and evil. Um it but it is the the right definition of good and evil based on the truth of God. But there there are other paradigms, belief systems, philosophies, knowledge that can be used to define reality. Okay. So there are two trees on man's heart. We can say there are two belief systems man is considering. Of course there's really there are really a plethora belief system. There's the truth and then there's every other one that man is considering.
+The tree of life itself is a definition of good and evil. It but it is the right definition of good and evil based on the truth of God. But there are other paradigms, belief systems, philosophies, knowledge that can be used to define reality. Okay. So there are two trees on man's heart. We can say there are two belief systems man is considering. Of course there's really there are really a plethora belief system. There's the truth and then there's every other one that man is considering.
 
 ## Partaking of the Fruit through Words
 
@@ -76,15 +76,15 @@ A man's stomach will be satisfied with the fruit or a man's belly will satisfied
 
 ## Death and Life in the Power of the Tongue
 
-Now 21 then says death and life are in the power of the tongue. Those who love it will eat its fruit. Death and life. Do you recall now we are in the realm of Genesis 2 again. It says of every tree of the garden you may freely eat. Of the tree of knowledge of good and evil you shall know. The day you eat of it you surely die. And um um we can see the tree of life.
+Now 21 then says death and life are in the power of the tongue. Those who love it will eat its fruit. Death and life. Do you recall now we are in the realm of Genesis 2 again. It says of every tree of the garden you may freely eat. Of the tree of knowledge of good and evil you shall know. The day you eat of it you surely die. And we can see the tree of life.
 
 So you are partaking of life. Then there's the tree of knowledge of good and evil. That is death. So he says death and life are in the power of the tongue. The word power there in the Hebrew that word I think is the word yad that means. So it's in the control that's the idea the way you use your hand to control things they are determined by your tongue. Those who love eat that is either one whether it's death or life will eat it fruit.
 
 So it's showing that death and life are trees. Whichever one you love whichever one you are agreed to you accept you believe you are going to eat his fruit. So when they are presented to you the knowledge of truth and then contrary beliefs as well are presented to you. The tree of life and the tree of knowledge of good and evil. Whichever one you agree to you love you eat it How do we eat his fruit?
 
-The earlier text they are in the control of the tongue. A man's stomach will be satisfied by the fruit of his mouth. It is by speaking by your words that you eat the fruits of either tree. Are you seeing this? It's by your is by the produce of your lips that you will be filled. You'll be satisfied. That means you can eat to the full. You can be filled with either one by your tongue, by your words. My my are you following at all?
+The earlier text they are in the control of the tongue. A man's stomach will be satisfied by the fruit of his mouth. It is by speaking by your words that you eat the fruits of either tree. Are you seeing this? It's by your is by the produce of your lips that you will be filled. You'll be satisfied. That means you can eat to the full. You can be filled with either one by your tongue, by your words. My are you following at all?
 
-So of course on the salvific level your words place you in salvation or keep you um under the bondage of sin, death and darkness. But it's beyond just the salvific truth here. Why so? Because if you recall Proverbs 3:18, it says she is a tree of life to those who Proverbs 3 and 18. She's a tree of life to those who partake of her and happy are those who retain her. Yeah.
+So of course on the salvific level your words place you in salvation or keep you under the bondage of sin, death and darkness. But it's beyond just the salvific truth here. Why so? Because if you recall Proverbs 3:18, it says she is a tree of life to those who Proverbs 3 and 18. She's a tree of life to those who partake of her and happy are those who retain her. Yeah.
 
 She's a tree of life to those who take hold of her and happy are those who retain her. Because the point of this tree and its fruit is not just the first instance of eating it unto salvation, but the contin continued instances or the continued stand of partaking of that tree for your growth and your work. And how do we eat of the tree again? Your stomach is satisfied by the fruit of your mouth, by the produce of your lips.
 

@@ -22,27 +22,27 @@ So, we have established the reality of darkness that we must see. We must know t
 
 So, we saw the fundamentals of evil beliefs that people hold as the first effect of darkness. The second we saw is the spiritual nature of that man as well as angels have or can have because of darkness. Then, the third we saw is the physical nature of our cosmos, you know, because of death or darkness. The fourth thing we saw, which we said is the major one, is the worldview or belief system that is on the minds of people. And this is where the major effect of darkness is seen as well as the major effect of the devil is seen.
 
-That's the primary thing it tries to affect people with. The fifth thing we saw is the carnal works of darkness, the sixth is supernatural works of darkness, and then the seventh is the authority and activities of the devil and demons in darkness. And um we spoke about three things they do, which is deception. The second is oppression, oppression of the mind and body. And the third is orchestrations.
+That's the primary thing it tries to affect people with. The fifth thing we saw is the carnal works of darkness, the sixth is supernatural works of darkness, and then the seventh is the authority and activities of the devil and demons in darkness. And we spoke about three things they do, which is deception. The second is oppression, oppression of the mind and body. And the third is orchestrations.
 
-## Now, just to say that there is nothing like um the devil...
+## Now, just to say that there is nothing like the devil...
 
-Now, just to say that there is nothing like um the devil owning someone's spirit. In fact, possessing someone's spirit, there is really nothing like that. It's really that the activities of the devil affect the body and the mind. A lot of what people say about the spirit is usually still about the mind. And the distinction is they're talking about the effect of darkness on character on the mind, and which might be called obsession. And then another effect of darkness on the mind, which is then called which is a total breakdown of the activity of the mind, the will um of the mind, which is often called possession. Whereas the you might call the body oppression.
+Now, just to say that there is nothing like the devil owning someone's spirit. In fact, possessing someone's spirit, there is really nothing like that. It's really that the activities of the devil affect the body and the mind. A lot of what people say about the spirit is usually still about the mind. And the distinction is they're talking about the effect of darkness on character on the mind, and which might be called obsession. And then another effect of darkness on the mind, which is then called which is a total breakdown of the activity of the mind, the will of the mind, which is often called possession. Whereas the you might call the body oppression.
 
 ## So, it's just the oppression of the body and the mind that...
 
-So, it's just the oppression of the body and the mind that can happen. Um and it can happen, we must say, to both believers and and and and and and non-believers in the gospel. Now, whilst we are here, we must also mention that some of the things people call oppression of the devil are not oppressions and not oppression of are not the oppression of the devil. Um some of them are natural. And that's just the case.
+So, it's just the oppression of the body and the mind that can happen. And it can happen, we must say, to both believers and non-believers in the gospel. Now, whilst we are here, we must also mention that some of the things people call oppression of the devil are not oppressions and not oppression of are not the oppression of the devil. Some of them are natural. And that's just the case.
 
-And we must be careful to make that distinction. There are cases where you see that it's even purely natural. And God's power can work in those cases just as much as the ones that are not natural. Um and even for the ones that have s- spiritual causes, there is nothing wrong with doing everything that can be done in the natural alongside um yeah, and that's important. But of course, there are cases you see that are prominent.
+And we must be careful to make that distinction. There are cases where you see that it's even purely natural. And God's power can work in those cases just as much as the ones that are not natural. And even for the ones that have s- spiritual causes, there is nothing wrong with doing everything that can be done in the natural alongside yeah, and that's important. But of course, there are cases you see that are prominent.
 
-You can know by revelation how it began, what someone got himself or herself into that led to that situation that now really made things get that bad. And at this point, maybe it's already they already having to do certain things in the natural. And yes, they may be doing that, and you yet might have to um minister with that revelation you have to address those kind of cases as well.
+You can know by revelation how it began, what someone got himself or herself into that led to that situation that now really made things get that bad. And at this point, maybe it's already they already having to do certain things in the natural. And yes, they may be doing that, and you yet might have to minister with that revelation you have to address those kind of cases as well.
 
 ## So, things like that can happen
 
-So, things like that can happen. So, we have deception, oppression, and orchestrations being the activity of the devil and his cohorts. Again, it's it's not wise when ministering to to to any of the cases to not use what is available in natural even as you use what is available in the supernatural. If there are exceptions, well, that's why they are called exceptions, but as a general rule.
+So, things like that can happen. So, we have deception, oppression, and orchestrations being the activity of the devil and his cohorts. Again, it's not wise when ministering to any of the cases to not use what is available in natural even as you use what is available in the supernatural. If there are exceptions, well, that's why they are called exceptions, but as a general rule.
 
 ## Now, having said that, we have been focusing on what powers the...
 
-Now, having said that, we have been focusing on what powers the entirety of the activities of darkness, which is the worldview or belief system that people hold on on their mind. This is the major work of the enemy. Sometimes we put so much attention on the oppression of the enemy and forget that his major work is deception because it takes deception for him to oppress people.
+Now, having said that, we have been focusing on what powers the entirety of the activities of darkness, which is the worldview or belief system that people hold on their mind. This is the major work of the enemy. Sometimes we put so much attention on the oppression of the enemy and forget that his major work is deception because it takes deception for him to oppress people.
 
 ## So, in his deception, what he wants to do is to give...
 
@@ -54,7 +54,7 @@ So, you find those with the mindset that is in total denial of darkness and it l
 
 ## So, that's one of the worldview we can find people hold when...
 
-So, that's one of the worldview we can find people hold when they're in total denial of denial of darkness. The other one is a an exaggerated acceptance of darkness, an exaggerated view, an exaggerated belief system of darkness, an erroneous belief system about darkness and where almost everything is seen as spiritual and is damaging, very damaging, not a little bit damaging, is very damaging. Even people that have no problem before when they believe those things now get into a mess, quite frankly. And you know, the deception then sponsors the oppression just like we've been saying. And if there's one worldview like I think the far one that is far worse is just this exaggerated view, is extremely damaging. I mean, [snorts] I think with the other one at least you won't be giving permission to some things like you would with this, but then you would not respond to some things as well that might happen in in that case.
+So, that's one of the worldview we can find people hold when they're in total denial of denial of darkness. The other one is a an exaggerated acceptance of darkness, an exaggerated view, an exaggerated belief system of darkness, an erroneous belief system about darkness and where almost everything is seen as spiritual and is damaging, very damaging, not a little bit damaging, is very damaging. Even people that have no problem before when they believe those things now get into a mess, quite frankly. And you know, the deception then sponsors the oppression just like we've been saying. And if there's one worldview like I think the far one that is far worse is just this exaggerated view, is extremely damaging. I mean, [snorts] I think with the other one at least you won't be giving permission to some things like you would with this, but then you would not respond to some things as well that might happen in that case.
 
 ## So, this one is extremely damaging
 
@@ -62,7 +62,7 @@ So, this one is extremely damaging. It's one thing that people have to just comp
 
 ## So, [snorts] the issue is not that there were not there was...
 
-So, [snorts] the issue is not that there were not there was not a real oppressive issue, but that the oppressive issue started with deception and what you need to fix is the deception rather than, you know, validly focus on the oppression. So, you can have swaths of people that are under all kinds of oppression because they have bought into the deception that the devil is always so busy freely doing everything and you are now reacting, you know, to everything that he's doing and which is not the way it's supposed to be. Is the devil can make an offer like he always does even for sin, but you can only permit it you can only permit it for it to happen and you must be on the resistance and when we do see an issue that is in play, we can immediately resist it. That's meant to be our disposition, not that he's having a field day and now we need to go on a project to try to solve, you know, all the problems that he's causing. It's It's not like that, You know, it's not meant to be like that.
+So, [snorts] the issue is not that there were not there was not a real oppressive issue, but that the oppressive issue started with deception and what you need to fix is the deception rather than, you know, validly focus on the oppression. So, you can have swaths of people that are under all kinds of oppression because they have bought into the deception that the devil is always so busy freely doing everything and you are now reacting, you know, to everything that he's doing and which is not the way it's supposed to be. Is the devil can make an offer like he always does even for sin, but you can only permit it you can only permit it for it to happen and you must be on the resistance and when we do see an issue that is in play, we can immediately resist it. That's meant to be our disposition, not that he's having a field day and now we need to go on a project to try to solve, you know, all the problems that he's causing. It's not like that, You know, it's not meant to be like that.
 
 That's not the way to walk in the gospel purpose. That's like you're spending all your time on the devil's own agenda, rather than God's own. You have that you have completely missed the plot that way. Right? You have completely missed the plot that way.
 
@@ -70,9 +70,9 @@ That's not the way to walk in the gospel purpose. That's like you're spending al
 
 So, you need to get out of that deception that makes you think it can simply run over your life freely as he likes. No, he cannot. If you have had an issue of permitting those things, now you find out the authority you have and you stand against it, period. You really don't want darkness getting a hold of your mind. He's going to twist and message you.
 
-You don't want any business with some of these errors, with falsehoods that the devil is pushing out. Unfortunately, more of these ones come from um the church in from from some circles, you know, unfortunately. We need to be clear on that. The position we are meant to hold is truly there's the work of darkness. It can be seen They are the works of darkness.
+You don't want any business with some of these errors, with falsehoods that the devil is pushing out. Unfortunately, more of these ones come from the church in from some circles, you know, unfortunately. We need to be clear on that. The position we are meant to hold is truly there's the work of darkness. It can be seen They are the works of darkness.
 
-It can be seen in character and it can be seen in the supernatural, but we have authority over these. And now, let's look at some texts that speak to this effect. Luke chapter 10 and verse 19, the Lord spoke about this. You will see more texts telling us to not allow and to um to resist, to not allow, to resist, and to fix the works of darkness. We don't have texts telling us what the devil just do what he likes and now we have a lot of work to do. No, we are not to allow, we are to resist, we are to also fix when we see that things have gone wrong.
+It can be seen in character and it can be seen in the supernatural, but we have authority over these. And now, let's look at some texts that speak to this effect. Luke chapter 10 and verse 19, the Lord spoke about this. You will see more texts telling us to not allow and to resist, to not allow, to resist, and to fix the works of darkness. We don't have texts telling us what the devil just do what he likes and now we have a lot of work to do. No, we are not to allow, we are to resist, we are to also fix when we see that things have gone wrong.
 
 ## In Luke 10 and verse 19, you know, I'll start from Luke...
 
@@ -114,7 +114,7 @@ So, we are saying here that his name is the name with highest authority. You kno
 
 ## Now, we see text that will tell us about the fact that...
 
-Now, we see text that will tell us about the fact that we have to resist the devil. Right? Um James will talk about that himself then Peter.
+Now, we see text that will tell us about the fact that we have to resist the devil. Right? James will talk about that himself then Peter.
 
 ## So, see James and verse 4 on chapter 4
 
@@ -130,7 +130,7 @@ Amen. You know, so let me check. Is it Is it happening? No, resist devil and he 
 
 ## So, 1 Peter chapter 5 and in verse 8 it says, "Be...
 
-So, 1 Peter chapter 5 and in verse 8 it says, "Be Be sober, be vigilant because your adversary the devil walks about like a roaring lion seeking whom he may devour." So, he's saying be aware that there's darkness all over the world and the enemy is always seeking to do something. That's the righteous worldview. You are aware that there is darkness. You are aware that you are free from it, but you can permit it, but you should be aware and then you should resist.
+So, 1 Peter chapter 5 and in verse 8 it says, "Be sober, be vigilant because your adversary the devil walks about like a roaring lion seeking whom he may devour." So, he's saying be aware that there's darkness all over the world and the enemy is always seeking to do something. That's the righteous worldview. You are aware that there is darkness. You are aware that you are free from it, but you can permit it, but you should be aware and then you should resist.
 
 ## So, verse 9 says, "Resist him steadfast in faith." You should have...
 
@@ -142,7 +142,7 @@ We can see in character. All these contradiction in the world, they are experien
 
 ## So, don't have a disposition of helplessness, of permissiveness
 
-So, don't have a disposition of helplessness, of permissiveness. Ah, you know, it can just happen. No, it cannot. You have authority. You are already freed and then you have authority. You are the one permitting the works of darkness and you You should not. All right?
+So, don't have a disposition of helplessness, of permissiveness. You know, it can just happen. No, it cannot. You have authority. You are already freed and then you have authority. You are the one permitting the works of darkness and you should not. All right?
 
 ## So, don't be calm about it
 
@@ -150,7 +150,7 @@ So, don't be calm about it. Don't be permissive about it. You should recognize t
 
 ## Now, we're going to stop on these other things we're going to...
 
-Now, we're going to stop on these other things we're going to say about the authority we have over darkness, but it's clear. The scripture shows me there is darkness. It comes after humanity in all kinds of ways, character, um you know, the works of darkness in all its ways and forms, all sorts of kinds of orchestrations, but they cannot have a foothold if you don't permit them. We are supposed to resist darkness, resist the devil, resist the works of darkness. That's our disposition.
+Now, we're going to stop on these other things we're going to say about the authority we have over darkness, but it's clear. The scripture shows me there is darkness. It comes after humanity in all kinds of ways, character, you know, the works of darkness in all its ways and forms, all sorts of kinds of orchestrations, but they cannot have a foothold if you don't permit them. We are supposed to resist darkness, resist the devil, resist the works of darkness. That's our disposition.
 
 That's what we are supposed to do. Well, we're going to wrap it there for now. I will continue the next one.
 

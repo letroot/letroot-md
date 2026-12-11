@@ -31,9 +31,9 @@ So the state of our faith on healing can be weak or can be strong. If you recall
 
 So, he was not weak in faith. He did not consider his own body already dead since he was about 100 years old or the deadness of Sarah's womb. It says he did not waver at the promise of God through unbelief. Actually a better reading will be however the promise of God he did not waver in unbelief but was strengthened in faith.
 
-So when we waver we are getting into unbelief mode and in the spectrum of faith we can enter into unbelief in whatever degree because that's the whole idea of saying it's a spectrum or you are strengthened or you are weak in faith. It means it's it's in degrees. is measurable. Someone can be hardened in unbelief which is what we are going to pay a lot of attention to in this episode. So healing is affected by faith.
+So when we waver we are getting into unbelief mode and in the spectrum of faith we can enter into unbelief in whatever degree because that's the whole idea of saying it's a spectrum or you are strengthened or you are weak in faith. It means it's in degrees. is measurable. Someone can be hardened in unbelief which is what we are going to pay a lot of attention to in this episode. So healing is affected by faith.
 
-Um there are many texts we have seen that attest to that fact of healing being affected by faith. Almost all there individual accounts of Jesus healing the sick almost all have a reference to faith. Now there are few that don't like where Jesus ministered to the widow of um Na's son who was dead. There was no reference of our requesting or being in faith and we know he must have ministered on his own accord.
+There are many texts we have seen that attest to that fact of healing being affected by faith. Almost all there individual accounts of Jesus healing the sick almost all have a reference to faith. Now there are few that don't like where Jesus ministered to the widow of Na's son who was dead. There was no reference of our requesting or being in faith and we know he must have ministered on his own accord.
 
 Okay. One thing is clear though from the ministry of the Lord Jesus. It makes no pretenses about the fact that he was a faith teacher or preacher as well as a faith minister or healer. If you read the text of scripture and you don't see that you are very likely not reading it well or maybe and I doubt that should be the case you are being dishonest with the text because it was pretty clear that he was ministering by faith.
 
@@ -102,7 +102,7 @@ But how did that unbelief happen? Hebrews 3 and:7. Therefore, as the Holy Spirit
 
 Do not harden your heart as in the rebellion. in the day of trial in the wilderness when your fathers tested me and tried me and saw my works 40 years. Therefore I was angry with that generation and said they always go astray in their hearts and have not known my ways. So I swore in my wrath that they shall not enter my rest. Beware brethren lest there be in any of you an evil out of unbelief.
 
-Do you see that the unbelief is the conclusion of that hardening of the heart? And this is quite common where you see the use of hardening of the heart and unbelief together. I believe there's one instance in Mark 16 that talks about hardening of the heart and unbelief. I I think there's another one in Romans chapter 2.
+Do you see that the unbelief is the conclusion of that hardening of the heart? And this is quite common where you see the use of hardening of the heart and unbelief together. I believe there's one instance in Mark 16 that talks about hardening of the heart and unbelief. I think there's another one in Romans chapter 2.
 
 There's a way you can harden your heart into unbelief. And sometimes we might think of hardening of heart as a more stubborn response. But that's not what he was even saying in Hebrews 3. It wasn't as stubborn a response.
 

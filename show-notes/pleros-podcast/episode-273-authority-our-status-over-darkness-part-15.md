@@ -44,15 +44,15 @@ So there are some things when people say them you should view them with a bit of
 
 Not true. Sin cannot impose itself without your permission. And that's how it operates with every other thing. If character works of darkness cannot impose themselves, supernatural works of darkness cannot impose themselves without your permission. If you buy into that idea that they can impose themselves, then you are giving them the permission to impose themselves on you.
 
-And that is one of the biggest problems that you find when it comes to how people get affected particularly by the oppression of the devil. Now remember the major thing the devil and his cause do is deception not oppression. And the deception is either gets you in denial, either get you in fear, either get you believing the wrong things, make a mess of how you walk, how you live contrary to God's will and purpose. So you you have to be careful the kind of view that you hold, the kind of view you hold of darkness. Well, we have agreed and we have seen already from scripture that we have the devilish courts, major activities, deception, oppression and orchestrations.
+And that is one of the biggest problems that you find when it comes to how people get affected particularly by the oppression of the devil. Now remember the major thing the devil and his cause do is deception not oppression. And the deception is either gets you in denial, either get you in fear, either get you believing the wrong things, make a mess of how you walk, how you live contrary to God's will and purpose. So you have to be careful the kind of view that you hold, the kind of view you hold of darkness. Well, we have agreed and we have seen already from scripture that we have the devilish courts, major activities, deception, oppression and orchestrations.
 
-where where orchestrations really is them orchestrating deception and orchestrating oppression. So that would be a good way to just speak about it. So but those are the activities of the devil and his court. I haven't said that and established the effects of darkness. When we look at the effects you can say about yourself before salvation that you have held fundamental salvific beliefs that are wrong.
+where orchestrations really is them orchestrating deception and orchestrating oppression. So that would be a good way to just speak about it. So but those are the activities of the devil and his court. I haven't said that and established the effects of darkness. When we look at the effects you can say about yourself before salvation that you have held fundamental salvific beliefs that are wrong.
 
 You have held them that s beliefs that are wrong. You have had the nature of darkness. You were once darkness now you are light in the Lord. You have a body that is mortal. So you are in a world that is corrupt.
 
 So you can see all these effects of darkness that you have experienced and are in some cases experiencing like mortality or corruption in the world. Then you have walked in character works of darkness. Very likely not very likely very definitely you have walked in character works of darkness. It says you're once darkness now your light in the Lord. Walk as children of light for the fruit of the light is not goodness, righteousness and truth.
 
-Finding out what is accepted the Lord. Um and do not fellowship with the unfruitful works of darkness but expose them. So you have once walked in the flesh, you might have walked in supernatural works of darkness. Yes, that's very possible. So you might have walked in supernatural works of darkness.
+Finding out what is accepted the Lord. And do not fellowship with the unfruitful works of darkness but expose them. So you have once walked in the flesh, you might have walked in supernatural works of darkness. Yes, that's very possible. So you might have walked in supernatural works of darkness.
 
 You might have experienced the activity on one hand on deception grounds, you have experienced the activity of the devil and his court in terms of deception. But in terms of oppression, that's a separate issue is debatable. I haven't said this much. We are going to the third issue. We have established the reality of darkness, the effects of darkness.
 
@@ -86,9 +86,9 @@ So, you have that right. Don't take that mindset off that, oh yeah, darkness can
 
 It's always up to you to decide what you allow and disallow. You need to learn to exercise your authority. That's important. In freedom from darkness lies the authority over darkness. Because in freedom from darkness, we are freed from the old man.
 
-We have the new. That new man has authority. We we cannot just accept, oh, I'm free and ignore the authority part, which is the major part because yeah, you're free. That one is done. You're free from the rain.
+We have the new. That new man has authority. We cannot just accept, oh, I'm free and ignore the authority part, which is the major part because yeah, you're free. That one is done. You're free from the rain.
 
-You have a new nature. But now you you now ought to exercise that authority over the works of darkness, over the activities of the enemy. You need to exercise your authority. And again, the first part of exercising your authority is dealing with your belief system, your worldview. You need to be taught.
+You have a new nature. But now you now ought to exercise that authority over the works of darkness, over the activities of the enemy. You need to exercise your authority. And again, the first part of exercising your authority is dealing with your belief system, your worldview. You need to be taught.
 
 You need to hear God's word. You need to renew your mind. You need to learn the truth of the word. That's what you need to do first to receive God's word, believe it, and stand on it. You need to know.
 

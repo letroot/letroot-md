@@ -50,15 +50,15 @@ Now, those are the four instances we saw the spirits before we went on to see wh
 
 So, in his teaching, he did teach that the spirit will give us supernatural revelation, what to say, and then supernatural utterance. He hates how we say it. Also, we saw him reference the spirit at work in the casting out of demons, which is the power gift.
 
-## So, again, we see the work of the spirits, um, in this...
+## So, again, we see the work of the spirits in this...
 
-So, again, we see the work of the spirits, um, in this regard. Supernatural revelation, supernatural utterance, and supernatural power. Several texts on that before we go to the book of John. In the book of John, what did the Lord teach about the spirits? Well, we could see the reference of the birth of those who believe in him in John chapter 1. It says, "Who were born not of blood, you know, not of the will of man, etc., etc." So, he's showing that those who believe in him, they are born in a particular way that is different from their natural birth.
+So, again, we see the work of the spirits in this regard. Supernatural revelation, supernatural utterance, and supernatural power. Several texts on that before we go to the book of John. In the book of John, what did the Lord teach about the spirits? Well, we could see the reference of the birth of those who believe in him in John chapter 1. It says, "Who were born not of blood, you know, not of the will of man, etc., etc." So, he's showing that those who believe in him, they are born in a particular way that is different from their natural birth.
 
 ## So, there's a birth when we believe on the Lord that is...
 
-So, there's a birth when we believe on the Lord that is different from our natural birth. In John 1 and 12, it says, "But as many as received him, to them he gave the right to become children of God, to those who believe in his name, who were born not of blood." And here is is the plural. So, when it says, "Who were born not of blood, not of the will of flesh, not of the will of man, but of God." Even though he's also, you know, sort of related to the way his own birth was. Of course, he's God. Don't become a man.
+So, there's a birth when we believe on the Lord that is different from our natural birth. In John 1 and 12, it says, "But as many as received him, to them he gave the right to become children of God, to those who believe in his name, who were born not of blood." And here is the plural. So, when it says, "Who were born not of blood, not of the will of flesh, not of the will of man, but of God." Even though he's also, you know, sort of related to the way his own birth was. Of course, he's God. Don't become a man.
 
-Don't forget. Um, but we are seeing there's a unique birth or a different birth that happens to those who believe in him beyond their natural birth. They are This birth is not of blood, not natural, not of flesh, again, not natural, not of the will of man, but rather is a birth that is of God. You mention this particularly in John chapter 3 when he says, "Except a man is born again, he cannot see the kingdom of God." And Nicodemus was a bit thrown off and he said, "Is it that I enter his mother's womb a second time?" Because all he understood as birth was natural birth. And then the Lord told him, "No." He says, "Except he's born of water and the spirit, he cannot enter into the kingdom of God. That which is born of the flesh is flesh. That which is born of the spirit is spirit." So, he was making a distinction between what is natural and what is spiritual.
+Don't forget. But we are seeing there's a unique birth or a different birth that happens to those who believe in him beyond their natural birth. They are This birth is not of blood, not natural, not of flesh, again, not natural, not of the will of man, but rather is a birth that is of God. You mention this particularly in John chapter 3 when he says, "Except a man is born again, he cannot see the kingdom of God." And Nicodemus was a bit thrown off and he said, "Is it that I enter his mother's womb a second time?" Because all he understood as birth was natural birth. And then the Lord told him, "No." He says, "Except he's born of water and the spirit, he cannot enter into the kingdom of God. That which is born of the flesh is flesh. That which is born of the spirit is spirit." So, he was making a distinction between what is natural and what is spiritual.
 
 ## Now, before John 3, we saw the spirit at his baptism again...
 
@@ -66,7 +66,7 @@ Now, before John 3, we saw the spirit at his baptism again as we have seen in an
 
 ## So, of course, the scripture saying out of his belly will flow...
 
-So, of course, the scripture saying out of his belly will flow rivers of living water is in reference to God, you know, his throne. Is in reference to his mountain. We can say is in reference to the Lord Jesus by the post text as well. And in that light, he who believes in him is the one who comes to drink of that water that flows from him. Something we could also see corroborated in John chapter 4 when Jesus said if you know he that speaks to you, you would ask of him and he would give you living water. All right. Um and that water will be in you a well of water springing up to everlasting life.
+So, of course, the scripture saying out of his belly will flow rivers of living water is in reference to God, you know, his throne. Is in reference to his mountain. We can say is in reference to the Lord Jesus by the post text as well. And in that light, he who believes in him is the one who comes to drink of that water that flows from him. Something we could also see corroborated in John chapter 4 when Jesus said if you know he that speaks to you, you would ask of him and he would give you living water. All right. And that water will be in you a well of water springing up to everlasting life.
 
 ## So, again, the Lord himself gives the spirits and then we can...
 
@@ -76,11 +76,11 @@ But there's an emphasis we're finding in the book of John. It is Jesus who gives
 
 ## John 7, John 4
 
-John 7, John 4. In one sense, John 6 and verse 63 when he was speaking about eating his flesh and drinking his blood and he said, um the flesh profit profits nothing. So, I'm not speaking in natural. The words I speak to you, they are spirit and they are life.
+John 7, John 4. In one sense, John 6 and verse 63 when he was speaking about eating his flesh and drinking his blood and he said, the flesh profit profits nothing. So, I'm not speaking in natural. The words I speak to you, they are spirit and they are life.
 
 ## So, he was talking about the giving of the spirits to be...
 
-So, he was talking about the giving of the spirits to be in people of faith in redemption. We We want to go into that text with all the arguments around it. So, [snorts] we see that in John 6 as well. We could reference John 6:63.
+So, he was talking about the giving of the spirits to be in people of faith in redemption. We want to go into that text with all the arguments around it. So, [snorts] we see that in John 6 as well. We could reference John 6:63.
 
 ## Now, as I say that from John 7, we see the teaching...
 
@@ -126,7 +126,7 @@ In Acts chapter 2 and in verse 33 it says, "Therefore being exalted to the right
 
 So, this pouring out of the spirit seems a bit different from Acts 2 where he said, "He has poured out what you see and hear." That seems to be something outward and external, but here the pouring out of the spirit is internal in its effect. He has saved us, regenerated us, and renewed us. And that's why we have to pay attention. The source of the spirit, we could say is the Father. The giver of the spirit, we could say is the Lord Jesus.
 
-But then, the receiving of the spirit, what is that about? The spirit they pour out, what what are the receptions that pertain to this outpouring or giving of the spirit that happens upon redemption? This is what we start to discuss into from this episode going forward.
+But then, the receiving of the spirit, what is that about? The spirit they pour out, what are the receptions that pertain to this outpouring or giving of the spirit that happens upon redemption? This is what we start to discuss into from this episode going forward.
 
 ## For now, thank you
 

@@ -26,7 +26,7 @@ And when we say we have been made alive by God, raised up together with Christ, 
 
 ## Walking in the Spirit
 
-He's not using works in any other sense. He's not using works for uh character, a walk in the spirit in the sense of our character. He's not using works for the ministry of the gospel or the message or the preaching. He's using works directly, essentially, especially, particularly, undepletably, maybe we could add this quite obviously talking about miraculous works.
+He's not using works in any other sense. He's not using works for character, a walk in the spirit in the sense of our character. He's not using works for the ministry of the gospel or the message or the preaching. He's using works directly, essentially, especially, particularly, undepletably, maybe we could add this quite obviously talking about miraculous works.
 
 Because he had used works in this same sense in other texts as well. And that's the same sense he's using it here. We see John 15:24 just later he would mention, "If I had not done among them the works which no one else did." So, he's talking about things that are beyond human natural human ability. Supernatural works.
 

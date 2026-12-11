@@ -20,7 +20,7 @@ Now, we've already seen that in God's purpose or in the new life, one of the fir
 
 ## So, the first reckoning that ought to dawn on us when we...
 
-So, the first reckoning that ought to dawn on us when we receive this new spirit, when we have this change in nature, the first reckoning that ought to dawn on us is that we are children of God. We cry Abba Father. And you can see his expression and emotion there, an emotion of familiarity. Because when it comes to status, you can often tell the kind of status someone has on their mind by their emotion. If someone feels inferior, it's because of the estimation they have on on the of themselves on the inside. And it's always been inferior with respect to something or someone.
+So, the first reckoning that ought to dawn on us when we receive this new spirit, when we have this change in nature, the first reckoning that ought to dawn on us is that we are children of God. We cry Abba Father. And you can see his expression and emotion there, an emotion of familiarity. Because when it comes to status, you can often tell the kind of status someone has on their mind by their emotion. If someone feels inferior, it's because of the estimation they have on the of themselves on the inside. And it's always been inferior with respect to something or someone.
 
 ## So, someone might stand before a particular person and feel superior and...
 
@@ -50,7 +50,7 @@ It is first a matter of the nature that we share with God by absolute privilege.
 
 So, there would always be this whole we have of God. But if that's all we have, something is wrong because he gave us his nature to bring us into another state in our relationship with him. A state where we are confident to relate with him on familiar grounds. We can cry Abba Father. All right?
 
-Um so, this ontological fellowship we said that has changed our judicial standing. If we are assessed and judged by nature, we are found right before God. Our faith us relationally. It gives us access.
+So, this ontological fellowship we said that has changed our judicial standing. If we are assessed and judged by nature, we are found right before God. Our faith us relationally. It gives us access.
 
 ## So, in Romans 1, access was spoken of from a judicial standpoint,...
 
@@ -58,9 +58,9 @@ So, in Romans 1, access was spoken of from a judicial standpoint, but in Ephesia
 
 ## Now, we explained that we know who we have access to God,...
 
-Now, we explained that we know who we have access to God, but we need to study where we have access to because it matters. It affects how we interact with God and the kind of fellowship we we are convinced that we have with him. There are those who think of God from a huge as being as relating with them from a huge distance. You know, there are songs like that we sing. There are ways we talk that we don't think of God as present with us.
+Now, we explained that we know who we have access to God, but we need to study where we have access to because it matters. It affects how we interact with God and the kind of fellowship we are convinced that we have with him. There are those who think of God from a huge as being as relating with them from a huge distance. You know, there are songs like that we sing. There are ways we talk that we don't think of God as present with us.
 
-And you know, hey, almost you don't think of God like a present father, you know? And that's that's a problem. That's not the way we're supposed to interact with him. In fact, you know, the way people talk, you sometimes get this thinking that the folks in the the old covenant, that contract, that system, they had a sense of God being close, at least he's in the he's in the tabernacle or he's in the temple, than the way sometimes people think. They might think God is so far removed from from them.
+And you know, hey, almost you don't think of God like a present father, you know? And that's a problem. That's not the way we're supposed to interact with him. In fact, you know, the way people talk, you sometimes get this thinking that the folks in the old covenant, that contract, that system, they had a sense of God being close, at least he's in the he's in the tabernacle or he's in the temple, than the way sometimes people think. They might think God is so far removed from them.
 
 ## Now, but let's get into it
 
@@ -86,21 +86,21 @@ Now, but what he desires, the house he desires to dwell is his church, his famil
 
 ## So, the Lord as the living stone, we also as living stones...
 
-So, the Lord as the living stone, we also as living stones are being built up because, of course, this building is still ongoing. You see the same tense in Ephesians as well. This building is is still ongoing. We are being built up a spiritual house, a holy priesthood, to offer our spiritual sacrifices acceptable to God through Jesus Christ.
+So, the Lord as the living stone, we also as living stones are being built up because, of course, this building is still ongoing. You see the same tense in Ephesians as well. This building is still ongoing. We are being built up a spiritual house, a holy priesthood, to offer our spiritual sacrifices acceptable to God through Jesus Christ.
 
 ## So, the place the temple where sacrifices are meant to be offered...
 
-So, the place the temple where sacrifices are meant to be offered is a temple where the blocks are people. Where the stones are people. Is the temple of his family. God's desired dwelling place is his people. We've seen Ephesians 2 on that. Um 2 19 to 22. We make up a holy temple, a dwelling place of God in the spirit.
+So, the place the temple where sacrifices are meant to be offered is a temple where the blocks are people. Where the stones are people. Is the temple of his family. God's desired dwelling place is his people. We've seen Ephesians 2 on that. 2 19 to 22. We make up a holy temple, a dwelling place of God in the spirit.
 
 ## So, we are built up a spiritual house where we offer sacrifices
 
 So, we are built up a spiritual house where we offer sacrifices. 1 Peter 2 and verse 5. So, on and on this thought is repeated. We are God's dwelling place. We, the church, collective, are God's dwelling place.
 
-We, the church, the body of Christ, is God's dwelling place. We could see a number of texts on that. Um we could look at Ephesians 4 4 to 6. If you read this text as an individual, you might be missing a very important point. When it says, "There is one body." Notice it starts with one body, one spirit, just as you were called in one of all your calling, one Lord, one faith, one baptism, one God and Father of all, who is above all, through all, and in you all. The you there is intended plural.
+We, the church, the body of Christ, is God's dwelling place. We could see a number of texts on that. We could look at Ephesians 4 4 to 6. If you read this text as an individual, you might be missing a very important point. When it says, "There is one body." Notice it starts with one body, one spirit, just as you were called in one of all your calling, one Lord, one faith, one baptism, one God and Father of all, who is above all, through all, and in you all. The you there is intended plural.
 
 ## So, is in you all
 
-So, is in you all. Is dwelling in this collective. That is is dwelling the church. If you say God is in you, you are speaking about the nature of God in you. That's the individual sense. And that's something John explained because John was one who used that term the most.
+So, is in you all. Is dwelling in this collective. That is dwelling the church. If you say God is in you, you are speaking about the nature of God in you. That's the individual sense. And that's something John explained because John was one who used that term the most.
 
 ## So, when John says 1 John 3:24, God is not in God,...
 
@@ -132,7 +132,7 @@ What does this mean for us individually? John chapter 14. What does this mean fo
 
 In John 14, in the very same text where it talks about preparing a place for us in the Father's house, he told us in verse 21 down to 23. I want you to pay attention. He who has my commandments and keeps them, it is he who loves me. And he who loves me will be loved by my Father. And I will love him and manifest myself to him.
 
-All right. Said he's going to manifest himself to us. And they understood the word manifest um I think I've fun here to [snorts] mean something that is now brought to light. If everywhere was dark, you couldn't see. Now that the light is shining, you can see what is there. Something is brought to light.
+All right. Said he's going to manifest himself to us. And they understood the word manifest I think I've fun here to [snorts] mean something that is now brought to light. If everywhere was dark, you couldn't see. Now that the light is shining, you can see what is there. Something is brought to light.
 
 ## So, the question is if you are manifesting yourself to us, how...
 

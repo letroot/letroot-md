@@ -70,7 +70,7 @@ So, it is very important for us to see. Love is the fulfillment of the law. What
 
 Before we go to the Lord Jesus and his words and we go to the Old Testament text, then we can move forward and answer the question, what is love? 1 Timothy chapter 1. 1 Timothy 1 and in verse 5 says, "Now, the purpose of the commandments you could read that as the purpose of the law. If you read the pre-text as well as the post-text, you'll find that the issue was the debates around the law where some people were teaching things that contrary to the truth of the gospel.
 
-It says now the purpose of the commandment of the law is love from a pure heart, from a good conscience, and from sincere faith. So, the law wants us to have love not as mere conformity or compulsion, but love born out of faith. So, if you notice the first four parts of the law uh uh pointing us to or calling for faith in Christ. Then six are calling for love towards others.
+It says now the purpose of the commandment of the law is love from a pure heart, from a good conscience, and from sincere faith. So, the law wants us to have love not as mere conformity or compulsion, but love born out of faith. So, if you notice the first four parts of the law pointing us to or calling for faith in Christ. Then six are calling for love towards others.
 
 So, the first four commandments, you know, are calling for faith in redemption. Let's put it that way. In redemption to see God as the redeeming God Yahweh. And then the last six are calling for walking love towards others.
 
@@ -78,7 +78,7 @@ Therefore, he says the purpose of the law or the commandment is love from faith.
 
 Matthew 22 and verse 34 downwards. The Pharisees asked me question, what is the great commandment in the law? And he said, you shall love the Lord your God with all your heart, with all your soul, with all your mind. And this is the first and great commandment.
 
-Which is faith in God. And then verse 39, the second is like unto it, you shall love your neighbor as yourself. On these two commandments hang all these two commandments hang whole the law and prophets. So, the entirety of the law and prophet, everything that is said said subsequently every instruction, judgment that is given is based on these two commandments.
+Which is faith in God. And then verse 39, the second is like unto it, you shall love your neighbor as yourself. On these two commandments hang all these two commandments hang whole the law and prophets. So, the entirety of the law and prophet, everything that is said subsequently every instruction, judgment that is given is based on these two commandments.
 
 So, we can say love is moral truth, righteousness and love do make up moral truth. We see the same thing in Matthew 7 and verse 12 where he says that whatsoever you want men to do unto you, which is the general expectation that we want people to do good all life to us. Whatsoever you want men to do to you, is that the same do to others. For this is the law and the prophet.
 

@@ -76,7 +76,7 @@ One example I want to show of recipients faces where people just touch the lord 
 
 So they recognized him. They maybe had been around there or they had heard of him and they already had faith that they could be healed and they begged him that they might only touch the hem of his garment. and as many as touched it were perfectly well. In fact, it's like third party faith maybe alongside resident faith. So people heard they went to get the sick and they sought to touch him and they were healed. 
 
-You cannot mistake what was going on in the ministry of the Lord Jesus for something else. And you should read the four gospels yourself. Check it out. Check all the instances. What was at play over and again was healing being affected by faith. So you cannot present an avatar of the Lord Jesus as working magic or um is just happening by power indiscretionarily and independent of people of him. That is not true. The account overwhelmingly replayed with the evidence that he was ministering by faith and people were receiving as well by faith. 
+You cannot mistake what was going on in the ministry of the Lord Jesus for something else. And you should read the four gospels yourself. Check it out. Check all the instances. What was at play over and again was healing being affected by faith. So you cannot present an avatar of the Lord Jesus as working magic or is just happening by power indiscretionarily and independent of people of him. That is not true. The account overwhelmingly replayed with the evidence that he was ministering by faith and people were receiving as well by faith. 
 
 ## Understanding the True Nature of Faith
 

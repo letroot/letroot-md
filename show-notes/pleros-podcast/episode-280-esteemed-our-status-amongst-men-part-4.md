@@ -12,7 +12,7 @@ Welcome to Pleros podcast. You are about to be blessed by the teaching ministry 
 
 ## Welcome back to the Pleros podcast
 
-Welcome back to Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on esteemed our status amongst men. We've already seen that in the newness of life, there are many different realities we ought to grow in in order for us to effectively walk in God's purpose and fulfill it. To fulfill God's purpose, we need to know who we are, all the realities thereof, because each one has an implication on us.
+Welcome back to Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on esteemed our status amongst men. We've already seen that in the newness of life, there are many different realities we ought to grow in order for us to effectively walk in God's purpose and fulfill it. To fulfill God's purpose, we need to know who we are, all the realities thereof, because each one has an implication on us.
 
 There's the implication that understanding our character in Christ has on us. There's the implication that understanding our supernatural abilities have on us. There's the implication that understanding our status before God has on us, our status over darkness has on us. But there is also the implication that understanding our status amongst men has on us and is a very important one. 
 

@@ -11,23 +11,23 @@ Welcome to Pleroma Podcast. [music] You are about to be blessed by the teaching 
 
 Let's get right into it. &gt;&gt; All right, welcome back to the Pleroma Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're still looking at favor in the newness of life.
 
-Presently, we are seeing um the interaction between favor, which is God's supernatural power for good, with things like provision, money, wealth, finances, prosperity, et cetera. And the reason we have taken quite some time on this is because if we do not rightly draw the boundaries on this on this particular in this particular area, we are likely to see people run off off inadvertently maybe or sometimes intentionally with the great with greed um and making a mess of biblical truths. So, there is truly such a thing as favor, which is the benevolent gracious working of God's goodness, you know, for a a person's pleasure or their fulfillment of God's purpose. We see first in the life of the Lord Jesus, Luke chapter 2 and verse 52 as well as 40.
+Presently, we are seeing the interaction between favor, which is God's supernatural power for good, with things like provision, money, wealth, finances, prosperity, et cetera. And the reason we have taken quite some time on this is because if we do not rightly draw the boundaries on this on this particular in this particular area, we are likely to see people run off inadvertently maybe or sometimes intentionally with the great with greed and making a mess of biblical truths. So, there is truly such a thing as favor, which is the benevolent gracious working of God's goodness, you know, for a person's pleasure or their fulfillment of God's purpose. We see first in the life of the Lord Jesus, Luke chapter 2 and verse 52 as well as 40.
 
-It will say that the Lord increased in wisdom and stature and then in favor with God and men. All right, then you see as well Luke 2:40, the child grew, became strong in spirit, um filled with wisdom, and the grace of God was upon him. So, there was this remarkable thing about him. Something was seen on him, um and it's only was seen to increase even subsequently as he grew in wisdom.
+It will say that the Lord increased in wisdom and stature and then in favor with God and men. All right, then you see as well Luke 2:40, the child grew, became strong in spirit, filled with wisdom, and the grace of God was upon him. So, there was this remarkable thing about him. Something was seen on him, and it's only was seen to increase even subsequently as he grew in wisdom.
 
 So, we are seeing a case where this is favor by the spirits. As he's growing and walking in the spirit, we see an increase in favor on him. This also drove the church in Acts 2:47 as the church was discipled by the apostles. You know, they continued the apostles' doctrine.
 
 One of the effect seen was that they were praising God verse 47 and having favor with the people. So, the discipleship of the apostles brought about certain effects. One of it is fellowship. One of it is prayer.
 
-You know, uh breaking of bread, um giving. They were very gracious to one another. But, this is different. It wasn't favor amongst themselves or grace amongst themselves.
+You know, breaking of bread, giving. They were very gracious to one another. But, this is different. It wasn't favor amongst themselves or grace amongst themselves.
 
-This is favor with the people. All right? And it seems to be relative to their spiritual assignment as well, but maybe other things because they mentioned immediately after that the Lord um added to the church daily those who were being saved. Um and this is something we don't just see with the Lord and church.
+This is favor with the people. All right? And it seems to be relative to their spiritual assignment as well, but maybe other things because they mentioned immediately after that the Lord added to the church daily those who were being saved. And this is something we don't just see with the Lord and church.
 
-We also see it with Israel which, um would depict the reality of God's people or a people of God's purpose, you know, in the Old Testament text. You see in Exodus 11:3 Exodus 13:26 that that uh uh what's it called? That favor uh they had favor in the sight of the Egyptians. The Lord granted them favor in the sight of the Egyptians.
+We also see it with Israel which, would depict the reality of God's people or a people of God's purpose, you know, in the Old Testament text. You see in Exodus 11:3 Exodus 13:26 that what's it called? That favor they had favor in the sight of the Egyptians. The Lord granted them favor in the sight of the Egyptians.
 
 So, favor works in these two ways. It works by the spirit and it works by the ministry of angels. So, by the spirit when we are growing and walking in the spirits, there's an attractiveness to our person. There's an attractiveness to our person.
 
-There is, um uh uh there's a distinctiveness to us, you know, to the attractiveness to our person. There's the distinctiveness and effectiveness about our assignment. Now, when it's our natural assignment, now when it's just because we are growing spiritually. When you are more diligent, you are you have integrity and all, there's going to be a distinctiveness to your natural assignment.
+There is, there's a distinctiveness to us, you know, to the attractiveness to our person. There's the distinctiveness and effectiveness about our assignment. Now, when it's our natural assignment, now when it's just because we are growing spiritually. When you are more diligent, you are you have integrity and all, there's going to be a distinctiveness to your natural assignment.
 
 But, also there's a distinctiveness and effectiveness to our spiritual assignment. When we are growing, the grace that God has given to us for our own part, you know, in ministry becomes more evident. It becomes perceivable by people. It was seen in Paul, for example, in Galatians chapter 2, when you read that the pillars in the church at Jerusalem, Peter, James, and John perceived the grace of God that was on him.
 
@@ -39,15 +39,15 @@ It helps us to It helps us to have certain results, favorable results, and succe
 
 Now, that's I'm going to see favor in so many areas of our life. One example we saw at the very early part of this study on the podcast is relative to even relationships in Genesis 24. Abraham and that faith that, "You know, the angel of the Lord will go before you. You'll be fine.
 
-You'll find Isaac a wife. " And Eleazar did he found uh Rebecca. Now, but one huge area of favor works is our natural welfare, natural well-being. And we're talking here about provision, finances, money, prosperity, wealth.
+You'll find Isaac a wife. " And Eleazar did he found Rebecca. Now, but one huge area of favor works is our natural welfare, natural well-being. And we're talking here about provision, finances, money, prosperity, wealth.
 
-Albeit, it's an area where we must clearly show what God's word says about it. So, from origin, God's intention about this part of our life, our finances, or our natural well-being, or our wealth of prosperity, God's uh God's instruction about it is that we have to be productive amidst the external condition of the world. So, you have to tend tend and keep the garden. He didn't say things will magically appear to you.
+Albeit, it's an area where we must clearly show what God's word says about it. So, from origin, God's intention about this part of our life, our finances, or our natural well-being, or our wealth of prosperity, God's instruction about it is that we have to be productive amidst the external condition of the world. So, you have to tend and keep the garden. He didn't say things will magically appear to you.
 
 No. The natural order of the world, the garden, you plant, it grows, you have to nurture it, it grows, you get the fruits thereof. Is in is that is in view in that instruction given. You have to tend and keep.
 
 All right? So, of course there's a spiritual implication there, but we're sticking with the natural view in this case, which is intended as well. So, you have to tend and keep the garden. You have to be productive under the external conditions you are in.
 
-in. And interestingly, when we see sin sets um happen, then the external conditions seem to have gotten worse. And yet man's productivity is still instructed, right? Let me quickly reference that so that Sorry, in Genesis um in chapter 3, he says um speaking to Adam, he said, "Cursed is the ground for your sake.
+in. And interestingly, when we see sin sets happen, then the external conditions seem to have gotten worse. And yet man's productivity is still instructed, right? Let me quickly reference that so that Sorry, in Genesis in chapter 3, he says speaking to Adam, he said, "Cursed is the ground for your sake.
 
 " So, we're going to see a corrupt cosmos and where there can be adverse situations happen, where farming can happen, for example. And this something we see happening a lot in Genesis, even in the book of Acts. So, there can be adverse external circumstances, all right? "Cursed is the ground for your sake.
 
@@ -57,9 +57,9 @@ So, God's intention for our natural well-being involves three things, not one th
 
 So, right from the beginning, was God's favor expected to work with man as he does what he does? Yes, that's one of the reason for the ministry of angels. And if God's life was received, God's spirit is also aids our character, our personality, it aids our diligence, our discipline, you know, integrity to do the things we are supposed to do. All right?
 
-So, internal factors, external factors, and the favor of God work work for the results we are supposed to have in our in our natural life. So, the result we see financially are supposed to come from that. Now, let me show us something. I want to show us that when we are productive and we are diligent by God's spirit, there's an expectation of us being fruitful, of having results.
+So, internal factors, external factors, and the favor of God work for the results we are supposed to have in our in our natural life. So, the result we see financially are supposed to come from that. Now, let me show us something. I want to show us that when we are productive and we are diligent by God's spirit, there's an expectation of us being fruitful, of having results.
 
-All right? When we are productive, we are diligent by God's spirit, there's an expectation of having results. And that's very scriptural. You're going to see see the book of Proverbs making this contrast between the diligent and the lazy, which is very common in the book of Proverbs because the book of Proverbs is making a contrast between the wise and the foolish or the righteous and the wicked.
+All right? When we are productive, we are diligent by God's spirit, there's an expectation of having results. And that's very scriptural. You're going to see the book of Proverbs making this contrast between the diligent and the lazy, which is very common in the book of Proverbs because the book of Proverbs is making a contrast between the wise and the foolish or the righteous and the wicked.
 
 And what he has in mind is people of faith and those are not of faith. That is when you are of faith, you are walking in wisdom, in righteousness, and therefore you are walking in certain character traits, one of which is diligence. And you'll see the you'll see the general commendation of the diligence of people. All right?
 
@@ -85,13 +85,13 @@ So, again, it's showing us that instruction of God, be productive in an external
 
 All right? So, meet the needs of those who are going through certain difficulties. That is God's wisdom. The way God wants us to have natural welfare or even wealth and prosperity is by productivity alongside his favor in these external world.
 
-Those three conditions matter and we must be honest about it. And sometimes, despite people's productivity and faith, they might still find themselves in difficult situation and it behooves other saints to uh be generous to them. That is God's position on this matter. Does God want our natural welfare?
+Those three conditions matter and we must be honest about it. And sometimes, despite people's productivity and faith, they might still find themselves in difficult situation and it behooves other saints to be generous to them. That is God's position on this matter. Does God want our natural welfare?
 
 Absolutely. Where our needs and basic wants are met, that is even instructed as well as expected. All right? It's something we should believe God for.
 
 Matthew 6 talks about that. Does it necessitate excess wealth, prosperity? No, is he against it? Not at all.
 
-In fact, your natural productiveness can lead to that without even your um you know, intended ambition for it. It can just lead to that. You are working on the right things. You happen to be in the right spaces and your productivity without trying to go for something leads to very high level of wealth.
+In fact, your natural productiveness can lead to that without even your you know, intended ambition for it. It can just lead to that. You are working on the right things. You happen to be in the right spaces and your productivity without trying to go for something leads to very high level of wealth.
 
 But sometimes you can be intentional about it and that's not wrong. You can have ambition of your own. You can use this world without misusing it. You have the right to do that and it can lead to wealth and prosperity.
 
@@ -101,7 +101,7 @@ What is instructing and expecting is our natural welfare. We should be productiv
 
 That's how the heavenly Father feeds them alongside His favor. Very important. Your productivity is primary in scripture alongside God's favor. All right, so that said, going forward in the subsequent episodes, we'll be looking at what's it called?
 
-Favor across different instances awesomely. We'll be seeing the example of Hagar in Genesis 16. We'll get to Joseph, Jacob, Joseph, etc. You know, all the way down and see how God's favor works in our lives across different areas including our spiritual assignment, our natural assignment, um our relationships.
+Favor across different instances awesomely. We'll be seeing the example of Hagar in Genesis 16. We'll get to Joseph, Jacob, Joseph, etc. You know, all the way down and see how God's favor works in our lives across different areas including our spiritual assignment, our natural assignment, our relationships.
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. &gt;&gt; We trust you were blessed by [music] episode.
 

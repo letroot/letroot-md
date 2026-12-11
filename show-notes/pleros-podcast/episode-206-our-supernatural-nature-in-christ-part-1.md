@@ -17,20 +17,20 @@ Let's get right into it. Welcome back to the Pleros podcast. This is your daily 
 
 Again, we are looking at our supernatural nature in Christ. Now, you recall that the general thrust of this podcast has been to help us fulfill God's purpose. We have already identified precisely what God's purpose is as he has revealed it to us in his word. And we have submitted that God's purpose is sonship.
 
-That is God wants us as his child as well as as his heirs. And as children of God, he wants us to fellowship with him, to walk in his nature and character in our relationships, you know, and engagements on earth. Also, he wants us to carry out the assignments that he has allotted to us as his heirs, especially our spiritual and natural assignments. Now, with these in mind about God's purpose for our lives, we have begun studying how we fulfill that purpose.
+That is God wants us as his child as well as his heirs. And as children of God, he wants us to fellowship with him, to walk in his nature and character in our relationships, you know, and engagements on earth. Also, he wants us to carry out the assignments that he has allotted to us as his heirs, especially our spiritual and natural assignments. Now, with these in mind about God's purpose for our lives, we have begun studying how we fulfill that purpose.
 
 
 
 ## The Supernatural Reality of the New Life
 
 
-We said it takes spiritual growth to fulfill God's purpose. Um and we have seen how growth happens. It happens on the mind because our nature is already our spirit is already in a complete, perfect, and divine state. So, spiritual growth happens on our mind.
+We said it takes spiritual growth to fulfill God's purpose. And we have seen how growth happens. It happens on the mind because our nature is already our spirit is already in a complete, perfect, and divine state. So, spiritual growth happens on our mind.
 
-We saw the nature of the human mind, the seven aspects of our mind, and where spiritual growth precisely happens. We can see spiritual growth happens in our conviction as well as our consciousness or hidden man. Um but more precisely spiritual growth happens to our hidden man or hidden man. So, it's one thing that you have the conviction of whatever truth you found in God's word.
+We saw the nature of the human mind, the seven aspects of our mind, and where spiritual growth precisely happens. We can see spiritual growth happens in our conviction as well as our consciousness or hidden man. But more precisely spiritual growth happens to our hidden man or hidden man. So, it's one thing that you have the conviction of whatever truth you found in God's word.
 
 It's another thing entirely that you are growing in the light of that conviction. And we saw several texts of scripture that showed us the possibility of one having a conviction that they are not growing in. One example was Romans 6. You could know, you know, that the old man has been crucified and done away with, yet you might not be growing and walking in that light.
 
-James 1 as well. Could be a hearer of the word who has seen himself in a mirror and is persuaded of it, yet you might not be standing on it and walking in it. So, the fact that you have conviction does not automatically translate to growth and walk in in that conviction. So, having seen spiritual growth and seen I haven't seen how it happens, our concern was what exactly are we supposed to grow in?
+James 1 as well. Could be a hearer of the word who has seen himself in a mirror and is persuaded of it, yet you might not be standing on it and walking in it. So, the fact that you have conviction does not automatically translate to growth and walk in that conviction. So, having seen spiritual growth and seen I haven't seen how it happens, our concern was what exactly are we supposed to grow in?
 
 
 
@@ -39,7 +39,7 @@ James 1 as well. Could be a hearer of the word who has seen himself in a mirror 
 
 What knowledge are we supposed to have as our conviction and, you know, as our stand? So, we need to know what we meant to know, what we are meant to be persuaded of, what we are meant to hold as conviction, but more than that, what we are meant to be strengthened in. With that question hanging in the air, we gave one answer to the question. What we are meant to grow in is the reality of the life that God offered to man at the beginning and has been brought back to us at redemption.
 
-So, that life is what God wanted us to have as well as grow and walk in from inception. That's what was offered to man. Because it this life was brought back to us via the redemption from sin, the life is now called the newness of life um as opposed as you might say to the wholeness of death, which is what man initially chose by rejecting God's purpose. So, the text that particularly describes this life with the determining illness of life is Romans and chapter 6.
+So, that life is what God wanted us to have as well as grow and walk in from inception. That's what was offered to man. Because it this life was brought back to us via the redemption from sin, the life is now called the newness of life as opposed as you might say to the wholeness of death, which is what man initially chose by rejecting God's purpose. So, the text that particularly describes this life with the determining illness of life is Romans and chapter 6.
 
 And you might want to see that. Romans chapter 6. When Paul was answering a lingering question about what Christ has accomplished that the justification and forgiveness of sins that we have. Since it takes sin for the work of redemption to be done for his forgiveness to flow towards or does it mean that we ought to stay in sin to continue to have that grace work towards us?
 
@@ -52,7 +52,7 @@ Well, it shows the nature of God's grace. It works so absolutely that it not onl
 
 So, in Romans 6:1 it says, "What shall we say then? Shall we continue in sin that grace may abound?" Remember, grace it wasn't understood to abound because man was under sin and had sins. So, the natural question is, do we stay there for grace to continue abounding? But his answer is not possible because the grace that abounded not only addressed sin completely and entirely, but also affected, you might want to say the sin nature of the flesh.
 
-He says, "Certainly not. How shall we die to sin live any longer in it?" So, the entire reign of sin we are said to be dead to it. Or do you not know that as many of us as were baptized into Christ were baptized into his death? Therefore, we were were buried with him through baptism into death, that just as Christ was raised from the dead by the glory of the Father, even so we should walk in the newness of life.
+He says, "Certainly not. How shall we die to sin live any longer in it?" So, the entire reign of sin we are said to be dead to it. Or do you not know that as many of us as were baptized into Christ were baptized into his death? Therefore, we were buried with him through baptism into death, that just as Christ was raised from the dead by the glory of the Father, even so we should walk in the newness of life.
 
 So, what Christ has done is to bring us into this entirely new life that he wants us to walk in. So, that's what we are meant to grow in this new life. Now, what we have done in this new life. Now, what we have done is having understood this life and seen that this life entails external as well as internal realities, we have spent much of our time explaining the external realities of this new life as well as the internal realities of this new life.
 
@@ -63,13 +63,13 @@ You may recall that we saw part of the external realities of this new life inclu
 ## Favor and Angelic Ministry
 
 
-Okay, so we saw that healing, preservation, and favor are external realities of the new life in Christ or the life that God offered to man at the beginning. Um then, we began to look at the internal realities of this new life. There are other things to look at about the new life besides the external realities and internal, I'll get to that later. But, we have been looking at the internal realities of this new life and we have seen our righteous nature in Christ, and we're using the word nature specifically to show that these internal realities are the very constitution that we have.
+Okay, so we saw that healing, preservation, and favor are external realities of the new life in Christ or the life that God offered to man at the beginning. Then, we began to look at the internal realities of this new life. There are other things to look at about the new life besides the external realities and internal, I'll get to that later. But, we have been looking at the internal realities of this new life and we have seen our righteous nature in Christ, and we're using the word nature specifically to show that these internal realities are the very constitution that we have.
 
 They are who we are. You know, the way we can talk about ourselves as human beings, that's just who we are. It's the same way when we say we have this nature, we are partakers of divine nature. This is who we are essentially.
 
 It is our very makeup and our very constitution. The word for nature means exactly that. Now, we saw our righteous nature in Christ, which sort of is sort of tautological when we're talking about the new life because righteousness is really about life. But we made the point about righteousness and from your moral standpoint and how we do have this righteous nature.
 
-Where where we are designed by nature to do the things that are of God's nature and which is life, of God's nature and which is life, light, truth, order. We are to do things that are primary existentially. Having seen that we proceeded in our study to see our love nature in Christ and that's what we just examined. Now, presently we are looking at our supernatural nature in Christ.
+Where we are designed by nature to do the things that are of God's nature and which is life, of God's nature and which is life, light, truth, order. We are to do things that are primary existentially. Having seen that we proceeded in our study to see our love nature in Christ and that's what we just examined. Now, presently we are looking at our supernatural nature in Christ.
 
 
 
@@ -89,7 +89,7 @@ It's not a system that the Gentiles were under by default, but it's a system tha
 ## The Spirit as the Power of the New Life
 
 
-All right, just me to and Christ, you get more details on that if you take the Pleros's Perfecting Course on um the website pleroma.org. Um but because of the complexity now at this stage, um maybe later on the podcast, who knows. So, there's the newness of life we've come into and it is powered by the newness of the spirit. There's the oldness of death and one can walk in it under the system of the oldness of the letter, which is described as a bondage here.
+All right, just me to and Christ, you get more details on that if you take the Pleros's Perfecting Course on the website pleroma.org. But because of the complexity now at this stage, maybe later on the podcast, who knows. So, there's the newness of life we've come into and it is powered by the newness of the spirit. There's the oldness of death and one can walk in it under the system of the oldness of the letter, which is described as a bondage here.
 
 So, he said we should now serve in the newness of the spirit, not in the oldness of the letter. We have been delivered from the law. He sees it as a negative here. So, something is clear.
 
@@ -104,7 +104,7 @@ We saw that from right from when we saw the external realities of the new life, 
 
 Give life is one word, zoopureo, which is to make alive, you know, to give life to our mortal bodies or make alive our mortal bodies by the spirit that dwells in us. So, the reality of the new life is so that it is powered by the spirit. Healing happens by the spirit. You know, incorruption in matter for which we have preservation in this age is also powered by the spirit alongside the ministry of angels.
 
-favor is also powered by the spirit alongside the ministry of angels. Um and that's so important for us to know. So, all these things happen by the spirit. Righteousness itself happens by the spirit.
+favor is also powered by the spirit alongside the ministry of angels. And that's so important for us to know. So, all these things happen by the spirit. Righteousness itself happens by the spirit.
 
 It happens by the spirit. It's because we have received the spirit that we now have that righteous nature. And the same thing is true of love. You remember we saw 1 John and I'm going to go to that where it tells us about eternal life abiding in us.
 

@@ -78,7 +78,7 @@ We've also seen Colossians 3 as well. We've seen James 1:9–10. We've seen 1 Co
 
 Again, it's not true that God's word says nothing about self-esteem. On contrary, it's one of the major themes. That's why you see a lot about lowly glory because when they're speaking of the riches of his glory, it's about esteem. You are now being lowly in terms of the natural particularly where someone has a superiority complex. It's about esteem. 
 
-The way we treat our esteem based on on our natural standing and the way we treat our esteem based on spiritual reality. What that means within the faith and what that means in our humanity generally. 
+The way we treat our esteem based on our natural standing and the way we treat our esteem based on spiritual reality. What that means within the faith and what that means in our humanity generally. 
 
 ## Genesis 1 as a Foreknowledge Account
 
@@ -94,7 +94,7 @@ And you can see this because it starts with God's creation. God created the heav
 
 Then we see later be stars and the firmaments of heaven. We see all the animate life in the on the land and the sea and in the air. Then finally we see animate life on earth including man. But when we get to man here, you can see a redemption account here and original creation, a deviation in that creation, death, darkness, evil, then a redemption starts to play out like a bit of light all the way down. 
 
-So when we get to man, what is being said about man himself is also within the purview of redemption, but it's baked into it is also an original creation. This is how man originally is made. This is now what is being done as well as within this all redemptive account that is is being told here. 
+So when we get to man, what is being said about man himself is also within the purview of redemption, but it's baked into it is also an original creation. This is how man originally is made. This is now what is being done as well as within this all redemptive account that is being told here. 
 
 ## Made in God’s Image and Likeness
 
@@ -104,9 +104,9 @@ So in Genesis 1:26 it says, "Then God said, Let us make man in our image after o
 
 And like I pointed out I believe in the earlier episode, there can be a lot of debates about how we see image and likeness, but let's start with the way the words are used Likeness is always used for similitude, something that is similar, whilst image is generally used for exactitude. 
 
-And this is probably the simplest way we can explain it. So likeness is for similitude, two things that are similar. For example, if if you say, "Oh, that person looks like that other person." 
+And this is probably the simplest way we can explain it. So likeness is for similitude, two things that are similar. For example, if you say, "Oh, that person looks like that other person." 
 
-Let's assume you see someone say, "Oh, that person looks a lot like so-and-so person." Let's say Mr. A. And and the person say, "Yeah, it looks a lot like Mr. A." And then the person passes by the person that you say looks like Mr. A, let's say Mr. B, passes by and like, "Oh, that looks so alike, but he's not Mr. A." But that's similitude, right? 
+Let's assume you see someone say, "Oh, that person looks a lot like so-and-so person." Let's say Mr. A. And the person say, "Yeah, it looks a lot like Mr. A." And then the person passes by the person that you say looks like Mr. A, let's say Mr. B, passes by and like, "Oh, that looks so alike, but he's not Mr. A." But that's similitude, right? 
 
 But it could be the case that the person passes you by and realize that oh, it's even Mr. A. Now, you've moved from that person looks like and now it is the exact person in question that you're talking about. And this is how image and likeness kind of works. 
 
@@ -114,7 +114,7 @@ But it could be the case that the person passes you by and realize that oh, it's
 
 One has the idea of similitude. You'll see text that will talk about likeness, like the angels were in the likeness of men and oh, an angel actually being was in the likeness of a man. I think that's Daniel 10 now. In the likeness of a man. Many texts where the idea of likeness, design, fashion, it looks like something. 
 
-But image often is the idea of exactitude, like whose image is on this, like we see about Caesar in the New Testament text. I know I'm I'm talking about the Old Testament text here, but in the New Testament text we see whose image is on this and it's like saying someone's picture and say oh, that is this person I'm telling you about. This is the exact person I'm talking about. That's Caesar's image, it's the exact person. 
+But image often is the idea of exactitude, like whose image is on this, like we see about Caesar in the New Testament text. I know I'm talking about the Old Testament text here, but in the New Testament text we see whose image is on this and it's like saying someone's picture and say oh, that is this person I'm telling you about. This is the exact person I'm talking about. That's Caesar's image, it's the exact person. 
 
 So, this is not like Caesar. You could see a one human being and say that human being is like another human being, but it's a completely different case where I'm saying this is exactly the person I am talking about. 
 
@@ -130,7 +130,7 @@ And particularly when we get to the New Testament text, they tend to use the ide
 
 Time has run on us and I don't want us to take too long here, but we're going to pick it up from here when we look we continue our study on estimation. We would make a point even though here, like I said, people can have debates and different opinions, but we'll take a position on this that we're going to build up from. 
 
-In the beginning what was esteem was put on man. In the beginning, what happened to that? If he made us in his image and his likeness or in his likeness to be in his image, what happened where we now start to see even within biblical record and sometimes could and unquote officially so, people being treated without that sense of equal esteem, equal worth and worth across scripture. Not just as a matter of responsibility, as a matter of those differences we we need to ask questions about that and appreciate the esteem God expects us to have of ourselves across gender, race, and class. 
+In the beginning what was esteem was put on man. In the beginning, what happened to that? If he made us in his image and his likeness or in his likeness to be in his image, what happened where we now start to see even within biblical record and sometimes could and unquote officially so, people being treated without that sense of equal esteem, equal worth and worth across scripture. Not just as a matter of responsibility, as a matter of those differences we need to ask questions about that and appreciate the esteem God expects us to have of ourselves across gender, race, and class. 
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. 
 

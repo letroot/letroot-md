@@ -38,21 +38,21 @@ The fruit of the light is in all goodness, righteousness, and truth, finding out
 
 ## So, three ways we could see darkness, we could see darkness in...
 
-So, three ways we could see darkness, we could see darkness in beliefs, we could see darkness in uh conducts, we could see darkness in nature. And in nature, we're speaking to mortality and incorruption, which is contrary to God's full intention of immortality and incorruption. All right.
+So, three ways we could see darkness, we could see darkness in beliefs, we could see darkness in conducts, we could see darkness in nature. And in nature, we're speaking to mortality and incorruption, which is contrary to God's full intention of immortality and incorruption. All right.
 
-## Now, having those details in mind, we have to uh we have...
+## Now, having those details in mind, we have to we have...
 
-Now, having those details in mind, we have to uh we have to go further in our explanation to see what else do we need to know about the reality of darkness? So, we know darkness shows up in beliefs, darkness shows up in our spiritual nature. You were once darkness, now you are light in the Lord. You were dead in trespasses and sins, you have been made alive in Christ. Right?
+Now, having those details in mind, we have to we have to go further in our explanation to see what else do we need to know about the reality of darkness? So, we know darkness shows up in beliefs, darkness shows up in our spiritual nature. You were once darkness, now you are light in the Lord. You were dead in trespasses and sins, you have been made alive in Christ. Right?
 
 Darkness shows up in conducts, character, morality. Darkness [snorts] shows up in nature, mortality and incorruption. Right? And corruption, I'm sorry. Messiah and corruption darkness shows up there.
 
-But darkness also can show in activities, supernatural works. There can be supernatural works of darkness. Just like there can be supernatural works of light, there can be supernatural works of darkness. Uh and we want to see a couple of texts to just establish that we can't see all the text that it's possible for people to function in the supernatural world from the point of darkness. Like people can function in the supernatural world from the point of light.
+But darkness also can show in activities, supernatural works. There can be supernatural works of darkness. Just like there can be supernatural works of light, there can be supernatural works of darkness. And we want to see a couple of texts to just establish that we can't see all the text that it's possible for people to function in the supernatural world from the point of darkness. Like people can function in the supernatural world from the point of light.
 
-One of the core texts in this regard that may help us is 2 Thessalonians and in chapter 2. Um I know in some episodes earlier we referenced 1 Corinthians and we'll be back there. That people can actively participate in darkness. Like people can participate in light, they can fellowship or worship in darkness like they can do the same in light.
+One of the core texts in this regard that may help us is 2 Thessalonians and in chapter 2. I know in some episodes earlier we referenced 1 Corinthians and we'll be back there. That people can actively participate in darkness. Like people can participate in light, they can fellowship or worship in darkness like they can do the same in light.
 
 ## Now, in 2 Thessalonians and in chapter 2, Paul was describing humanity...
 
-Now, in 2 Thessalonians and in chapter 2, Paul was describing humanity under sin. And he mentions how that those who are of sin can function in supernatural signs as well. 2 Thessalonians 2, I'll read from verse 9. It says the coming of the lawless one even though that is italicized, but from the pretext he was talking about the lawless one. Um and the there you could argue the word coming there to be present because it's parousia as those two implications.
+Now, in 2 Thessalonians and in chapter 2, Paul was describing humanity under sin. And he mentions how that those who are of sin can function in supernatural signs as well. 2 Thessalonians 2, I'll read from verse 9. It says the coming of the lawless one even though that is italicized, but from the pretext he was talking about the lawless one. And the there you could argue the word coming there to be present because it's parousia as those two implications.
 
 ## So, we can say the coming of the present one, the presence...
 
@@ -68,11 +68,11 @@ All right, so it says the coming of the lawless one is according to the working 
 
 ## We see that there can be the working of signs, wonders from...
 
-We see that there can be the working of signs, wonders from falsehood, you know, across scripture. You might want to talk about the Egyptian in Moses' day. They he threw down his rod. They threw threw down theirs and theirs gets swallowed up. And on and on and on.
+We see that there can be the working of signs, wonders from falsehood, you know, across scripture. You might want to talk about the Egyptian in Moses' day. They he threw down his rod. They threw down theirs and theirs gets swallowed up. And on and on and on.
 
 ## Now, sometimes I can't almost be careful
 
-Now, sometimes I can't almost be careful. There's a way we can make a case for limited knowledge, ignorance in some places more than a fixed unbelief and um the unbelief leading to the practices that we have that we have that we see done, which can be the case where there are people who are notably known for functioning in the supernatural from the lie. Um another example of such a person would be Acts 19, chapter 13. We see the man Elymas, man Elymas in verse 6. And when they had gone through the island of Paphos, they found a certain sorcerer, a false prophet. So you can see this is someone that would have been known for speaking revelatory So I'm speaking revelation, having revelatory operations, supernatural revelatory operations in his life.
+Now, sometimes I can't almost be careful. There's a way we can make a case for limited knowledge, ignorance in some places more than a fixed unbelief and the unbelief leading to the practices that we have that we have that we see done, which can be the case where there are people who are notably known for functioning in the supernatural from the lie. Another example of such a person would be Acts 19, chapter 13. We see the man Elymas, man Elymas in verse 6. And when they had gone through the island of Paphos, they found a certain sorcerer, a false prophet. So you can see this is someone that would have been known for speaking revelatory So I'm speaking revelation, having revelatory operations, supernatural revelatory operations in his life.
 
 ## So, he's called a false prophet, a selling sorcerer
 
@@ -80,11 +80,11 @@ So, he's called a false prophet, a selling sorcerer. All right. A Jew's name was
 
 ## So, we see someone known with power, signs, lying wonders like this
 
-So, we see someone known with power, signs, lying wonders like this. Now, of course, some of them, you know, can um be found in this deception as deceived themselves and accept the truth as we see with the case of um Simon the sorcerer, Acts chapter 8. Um some can can insist to function in this way in darkness.
+So, we see someone known with power, signs, lying wonders like this. Now, of course, some of them, you know, can be found in this deception as deceived themselves and accept the truth as we see with the case of Simon the sorcerer, Acts chapter 8. Some can insist to function in this way in darkness.
 
 ## So, there is such a thing as functioning in darkness, right
 
-So, there is such a thing as functioning in darkness, right? As functioning in the supernatural from the point of darkness. You can also see this in Acts chapter 16, where Paul was in Philippi and there was this lady in bondage um to darkness and you know, Acts chapter 16, and I'll read from verse 16.
+So, there is such a thing as functioning in darkness, right? As functioning in the supernatural from the point of darkness. You can also see this in Acts chapter 16, where Paul was in Philippi and there was this lady in bondage to darkness and you know, Acts chapter 16, and I'll read from verse 16.
 
 ## Now, it happened as we went to pray, a certain a certain...
 
@@ -104,19 +104,19 @@ So, it's important that we understand that when we speak of darkness, darkness n
 
 ## So, humanity that had found itself origin by rejecting God's purpose under...
 
-So, humanity that had found itself origin by rejecting God's purpose under the bondage of darkness affecting our beliefs, affecting our spiritual nature, affecting our conduct. That bondage of darkness affected our beliefs, our spiritual nature, our conduct, affects affected our ongoing states, you know, in the in in in the in nature, mortality, incorruption, right? But also affects the kind of interaction we have with these spiritual entities that are behind the scenes. The kind of interaction that was ongoing with these spiritual entities that are behind the scenes, that are in the heaven upon the earth. I mean, in the in the heavenly world that overlaps this world, which we explained under fellowship, our status before God.
+So, humanity that had found itself origin by rejecting God's purpose under the bondage of darkness affecting our beliefs, affecting our spiritual nature, affecting our conduct. That bondage of darkness affected our beliefs, our spiritual nature, our conduct, affects affected our ongoing states, you know, in the in the in nature, mortality, incorruption, right? But also affects the kind of interaction we have with these spiritual entities that are behind the scenes. The kind of interaction that was ongoing with these spiritual entities that are behind the scenes, that are in the heaven upon the earth. I mean, in the in the heavenly world that overlaps this world, which we explained under fellowship, our status before God.
 
 ## So, important that we recognize that these things are part of Bible...
 
-So, important that we recognize that these things are part of Bible truth and to be accepted as part of existential truth and can be known experientially as well to be the case. Okay, so, I will say that one of the text we went to to show how this interaction happens is in worship or fellowship that happens in darkness. The way we can have fellowship with the Father in prayer, activities of worship and fellowship from the point of falsehood, from the point of darkness, can mean interaction with these personalities that are of the other side. Okay?
+So, important that we recognize that these things are part of Bible truth and to be accepted as part of existential truth and can be known experientially as well to be the case. Okay, so, I will say that one of the text we went to show how this interaction happens is in worship or fellowship that happens in darkness. The way we can have fellowship with the Father in prayer, activities of worship and fellowship from the point of falsehood, from the point of darkness, can mean interaction with these personalities that are of the other side. Okay?
 
 ## Let's see some text to establish this
 
 Let's see some text to establish this. We saw 1 Corinthians and in chapter 10 and verse 18, Paul speaking says, "Observe Israel after the flesh are not those who eat the sacrifices partakers of the altar?" What then am I saying? That an idol is anything or what is offered to an idol anything? Of course, because in Paul's theology the figure externally does not mean anything. But it was like, "Oh, the fact that a figure externally doesn't mean anything and I've told you that and you can go and celebrate with them and it also means nothing." Is not that I also told you that they are not real personalities behind the scenes that people interact with and that can affect them negatively or significantly, whichever one because some people they might not consider it negative. In layman's experience, he may not consider it bondage. It may be what he wants to experience, unlike the lady in Acts 16.
 
-## All right, so um He says, "What am I saying then
+## All right, so He says, "What am I saying then
 
-All right, so um He says, "What am I saying then? That idol is anything or what is offered to an idol anything? Rather, the things which the Gentiles sacrifice, they sacrifice to demons and not to God." So, he's pointing out these other personalities, entities that exist in the spiritual world, in the heavenly world. And I do not want you to have fellowship with demons. You cannot drink of the cup of Lord and the cup of demons.
+All right, so He says, "What am I saying then? That idol is anything or what is offered to an idol anything? Rather, the things which the Gentiles sacrifice, they sacrifice to demons and not to God." So, he's pointing out these other personalities, entities that exist in the spiritual world, in the heavenly world. And I do not want you to have fellowship with demons. You cannot drink of the cup of Lord and the cup of demons.
 
 You cannot partake of the Lord's table and the table of demons. Or do we provoke the Lord to jealousy? Are we stronger than he?" You know, we could also see some other texts about the fact that there are these spiritual entities, personalities behind the scenes like Ephesians chapter 6 and verse 12, then Ephesians chapter 2.
 

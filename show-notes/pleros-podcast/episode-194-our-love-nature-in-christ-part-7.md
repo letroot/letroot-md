@@ -90,7 +90,7 @@ We are born of God to walk in righteousness and to walk in love. Now, of course,
 
 That will be against truth and that confers no advantage of life to them. That's just a case of someone being irresponsible. In fact, if you are working in love towards them as well, beyond just working in righteousness as a matter of truth, you should seek for them to grow through the process.
 
-Okay? Love is emphasized and I want to start looking at the expressions of love, but very quickly, I want us to see Ephesians 4 and verse um 24. Right after I said we should put on the new man created according to God in righteousness and holiness of truth.
+Okay? Love is emphasized and I want to start looking at the expressions of love, but very quickly, I want us to see Ephesians 4 and verse 24. Right after I said we should put on the new man created according to God in righteousness and holiness of truth.
 
 We should put on the new man created according to God in righteousness and holiness of truth. You can get the sense now where I seen he wants to tell us about righteousness, but what are the things he begins to speak about when he talks about righteousness? You know a lot of things he says are things that pertain to relational righteousness.
 

@@ -21,7 +21,7 @@ We are presently looking at how to effect healing, which we have seen is by fait
 
 So, it's would be effected by the Lord at his coming. But then it is crystal clear from the teaching of the word and even especially from the teaching of the Lord Jesus himself that healing is available today in the newness of life. And we've had to explain that this is without prejudice to natural healing, which we must embrace if we are walking in all of God's word because there are certain things you do regularly that part of embracing natural healing. The fact that you brush your teeth, you take your bath.
 
-All of these are taking advantage of the things available in the world for our good, for our life, for our health. Albeit, we need supernatural healing. First as a defense. Exodus 15:26, I will not put any of these sicknesses on you, which were put on the um Egyptians, for I am the Lord your healer.
+All of these are taking advantage of the things available in the world for our good, for our life, for our health. Albeit, we need supernatural healing. First as a defense. Exodus 15:26, I will not put any of these sicknesses on you, which were put on the Egyptians, for I am the Lord your healer.
 
 There is healing as a defense. There is healing as a response, primary and joint response to sickness and disease. And then there is healing as the only solution in some instances. This is why supernatural healing or healing in the newness of life must not be ignored.
 
@@ -39,17 +39,17 @@ He says, "According to your faith be it unto you." So, very clearly you part of 
 
 Any of them would still be communicating the same truth. Healing is available and it is effected by faith. And we've also seen that the faith that effects healing can be the faith of the minister, the recipient, and even third parties. It was the centurion's faith that was at work, at play for his servant.
 
-It was the Syrophoenician woman's faith that was at play for her daughter. You know, Okay. So, that's part the third parties. For the woman who was healed of the issue of blood, you were a faith that was at at play for herself.
+It was the Syrophoenician woman's faith that was at play for her daughter. You know, Okay. So, that's part the third parties. For the woman who was healed of the issue of blood, you were a faith that was at play for herself.
 
-Then in the instance of the man in Matthew 17 who had an epileptic child, it was the Lord's faith that was at play for both the man and the child. Uh the man Let's look at Mark's Mark Mark's Mark's account, Mark 9. We have seen Matthew's accounts. uh episodes. So, let's see Mark's accounts in Mark chapter 9 and verse Mark chapter 9 and verse um 19.
+Then in the instance of the man in Matthew 17 who had an epileptic child, it was the Lord's faith that was at play for both the man and the child. The man Let's look at Mark's Mark Mark's Mark's account, Mark 9. We have seen Matthew's accounts. Episodes. So, let's see Mark's accounts in Mark chapter 9 and verse Mark chapter 9 and verse 19.
 
 The Lord had just gone to pray. He had had the experience at the Mount of Transfiguration. And then he came down and saw the whole commotion going on and he was wondering what's happening. Then people answered and said, "Lord or teacher, there someone has brought this condition but your disciples were not able to deal with it." And he said, "Oh, faithless generation, how long shall I be with you?
 
-How long shall I bear with you? Bring him to me." I mean, there is no doubt he's he's putting the blame squarely at this instance on the ministers. And they brought him to him. And when he saw him immediately, the spirit convulsed him and he fell on the ground and wallowed, foaming at his mouth.
+How long shall I bear with you? Bring him to me." I mean, there is no doubt he's putting the blame squarely at this instance on the ministers. And they brought him to him. And when he saw him immediately, the spirit convulsed him and he fell on the ground and wallowed, foaming at his mouth.
 
 And he asked his father, saying, "How long has this been happening to him?" And he said, "From childhood." He said it has been happening from childhood. And often he's thrown both into the fire and into the water to destroy him. But if you can do anything, have compassion on us and help us. And look at the Lord's response here.
 
-The Lord tries to teach him or train him. He says, "If you can believe, he he turns it on him. He's moving it to the the recipient or the third party. He's moving it to the father of the child.
+The Lord tries to teach him or train him. He says, "If you can believe, he turns it on him. He's moving it to the recipient or the third party. He's moving it to the father of the child.
 
 
 ## The Tension Between Belief and Unbelief
@@ -58,21 +58,21 @@ If you can believe, all things are possible to him who believes." And immediatel
 
 And he became as one dead. So, many said he was dead. But he took him by the hand and lifted him up and he arose. Glory to God.
 
-So, we see the the faith of the ministers, the disciples, they were rebuked by the Lord for their faithlessness. The third party and the recipients were not there or were not all that there. And the Lord had to minister. So, this one instance of the minister's faith as there are several.
+So, we see the faith of the ministers, the disciples, they were rebuked by the Lord for their faithlessness. The third party and the recipients were not there or were not all that there. And the Lord had to minister. So, this one instance of the minister's faith as there are several.
 
 You can look at like Acts chapter 3. It was the minister's faith at play, not the recipient's. We have no mention of the man having any faith whatsoever. He just wanted money.
 
-Now, having said that, we then have to ask, "What is this faith exactly that effects healing as the Lord taught so that we can be aware of it and we can walk in it as well?" We We said it's important to separate the commentaries of the Lord on faith from his teaching on faith. And there were more commentaries than there were teachings. As far as Matthew's account goes, there were only two teachings on faith. Of course, we can have some understanding of faith from the commentaries and the accounts and the narrative and the experiences.
+Now, having said that, we then have to ask, "What is this faith exactly that effects healing as the Lord taught so that we can be aware of it and we can walk in it as well?" We said it's important to separate the commentaries of the Lord on faith from his teaching on faith. And there were more commentaries than there were teachings. As far as Matthew's account goes, there were only two teachings on faith. Of course, we can have some understanding of faith from the commentaries and the accounts and the narrative and the experiences.
 
-But the Lord himself teaching on faith would be Matthew 17 and then Matthew 21. We have seen those two accounts. What I want to do is to show us other accounts that might be regarded as teachings by the Lord on faith. Um that would be Luke 17 where they asked the Lord, "Increase our faith." And there have been different interpretations to the response that the Lord gave.
+But the Lord himself teaching on faith would be Matthew 17 and then Matthew 21. We have seen those two accounts. What I want to do is to show us other accounts that might be regarded as teachings by the Lord on faith. That would be Luke 17 where they asked the Lord, "Increase our faith." And there have been different interpretations to the response that the Lord gave.
 
 But if you read through his response, what he said when they asked him in Luke 17 and verse 5, "Increase our faith." He said, "If you have faith as a mustard seed, you can say to this mulberry tree, 'Be pulled up by the roots and be planted in the sea.' And it would obey you." That was his response. It doesn't seem like it made It might almost seem to you like he was not answering their question. Then he simply goes on to talk about a servant doing his work and not getting any commendation for it and not being bothered about it because he's meant to just do his work. Well, I will say that what seems most plausible, at least to me, from the text is the Lord is saying, "Just exercise faith and it increases." And that's why he keeps using this idea of a seed.
 
-That faith increases in its use, in its exercise, or in our stand in faith. And here I'll already be going into some explanation. It would seem as though he's saying, "At whatever degree faith is, if it is exercised, used, and you are standing in faith, it would increase." Now, the choice of of of comparison that the Lord makes when he says, "Faith as a mustard seed." The choice of using a seed or even a mustard seed should not be strange to us because very consistently the Lord uses seed to talk about the kingdom and he says, "Seeds grow to bring forth fruit." In fact, if we're looking at Luke's account in Luke chapter 8 where he told the parable of the sower, in Luke 8 at the when we get to the soil that was the right soil, he said, "The ones that fell on good ground are those having heard the word with a noble and good heart. Keep it and bear fruit with patience.
+That faith increases in its use, in its exercise, or in our stand in faith. And here I'll already be going into some explanation. It would seem as though he's saying, "At whatever degree faith is, if it is exercised, used, and you are standing in faith, it would increase." Now, the choice of comparison that the Lord makes when he says, "Faith as a mustard seed." The choice of using a seed or even a mustard seed should not be strange to us because very consistently the Lord uses seed to talk about the kingdom and he says, "Seeds grow to bring forth fruit." In fact, if we're looking at Luke's account in Luke chapter 8 where he told the parable of the sower, in Luke 8 at the when we get to the soil that was the right soil, he said, "The ones that fell on good ground are those having heard the word with a noble and good heart. Keep it and bear fruit with patience.
 
 They keep it and bear fruit with patience. All right. So, and keeping the seed is not an inactive thing this case. It's your holding fast to God's word.
 
-It's your standing on God's word. So, uh Luke 17 we can say the exercise use or stand of faith increases faith. The exercise of faith, the use of faith, or the stand of faith increases faith. There's one commentary we have not looked at.
+It's your standing on God's word. So Luke 17 we can say the exercise use or stand of faith increases faith. The exercise of faith, the use of faith, or the stand of faith increases faith. There's one commentary we have not looked at.
 
 It's in Luke 17 and verse 19. This was the account of the lepers and Jesus answered and said, "Were there not 10 cleansed? But there are nine. Where Were there not found Where they are not found who returned to give glory to God except this foreigner?" And he said, "Arise, go your way.
 
@@ -82,7 +82,7 @@ Mark 11, what did the Lord teach on faith? The faith that effects results. Mark 
 
 In other accounts we have been looking at, we are looking at the effect of the new life on our bodies. So, what it did to the fig tree is an effect of life on matter. And what we see healings happening to the body is the effect of life on our bodies. So, I'm just going to read what he said.
 
-When they saw the effect of the power of God, the life of God on the cosmos, they said in verse 22, "So, Jesus answered and or rather, I'll read from verse 21. Peter remembering said to him, 'Rabbi, look the fig tree which you cursed has withered away.'" And so, Jesus answered and said to him, "Have faith in God. Assuredly I say to you, whoever says to this mountain, 'Be removed and be cast into the sea,' and there is no doubt in his heart, but believes uh the things which he says will be done, he will have whatever he says. Therefore, I say to you, whatever things you ask when you pray, believe you receive them and you would have them." So, here again in Mark 11, we can see the same teaching on faith by the Lord.
+When they saw the effect of the power of God, the life of God on the cosmos, they said in verse 22, "So, Jesus answered and or rather, I'll read from verse 21. Peter remembering said to him, 'Rabbi, look the fig tree which you cursed has withered away.'" And so, Jesus answered and said to him, "Have faith in God. Assuredly I say to you, whoever says to this mountain, 'Be removed and be cast into the sea,' and there is no doubt in his heart, but believes the things which he says will be done, he will have whatever he says. Therefore, I say to you, whatever things you ask when you pray, believe you receive them and you would have them." So, here again in Mark 11, we can see the same teaching on faith by the Lord.
 
 You say to the mountain, "Be removed be cast in sea." You don't doubt in your heart, but you believe that the things which you say will be done, you will have whatsoever he says. Let's quickly point out something here. Faith is not a magic wand for anything you want because faith has a context. You remember we are saying that immortality and incorruption would only be effected by the Lord at the end.
 

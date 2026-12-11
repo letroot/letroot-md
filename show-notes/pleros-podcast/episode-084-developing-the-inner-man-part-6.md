@@ -36,7 +36,7 @@ And he will switch descriptions. He will move from the tree and fruit descriptio
 
 So you are only going to be able to spend from the deposits that you have made. What are you depositing on your heart? Is out of that deposit that you are going to spend. That's so important. You remember this same idea is seen in that Matthew 15 text. Now in Genesis 1, this seed concept or which extends to the tree concept and the fruit concept is seen in Genesis 1 11 and 12. 
 
-So he talked about out of the ground there should come forth fruit trees bearing fruit. And it's not like it's the ground itself producing the fruit trees is that there is a seed. So he said the the ground should bring forth fruit trees bearing fruit whose seed is in itself. And that's just tell you that the seed must be in the ground to bring forth the tree, bringing for the fruit and then there's the seed in itself on and on and on. 
+So he talked about out of the ground there should come forth fruit trees bearing fruit. And it's not like it's the ground itself producing the fruit trees is that there is a seed. So he said the ground should bring forth fruit trees bearing fruit whose seed is in itself. And that's just tell you that the seed must be in the ground to bring forth the tree, bringing for the fruit and then there's the seed in itself on and on and on. 
 
 Now what he said there also explains why sometimes people will say when you are speaking God's word it still goes into your heart because the fruits are seed in itself that can be swn back into one's heart. You know just like if I'm preaching God's word as I am right now to you speaking. So this is I'm speaking the word. I am sowing seeds which are from things that have been planted on my heart that have grown and then they have made for the abundance of my heart which I'm speaking to you. 
 
@@ -68,7 +68,7 @@ How we partake of life or death. God's nature or that which is contrary to his n
 
 What exactly are you saying with your mouth? Amen. What are you saying with your mouth? That's what's responsible for that. That's what causes us to grow, to develop. That's what we eat that builds us. Right? So, there's the initial eating that saves us. And there's the continual eating that grows us, that satisfies our belly, that is nutritious to us. And you have not eaten just by agreeing with the word of God. 
 
-You have only eaten of God's word by speaking it. So eating God's word is speaking it. And that will bring us back to the issue that arose in in Matthew chapter 15. So I want to take you to Matthew 15 and see why the Lord was making the emphasis he was comparing what goes into the mouth with what goes out of the mouth. Is because there are two kinds of eating. Physical eating is something going into your mouth. 
+You have only eaten of God's word by speaking it. So eating God's word is speaking it. And that will bring us back to the issue that arose in Matthew chapter 15. So I want to take you to Matthew 15 and see why the Lord was making the emphasis he was comparing what goes into the mouth with what goes out of the mouth. Is because there are two kinds of eating. Physical eating is something going into your mouth. 
 
 But spiritual eating is something going out of your mouth. And it was like it is not physical eating that defiles. It is spiritual eating if you if you understand right that defiles people. What goes out of their mouth because that's what strengthens their eating man in a man that then makes for their conduct as well. What goes into their heart what they speak with their mouths will bring things out of their life. 
 
@@ -82,6 +82,6 @@ He said it is your tongue that is determining the outcome of life or death. So i
 
 ## Conclusion and Closing
 
-So, um, thank you. I encourage you to meditate on these things you've heard, to be more conscious of the words you speak, more intentional about speaking faithfilled words, about giving yourself to prayer, and I mean being full of faith in prayer. Well, that'll be all for now. Fulfill God's purpose. See you in the next one. 
+So thank you. I encourage you to meditate on these things you've heard, to be more conscious of the words you speak, more intentional about speaking faithfilled words, about giving yourself to prayer, and I mean being full of faith in prayer. Well, that'll be all for now. Fulfill God's purpose. See you in the next one. 
 
 We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit plear rose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp, and follow us on all our social media handles at Plurose_hog. For now, stay blessed and keep walking in his purpose.

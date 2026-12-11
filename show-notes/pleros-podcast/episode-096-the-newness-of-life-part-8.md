@@ -38,7 +38,7 @@ And these are different points. One A, another B, C, D, whatever it may be. And 
 
 So it doesn't matter where people are coming from. When we come to church, the work of the church is to bring every person to that same point X. And that point X is what he's describing in verse 13 as the unity of the faith. That phrase the unity of the faith is evidently speaking about knowledge.
 
-So I understand that there's this um misunderstanding of the word where it is wrongly assumed to mean the unity of different groups or different denominations or different bodies within the church within the body of Christ. Now there's a word to describe that because indeed the Bible is ecumenical. The Bible expects us to work for our unity as a as the church.
+So I understand that there's this misunderstanding of the word where it is wrongly assumed to mean the unity of different groups or different denominations or different bodies within the church within the body of Christ. Now there's a word to describe that because indeed the Bible is ecumenical. The Bible expects us to work for our unity as a as the church.
 
 But that one is seen that that understanding is seen in Ephesians 4:13 where he says we should endeavor to keep the unity of the spirit. Now this is an assumed unity that we already have. We all have the same spirit. We have one Lord, one faith, one baptism. There is no difference between us, male, female etc.
 
@@ -84,7 +84,7 @@ We have been examining this issue of the newness of life and we said there are t
 
 ## The Nature of Zoe (Life)
 
-And then there's the second part, newness of life, which of course is that word life. Um, and the word life he used here is Zoe. And understandably because the life in question is talking about here is a particular kind of life. People have often used the word Zoe as the god kind of life. Even though the word in itself that is the Greek word Zoe does not mean in itself inherently the god kind of life it simply means life and usually a kind of life that is animate.
+And then there's the second part, newness of life, which of course is that word life. And the word life he used here is Zoe. And understandably because the life in question is talking about here is a particular kind of life. People have often used the word Zoe as the god kind of life. Even though the word in itself that is the Greek word Zoe does not mean in itself inherently the god kind of life it simply means life and usually a kind of life that is animate.
 
 And that's why we have that word from that word we have beast zun z o n from that word we have zoology as we do today now in the English zoology you know and it's talking about you could say biology now and that's still life you know and that's the bracket word for every form of life which is both botanical life plant and then zool biology anime type of life.
 

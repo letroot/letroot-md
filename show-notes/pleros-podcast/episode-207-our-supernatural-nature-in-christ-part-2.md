@@ -15,7 +15,7 @@ Welcome to Pleros podcast. You are about to be blessed by the teaching ministry 
 
 Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We're continuing our new subject matter and our study on our supernatural nature in Christ.
 
-Now we started out by saying that general trajectory on this podcast has been to help us understand God's purpose and fulfill it which um can be discerned from God's revelation the Bible to be his heart for every one of us that he has created. God made us for his purpose and he made us to fulfill his purpose. That's why we exist. That's what we're on earth for.
+Now we started out by saying that general trajectory on this podcast has been to help us understand God's purpose and fulfill it which can be discerned from God's revelation the Bible to be his heart for every one of us that he has created. God made us for his purpose and he made us to fulfill his purpose. That's why we exist. That's what we're on earth for.
 
 That's what satisfies the longing and the mystery of our existence. And what is important for us to do is to first point out what God's purpose is so we could we can discover it. But more than discovering it, we now need to fulfill it. And we have seen that to fulfill God's purpose takes spiritual growth.
 
@@ -26,7 +26,7 @@ That's what satisfies the longing and the mystery of our existence. And what is 
 
 Now I haven't seen how spiritual good happens on our mind by the conviction that we have and the strengthening of our hidden man or inner man you know to walk in the conviction we have we have began to see what exactly we need to grow in which we summarized as the new life we are to grow in the new life or in the newness of life that's like the entirety of what God offered at the beginning and has brought back to us in the resurrection in the work of redemption Now we saw the text where Paul spoke of the newness of life as what we have and we are to walk in. So he said Christ died and rose again so that we can walk in the newness of life is as we walk in that life that we walk in God's purpose. We walk as children of God and as of God. So this is the entire trust of the scriptures.
 
-This is what the message of the Bible is all about. Um every detail finds its bearing there. um no matter what um theological examination we are doing it revolves around that fact that God made us for a purpose he would have us fulfill. Now with that in mind we began to examine the realities of the new life that we have.
+This is what the message of the Bible is all about. Every detail finds its bearing there. No matter what theological examination we are doing it revolves around that fact that God made us for a purpose he would have us fulfill. Now with that in mind we began to examine the realities of the new life that we have.
 
 The very first thing we saw are the ex very first things we saw are the external realities of the new life which we said the available realities today are healing, preservation and favor in the newness of life. Then we saw the internal realities of the new life. U we began seeing the internal realities of the new life. We have looked at our righteous nature in Christ, our love nature in Christ, and now presently we're looking at our supernatural nature in Christ.
 
@@ -56,7 +56,7 @@ when the Lord Jesus healed the sick or cast out demon demons, it was said to be 
 
 Whether it's healing, preservation, favor. The ministry of angels are at the beest of the authority of God given to those who have his spirit in them, who have his name in them. So very important that we realize that the things of this new life work by the spirit. Now if we speak about righteousness as well, it's also by the spirit.
 
-You know when it tells us in 2 Corinthians 5:21, if any man is in Christ, he's a new creation. Old things have passed away, all things have become new and all things are of God. So he's saying the man has has a new nature where everything about him is of God. This is talking about the regeneration done to us by the spirit as Titus 3 and verse 5 says.
+You know when it tells us in 2 Corinthians 5:21, if any man is in Christ, he's a new creation. Old things have passed away, all things have become new and all things are of God. So he's saying the man has a new nature where everything about him is of God. This is talking about the regeneration done to us by the spirit as Titus 3 and verse 5 says.
 
 
 
@@ -93,7 +93,7 @@ Very similar to how 1 John 3:24 1 John 4 12 and 13 says God is in us and we are 
 
 And this is an important detail about the supernatural. But he also says but the father who dwells in me does the works. So his all transes can be said a part of the works of the father. But he's making a switch not just from all transes to miraculous works because verse 11 then says believe me that I am in the father and the father in me or else believe me for the sake of the works themselves.
 
-Then verse 12 goes on to say most assuredly I say to you he who believes in me the works I do he will do also and greater works than these shall he do because I go to my father. So the works in question are miraculous works. We understand that the Lord usually made reference to miraculous works as a basis of being persuaded of the message he was presenting. He would say to those who did not believe in Matthew 10, Matthew 11, if the works that were done in these cities were done in Ty and Sidon in um Silam, they would have repented.
+Then verse 12 goes on to say most assuredly I say to you he who believes in me the works I do he will do also and greater works than these shall he do because I go to my father. So the works in question are miraculous works. We understand that the Lord usually made reference to miraculous works as a basis of being persuaded of the message he was presenting. He would say to those who did not believe in Matthew 10, Matthew 11, if the works that were done in these cities were done in Ty and Sidon in Silam, they would have repented.
 
 So in that same breath he's saying the works I do you will do also and greater works than these because I go to my father. Why would we be able to do the works because he goes to the father. He would answer us later when he tells us I will pray the father and he will give you another comforter. So when he goes to the father we'll be given the spirit.
 
@@ -115,7 +115,7 @@ I say to you, he that believes on me, the works I do, he will do also and greate
 ## The Power Behind the New Life
 
 
-There's something about that individual that enables him to be able to do the kind of miraculous works that the Lord did. So when we have the the spirit of God in us, we are one spirit with the Lord. There is something about our nature that can do supernatural works. And the Lord taught it so important that we have the spirit.
+There's something about that individual that enables him to be able to do the kind of miraculous works that the Lord did. So when we have the spirit of God in us, we are one spirit with the Lord. There is something about our nature that can do supernatural works. And the Lord taught it so important that we have the spirit.
 
 He taught it so important that we have the spirit in this way. There's the importance of it for our spiritual assignment. John 15 and verse 26. But when the comforter comes whom I will send to you from the father.
 

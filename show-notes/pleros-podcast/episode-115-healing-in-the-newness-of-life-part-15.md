@@ -8,11 +8,11 @@ Welcome back to the Pleroma's podcast. This is your daily dose of God's word tra
 
 ## The Reality of Incorruption and Immortality
 
-Now, what is generally the reality of the newness of life is that which God intended at the beginning which would be fully effected at the end. But presently before that point where the reality of the newness of life is fully effected, there is what is available to us today in this age. And we have drawn the boundaries of all of these already in earlier episodes of this um podcast, all right? So, we set we saw from several texts that in this new life immortality is available, incorruption is available.
+Now, what is generally the reality of the newness of life is that which God intended at the beginning which would be fully effected at the end. But presently before that point where the reality of the newness of life is fully effected, there is what is available to us today in this age. And we have drawn the boundaries of all of these already in earlier episodes of this podcast, all right? So, we set we saw from several texts that in this new life immortality is available, incorruption is available.
 
 ## Availability in the Body and Cosmos
 
-However, from 1 Corinthians 15, it became clear which was that immortality and incorruption will not be effected until the end. Okay? So, immortality and incorruption would be effected at the very end. Now, with that in mind, um we have to ask the question, what then is available to our body? You know, our body is where immortality will be effected and what is available to matter or to horse relative to matter or the cosmos today?
+However, from 1 Corinthians 15, it became clear which was that immortality and incorruption will not be effected until the end. Okay? So, immortality and incorruption would be effected at the very end. Now, with that in mind we have to ask the question, what then is available to our body? You know, our body is where immortality will be effected and what is available to matter or to horse relative to matter or the cosmos today?
 
 ## Supernatural vs. Natural Healing
 
@@ -20,23 +20,23 @@ What is available to our body and what is available to us relative to matter tod
 
 ## Embracing God's Design for the Cosmos
 
-But this is without prejudice to natural healing which is part of God's design for us in this world. It is God who made available the cosmos and expects us by the intelligence he has given us to manage and harness the cosmos for good. So, the way we have come to recognize foods that are healthy, we have come to recognize practices that are safe and several other things like that when it comes to enjoying that which is good, that which is of life in this world, is the very same way that we can know things to do for healing and for health and there should be no form of um prejudice in our hearts about embracing that which is available in the natural. In fact, we should be grateful for it. It is of God.
+But this is without prejudice to natural healing which is part of God's design for us in this world. It is God who made available the cosmos and expects us by the intelligence he has given us to manage and harness the cosmos for good. So, the way we have come to recognize foods that are healthy, we have come to recognize practices that are safe and several other things like that when it comes to enjoying that which is good, that which is of life in this world, is the very same way that we can know things to do for healing and for health and there should be no form of prejudice in our hearts about embracing that which is available in the natural. In fact, we should be grateful for it. It is of God.
 
 ## The Role of Supernatural Healing
 
-Now, um but then what is the place of supernatural healing when there is also natural healing? Well, the place of supernatural healing is first as a defense against sickness and disease. It's also as a response. You might say primary or a joint response with natural healing when there is sickness and disease and also in some cases it is literally the only solution for those kinds of um conditions. And that's why we mustn't make light of the understanding of healing and the necessity of our faith for the same.
+Now but then what is the place of supernatural healing when there is also natural healing? Well, the place of supernatural healing is first as a defense against sickness and disease. It's also as a response. You might say primary or a joint response with natural healing when there is sickness and disease and also in some cases it is literally the only solution for those kinds of conditions. And that's why we mustn't make light of the understanding of healing and the necessity of our faith for the same.
 
 ## Effecting Healing in the New Life
 
-Now, with all of that already stated and we have seen, our final question and that's where we are now is how do we effect this healing that is available in the newness of life because healing has not been effected, right? But it's available. It's the same way we can say our new nature has been effected, but the walk in that new nature is to be effected by us, right? Um for example, we already have the nature of love and righteousness. We already have the life of God in us.
+Now, with all of that already stated and we have seen, our final question and that's where we are now is how do we effect this healing that is available in the newness of life because healing has not been effected, right? But it's available. It's the same way we can say our new nature has been effected, but the walk in that new nature is to be effected by us, right? For example, we already have the nature of love and righteousness. We already have the life of God in us.
 
 ## Walking in Divine Nature
 
-We already partakers of divine nature, but it's on us to effect that in our walk today. That's the same way we already have healing as available and as a reality in us in the spirit, you know, in the kingdom, in this new life, but it is for us to um it's for us to effect that healing in our walk today. And now we move we move our focus to that part which is now um which is what we have been looking at. How do we effect healing in our walk today?
+We already partakers of divine nature, but it's on us to effect that in our walk today. That's the same way we already have healing as available and as a reality in us in the spirit, you know, in the kingdom, in this new life, but it is for us to it's for us to effect that healing in our walk today. And now we move we move our focus to that part which is now which is what we have been looking at. How do we effect healing in our walk today?
 
 ## The Lord's Emphasis on Faith
 
-We have already answered that it's by faith, but want to understand what the Lord thought about faith because it's with the Lord particularly that we saw this clear emphasis on healing. It was quite emphatic on it as a ministry, um as a reality available. And then from that we see it in the church and then also from the epistles that healing is such a reality that we can partake of and we should think of as something that should be in our walk consistently. Now, the Lord showed without a doubt that faith was central to um effecting healing, whether the minister's faith, the recipient's faith or third party faith.
+We have already answered that it's by faith, but want to understand what the Lord thought about faith because it's with the Lord particularly that we saw this clear emphasis on healing. It was quite emphatic on it as a ministry as a reality available. And then from that we see it in the church and then also from the epistles that healing is such a reality that we can partake of and we should think of as something that should be in our walk consistently. Now, the Lord showed without a doubt that faith was central to effecting healing, whether the minister's faith, the recipient's faith or third party faith.
 
 ## Learning from the Ministry of Jesus
 
@@ -48,43 +48,43 @@ I mean, you know, it's strange today that we are very quick to make everything a
 
 ## Growth in Ministry and Character
 
-No, because if you say that for someone, you could as well say it for yourself. The Lord would have turned to you and said you are faithless and perverse. You um um you it's because of your unbelief. And with that understanding is not throwing away the responsibility, but it's being gracious like you would to yourself and you should to others, you know, to then insist on the power of God to grow and get better in our ministry of God's power like we do for our character as well. I mean, except you are an hypocrite, you should be gracious to people relative to their character and their growth, right?
+No, because if you say that for someone, you could as well say it for yourself. The Lord would have turned to you and said you are faithless and perverse. You it's because of your unbelief. And with that understanding is not throwing away the responsibility, but it's being gracious like you would to yourself and you should to others, you know, to then insist on the power of God to grow and get better in our ministry of God's power like we do for our character as well. I mean, except you are an hypocrite, you should be gracious to people relative to their character and their growth, right?
 
 ## Navigating Backgrounds and Peculiarities
 
-Because you might not understand the you you know, peculiarities of their background and why and how it affected their walk and then they now need to grow out of certain things. So, you should be gracious um to them like you would want them to be gracious to you. Now, you should not excuse responsibility to grow in character either, right? It's the same way we shouldn't excuse responsibility to be effective in the supernatural, in the power of God. But we must be gracious. We must be gracious. Amen.
+Because you might not understand the you know, peculiarities of their background and why and how it affected their walk and then they now need to grow out of certain things. So, you should be gracious to them like you would want them to be gracious to you. Now, you should not excuse responsibility to grow in character either, right? It's the same way we shouldn't excuse responsibility to be effective in the supernatural, in the power of God. But we must be gracious. We must be gracious. Amen.
 
 ## Avoiding Damaging Approaches to Faith
 
-Uh that may be the undoing sometimes of some faith teaching um we may assume that in the push to see the results, being ungracious, ruthless, hard, rough is the right approach, but that can be damaging. Growth would happen with faithfulness to standing on God's word. We don't need anything damaging because you want to walk in faith. All right? With all of that said, anyway, since we have I think we already made that point in earlier episodes as well.
+That may be the undoing sometimes of some faith teaching we may assume that in the push to see the results, being ungracious, ruthless, hard, rough is the right approach, but that can be damaging. Growth would happen with faithfulness to standing on God's word. We don't need anything damaging because you want to walk in faith. All right? With all of that said, anyway, since we have I think we already made that point in earlier episodes as well.
 
 ## Commentaries vs. Teachings on Faith
 
-We want our focus and attention to be on what effects the results, which is faith. All right? Now, if faith is what effects the result, what did the Lord teach about faith? And we said we need to separate the commentaries the Lord made on faith from the teachings he made on faith. For instance, in Matthew and in chapter um 8, you can see his commentaries on faith.
+We want our focus and attention to be on what effects the results, which is faith. All right? Now, if faith is what effects the result, what did the Lord teach about faith? And we said we need to separate the commentaries the Lord made on faith from the teachings he made on faith. For instance, in Matthew and in chapter 8, you can see his commentaries on faith.
 
 ## Examples of Faith in the Gospels
 
-The centurion he told him that he had not seen such great faith none in Israel, all right? And that clearly points to uh points to a commentary that these results that was going to be effected and which was eventually effected happened by faith. By time you move on from there to Matthew and in chapter 9, the Lord's it was recorded by Matthew that the Lord saw the faith of the friends of the paralytic man, all right?
+The centurion he told him that he had not seen such great faith none in Israel, all right? And that clearly points to points to a commentary that these results that was going to be effected and which was eventually effected happened by faith. By time you move on from there to Matthew and in chapter 9, the Lord's it was recorded by Matthew that the Lord saw the faith of the friends of the paralytic man, all right?
 
 ## Recognizing Third-Party Faith
 
-Now, it's very likely the paralytic himself must be in faith, you know, as the recipient for him to have even subjected himself to that experience. But he saw the faith of his friends and then he told him, "Um rise up, take up your bed and walk." In that instance, we saw the third party faith. In that instance, we can debate the recipient's faith and of course we trust and know that the Lord himself must have been in faith. We can bring that down to other texts. He get He kept making commentaries on faith in several instances.
+Now, it's very likely the paralytic himself must be in faith, you know, as the recipient for him to have even subjected himself to that experience. But he saw the faith of his friends and then he told him, "Rise up, take up your bed and walk." In that instance, we saw the third party faith. In that instance, we can debate the recipient's faith and of course we trust and know that the Lord himself must have been in faith. We can bring that down to other texts. He get He kept making commentaries on faith in several instances.
 
 ## Faith and Individual Responses
 
-Matthew chapter 9:22, um there was reference to the faith of the woman who was healed of the issue of blood. Matthew chapter 9 and verse 29, the two blind men in Matthew's account, some other accounts blind Bartimaeus, um we saw their faith as well. He told them, "According to your faith be it unto you." In Matthew 15:28, we saw the faith of the Syrophoenician woman. Now, to be fair, we don't have many records of the teaching of the Lord on faith as we do the commentaries of the Lord on faith.
+Matthew chapter 9:22 there was reference to the faith of the woman who was healed of the issue of blood. Matthew chapter 9 and verse 29, the two blind men in Matthew's account, some other accounts blind Bartimaeus we saw their faith as well. He told them, "According to your faith be it unto you." In Matthew 15:28, we saw the faith of the Syrophoenician woman. Now, to be fair, we don't have many records of the teaching of the Lord on faith as we do the commentaries of the Lord on faith.
 
 ## The Lord's Instructions in Matthew 17
 
-So, as far as Matthew goes, they are just two accounts of the Lord teaching faith, which is Matthew 17 and then Matthew 21. We saw Matthew 17 the last time. I'll just quickly retreat. Interestingly, Matthew 17, the Lord's focus seemed to be on the unbelief of the ministers, which when Mark tells the account in in chapter 9 of his own record, he showed that there wasn't just the unbelief of the ministers. He also commented on the unbelief of the recipients or the third party, the father of the of the of the epileptic child. All right. I want us to just pay attention to what the Lord taught here.
+So, as far as Matthew goes, they are just two accounts of the Lord teaching faith, which is Matthew 17 and then Matthew 21. We saw Matthew 17 the last time. I'll just quickly retreat. Interestingly, Matthew 17, the Lord's focus seemed to be on the unbelief of the ministers, which when Mark tells the account in chapter 9 of his own record, he showed that there wasn't just the unbelief of the ministers. He also commented on the unbelief of the recipients or the third party, the father of the of the of the epileptic child. All right. I want us to just pay attention to what the Lord taught here.
 
 ## Addressing a Faithless Generation
 
-In Matthew 17 and 17, Jesus answered and said, "O faithless and perverse generation, very strong words. How long shall I bear with you?" So, he understood that it took some patience, but he's saying, "By now, you ought to not be in this state." That should be some striking words for us as well. Um as to our growth, there are times where or there comes a time where certain things are expected of us.
+In Matthew 17 and 17, Jesus answered and said, "O faithless and perverse generation, very strong words. How long shall I bear with you?" So, he understood that it took some patience, but he's saying, "By now, you ought to not be in this state." That should be some striking words for us as well. As to our growth, there are times where or there comes a time where certain things are expected of us.
 
 ## Expectations and Growth
 
-"How long shall I bear with you? How long shall I How long shall I be with you?" Then, "How long shall I bear with you? Bring him here to me." Wow. I I don't think if anyone is reading that text faithfully, it shouldn't bite you like if the Lord felt this way about people, we should question ourselves about how we given ourselves to everything that we have in the new life he has given us.
+"How long shall I bear with you? How long shall I How long shall I be with you?" Then, "How long shall I bear with you? Bring him here to me." Wow. I don't think if anyone is reading that text faithfully, it shouldn't bite you like if the Lord felt this way about people, we should question ourselves about how we given ourselves to everything that we have in the new life he has given us.
 
 ## Examining the Disciples' Failure
 
@@ -104,7 +104,7 @@ But if you say it's the demon, then you trade a lot of aspirations cast all of a
 
 ## Unbelief in Different Contexts
 
-Now, let's move on from there and see the second commentary of the Lord on faith in Matthew chapter um 21. I could just mention that in Matthew 13 and verse 58, it was mentioned that the Lord could not do mighty works in a particular place, which was his own town, because of their unbelief. So, that issue of unbelief was coming up the second time in Matthew 17. Now, unbelief was spoken of for the audience in Matthew 13. Now, it was coming up for the ministers in Matthew 17. Now, go to Matthew chapter 21.
+Now, let's move on from there and see the second commentary of the Lord on faith in Matthew chapter 21. I could just mention that in Matthew 13 and verse 58, it was mentioned that the Lord could not do mighty works in a particular place, which was his own town, because of their unbelief. So, that issue of unbelief was coming up the second time in Matthew 17. Now, unbelief was spoken of for the audience in Matthew 13. Now, it was coming up for the ministers in Matthew 17. Now, go to Matthew chapter 21.
 
 ## The Fig Tree and the Power of Faith
 
@@ -112,7 +112,7 @@ The second commentary of the Lord on faith is in Matthew 21 and verse 21. The pr
 
 ## Acknowledging the Means of Healing
 
-He told us the means by which people were receiving from him was by faith. He didn't say it was simply by God's discretion. And of course, the fact that it's by faith is God's own discretion. It's God's world, right? But we must acknowledge what he has put at play, you know, in in terms of our engaging receiving from him. Now, we have seen the two teachings on the Lord from the Lord on faith in Matthew's accounts. And that is consistent with all the other accounts.
+He told us the means by which people were receiving from him was by faith. He didn't say it was simply by God's discretion. And of course, the fact that it's by faith is God's own discretion. It's God's world, right? But we must acknowledge what he has put at play, you know, in terms of our engaging receiving from him. Now, we have seen the two teachings on the Lord from the Lord on faith in Matthew's accounts. And that is consistent with all the other accounts.
 
 ## Conclusion and Future Study
 

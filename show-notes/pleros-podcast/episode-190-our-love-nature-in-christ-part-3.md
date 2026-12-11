@@ -30,7 +30,7 @@ Doesn't want us to grow in what used to be, which we are still exposed to becaus
 
 Having studied the external realities such as immortality, incorruption, and favor, which today would be healing, preservation, and favor, we have then shifted our attention to the internal realities of the newness of life. Interestingly, we pointed out that where Paul used the term newness of life, Romans 6:4, his focus was more on the internal reality. So, in Romans chapter 6 and verse 4, he mentioned to the saints who were questioning should they remain in sin or under the reign or state of sin so that the grace of God that abounded from that point continues to abound? And he says, "Certainly not.
 
-" Now, this question is sort of sort of has like a dual dual implication. You find there's the first part, should we stay under the reign or the state of sin so that the grace that came for us from there continues to reach us. But, very clearly, by the time you read further, there's also the concern that do we have to continue to sin because one reason under the reign of sin is walking in the flesh, is acting in the flesh, is sinning. And Paul answers, "Uh, definitely not.
+" Now, this question is sort of sort of has like a dual implication. You find there's the first part, should we stay under the reign or the state of sin so that the grace that came for us from there continues to reach us. But, very clearly, by the time you read further, there's also the concern that do we have to continue to sin because one reason under the reign of sin is walking in the flesh, is acting in the flesh, is sinning. And Paul answers, "Definitely not.
 
 " That the grace that meets you when you were in sin takes you out of it entirely. So, the grace of God takes you out of that state, out of that reign, and also into a place where you no longer have to walk that way. Verse 4 says, "Therefore, if we were buried with him, that is Christ, through baptism into death, just as Christ was raised from the dead by the glory of the Father, even so we should walk in the newness of life. " It shows us here that his reference to the new life is in respect to what is within us.
 
@@ -56,7 +56,7 @@ There's another sense in which another sense eternal life is abiding in you. And
 
 Now, verse 16 will go on to say, "By this we know love because lay down his life for us. We also ought to lay down our lives for the brethren. Whosoever has this world's goods and sees his brother in need and shuts up his heart from him, how does the love of God abide in him? How does the love of God abide in him?
 
-" Do you notice that that when you say eternal life abides in you, you're invariably saying the love of God abides in you. So, it's part of God's nature when one has the seed of God in them, the nature of God in them, that they do have this love nature in them. They have the love of God in them. So, we do have the love nature in Christ.
+" Do you notice that when you say eternal life abides in you, you're invariably saying the love of God abides in you. So, it's part of God's nature when one has the seed of God in them, the nature of God in them, that they do have this love nature in them. They have the love of God in them. So, we do have the love nature in Christ.
 
 See this by reading 1 John 3 9 downwards. In 1 John 3 and verse 9, John says, "Whoever has been born of God, so you could see here born is an actual birth. It says, "Whoever has been born of God does not sin for his seed, you know, the Greek word there is sperma for seed, general word for seed, but just to show you that he's using the idea of an actual birth. But for his seed abides in him and he cannot sin because he has been born of God.
 
@@ -78,7 +78,7 @@ This I don't want to go through all of them, so I'll just show us a few again. 1
 
 So, love is proof of God in us or the love of God in us. By this we know that we abide in Him and He in us because He has given us His spirit. Therefore, it means it takes the spirit of God in us to be able to walk in love and in righteousness. Now, we have established that.
 
-I don't want to to stop at that today. We are beginning to make a new point from the last episode, which is that love is the fulfillment of the law. And I want to run now that point again for us to see it. So, I'll start with Romans 13 where we began.
+I don't want to stop at that today. We are beginning to make a new point from the last episode, which is that love is the fulfillment of the law. And I want to run now that point again for us to see it. So, I'll start with Romans 13 where we began.
 
 Show us a couple of texts and try to conclude on that before we answer the question, "What is love? " Look at Romans 13 and in verse 8 it says, "Owe no one anything except to love one another. " That means you must owe the debt of love to every person. Don't owe them any other thing except to love them.
 
@@ -86,15 +86,15 @@ So, we owe every person love. Owe no one anything except to love one another for
 
 " Love does no harm to a neighbor, therefore love is the fulfillment of the law. Do you notice that love does no harm or hurt to a neighbor, therefore love is the fulfillment of the law. This time around, I want to take us to Matthew chapter 22 to see the Lord Jesus say the same thing. Matthew chapter 22.
 
-Now, if love is the fulfillment of the law, John is telling us that it takes the of God or the spirit of God in us or God in us to walk in love. It means God in us is the law being fulfilled in us for us to walk in it, which is something Romans 8:1 downwards to 4 says very clearly. Matthew in chapter 22, look at verse verse 34. When the Pharisees heard that he had silenced the Sadducees, they gathered together.
+Now, if love is the fulfillment of the law, John is telling us that it takes the of God or the spirit of God in us or God in us to walk in love. It means God in us is the law being fulfilled in us for us to walk in it, which is something Romans 8:1 downwards to 4 says very clearly. Matthew in chapter 22, look at verse 34. When the Pharisees heard that he had silenced the Sadducees, they gathered together.
 
 Then one of them, a lawyer, asked him a question testing him and saying, "Teacher, which is the greatest commandment in the law? " Jesus said to him, "You shall love the Lord your God with all your heart, with all your soul, and with all your mind. This is the first and great commandment, and the second is like it. You shall love your neighbor as yourself.
 
-On these two commandments hang all the law and the prophets. " That's so important. It means everything else that makes up the law hangs on these two commandments, to love God God and to love your neighbor as yourself. On these two commandments hangs all the law and the prophets.
+On these two commandments hang all the law and the prophets. " That's so important. It means everything else that makes up the law hangs on these two commandments, to love God and to love your neighbor as yourself. On these two commandments hangs all the law and the prophets.
 
 We can see as we saw under our study of righteousness that this reflects moral truth. And then every other commandment, which would be the word judgment or instruction, are moral instructions based on that moral truth. So, it seems to us that love is righteousness essentially, and that will be correct to when we're explaining what is love we'll get into we'll get into that because we are told that there had been a law that could have given life righteousness would have been by the law. law.
 
-And now we are saying that what comes out of doing the law is love. So, love is righteousness, but there's a context we need to have to define it better. Now, also see Matthew chapter 7, love is the fulfillment of the law. So, when he says in um Romans that we are slaves of lawlessness, it means we had a nature that did not care for the other person.
+And now we are saying that what comes out of doing the law is love. So, love is righteousness, but there's a context we need to have to define it better. Now, also see Matthew chapter 7, love is the fulfillment of the law. So, when he says in Romans that we are slaves of lawlessness, it means we had a nature that did not care for the other person.
 
 All right, but only for self. And now we have the nature of love. We are not lawless. You know, walking in love is walking in the law.
 

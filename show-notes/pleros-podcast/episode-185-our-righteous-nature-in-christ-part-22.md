@@ -22,7 +22,7 @@ He said he made him who knew no sin to be sin for us that we might be made the r
 
 And we ask that question. And we could answer that righteousness from the lens of Paul's teaching, which we could extensively say is from the lens of biblical teaching, which we could extensively say is a matter of existential truth. So, righteousness, as Paul would explain, is a righteousness that is of truth, not righteousness from the subjective lens of any individual. And that's an heavy claim because ordinarily righteousness is in a prescriptive domain, and it shouldn't ordinarily be considered objective because descriptive truths are more easily explained as objective once we accept the most foundational axiom we all have to accept, which is that we can do rational inquiry by observation and reason.
 
-That's like the foundation of of all discourse. Now, that that easily applies for descriptive truth. If someone admits that by observation and reason we can know truth, anything that can be observed, described, is easy to tell what is true about it. Oh, that is why that is black.
+That's like the foundation of all discourse. Now, that that easily applies for descriptive truth. If someone admits that by observation and reason we can know truth, anything that can be observed, described, is easy to tell what is true about it. Oh, that is why that is black.
 
 That person is male. That person is female. And all that examples like that or all that truths like 1 + 1 = 2. But then, when it comes to the prescriptive realm, it becomes a bit more difficult.
 
@@ -38,7 +38,7 @@ So we could say righteousness is life. We looked at all that text that affirmed 
 
 So life is right and death is wrong can be like a very primary way of seeing things. And this runs all the way through scripture. Like you could go all the way to Genesis 2 or even Genesis 1 to see that when we see the contest between light and darkness in Genesis 1. Where we must argue that light is first in Genesis 1 and it would be enough when we see darkness in Genesis 1 to say that there must have been light first before darkness.
 
-But even if that is questioned, the fact that it reads in the beginning God created the heavens and the earth and you know that God's nature is light should be enough because 1 John 1:5 says God is light, in him is no darkness at all. So there was light first, things must have gone wrong in that account. But let's leave that because that's going to take us down another another lane. So by the time we go to Genesis chapter 2, we are seeing the same thing, life is first, which is what is on offer, the rejection of life is going to bring about death.
+But even if that is questioned, the fact that it reads in the beginning God created the heavens and the earth and you know that God's nature is light should be enough because 1 John 1:5 says God is light, in him is no darkness at all. So there was light first, things must have gone wrong in that account. But let's leave that because that's going to take us down another lane. So by the time we go to Genesis chapter 2, we are seeing the same thing, life is first, which is what is on offer, the rejection of life is going to bring about death.
 
 And this is the foundation of moral objectivity in the Christian faith and arguably existentially that what primarily is, which is what is of existence at all, which is God himself as being self-existent, is what ought to be because there would have been no ground for even another ought if there was no is in the first place. It's what is that ought to be. We can say that's a primary or necessary axiom upon which moral objectivity is founded. And we also point out that almost every form of attempt at moral objectivity will still kind of revolve around this premise even though they might seek to remove God from the scene.
 
@@ -70,7 +70,7 @@ And we read that Ephesians 2 point that out to us, amongst whom we all had our c
 
 ## Renewing the Mind and Walking in the New Man
 
-It says that the old man has been crucified to Christ, the body of sin has been done away with, and we are no longer slaves of sin. The text I like to point to the most in this regard is Galatians 5:24 because of how it helps to explore the kind of nature we had before. It tells us that those who are Christ's have crucified the flesh with his affections and lusts. And that statement is not about what happens in our walk, is a matter of our nature because the instruction part of of Paul's discussion will come in the next verse.
+It says that the old man has been crucified to Christ, the body of sin has been done away with, and we are no longer slaves of sin. The text I like to point to the most in this regard is Galatians 5:24 because of how it helps to explore the kind of nature we had before. It tells us that those who are Christ's have crucified the flesh with his affections and lusts. And that statement is not about what happens in our walk, is a matter of our nature because the instruction part of Paul's discussion will come in the next verse.
 
 So, when you say you have crucified the flesh, it's not oh, you have done it over time as a believer that you have crucified the flesh. No, this is a nature issue. You have crucified the flesh. In that light, I have crucified the flesh that you are dead to sin and death.
 
@@ -78,7 +78,7 @@ In our says, now that we live, we are life in the spirit, let us walk in the spi
 
 That's not your work, that is what redemption has done for us. The flesh has been crucified with his affections and lust. So, here is what we must recognize where in a world where sin and death has gained the dominance and all of us inevitably have gotten that nature of sin as well as acting in the conduct of the same. Now, we as Ephesians 2 1 to 3 says, all right?
 
-Now, we upon redemption who have believed the gospel are free completely from that nature of the flesh, that nature of sin, that nature of of death. The seed of God is now in us. 1 John 3 and verse 9. And what is interesting in Galatians 5:24 is that it mentions that our desires are part of that nature.
+Now, we upon redemption who have believed the gospel are free completely from that nature of the flesh, that nature of sin, that nature of death. The seed of God is now in us. 1 John 3 and verse 9. And what is interesting in Galatians 5:24 is that it mentions that our desires are part of that nature.
 
 So, it tells us with his affections and lust. So, what you used to experience or walk in, no matter what it was, maybe it's an addiction or an habit or an inclination, you know, a disposition that was ungodly that you had, the very desire of it, as much as the energy that carried out the activities thereof, come from a nature. There's a nature that was sponsoring those actions, that was sponsoring the desires as well as the very action. So, the nature carries with it the desire as well as the energy for the activity.
 

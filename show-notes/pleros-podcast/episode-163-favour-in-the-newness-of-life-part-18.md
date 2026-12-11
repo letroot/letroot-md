@@ -17,7 +17,7 @@ And also earlier in verse 40, it was mentioned that the child grew, became stron
 
 In the case of the church in Acts 2:47, it said that they are they were praising God, had favor with all the people, and the Lord added to the church daily those who were being saved. So, we have a sense the favor here has to do with the orchestrations of the Lord, the working of the ministry of angels aiding their natural work of ministry. That is doing their part in ministry. When they were doing their part in ministry, the orchestrations of God aided their work, bringing people into the church.
 
-Of course, the word it's it's a bit open when it said they had favor with all the people, but the immediate reference points in that direction. In the case of Israel, when they mentioned that they had favor, you will see that it caused the Egyptians to grant them good things, to be good to us them. Now, the question to ask is, how does this favor work? How does it operate?
+Of course, the word it's a bit open when it said they had favor with all the people, but the immediate reference points in that direction. In the case of Israel, when they mentioned that they had favor, you will see that it caused the Egyptians to grant them good things, to be good to us them. Now, the question to ask is, how does this favor work? How does it operate?
 
 And we've seen that this favor works operates in two ways. First, by the spirit of God in an ordinary man, and second, by the ministry of angels. Now, in the case of the spirit of God, when we are growing and walking in the spirit, it increases our attractiveness or the attractiveness of our persona and character. It increases [snorts] our attractiveness.
 
@@ -29,7 +29,7 @@ Now, favor can also work by the ministry of angels. They'll go before us, going 
 
 Now, the specific good in that text was the glorification of our body or the incorruption of the cosmos at the end. That is, everything is working together for the fulfillment of God's plan in this age. That's the overall picture. But that means that there's there are these sub pictures that includes your life, my life, you know, the life of the people of faith where it's all working together, our own part plays, yet, it the church as a whole where we fulfill the mission that the Lord has given us leading to the eventual consummation of his plan where there is the glorification of our body and then the incorruption of the cosmos.
 
-Now, we're going to leave all of that and go back to where we are. Presently, we are looking at the different examples of the working of God's favor. Recall that we have seen how favor interacts with things like finances, money, wealth, prosperity, natural welfare, um provision. And we have explained that the direct instruction of God's word is we are to be productive alongside the working of his favor for our natural well-being.
+Now, we're going to leave all of that and go back to where we are. Presently, we are looking at the different examples of the working of God's favor. Recall that we have seen how favor interacts with things like finances, money, wealth, prosperity, natural welfare, provision. And we have explained that the direct instruction of God's word is we are to be productive alongside the working of his favor for our natural well-being.
 
 Now, it's our choice if we intend to go beyond just natural well-being and welfare to a state of having excess resources and value that may be defined as wealth or having an abundance that may be defined as wealth prosperity, but God does not put that demand on people not nor is there even any clear cut promise in God's word that that is guaranteed for everybody. Now, it can even happen circumstantially as you are just productive, it could lead to that. It can happen by inheritance. It can happen many different ways.
 
@@ -59,7 +59,7 @@ We saw the case of Noah Genesis 6. We saw Hagar and her son Ishmael Genesis 16 a
 
 Jacob was productive and had the blessing of God upon him. So that Laban took note of the same Genesis 30 and 31. He was led by the spirit to an angel who spoke to him, you know, guiding what he did. We saw Genesis chapter 39, the case of Jacob, and he was working in favor of the Lord.
 
-We saw Genesis chapter 48. Uh sorry, I meant mention this statement and that's Joseph, not Jacob. He was He was a prosperous man everywhere he was, even when he was a slave, when he was in prison, and eventually Acts 7:10 says he had favor before Pharaoh. We saw Genesis chapter 48, Jacob mentioning that the Lord has fed me all my days long till this day.
+We saw Genesis chapter 48. Sorry, I meant mention this statement and that's Joseph, not Jacob. He was He was a prosperous man everywhere he was, even when he was a slave, when he was in prison, and eventually Acts 7:10 says he had favor before Pharaoh. We saw Genesis chapter 48, Jacob mentioning that the Lord has fed me all my days long till this day.
 
 And I said that should be how we speak as believers. We should give credit to God for our natural well-being, our natural welfare, our prosperity, our wealth. We should give credit to God that we even exist, that we have the ability to do what we do, that we have a spirit to be diligent, disciplined, effective in what we do, that we have his orchestrations supernaturally aiding what we do. We should have that testimony.
 

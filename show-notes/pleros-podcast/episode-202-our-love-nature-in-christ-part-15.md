@@ -30,7 +30,7 @@ Now in the same breath within us when we say we are the righteousness of God or 
 
 How does the love of God abide in him? Does the love of God resident abiding in us? All right. So this is something so important for us to know that we do have a love nature.
 
-He uses the same or he speaks of the same thing in um first John chapter 3 and verse 9 when he says he that is born of God does not sin for the seed of God is in him and he cannot sin because he's born of God. So when we are born of God we have the seed of God in us. Then the very next verse says in this the children of God and the children of the devil are manifest. Whosoever does not practice righteousness is not of God nor is he who does not love his brother.
+He uses the same or he speaks of the same thing in first John chapter 3 and verse 9 when he says he that is born of God does not sin for the seed of God is in him and he cannot sin because he's born of God. So when we are born of God we have the seed of God in us. Then the very next verse says in this the children of God and the children of the devil are manifest. Whosoever does not practice righteousness is not of God nor is he who does not love his brother.
 
 ## Love and Righteousness as Proof of Salvation
 
@@ -54,13 +54,13 @@ It says to owe no one anything except to except to love one another. And he ment
 
 Then he adds that love does no hurt to his neighbor and that's both physical and emotional hurt to his neighbor. And then he mentions that love is the fulfillment of the law. So he's showing us already what love is about because when it says love does not hurt to the neighbor is to say love does not do death. Now we also saw in other texts like Matthew chapter 22 they asked the Lord what's the greatest commandment of the Lord.
 
-He told them, "Love the Lord your God with all your heart, love all your soul, your strength, and love your neighbor as yourself." Then um it says, "Upon this hangs all the law and prophets." Matthew 7:12, "Do to others as you want done to you. This is the law and the prophet." So clearly the law which we know is about righteousness. Galatians 3 21. And we know that righteousness is essentially about life.
+He told them, "Love the Lord your God with all your heart, love all your soul, your strength, and love your neighbor as yourself." Then it says, "Upon this hangs all the law and prophets." Matthew 7:12, "Do to others as you want done to you. This is the law and the prophet." So clearly the law which we know is about righteousness. Galatians 3 21. And we know that righteousness is essentially about life.
 
 It means love is about doing life towards people. You don't cause harm or degeneration to people. You rather look for the furtherance of life for them. You seek the furtherance of life for them.
 
 You know, so very very important that we recognize when it says to do to others as you want done to you. We can't define it by the exceptions. We must define it by his intention which is people want good done to them. They want life done to them.
 
-And that's what we should seek to do to others as well. So love is the fulfillment of the law. Love is the fulfillment of the commandments. And this is something the Lord then spoke about in in John the way John records it.
+And that's what we should seek to do to others as well. So love is the fulfillment of the law. Love is the fulfillment of the commandments. And this is something the Lord then spoke about in John the way John records it.
 
 John chapter 13 and John chapter 15. We also saw it in 1 John as well chapter 3. You know to keep the commandment. John said in 1 John 3:23 24 that keeping the commandments is to believe in the name of his son and to walk in love.
 
@@ -70,9 +70,9 @@ Now in John 13 and verse 34-35, I want you to notice John 13:34. It says a new c
 
 Now if the same person the Lord Jesus saying this told us that the very law and prophets were calling people to love that's the entirety of what they were saying. So is it really a new commandment? It's yes and no right by the time you read 1 John 2 it says that this is the same commandment that you heard is the same commandment I'm repeating. So the reason why it's called a new commandment is because of its fulfillment in the light of what Christ has done.
 
-So there's that distinction that is made between the old and new. Okay. This was given as a matter of agreement with um the children of Israel with the Israelites in the covenant God made with them. But this is now a matter of the redemption done in Christ.
+So there's that distinction that is made between the old and new. Okay. This was given as a matter of agreement with the children of Israel with the Israelites in the covenant God made with them. But this is now a matter of the redemption done in Christ.
 
-Now the covenant they made eventually ought to at its best lead them to redemptive faith but is that we are speaking this in the light of what God originally intends not just that covenant he made with the Israelites in view of salvation. We said something about this in our righteous nature in Christ talking about the old covenant bringing about the law of Moses even though the law had been before them. So is in this sense they are saying old and new based on the arrangements from um from which the instruction comes. So it is the same thing.
+Now the covenant they made eventually ought to at its best lead them to redemptive faith but is that we are speaking this in the light of what God originally intends not just that covenant he made with the Israelites in view of salvation. We said something about this in our righteous nature in Christ talking about the old covenant bringing about the law of Moses even though the law had been before them. So is in this sense they are saying old and new based on the arrangements from which the instruction comes. So it is the same thing.
 
 God's truth is unchanging but there's a sense in which it was a demand for some people to simply maintain or to the agreement they had to reflect God's truth purpose and plan and in another sense is what God is saying by my spirit you are supposed to walk in. All right. So he calls the new commandment even though it's the same thing. 1 John 2 reflects the same thoughts.
 
@@ -100,11 +100,11 @@ We talked about the expressions of love in anger. I just want to point out somet
 
 Anger is simply displeasure. There is nobody that won't be displeased about certain things. In fact, if you are not displeased about some things, you don't have anger towards some things. I mean, you're not a good person.
 
-Nobody should be comfortable around you because you might see oppression going on and you feel nothing. That that that's not normal. All right? But usually when we say anger is evil in a blanket way, we are talking about rage which is unconscious, non-thoughtful very reactionary type of anger but anger can be predetermined can be preset it has been set beforehand and that's how the wrath of God is described as well as preset predetermined anger.
+Nobody should be comfortable around you because you might see oppression going on and you feel nothing. That's not normal. All right? But usually when we say anger is evil in a blanket way, we are talking about rage which is unconscious, non-thoughtful very reactionary type of anger but anger can be predetermined can be preset it has been set beforehand and that's how the wrath of God is described as well as preset predetermined anger.
 
 All right. Now we said we must know how to handle the emotions of anger. First it is predetermined and preset and then relationally it will first seek to persuade to explain something to someone persuasively. Like when you are displeased about something someone does that.
 
-Now you you cannot assume the person already knows except you're sure. The first thing you want to do is to persuasively explain that oh this is wrong and it's not something that is okay and this is why um I'm also displeased about it. Then you correctively remind so you are saying but I already pointed that out now you are saying it correctively. Then there's a point where you sharply rebuke you know at that point is not that you're just reminding that you have said you are probably when you're rebuking cutting someone now you're hitting the person you know this is not just talking about what has been done wrong you're cutting someone you are pointing out, why are you acting unrighteously? I [snorts] mean we should be measured with our words like Ephesians 4 says no corrupt communication but at that point you are cutting the person directly because you are trying to point out what has been done wrong.
+Now you cannot assume the person already knows except you're sure. The first thing you want to do is to persuasively explain that oh this is wrong and it's not something that is okay and this is why I'm also displeased about it. Then you correctively remind so you are saying but I already pointed that out now you are saying it correctively. Then there's a point where you sharply rebuke you know at that point is not that you're just reminding that you have said you are probably when you're rebuking cutting someone now you're hitting the person you know this is not just talking about what has been done wrong you're cutting someone you are pointing out, why are you acting unrighteously? I [snorts] mean we should be measured with our words like Ephesians 4 says no corrupt communication but at that point you are cutting the person directly because you are trying to point out what has been done wrong.
 
 And there is there's room for that in scripture. You see James call some people sinners. You see I mean you see it in a number of places where some of those cutting words are said like Jesus calling people etc. Now I know people like to go there and they want to form a camp around it and justify why they want to speak very harsh towards people.
 
@@ -112,7 +112,7 @@ And there is there's room for that in scripture. You see James call some people 
 
 This is far down the line in how we respond in displeasure. This is not the norm. You know, Colossians 3 already told us that the norm is to be tenderhearted, to be to be meek, to have tender mercy. So, this is not the norm.
 
-It's not what you just do every single day. You're supposed to be in the exception. You're supposed to be in the exception. You you want to spend more time persuasively explaining correctively reminding before they may now need to sharply rebuke because when you sharply rebuke that's the end of it.
+It's not what you just do every single day. You're supposed to be in the exception. You're supposed to be in the exception. You want to spend more time persuasively explaining correctively reminding before they may now need to sharply rebuke because when you sharply rebuke that's the end of it.
 
 After that, you got to the only thing you could do after is to withdraw yourself from the situation. withdraw your emotions from the situation. Now I want to point out that withdrawal here you know in this sense withdrawing one's emotions is not malice or being malicious where you are totally staying off the person and not relating well with the person. It's like when 2 Thessalonians talks about withdrawing fellowship from those who don't obey the commandments to be productive.
 
@@ -124,11 +124,11 @@ In 2 Thessalonians and chapter 3 we're going to wrap up around here. Pick it up 
 
 2 Thessalonians chapter 3 and verse 6. It says, "For we command you, brethren, in the name of our Lord Jesus Christ that you withdraw from every brother who works disorderly and not according to the traditions that he has received from us." So that's what I mean by withdraw. It's not a personally created concept is a biblical one. You withdraw.
 
-It's also very similar to when Jesus says count the person as a heathen and tax collector. You still wish them well and you're hoping for the best. even blessing them but you withdraw on that particular situation in this case you'll see later on he mentions in verse 15 yet do not count him as an enemy but admonish him as a brother so um it's important that we have the right mindset to these issues but once you're rebuked there is really nothing more you could do at that point just have to hope the best and you know at that juncture but don't get into the flesh or get violent about it.
+It's also very similar to when Jesus says count the person as a heathen and tax collector. You still wish them well and you're hoping for the best. even blessing them but you withdraw on that particular situation in this case you'll see later on he mentions in verse 15 yet do not count him as an enemy but admonish him as a brother so it's important that we have the right mindset to these issues but once you're rebuked there is really nothing more you could do at that point just have to hope the best and you know at that juncture but don't get into the flesh or get violent about it.
 
 ## Wrapping Up the Expressions of Love
 
-So we're going to wrap up for now. We have seen the expressions of love in how we handle anger, tender mercies and kindness. Um how we handle those who choose to be enemies towards us.
+So we're going to wrap up for now. We have seen the expressions of love in how we handle anger, tender mercies and kindness. How we handle those who choose to be enemies towards us.
 
 How we handle forgiveness and reconciliation. So that's very important. We're going to look at love in our assignments in the next one and we start to bring this to a close. Thank you.
 

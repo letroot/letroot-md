@@ -16,7 +16,7 @@ Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry 
 
 Welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
-Today we are starting a new subject matter on the podcast and that is the Hidden Man. It's a very important subject matter. We have already been doubting and teasing on this subject matter. So I believe you have an idea what we are getting into but so important. It's going to give you like some seriously fresh perspective possibly or clearer understanding of yourself and of other people and how you relate with them, interact with them, help them, disciple them if you carry out your spiritual assignments, which you should, and just generally how you interact with men. So, it's such such an important subject matter.
+Today we are starting a new subject matter on the podcast and that is the Hidden Man. It's a very important subject matter. We have already been doubting and teasing on this subject matter. So I believe you have an idea what we are getting into but so important. It's going to give you like some seriously fresh perspective possibly or clearer understanding of yourself and of other people and how you relate with them, interact with them, help them, disciple them if you carry out your spiritual assignments, which you should, and just generally how you interact with men. So, it's such an important subject matter.
 
 But to start, I'm going to run us through everything that has led up to this subject matter so we can have a proper context for it.
 

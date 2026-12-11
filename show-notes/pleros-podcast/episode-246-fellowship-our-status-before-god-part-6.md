@@ -12,7 +12,7 @@ Welcome to Pleros podcast. You are about to be blessed by the teaching ministry 
 
 ## Welcome back to the Pleros podcast
 
-Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. In this episode, we continue our study on fellowship our status before God. Fellowship our status We've seen that the newness of life, which is the life that we enter into upon faith in Christ, you know, um has several realities that pertain to it.
+Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. In this episode, we continue our study on fellowship our status before God. Fellowship our status We've seen that the newness of life, which is the life that we enter into upon faith in Christ, you know, has several realities that pertain to it.
 
 ## So, we have seen realities like healing, preservation, favor in the newness...
 
@@ -36,13 +36,13 @@ It affects how we relate and how we interact with God because from the standpoin
 
 ## So, imagine then the vastness of the being who made all of...
 
-So, imagine then the vastness of the being who made all of it and then knows none of these limitations that we know. It's just amazing and it's it just says something whole when we look at the creation to know the creator. And Romans 1 talks about that. Um uh yeah, you you don't have that awe about God, which is an unchanging status he has in in relation to us that can't change. You cannot become self-existent later.
+So, imagine then the vastness of the being who made all of it and then knows none of these limitations that we know. It's just amazing and it's it just says something whole when we look at the creation to know the creator. And Romans 1 talks about that. yeah, you don't have that awe about God, which is an unchanging status he has in relation to us that can't change. You cannot become self-existent later.
 
 That's just like very contradiction of the meaning of being self-existent. If you are self-existent, you are self-existent. It's the only way to say from the start because there is not a start to it. You are self-existent. And so, it means we would always be in awe of the majesty, the greatness, the vastness, and the awesomeness of God.
 
 ## We'll always be in awe of him
 
-We'll always be in awe of him. And yeah, it's it's something that we we need to know that should be part of how we interact with God. Yeah, and Romans 1:20 says the creation of this the world is invisible attributes are clearly seen being may being understood by the things that are made, even his eternal power and Godhead, so that they, talking about those who refuse to believe in God, so that they are without excuse because although they knew God, so he's saying the natural world, the created world, you know, leads naturally and inevitably to the knowledge of God. Although they knew God, they did not glorify him as God nor were thankful, but became futile in their thoughts and their foolish heart were darkened.
+We'll always be in awe of him. And yeah, it's something that we need to know that should be part of how we interact with God. Yeah, and Romans 1:20 says the creation of this the world is invisible attributes are clearly seen being may being understood by the things that are made, even his eternal power and Godhead, so that they, talking about those who refuse to believe in God, so that they are without excuse because although they knew God, so he's saying the natural world, the created world, you know, leads naturally and inevitably to the knowledge of God. Although they knew God, they did not glorify him as God nor were thankful, but became futile in their thoughts and their foolish heart were darkened.
 
 ## So, they ought to have glorified him as God
 
@@ -56,31 +56,31 @@ Are we better than they? Are we Jews better than they, Gentiles? Not at all. For
 
 ## So, he had charged that all of humanity is in sin, Jews...
 
-So, he had charged that all of humanity is in sin, Jews and Greek, and that we need salvation. There is the bondage of sin and death. We need salvation. Uh he goes on to show where the law was speaking to the Jews and affirming their state as being under sin. You know, he lists on all the the state of humanity in this contradiction of unrighteousness. Then in verse 19, he repeats, "Now, we know that whatever the law says, it says to those who are under the law that every mouth may be stopped and the whole world may become guilty before God." So, you can see the first part says that they are all under sin. It's like bondage.
+So, he had charged that all of humanity is in sin, Jews and Greek, and that we need salvation. There is the bondage of sin and death. We need salvation. He goes on to show where the law was speaking to the Jews and affirming their state as being under sin. You know, he lists on all the state of humanity in this contradiction of unrighteousness. Then in verse 19, he repeats, "Now, we know that whatever the law says, it says to those who are under the law that every mouth may be stopped and the whole world may become guilty before God." So, you can see the first part says that they are all under sin. It's like bondage.
 
-## So, he he has the bondage and then the judicial or the...
+## So, he has the bondage and then the judicial or the...
 
-So, he he has the bondage and then the judicial or the juridical sense there. We have charged them that they are under sin. You know, they have been found that they are in this condition, in this state, in this bondage, in this slavery. But here is very strict with his judicial or juridical times when he says that the whole world may become guilty before God.
+So, he has the bondage and then the judicial or the juridical sense there. We have charged them that they are under sin. You know, they have been found that they are in this condition, in this state, in this bondage, in this slavery. But here is very strict with his judicial or juridical times when he says that the whole world may become guilty before God.
 
 ## So, on account of our of our nature, or you could say...
 
-So, on account of our of our nature, or you could say on account of our ontology, the state of our being, before the just judge, we are found with this judicial or judicial standing, right? We are guilty. Now, look at the condition of these people, they are guilty. Look at their nature, they are guilty. They They are not right.
+So, on account of our of our nature, or you could say on account of our ontology, the state of our being, before the just judge, we are found with this judicial or judicial standing, right? We are guilty. Now, look at the condition of these people, they are guilty. Look at their nature, they are guilty. They are not right.
 
-They are not right by nature. They are not right before me. And it also speaks about the inevitability of it being seen in our conduct when he says in verse 23, "For all have sinned and fall short of the glory of God." I I didn't know the arguments to say that's corporate, both Jews and Gentiles have sinned then. But the inevitability of it being individual runs across scripture. We could go on other texts.
+They are not right by nature. They are not right before me. And it also speaks about the inevitability of it being seen in our conduct when he says in verse 23, "For all have sinned and fall short of the glory of God." I didn't know the arguments to say that's corporate, both Jews and Gentiles have sinned then. But the inevitability of it being individual runs across scripture. We could go on other texts.
 
 ## So, yeah, that's is a fact that people under the bondage of...
 
-So, yeah, that's is a fact that people under the bondage of sin who before justice um are guilty, uh charged with sin, uh inevitably in their actions. And we might say relationally, even though it's still judicially, with their actions we'll sin by conduct. All right, there's an argument there in Romans 7 for that issue as well, but we need to move from that.
+So, yeah, that's is a fact that people under the bondage of sin who before justice are guilty, charged with sin, inevitably in their actions. And we might say relationally, even though it's still judicially, with their actions we'll sin by conduct. All right, there's an argument there in Romans 7 for that issue as well, but we need to move from that.
 
-## So, uh it's on that premise that we saw that we do...
+## So, it's on that premise that we saw that we do...
 
-So, uh it's on that premise that we saw that we do have a status under sin. And thankfully, Romans 3 addresses how that status has changed by virtue of redemption. And he addresses it from a juridical standpoint, from a judicial point of view, right? He addresses how this change has happened, how based on what Christ has done, there's a righteousness of God apart from the law that is witnessed by the law and prophets, the righteousness of God through faith in Jesus to all and all who believe. For there is no difference, for all have sinned and fallen short of the glory of God.
+So, it's on that premise that we saw that we do have a status under sin. And thankfully, Romans 3 addresses how that status has changed by virtue of redemption. And he addresses it from a juridical standpoint, from a judicial point of view, right? He addresses how this change has happened, how based on what Christ has done, there's a righteousness of God apart from the law that is witnessed by the law and prophets, the righteousness of God through faith in Jesus to all and all who believe. For there is no difference, for all have sinned and fallen short of the glory of God.
 
-You know, when the all there who believe is individual, then you you cannot escape the all in verse 23 having an individual implication, even if you recognize a corporate application as well. It says, "For all have sinned and fallen short of the glory of God, being justified freely by his grace through the redemption that is in Christ Jesus, whom God set forth as a propitiation by his blood." So, it is in by what Christ has done in redemption, now before God in justice, those of us who have believed are seen as just. But, what happened that we are seen as just? He actually changed our nature.
+You know, when the all there who believe is individual, then you cannot escape the all in verse 23 having an individual implication, even if you recognize a corporate application as well. It says, "For all have sinned and fallen short of the glory of God, being justified freely by his grace through the redemption that is in Christ Jesus, whom God set forth as a propitiation by his blood." So, it is in by what Christ has done in redemption, now before God in justice, those of us who have believed are seen as just. But, what happened that we are seen as just? He actually changed our nature.
 
 ## So, there's a change that happens ontologically first that then is having...
 
-So, there's a change that happens ontologically first that then is having a judicial or a juridical effects that the just judge recognizes, you know. He sees us now as righteous by what Christ has done. So, I don't want to start the status from this judicial standpoint. Um I want us to look at the status more from the primary point, which is the ontological one. Our What Christ has done has changed us and then changes our judicial standing. And I would also affect our relational standing before God.
+So, there's a change that happens ontologically first that then is having a judicial or a juridical effects that the just judge recognizes, you know. He sees us now as righteous by what Christ has done. So, I don't want to start the status from this judicial standpoint. I want us to look at the status more from the primary point, which is the ontological one. Our What Christ has done has changed us and then changes our judicial standing. And I would also affect our relational standing before God.
 
 ## So, we went to Romans 4 into 5
 
@@ -88,7 +88,7 @@ So, we went to Romans 4 into 5. Ending of Romans 4, I'll just start with verse 5
 
 ## So, we have been brought into peace with God
 
-So, we have been brought into peace with God. We are no longer enemies, uh you might say. You see that conversation about enmity being spoken of.
+So, we have been brought into peace with God. We are no longer enemies, you might say. You see that conversation about enmity being spoken of.
 
 ## So, an enmity there is both judicial or juridical as well as...
 
@@ -138,13 +138,13 @@ So, there is still it's still clearly saying that even if you do sin these but t
 
 ## I want to show us that word about fellowship again in 2...
 
-I want to show us that word about fellowship again in 2 Peter chapter 1 and in verse 4 when he says, "by which was given unto us exceeding great and precious promises that by these we might be made partakers of the divine nature." The word partakers there is the word coin- I'm coinonus rather, which is the the is a similar word is a similar word and I just feel I believe to the word koinonia fellowship. Right, in our fellowship. So, there's koinonia and there's koinonus. And both words, koinonia koinonus, are rooted in the word koinos. And koinos means common.
+I want to show us that word about fellowship again in 2 Peter chapter 1 and in verse 4 when he says, "by which was given unto us exceeding great and precious promises that by these we might be made partakers of the divine nature." The word partakers there is the word coin- I'm coinonus rather, which is the is a similar word is a similar word and I just feel I believe to the word koinonia fellowship. Right, in our fellowship. So, there's koinonia and there's koinonus. And both words, koinonia koinonus, are rooted in the word koinos. And koinos means common.
 
 Common is also where you have koiné Greek, common. That means this reality is shared in common. We're sharing the same thing. We are sharing the same thing. We have this reality in common one with another.
 
 ## So, we are partakers
 
-So, we are partakers. We have in common the divine nature as the way we could say uh our humanity. We are fellows as humans.
+So, we are partakers. We have in common the divine nature as the way we could say our humanity. We are fellows as humans.
 
 ## Now, we're saying as pertaining his nature, he has made us fellows...
 
@@ -152,7 +152,7 @@ Now, we're saying as pertaining his nature, he has made us fellows of his nature
 
 ## We'll see a statement like this in 1 Corinthians chapter 1 and...
 
-We'll see a statement like this in 1 Corinthians chapter 1 and 9. It says, "God is faithful by whom you were called into the fellowship of his son, Jesus Christ." Now, this one is even far more close um to saying fellowship with God because in the incarnation we actually have very very close fellowship. Even though we are not God become man, but the reality we see in the incarnation is then through where we are seeing a first time where the fullness of divinity dwells in humanity. And here we are also humans now having the divine nature.
+We'll see a statement like this in 1 Corinthians chapter 1 and 9. It says, "God is faithful by whom you were called into the fellowship of his son, Jesus Christ." Now, this one is even far more close to saying fellowship with God because in the incarnation we actually have very very close fellowship. Even though we are not God become man, but the reality we see in the incarnation is then through where we are seeing a first time where the fullness of divinity dwells in humanity. And here we are also humans now having the divine nature.
 
 ## So, So have been called into the fellowship of his son to...
 

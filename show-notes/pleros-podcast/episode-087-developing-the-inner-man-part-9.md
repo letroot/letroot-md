@@ -27,24 +27,24 @@ He said the day you eat of that tree of knowledge of good and evil you surely di
 So it's by speaking what comes from us from our mouth rather that we get filled. So it's sort of like the opposite spiritual eating is what comes out of your mouth while physical eating is what goes into your mouth. Then verse 21 of Proverbs 18 says death and life are in the control of the tongue. those who love it will eat the fruit thereof. 
 
 ## Retaining the Tree of Life
-So having looked at that we I I I remember I mentioned about Proverbs 3:18 you know Proverbs 3:18 says um wisdom is a tree of life to those who take over of take hold of her and happy are those who retain her that means what we do relative to the tree of life or the other tree which again let me be clear these two trees are still existing and yes we all have those two trees on our mind that is Whenever you're exposed to things that contrary to the truth of redemption or who you are in Christ, these are seeds of the tree of knowledge of good and evil sown on your heart that you can partake of and you start to not care about certain wrongs or evils. 
+So having looked at that we I remember I mentioned about Proverbs 3:18 you know Proverbs 3:18 says wisdom is a tree of life to those who take over of take hold of her and happy are those who retain her that means what we do relative to the tree of life or the other tree which again let me be clear these two trees are still existing and yes we all have those two trees on our mind that is Whenever you're exposed to things that contrary to the truth of redemption or who you are in Christ, these are seeds of the tree of knowledge of good and evil sown on your heart that you can partake of and you start to not care about certain wrongs or evils. 
 
-You start to have wrong belief systems or worldview. You start to have um wrong conducts or actions or attitudes. And now if you believe the gospel, you're safe. So you benefit of the tree of life. But there is still the ongoing reality of blessed are happy are those who retain her. 
+You start to have wrong belief systems or worldview. You start to have wrong conducts or actions or attitudes. And now if you believe the gospel, you're safe. So you benefit of the tree of life. But there is still the ongoing reality of blessed are happy are those who retain her. 
 
 ## Guarding Your Heart
-You know the tree of life is um wisdom is a tree of life to those who take hold of her and happy are those who retain her. So we still have this ongoing two trees issue which is why in M 12:33 the Lord was making that point either make the tree good and his fruit good or else make the tree bad and his fruit bad. So you got to be careful what happens on your heart. You have to guard your heart with all diligence. Okay. 
+You know the tree of life is wisdom is a tree of life to those who take hold of her and happy are those who retain her. So we still have this ongoing two trees issue which is why in M 12:33 the Lord was making that point either make the tree good and his fruit good or else make the tree bad and his fruit bad. So you got to be careful what happens on your heart. You have to guard your heart with all diligence. Okay. 
 
 So that means the faith reality that was being explained in those trees are not just about it's not just about salvation rather it's also about our growth our walk in God's purpose for our lives. And we saw all that text to emphasize the role of our mouth in developing us to fulfill God's purpose like Joshua 1:8, Deuteronomy 6, Deuteronomy 30, Psalm 1, etc. 
 
 ## Transformation through Logical Worship
-Ephesians 3 also Paul was clear in Ephesians 3:17 that the way Christ dwells in our hearts the way we arrive at the perfect man is by faith. So faith is how we develop the hidden man and by that faith we mean faith stand. That's why we went back to Romans Romans 12:2 where Paul said be not conformed to this world but be transformed by the renewing of your mind. 
+Ephesians 3 also Paul was clear in Ephesians 3:17 that the way Christ dwells in our hearts the way we arrive at the perfect man is by faith. So faith is how we develop the hidden man and by that faith we mean faith stand. That's why we went back to Romans 12:2 where Paul said be not conformed to this world but be transformed by the renewing of your mind. 
 
 And this renewing of our mind is us presenting ourselves as we are in Christ. Romans 12:1, it's our reasonable service, our logical worship. All right? So, it's our logical worship. When we present ourselves, we are affirming who we are. 
 
 ## Persistence in the House of Prayer
 We are unshaken about who we are. We are taking a bold, firm, and strong stance on who we are in Christ. Right? And the key word here is that he calls it our logical worship. And the word there worship is latria. 
 
-So it's not the ordinary word for worship. It's rather the word latria which um shows a temple activity, temple worship which can refer to prayer. Remember the Lord called the temple the house of prayer in Mark 11 or Matthew 21 or John 2. He called the temple the house of prayer. 
+So it's not the ordinary word for worship. It's rather the word latria which shows a temple activity, temple worship which can refer to prayer. Remember the Lord called the temple the house of prayer in Mark 11 or Matthew 21 or John 2. He called the temple the house of prayer. 
 
 ## Persistence in Prayer
 So he's showing us that this act of presenting oursel happens in the place of prayer. It happens in the place of prayer. And we looked at some text on that. The last time we looked at Luke chapter 11 when the Lord taught us to pray. 
@@ -52,7 +52,7 @@ So he's showing us that this act of presenting oursel happens in the place of pr
 Part of that prayer includes praying for our love walk where we forgive the sins of others. Also, it includes praying for our walk in righteousness. And it shows that our prayer whether it's for ourselves, whether it's for our needs or whether it's for the kingdom must be persistent. Right? 
 
 ## Faith as a Seed
-You remember the parable, our prayers must be persistent. And so he told that parable about the um the friend who came to ask in the middle of the night you know his friend for something but because of his opportunity and persistence the friend would have to give in. And he just used that to bring the point that it requires persistence on our part to see the fruit and the result of prayer. 
+You remember the parable, our prayers must be persistent. And so he told that parable about the friend who came to ask in the middle of the night you know his friend for something but because of his opportunity and persistence the friend would have to give in. And he just used that to bring the point that it requires persistence on our part to see the fruit and the result of prayer. 
 
 Persistence on our part to see the fruit and result of prayer. And there are many reasons for that. It's not as much, you know, God trying to withhold or hold back. No, that's not the case. I don't want to get into it. 
 
@@ -67,7 +67,7 @@ I want to add one more fact to this which is that praying in the spirit is one o
 But there's no doubt that praying in tongues has a better case for being praying in the spirit than any other kind of prayer. Particularly because of 1 Corinthians chapter 14 from verse 14 to 15 where the contrast was made between praying with the spirit and praying with the understanding. Now we might want to you know create a fight over praying with the spirit is not necessarily praying in the spirit. 
 
 ## Speaking Mysteries to God
-But again in 1 Corinthians 14:2 when he spoke about praying in tongues he he especially or particularly described it as something that happens in the spirit. So because the phrase in the spirit can mean you are in the spirit that means um it's like saying you are intoxicated with the spirit be not drunk with wine but be filled with the spirit. You are in the spirit you are under the influence of the spirit. 
+But again in 1 Corinthians 14:2 when he spoke about praying in tongues he especially or particularly described it as something that happens in the spirit. So because the phrase in the spirit can mean you are in the spirit that means it's like saying you are intoxicated with the spirit be not drunk with wine but be filled with the spirit. You are in the spirit you are under the influence of the spirit. 
 
 It is possible one is praying in understanding and we say the person is in the spirit like revelation 1 and 10 John was in the spirit on the last day. If someone enters a state where the person is inspired by the holy ghost and is praying it should be right to say the person is praying in the spirit just based on biblical vocabulary. But praying in tongues is especially or particularly described as praying in the spirit. 
 
@@ -89,7 +89,7 @@ He's saying tongues is not man word but God word. And it's a very strong emphasi
 ## Edifying the Inner Man
 Now to show us something else. If prayer is the place of transformation, is that also true about tongues? When we are praying to God in the spirit, does he transform us? And what does it transform? Let's see 1 Corinthians 14:4. 
 
-He who he who speaks in a tongue edifies himself but he who prophesies edifies the church. That's that's something important. He says when pray in tonges we edify ourself but when we prophesy we edify the church. Now in what sense does he mean we edify ourself? 
+He who he who speaks in a tongue edifies himself but he who prophesies edifies the church. That's something important. He says when pray in tonges we edify ourself but when we prophesy we edify the church. Now in what sense does he mean we edify ourself? 
 
 ## Prophecy vs. Tongues
 You know when we prophesy and we say we edify the church in this case what we give to the church is knowledge. So people know right and that knowledge should inspire faith because he says all may learn and be encouraged. So it should mean that we are edifying the church by enlightening their mind. 

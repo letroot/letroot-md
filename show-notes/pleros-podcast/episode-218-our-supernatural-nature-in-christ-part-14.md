@@ -14,7 +14,7 @@ Welcome to Pleros podcast. You are about to be blessed by the teaching ministry 
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We continue our study on our supernatural nature in Christ. In this episode, quickly recall that we have established some things. For example, the newness of life is powered by the spirit of God.
 
-All the realities there are powered by the spirit. Um [snorts] healing is powered by the spirit, preservation powered by the spirit, favor powered by the spirit, righteousness and love as well. And we said that same spirit is what accounts for our supernatural nature. And our understanding of the new creation, ourselves as having the supernatural nature, can best be studied starting with the text John chapter 14.
+All the realities there are powered by the spirit. [snorts] healing is powered by the spirit, preservation powered by the spirit, favor powered by the spirit, righteousness and love as well. And we said that same spirit is what accounts for our supernatural nature. And our understanding of the new creation, ourselves as having the supernatural nature, can best be studied starting with the text John chapter 14.
 
 ## In John 14:11, the Lord said, "Believe that I'm in the Father...
 
@@ -30,7 +30,7 @@ Now, the folks he was speaking to his disciples were already doing miraculous wo
 
 ## So, with that in mind then, we need to find out, you...
 
-So, with that in mind then, we need to find out, you know, how did he do his own works with respect to the spirits so we can have a better understanding of how we do these supernatural works as well and with respect to the spirit that we also now have. Now, the first thing we saw is the interaction of the spirit and the Lord Jesus across several um phases of his life and ministry on earth. The first instance of the work of the spirit in the life of the person of Jesus was at his birth, right? At his very birth, we saw it was by the spirit. This is something that no other person no other person has as the uh reality. And he's showing us how he was generated from his unchanging reality as God to his to the to the reality of him being man for the sake of um redemption. Uh regenerated as such to func to be a man for the sake of redemption.
+So, with that in mind then, we need to find out, you know, how did he do his own works with respect to the spirits so we can have a better understanding of how we do these supernatural works as well and with respect to the spirit that we also now have. Now, the first thing we saw is the interaction of the spirit and the Lord Jesus across several phases of his life and ministry on earth. The first instance of the work of the spirit in the life of the person of Jesus was at his birth, right? At his very birth, we saw it was by the spirit. This is something that no other person no other person has as the reality. And he's showing us how he was generated from his unchanging reality as God to his to the to the reality of him being man for the sake of redemption. Regenerated as such to func to be a man for the sake of redemption.
 
 ## Matthew 1 and 18 as well as 20
 
@@ -46,11 +46,11 @@ He delegated that power to his disciples. Particularly Luke 9 and verse 1 expres
 
 Now, we would also see in his own life because he told us the works he does is what we'll do. We'll see this supernatural revelation and utterance in his life both in his preaching and teaching of the message, but also in other regards like he would know things supernaturally about people. Supernatural revelation about people, like the woman at the well, John 4, which we have referenced a number of times. He told her go call your husband. She said she had no husband.
 
-Then he goes on to give her a revelation and says, "Yes, you have spoken truly. You have had five husbands and the man you are with, you know, is not your husband." Right? And that's very important for us to to note. You had the same same kind of situation with Nathaniel in John chapter 1. Giving supernatural revelation that he must have received and he ministered that to him.
+Then he goes on to give her a revelation and says, "Yes, you have spoken truly. You have had five husbands and the man you are with, you know, is not your husband." Right? And that's very important for us to note. You had the same kind of situation with Nathaniel in John chapter 1. Giving supernatural revelation that he must have received and he ministered that to him.
 
 ## So, we can see supernatural revelation extend beyond preaching and teaching to...
 
-So, we can see supernatural revelation extend beyond preaching and teaching to personal cases in ministry, things that we also see in the book of Acts. But for now, we'll get back to those things later. One thing is clear, the Lord Jesus taught that, not just in his own life, but in the lives of those who believe in him, there would be the workings of the spirit, which included supernatural revelation, supernatural utterances, and supernatural power. Then the final phase of our study of the spirit in his teaching was in the book of John. And we saw in John 3 he spoke about the spirit in our birth, new birth, or our spiritual birth as believers. Then he spoke about the spirit in um um as what we have to drink of from the water that comes from him.
+So, we can see supernatural revelation extend beyond preaching and teaching to personal cases in ministry, things that we also see in the book of Acts. But for now, we'll get back to those things later. One thing is clear, the Lord Jesus taught that, not just in his own life, but in the lives of those who believe in him, there would be the workings of the spirit, which included supernatural revelation, supernatural utterances, and supernatural power. Then the final phase of our study of the spirit in his teaching was in the book of John. And we saw in John 3 he spoke about the spirit in our birth, new birth, or our spiritual birth as believers. Then he spoke about the spirit in as what we have to drink of from the water that comes from him.
 
 ## So, he's giving us the spirit
 
@@ -60,15 +60,15 @@ The spirit is flowing out from the Lord Jesus. But we do generally minister the 
 
 ## So, something becomes clear
 
-So, something becomes clear. There's a spirit in our birth. There's a reception of the spirit as a water that flows from him in a drinking sense, which is internal as well. You would drink of this water. Same thing he told the woman at the well in John 4 and verse um 10 11 then 13 14, you know, to drink of that water.
+So, something becomes clear. There's a spirit in our birth. There's a reception of the spirit as a water that flows from him in a drinking sense, which is internal as well. You would drink of this water. Same thing he told the woman at the well in John 4 and verse 10 11 then 13 14, you know, to drink of that water.
 
-And it's now being a a fountain of water to be in her. You drink the water that is in you. It's completely different when someone says you are baptized with water because baptism is external, not internal. Drinking is internal. And this imagery is intentionally being used with respect to the giving of the spirit.
+And it's now being a fountain of water to be in her. You drink the water that is in you. It's completely different when someone says you are baptized with water because baptism is external, not internal. Drinking is internal. And this imagery is intentionally being used with respect to the giving of the spirit.
 
 When he gives the spirit, you drink of the spirit. Yeah, there's a sense in which he said I give the spirit and you are baptized with spirit. But let's slowly and patiently get to that point.
 
 ## So, we then saw after John 7 text like John 14 where...
 
-So, we then saw after John 7 text like John 14 where he says the Father will give you the spirit when I pray to do that. John 14:26, the Father will give you the spirit in my name. So now we are switching from Jesus gives the spirit in John 4 and John 7 to the Father giving the spirit on account of the Lord Jesus in John 14:16 17 and 26. But back again in John 15:26, Jesus gives the spirit from the Father. The spirit that proceeds from Father, he gives the spirit. Then um John 20 and verse 21, he came to them, "Peace be to you." Then he says, "Receive the spirit." So, upon fulfilling redemption now, he's clearly giving the spirit and instructing them to receive the spirit.
+So, we then saw after John 7 text like John 14 where he says the Father will give you the spirit when I pray to do that. John 14:26, the Father will give you the spirit in my name. So now we are switching from Jesus gives the spirit in John 4 and John 7 to the Father giving the spirit on account of the Lord Jesus in John 14:16 17 and 26. But back again in John 15:26, Jesus gives the spirit from the Father. The spirit that proceeds from Father, he gives the spirit. Then John 20 and verse 21, he came to them, "Peace be to you." Then he says, "Receive the spirit." So, upon fulfilling redemption now, he's clearly giving the spirit and instructing them to receive the spirit.
 
 ## Now, recall in the last episode as well, we saw Acts chapter...
 
@@ -84,13 +84,13 @@ So, he's saying there's something he poured out now you could see and hear. But 
 
 ## So, "The renewing of the Holy Ghost which he poured out on...
 
-So, "The renewing of the Holy Ghost which he poured out on us abundantly through Jesus Christ our Savior." So, the outpouring of the Spirit here results in salvation. He saved you through regeneration and renewing. These are all internal realities. But the outpouring of the Spirit Acts 2:33 resulted in something the um audience could witness, an external reality of manifestation that the audience could witness.
+So, "The renewing of the Holy Ghost which he poured out on us abundantly through Jesus Christ our Savior." So, the outpouring of the Spirit here results in salvation. He saved you through regeneration and renewing. These are all internal realities. But the outpouring of the Spirit Acts 2:33 resulted in something the audience could witness, an external reality of manifestation that the audience could witness.
 
 ## So, there is the outpouring of the Spirit from redemption, but we...
 
 So, there is the outpouring of the Spirit from redemption, but we are seeing multiple effects. We are seeing an internal effect, we are seeing an external effect happen. Now, one of the text we probably didn't really put more attention on because we don't see the word spirit there, but it's very important to study is Luke chapter 24 and it's going to lead us as well to Acts chapter 1. The issue of who gives the spirit and what happens as a result. Well, you could say the Father or the Son gives the spirit.
 
-It's fine. God Now, in Luke chapter 24 in Luke chapter 24 and verse 48 it says, "And you are witnesses of these things." It's talking about being witnesses of the message that is raised from the dead. "I am witnesses of these things." Then verse 49, "Behold, I send the promise of my father upon you, which is the spirit, but tarry in the city of Jerusalem until you are endued with power from on high." So, I am sending the spirit to you, but you have to wait until you are endued. This is ex- external, right? Until you are endued with you are clothed upon, you are endued with power from on high. It's different from Titus 3 that says, "He poured out the spirit and therefore saved those who regenerated us and renewed us." I want us to also see um Acts chapter 1. In this case you'll be endued with power, endued with power when you He sends the promise of the Father, the spirit.
+It's fine. God Now, in Luke chapter 24 in Luke chapter 24 and verse 48 it says, "And you are witnesses of these things." It's talking about being witnesses of the message that is raised from the dead. "I am witnesses of these things." Then verse 49, "Behold, I send the promise of my father upon you, which is the spirit, but tarry in the city of Jerusalem until you are endued with power from on high." So, I am sending the spirit to you, but you have to wait until you are endued. This is ex- external, right? Until you are endued with you are clothed upon, you are endued with power from on high. It's different from Titus 3 that says, "He poured out the spirit and therefore saved those who regenerated us and renewed us." I want us to also see Acts chapter 1. In this case you'll be endued with power, endued with power when you He sends the promise of the Father, the spirit.
 
 ## In Acts 1 and in verse 4 it says, "Being assembled together...
 
@@ -102,11 +102,11 @@ Now, you could dip something into another to baptize, but you could also unleash
 
 ## So, when it says he's going to baptize with the Holy Ghost,...
 
-So, when it says he's going to baptize with the Holy Ghost, is either we are seeing the Holy Ghost as a matter of imagery now, like a pool, someone is being dipped there or something is being poured out so massively like on the a rain, on the a full range of water and then you're having an external contact with that entity, water or in this case the spirit. Now, with this in mind, we can clearly see that in the giving of the spirit, there is the effect of the outpouring of spirit as internal, the effect of the outpouring of spirit as external. And in both instances, we will notice that there is the instruction to receive. There is how we receive from when Jesus gives the spirit to having the internal effect of the spirit, there is a mechanism of receiving for that. And the same giving of the spirit and having the external effect of that same spirit that was poured out in the very same breath, there there's a mechanism of that of receiving that external effect of the spirit.
+So, when it says he's going to baptize with the Holy Ghost, is either we are seeing the Holy Ghost as a matter of imagery now, like a pool, someone is being dipped there or something is being poured out so massively like on the a rain, on the a full range of water and then you're having an external contact with that entity, water or in this case the spirit. Now, with this in mind, we can clearly see that in the giving of the spirit, there is the effect of the outpouring of spirit as internal, the effect of the outpouring of spirit as external. And in both instances, we will notice that there is the instruction to receive. There is how we receive from when Jesus gives the spirit to having the internal effect of the spirit, there is a mechanism of receiving for that. And the same giving of the spirit and having the external effect of that same spirit that was poured out in the very same breath, there's a mechanism of that of receiving that external effect of the spirit.
 
 ## All right, I'm going to wrap it up here because of our...
 
-All right, I'm going to wrap it up here because of our time, but let me just wrap with Acts 1 and verse 8, but you shall receive power when the Holy Ghost has come upon you and you shall be witnesses of me Jerusalem, Judea, Samaria, and the uttermost parts of the earth." We can see this always affects our assignments, our purpose, our pursuit of God's assignment. So, um I'm going to wrap it up on this note. We're going to continue the next episode as we see the outpouring of the spirit and our reception of the same.
+All right, I'm going to wrap it up here because of our time, but let me just wrap with Acts 1 and verse 8, but you shall receive power when the Holy Ghost has come upon you and you shall be witnesses of me Jerusalem, Judea, Samaria, and the uttermost parts of the earth." We can see this always affects our assignments, our purpose, our pursuit of God's assignment. So, I'm going to wrap it up on this note. We're going to continue the next episode as we see the outpouring of the spirit and our reception of the same.
 
 ## For now, thank you
 

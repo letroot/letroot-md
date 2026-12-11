@@ -34,7 +34,7 @@ However, that work that God did in Christ becomes the ground upon which God's me
 
 Well, beyond looking at the status of righteousness, our focus has now been on the nature of righteousness, not just the fact that we have it, but how we walk in it. And for us to understand our walk in nature of righteousness, as I said, we must recognize first that the old nature we used to have is completely dead and gone. And the new nature is now what is present forever. So, the old nature is dead and gone.
 
-Romans chapter 6 and verse 6 says, "The old man was crucified with him that the body of sin might be done away with and that we we no longer be slaves of sin." So, that has happened. Our old man has been crucified with him. The body of sin has been done away with. We are no longer slaves of sin.
+Romans chapter 6 and verse 6 says, "The old man was crucified with him that the body of sin might be done away with and that we no longer be slaves of sin." So, that has happened. Our old man has been crucified with him. The body of sin has been done away with. We are no longer slaves of sin.
 
 Second Corinthians 5:17 will say, "If any man is in Christ, a new creation. All things have passed away. All things have become new." We also saw Galatians 5:24. He said, "Those who are Christ have crucified the flesh with its lusts or its passions and desires or its lusts and affections." So, very clearly, the old man, the old nature, with its desires and abilities are completely gone.
 
@@ -58,11 +58,11 @@ Our spirit is now in a complete, perfect, and divine state. We are now one spiri
 
 Because temptation comes to our mind. Our spirit needs to rule over our mind. Temptation comes to our mind. Now, let's quickly see that text again, Romans 6 and we look at Ephesians 4 and we bring this to a close.
 
-Romans 6 and 12 says, "Therefore, do not let sin reign in your mortal body that you should obey it in its lust." So, it's telling the believer now, after he's told him in verse 11 that "Reckon yourself dead to sin and alive to God." You still have the responsibility, despite the new nature you have, you know, you are told him the whole man is already crucified verse 6, but you still have the responsibility to not let it reign in your mind. When he says in your mortal body, he's saying whilst you are in this particular age age during this time where you still have immortality, do not let sin reign in your mortal body that you should obey it in its lust. The lust of sins go to the mind. So, when he says, "Don't let sin reign." It's not sin within you trying to reign.
+Romans 6 and 12 says, "Therefore, do not let sin reign in your mortal body that you should obey it in its lust." So, it's telling the believer now, after he's told him in verse 11 that "Reckon yourself dead to sin and alive to God." You still have the responsibility, despite the new nature you have, you know, you are told him the whole man is already crucified verse 6, but you still have the responsibility to not let it reign in your mind. When he says in your mortal body, he's saying whilst you are in this particular age during this time where you still have immortality, do not let sin reign in your mortal body that you should obey it in its lust. The lust of sins go to the mind. So, when he says, "Don't let sin reign." It's not sin within you trying to reign.
 
 It's sin the world you are in still sending out its lust signals towards you. Do not let it reign in your mortal bodies that you should obey it in its lust. So, sin still sends out its signals. Just like Ephesians 2 says, "We walked according to the course of this world." As long as you're in this world, the signals of sin, the lusts of sin are being sent out.
 
-As I said, the lusts of sin being sent out in the world we are in, there's also the fact that we have a mind mind to deal with. We have a mind that was in the flesh to deal with.
+As I said, the lusts of sin being sent out in the world we are in, there's also the fact that we have a mind to deal with. We have a mind that was in the flesh to deal with.
 
 ## The Old Man Has Been Crucified
 

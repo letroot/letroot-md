@@ -22,7 +22,7 @@ Even though we could also see it with Paul, with the Lord Jesus, etc., but it's 
 
 That's the reason why the person could walk that way. So he says no mother has eternal life abiding in him. Now it's going to go on to tell us that we see the example of love in the sacrifice of the Lord Jesus Christ.
 
-But then if we then see someone you know having need that sees his brother having need and has this world world's goods and shuts up his bo of compassion against him. How does the love of God abide in him? So on one hand it says eternal life is not in such a person.
+But then if we then see someone you know having need that sees his brother having need and has this world's goods and shuts up his bo of compassion against him. How does the love of God abide in him? So on one hand it says eternal life is not in such a person.
 
 On the other hand it says how does the love of God abide in him? So he's speaking about both as a nature. what you have as your makeup. So love is part and parcel of our nature of the divine nature resident within us.
 
@@ -36,31 +36,31 @@ Now the two are related even though sometimes they are intentionally separated f
 
 And it's actually the most emphatic part of righteousness. Love is the most emphat emphatic and emphasized you know reality of righteousness. This relational righteousness in respect to others.
 
-What we do is extremely emphatic. Now that said you know we we see this love described as the fulfillment of the law. Again, furthering the idea that it is what defines what we call righteousness.
+What we do is extremely emphatic. Now that said you know we see this love described as the fulfillment of the law. Again, furthering the idea that it is what defines what we call righteousness.
 
 You know, we could look at the law as oh, I'm obeying the commands of God. I'm just living right. I don't want anybody to affect me.
 
 ## Love and the Law
 
-But it's really about I'm living right towards people is the biggest part of keeping the law. You see that in Romans 13:8 downwards to 10, we saw um Matthew 22, the Lord Jesus was the greatest commandment of the law. It says to love the Lord your God with all your heart, with all your soul, with all your mind.
+But it's really about I'm living right towards people is the biggest part of keeping the law. You see that in Romans 13:8 downwards to 10, we saw Matthew 22, the Lord Jesus was the greatest commandment of the law. It says to love the Lord your God with all your heart, with all your soul, with all your mind.
 
 This is the first and great commandment. The second is like unto you. Love your neighbor as yourself.
 
 Upon these hangs all the law and the prophet. Matthew 12 7:12, whatever you want others to do unto you, do unto them. This is the law and the prophet, which is the general expectation that we want people to do good or want people to do life towards us.
 
-So we said love is expressing life towards others and that's why the the phrase neighbor is always found there to love your neighbor as yourself. Love is relational righteousness. You know um Luke chapter 10 in the accounts given about the good Samaritan you know he showed love towards someone who was ordinarily ex estranged from his people in their cultural context.
+So we said love is expressing life towards others and that's why the phrase neighbor is always found there to love your neighbor as yourself. Love is relational righteousness. You know Luke chapter 10 in the accounts given about the good Samaritan you know he showed love towards someone who was ordinarily ex estranged from his people in their cultural context.
 
 All right. So love is relational righteousness is the most emphatic part of righteousness. We must not make personal holiness opposed to love.
 
-There's a way people can speak about personal holiness that they sleep into anger, pride, do not affect me and so on and so forth. Um of course there's the place of watching your influence. You know, being careful with your influence, but you must have it in mind as a matter of intention to make love your great quest, to have it as your h to walk in love, to express this relational um righteousness, not only to have personal or non-reational righteousness as your goal.
+There's a way people can speak about personal holiness that they sleep into anger, pride, do not affect me and so on and so forth. Of course there's the place of watching your influence. You know, being careful with your influence, but you must have it in mind as a matter of intention to make love your great quest, to have it as your h to walk in love, to express this relational righteousness, not only to have personal or non-reational righteousness as your goal.
 
 And it's very common right when people have the idea that this is especially true when people have the idea that they need to earn salvation. There's a way personal and non relational holiness becomes a goal without any regard for relational holiness. But imagine you made relational holiness a goal.
 
 ## Pursuing Love in Practice
 
-You know you make love your great quest. something um that again said you know using I believe the amplified translation with 1 Corinthians 14:1 it says to pursue love so you make it your goal I want to express love you know towards others so we have been looking at the expressions of love and we saw it in Ephesians 4 Ephesians 4 was talking a lot about not lying you know not stealing and not being angry seems to spend a lot of time about not being angry and not speaking badly towards people as the expression of our nature of righteousness. You know, coming up from Ephesians 4:24 where it says to put on the new man, creator after God and righteousness and holiness of truth.
+You know you make love your great quest. something that again said you know using I believe the amplified translation with 1 Corinthians 14:1 it says to pursue love so you make it your goal I want to express love you know towards others so we have been looking at the expressions of love and we saw it in Ephesians 4 Ephesians 4 was talking a lot about not lying you know not stealing and not being angry seems to spend a lot of time about not being angry and not speaking badly towards people as the expression of our nature of righteousness. You know, coming up from Ephesians 4:24 where it says to put on the new man, creator after God and righteousness and holiness of truth.
 
-And in that breath, it goes on to say that don't lie, don't be angry, don't steal, and don't speak ill, you know, wrong words towards people, hurtful words towards people, things that don't strengthen or edify, that don't supply grace ability to people. Don't speak that way towards them. don't tear them down. He spends a lot of time mentioning that to put away everything that has to do with anger, malice and and and such kinds of things away from us.
+And in that breath, it goes on to say that don't lie, don't be angry, don't steal, and don't speak ill, you know, wrong words towards people, hurtful words towards people, things that don't strengthen or edify, that don't supply grace ability to people. Don't speak that way towards them. don't tear them down. He spends a lot of time mentioning that to put away everything that has to do with anger, malice and such kinds of things away from us.
 
 If we can't do it, he's not going to mention it. So, it means there's a possibility that we must intentionally address. You can conclude Ephesians 5:1 that we should imitate God as dear children and walk in love.
 
@@ -72,7 +72,7 @@ This is not to say we are not to be disciplined and orderly driven with the goal
 
 We have to learn to be wholesome. We can be disciplined and have tender messes kindness. We must allow people to have the persuasion to walk in the things we are calling them to.
 
-And then they have by that given us the rights to drive them to do it. We must be conscious what's what's happening to people's health, what's happening to people's hearts, their minds. Yeah.
+And then they have by that given us the rights to drive them to do it. We must be conscious what's happening to people's health, what's happening to people's hearts, their minds. Yeah.
 
 There are mental health people are just put through and real trauma that could happen. You know, when we are not concerned about the other person, love does not hurt to his neighbor. Love is the fulment of the law.
 
@@ -80,7 +80,7 @@ So there's a lot of unrighteousness that goes on when we do not love. Now 1 Cori
 
 If you are thinking about knowledge just without thinking about others, of course you'll be puffed up. You're just thinking about oh look how I saw that thing or how I explain that how I know this or how sound I am in this or that. Same way with the power of God.
 
-If you're not thinking about others, you're going to be puffed up. For the reason is is saying for for knowledge and for power beyond knowledge being for your own clarity and growth is for others is for is to serve other people is to see what you have be of a benefit to everyone not to build a monument to yourself if at all to the Lord Jesus. Okay.
+If you're not thinking about others, you're going to be puffed up. For the reason is is saying for knowledge and for power beyond knowledge being for your own clarity and growth is for others is for is to serve other people is to see what you have be of a benefit to everyone not to build a monument to yourself if at all to the Lord Jesus. Okay.
 
 So he starts to talk about how no matter what gift of the spirit you express, if love is absent, it's empty, you are nothing and you will get no profit from it. So it's possible for people to do things that may be judged as right and even divinely approved like they teaching this word so well. They are walking in the power of God and before God they are disapproved because of why they do with their motive.
 

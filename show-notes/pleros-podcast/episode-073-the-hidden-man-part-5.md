@@ -60,9 +60,9 @@ In verse three, he makes an important point about the conduct of the wives. He s
 
 ## Adorning the Inner Man Over the Physical
 
-Now adornment there which is that word I believe um cosmio or something related to the word cosmos cosmios I think is actually the word I'm sorry I'll check it against the next one. That word adornment means your beautifification use of cosmetic but generally the decoration or arranging that you do to your body in whatever way. He said your adment should not only be outward rather it should be the ed man of the earth.
+Now adornment there which is that word I believe cosmio or something related to the word cosmos cosmios I think is actually the word I'm sorry I'll check it against the next one. That word adornment means your beautifification use of cosmetic but generally the decoration or arranging that you do to your body in whatever way. He said your adment should not only be outward rather it should be the ed man of the earth.
 
-So he's saying your adornment should not be done only to to the outward man, it should be done to the een man. And clearly this cannot be the case of adoning your spirit if you by that mean your nature. So it might be understandable that you might be talking about your spirit if you're talking about the mind that's present on the spirit which is what is meant to be addressed. 
+So he's saying your adornment should not be done only to the outward man, it should be done to the een man. And clearly this cannot be the case of adoning your spirit if you by that mean your nature. So it might be understandable that you might be talking about your spirit if you're talking about the mind that's present on the spirit which is what is meant to be addressed. 
 
 You cannot improve on your spirit. Your spirit is already one spirit with the lord. But you can address your mind whereby you are able to express the realities of your spirit. So he says you are to adorn the hidden man of the earth and it was talking about something to be done to a particular aspect of our mind.
 
@@ -86,7 +86,7 @@ All of this we have seen under mind of man I don't want to complicate it here be
 
 And really when people interact or relate with us the person they are relating with is not our nature because our nature may not be showing up in our conduct. The person they are interacting with is the hidden man of our heart. The hidden man of the mind is our inner man whatever it has been made to be prior to salvation and afterwards is what they are going to interact with. 
 
-If the person in question they're interacting with is insincere is person is I don't know the person is nice person is kind preferably the person is kind the person is loving the person is patient they are relating with that kind of inner man. Now if on the other hand the person is the kind of person that is aggressive, brutal in in attitude, they are relating with that kind of person as well. The Eden man is really important is really what determines what we do with our lives, how we act, how we conduct ourselves.
+If the person in question they're interacting with is insincere is person is I don't know the person is nice person is kind preferably the person is kind the person is loving the person is patient they are relating with that kind of inner man. Now if on the other hand the person is the kind of person that is aggressive, brutal in attitude, they are relating with that kind of person as well. The Eden man is really important is really what determines what we do with our lives, how we act, how we conduct ourselves.
 
 ## Strengthening the Inner Man through the Spirit
 

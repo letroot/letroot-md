@@ -12,7 +12,7 @@ Welcome to Pleros podcast. You are about to be blessed  by the teaching ministry
 
 ## Welcome back to the Pleros podcast
 
-Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill your God's purpose for your life. In this episode, we continue our study on our supernatural nature in Christ, our supernatural nature in Christ. We've seen that our our supernatural nature is part of the realities of the new life we have in Christ. We've seen all the realities such as healing, preservation, favor. We saw our righteous nature and our love nature.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill your God's purpose for your life. In this episode, we continue our study on our supernatural nature in Christ, our supernatural nature in Christ. We've seen that our supernatural nature is part of the realities of the new life we have in Christ. We've seen all the realities such as healing, preservation, favor. We saw our righteous nature and our love nature.
 
 ## Now, present what we saw about all the different realities of the...
 
@@ -32,7 +32,7 @@ So, on account of the spirit of God in us, we'll be able to do the supernatural.
 
 ## So, this was such an important point, particularly when he said in...
 
-So, this was such an important point, particularly when he said in John 16 and verse 7, "It is to your advantage that I go away. If I do not go away, I will not send the helper or comforter to you, but if I go to the Father, I will send him to you." So, there is going to be a marked difference between what they have experienced by the delegation of his power and authority to them and what they will experience by um the indwelling of the spirit in them. There is a difference in reality, in ontology, but there's also a difference in their own thinking as a result that we are operating from a point of God's spirit in us, from a point of having a supernatural nature. And that is a detail that the Lord wants us to have in mind as we function in the supernatural.
+So, this was such an important point, particularly when he said in John 16 and verse 7, "It is to your advantage that I go away. If I do not go away, I will not send the helper or comforter to you, but if I go to the Father, I will send him to you." So, there is going to be a marked difference between what they have experienced by the delegation of his power and authority to them and what they will experience by the indwelling of the spirit in them. There is a difference in reality, in ontology, but there's also a difference in their own thinking as a result that we are operating from a point of God's spirit in us, from a point of having a supernatural nature. And that is a detail that the Lord wants us to have in mind as we function in the supernatural.
 
 ## Now, having said all of that, we began to see how did...
 
@@ -42,7 +42,7 @@ Now, having said all of that, we began to see how did the Lord himself relate wi
 
 Having said that, we put much focus on what he taught about the spirit in the book of John because we see more details there. He told us we should be born of the spirit, John chapter 3. He told us to drink of the spirit or yeah, to drink of the spirit or drink of the water that flows from him, John chapter 7, also seen in John chapter 4. Then in John 14, 15 and 16 we see this serious emphasis about him sending the spirit. In some cases about the father sending the spirit.
 
-In that sense we could say that the father is the indirect giver or sender of the spirit and the Lord Jesus is the direct giver or sender of the spirit. So he gives or he sends the spirit to us. And this detail is important because John the Baptist also called him the one who baptizes with the spirit. Uh which needs to be examined what specifically that refers to. But something is abundantly clear, God gives the spirit or you could say the Lord Jesus gives the spirit.
+In that sense we could say that the father is the indirect giver or sender of the spirit and the Lord Jesus is the direct giver or sender of the spirit. So he gives or he sends the spirit to us. And this detail is important because John the Baptist also called him the one who baptizes with the spirit. Which needs to be examined what specifically that refers to. But something is abundantly clear, God gives the spirit or you could say the Lord Jesus gives the spirit.
 
 ## Titus 3 for example 5 to 6 will say God has poured...
 
@@ -56,11 +56,11 @@ Luke 24:49 will say, "I will send the promise of my Father upon you." So, there'
 
 Now, clearly we have settled that we receive the Spirit by salvific faith, by redemptive faith. When we believe in what Christ has done, we receive the Spirit. So, the reception of the Spirit initially is not by requesting, asking, or even directly desiring for the Spirit. It is at the instance of our faith in Christ and the work of redemption he has done that we then have the Spirit in us. And we run through several texts to settle that.
 
-You know, um Romans 8:9 he that does not have the Spirit of Christ is none of his. 1 Corinthians 6 and verse 11, we are washed and sanctified by the Spirit. 1 Corinthians 6 and 17, he that is joined to the Lord is one spirit with him. 1 Corinthians 6:19, your body is the temple of the Holy Ghost which is in you, which you are from God, and you are not your own. Um then Galatians 3 and in verse 2, we receive the Spirit by the hearing of faith. Galatians 3:14, that they may receive the promise of the Spirit through faith.
+You know, Romans 8:9 he that does not have the Spirit of Christ is none of his. 1 Corinthians 6 and verse 11, we are washed and sanctified by the Spirit. 1 Corinthians 6 and 17, he that is joined to the Lord is one spirit with him. 1 Corinthians 6:19, your body is the temple of the Holy Ghost which is in you, which you are from God, and you are not your own. Then Galatians 3 and in verse 2, we receive the Spirit by the hearing of faith. Galatians 3:14, that they may receive the promise of the Spirit through faith.
 
 ## So, we receive the promise of the Spirit through faith, the Gentiles...
 
-So, we receive the promise of the Spirit through faith, the Gentiles as well receive the promise of the Spirit through faith. Galatians 3 and verse 26 tells us that um we are all sons of God by faith. And 1 chapter 4 and verse 6 says, "Because we are sons, God sends the Spirit of sonship to our heart." Ephesians 1 and in verse 13, having believed we receive the Holy Spirit of promise. I mean, we could go on and on and on.
+So, we receive the promise of the Spirit through faith, the Gentiles as well receive the promise of the Spirit through faith. Galatians 3 and verse 26 tells us that we are all sons of God by faith. And 1 chapter 4 and verse 6 says, "Because we are sons, God sends the Spirit of sonship to our heart." Ephesians 1 and in verse 13, having believed we receive the Holy Spirit of promise. I mean, we could go on and on and on.
 
 ## Titus 3:5 and 6 is said, "Not according to works of righteousness...
 
@@ -72,7 +72,7 @@ Now, having said that, we notice that there is more than one reception of the sp
 
 ## John 20, they believed
 
-John 20, they believed. Matthew 16:14 thereabouts. Matthew Sorry, I meant Mark 16:14. Then Matthew 28, we see they doubted initially, then it's implied that they believed um later on. Luke as well, 24. But after all those instances of their believing.
+John 20, they believed. Matthew 16:14 thereabouts. Matthew Sorry, I meant Mark 16:14. Then Matthew 28, we see they doubted initially, then it's implied that they believed later on. Luke as well, 24. But after all those instances of their believing.
 
 ## Now, particularly interesting is John 20 when he came to them, they...
 
@@ -98,9 +98,9 @@ So, he couldn't be separating receiving the Holy Ghost from the point of their b
 
 ## So, there is no doubt to the fact that there are two...
 
-So, there is no doubt to the fact that there are two receptions of the spirits. Now, interestingly, this is also reflected in the history of the church till date. Um, however, the things we see that are accompanying the second reception of the spirit might differ, but there is the understanding that there is faith and baptism on one hand, and then there is confirmation or chrismation on the other. And some will do the chrismation right after the um instance of baptism after faith. But, um, those two practices, as we find in the book of Acts, exist and is expected that they happen.
+So, there is no doubt to the fact that there are two receptions of the spirits. Now, interestingly, this is also reflected in the history of the church till date. However, the things we see that are accompanying the second reception of the spirit might differ, but there is the understanding that there is faith and baptism on one hand, and then there is confirmation or chrismation on the other. And some will do the chrismation right after the instance of baptism after faith. But those two practices, as we find in the book of Acts, exist and is expected that they happen.
 
-Galatians 3:2-5 also is one instance of seeing these two distinctions where we are seeing, um, the in Did you receive the spirit by the works of law by the end of faith in verse two? But, in verse five, either supplies the spirit to you and works miracles amongst you. Does he do it by the works of law by the end of faith?
+Galatians 3:2-5 also is one instance of seeing these two distinctions where we are seeing the in Did you receive the spirit by the works of law by the end of faith in verse two? But, in verse five, either supplies the spirit to you and works miracles amongst you. Does he do it by the works of law by the end of faith?
 
 ## Now, the he there can either be the minister seen as supplying...
 

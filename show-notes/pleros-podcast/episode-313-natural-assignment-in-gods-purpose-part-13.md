@@ -20,7 +20,7 @@ We pray for you that you are established in all the truths of God's word taught 
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
-We continue our study on natural assignment in God's purpose. We've already seen that um God's word has a bias towards us knowing and fulfilling his purpose for our lives. That's why he made us to begin with and that's what he saved us back to. So salvation, redemption in Christ Jesus brings us back into God's purpose to walk in it and to fulfill it.
+We continue our study on natural assignment in God's purpose. We've already seen that God's word has a bias towards us knowing and fulfilling his purpose for our lives. That's why he made us to begin with and that's what he saved us back to. So salvation, redemption in Christ Jesus brings us back into God's purpose to walk in it and to fulfill it.
 
 And a lot of our study on the podcast has been how we grow spiritually to fulfill that purpose, what we grow spiritually in to fulfill that purpose, where we saw the newness of life and all the realities of the new life in Christ. But now we have come back full circle to see what is that thing exactly that we are meant to fulfill. So it's true that we are made for God's purpose, we need to grow spiritually, but what are the things we're meant to pursue and that we're meant to fulfill?
 
@@ -32,7 +32,7 @@ And one of the things we see that we have been given as inheritance is our natur
 
 ## Why We Have a Natural Assignment
 
-Then we had to answer the vital question, why exactly do we even have a natural assignment? And the answer at its core is that it is God's good pleasure. That's just what he likes. And therefore we must place the value on it that he places on it as well. Um it is his good pleasure. Um it expresses his life and his nature. So his nature of love where we serve other people, um ordering the world after his life and his righteousness is one of the reasons we should be involved in our natural assignment, and it glorifies him. If it is his good pleasure, when we faithfully carry it out, then it glorifies him or it pleases him. So that's the reason for our natural assignment.
+Then we had to answer the vital question, why exactly do we even have a natural assignment? And the answer at its core is that it is God's good pleasure. That's just what he likes. And therefore we must place the value on it that he places on it as well. It is his good pleasure. It expresses his life and his nature. So his nature of love where we serve other people, ordering the world after his life and his righteousness is one of the reasons we should be involved in our natural assignment, and it glorifies him. If it is his good pleasure, when we faithfully carry it out, then it glorifies him or it pleases him. So that's the reason for our natural assignment.
 
 ## The Perspective We Ought to Have
 

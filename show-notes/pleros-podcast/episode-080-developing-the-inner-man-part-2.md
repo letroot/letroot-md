@@ -16,7 +16,7 @@ All right, welcome back to the Polaros podcast. This is your daily dose of God's
 
 ## Developing the Inner Man: Where Growth Happens
 
-Um we have seen that the growth that we need to bear the burden of God's purpose to fulfill it that growth is happens to the inner man it happens to the Eden man. So the growth is not happening to our spirit per se. There's a way you can still choose to describe it that way but it could be confusing. The growth is actually happening on our mind and to the spirit of our mind or to the hidden man or the inner man.
+We have seen that the growth that we need to bear the burden of God's purpose to fulfill it that growth is happens to the inner man it happens to the Eden man. So the growth is not happening to our spirit per se. There's a way you can still choose to describe it that way but it could be confusing. The growth is actually happening on our mind and to the spirit of our mind or to the hidden man or the inner man.
 
 That means one way we can think about oursel as humans is spirit man, mind man, body man. Now of course I'm saying that looking at Paul's explanation in 2 Corinthians 4:16 where he talked about the outward man and the inward man which we understand is the body and the spirit. But there is then the Bible teaching on this part of us as humans that really describes our person in action.
 
@@ -36,29 +36,29 @@ So he showed a particular reality he wanted them to adorn the inner man with. So
 
 ## Verbs of Transformation: Putting On and Strengthening
 
-Um Paul in his own case says we need to strengthen the inner man. Okay. So he says you should be strengthened with might by the spirit onto the inner man. So there's a strengthening with might that needs to happen to the inner man. Um he also used the idea of putting off and putting on relative to the spirit of our mind of which the spirit of our mind is definitely the inner man.
+ Paul in his own case says we need to strengthen the inner man. Okay. So he says you should be strengthened with might by the spirit onto the inner man. So there's a strengthening with might that needs to happen to the inner man. He also used the idea of putting off and putting on relative to the spirit of our mind of which the spirit of our mind is definitely the inner man.
 
-Another way the hidden man is described is as um the hidden man is also described as the soul of our mind and we saw a number of texts on that. There were there were there were there are so many other texts rather um that we did not get to see on the soul relative to the soul being this aspect of our mind. But please understand that the soul as a word does not mean mind on its own. That is not correct.
+Another way the hidden man is described is as the hidden man is also described as the soul of our mind and we saw a number of texts on that. There were there were there were there are so many other texts rather that we did not get to see on the soul relative to the soul being this aspect of our mind. But please understand that the soul as a word does not mean mind on its own. That is not correct.
 
 ## Understanding the Concept of the Soul
 
-The soul just means life breath and speaks to a person as a whole. It could be the word soul in fact is used for animals. So um it could be just physical life and the word soul is sometimes used for just the spirit like in acts chapter 2 where it says about the lord he did not leave my soul in a and he was talking about without his body his body had buried in the tomb of Joseph of Arythea yet his soul was not left in a.
+The soul just means life breath and speaks to a person as a whole. It could be the word soul in fact is used for animals. So it could be just physical life and the word soul is sometimes used for just the spirit like in acts chapter 2 where it says about the lord he did not leave my soul in a and he was talking about without his body his body had buried in the tomb of Joseph of Arythea yet his soul was not left in a.
 
-So speaking of the the his spirit as as a living entity you know so as a breathing entity speaking of his soul as an animated entity that is an entity that has its own animations can function. So you can find the word soul used for the spirit soul used for the body but soul can also be used for an aspect of the mind. Okay. Now we have looked at Peter says adon the inner man.
+So speaking of the his spirit as a living entity you know so as a breathing entity speaking of his soul as an animated entity that is an entity that has its own animations can function. So you can find the word soul used for the spirit soul used for the body but soul can also be used for an aspect of the mind. Okay. Now we have looked at Peter says adon the inner man.
 
 ## The Purpose of the Epistles: Growth and Walking
 
 Paul says strengthen the Peter says adon the eden man Paul says strengthen the inner man. It says, "Put off and put on as you renew the spirit of your mind." Then from there, we zoomed all the way. Of course, you know, there are so many texts we could look at on put off and put on. There's Romans 13, I believe, 14 where Paul says, "Put on the Lord Jesus Christ and make no provision for the flesh."
 
-So, there's a putting on we are to do. Like I've been emphasizing, you'll notice that on the back of the teaching about God, his purpose, redemption that has been accomplished in Christ, um, and who we are, the bulk of the epistles are now focused on getting us to grow that we may walk. So once the foundation is laid about who we are and about what God wants, why we are here, what went wrong, how it has been resolved, they start to turn our attention to addressing ourselves to grow and walk as the Lord desires we do so that we can fulfill his purpose.
+So, there's a putting on we are to do. Like I've been emphasizing, you'll notice that on the back of the teaching about God, his purpose, redemption that has been accomplished in Christ, and who we are, the bulk of the epistles are now focused on getting us to grow that we may walk. So once the foundation is laid about who we are and about what God wants, why we are here, what went wrong, how it has been resolved, they start to turn our attention to addressing ourselves to grow and walk as the Lord desires we do so that we can fulfill his purpose.
 
-All right? And I'm probably saying that because you know I've in the podcast we are not we have not done a lot of the theological work of probably explaining sin and what sin caused and this and we are zooming all the way um you know on the assumption that you have believed the gospel and then we are sticking with the new creation and the growth of the new creation.
+All right? And I'm probably saying that because you know I've in the podcast we are not we have not done a lot of the theological work of probably explaining sin and what sin caused and this and we are zooming all the way you know on the assumption that you have believed the gospel and then we are sticking with the new creation and the growth of the new creation.
 
 ## Resources for Wholesome Growth
 
 It is not to say that that's not an important part of Bible teaching because it is and it's a foundation that must be laid. But for the purpose of the podcast, we are focused on that formation of your person as a new creation to walk in God's purpose. There will be times probably on the podcast where we might have some teachings that are just to resolve certain theological issues.
 
-But if you want that, you should go to the website and the website has teachings for you ordered in such a way to help you grow um face face to face in a wholesome manner as a believer particularly the pleos perfecting course that's going to help you a lot. I know it's still been updated but you can actually start already. Back to what we are looking at.
+But if you want that, you should go to the website and the website has teachings for you ordered in such a way to help you grow face to face in a wholesome manner as a believer particularly the pleos perfecting course that's going to help you a lot. I know it's still been updated but you can actually start already. Back to what we are looking at.
 
 ## The Heart as a Tree and its Treasure
 
@@ -70,7 +70,7 @@ That is just focus on the tree which is another way of saying focus on the seed 
 
 Now it says for out of the abundance of the heart the mouth speaks. We could actually say out of the abundance of the heart our life flows our conducts flow as you are going to see when we get to Matthew 15. But of course here it was talking about them blaspheming the Holy Ghost. So it was focused on what they said. Out of the abundant of the hearts the man speaks.
 
-A good man out of the good treasure of his heart brings forth good things. And an evil man out of the evil treasure of his heart brings forth evil things. And the choice of the word treasure there is to show us another way the heart this part of the heart which is the hidden man of the heart is developed. That is it is developed by what we deposit there. That word treasure is like a a deposit like a bank like a store.
+A good man out of the good treasure of his heart brings forth good things. And an evil man out of the evil treasure of his heart brings forth evil things. And the choice of the word treasure there is to show us another way the heart this part of the heart which is the hidden man of the heart is developed. That is it is developed by what we deposit there. That word treasure is like a deposit like a bank like a store.
 
 ## The Law of Deposit and Outflow
 

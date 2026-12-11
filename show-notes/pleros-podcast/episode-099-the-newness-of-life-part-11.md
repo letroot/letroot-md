@@ -32,31 +32,31 @@ So the entire scope of the doctrine of God's word of the faith, you know, hence 
 
 So to get right into all the things we've already been seeing, we'll go back to Romans chapter 6 and 4. In Romans 6 and 4, Paul said, "Therefore, we're buried together with him." You know, through baptism into death that just as Christ was raised from the dead by the glory of the father, even though we should walk in the newness of life. So we have been called by God to walk in the newness of life. All right? We have been called to walk in this new life.
 
-You know I said there are two things to look at there. There's nonness as a word that speaks of contrast or that speaks to contrast. All right? So there's what used to be we can call what used to be our old nature and would be right. We can call what used to be um the old system of the law for some people um Romans 7:6 and would be right.
+You know I said there are two things to look at there. There's nonness as a word that speaks of contrast or that speaks to contrast. All right? So there's what used to be we can call what used to be our old nature and would be right. We can call what used to be the old system of the law for some people Romans 7:6 and would be right.
 
-We can altogether just call what what used to be the old mode of life which is a weird way to say it because we are saying the reign of death was the old mode of life. So we have moved from that state of death from that kind of life from the oldness of death to the newness of life.
+We can altogether just call what used to be the old mode of life which is a weird way to say it because we are saying the reign of death was the old mode of life. So we have moved from that state of death from that kind of life from the oldness of death to the newness of life.
 
 ## Understanding "Zoe" and Divine Life
 
 So the oldness of death includes the system of the law. The oldness of death includes the old nature that we had the old man and then the newness of life you know we need to examine what that's about particularly looking at that word life and we have done that we have seen the word Zoe but the word Zoe is a generic word even though in this context is being used for a specific kind of life.
 
-So Zoe just means animated life um which of course generally you know the word we use to describe life particularly materially. We know materially we have physics, chemistry, then we have life forms, biology, but within biology we have plants as living things and then animals as living things.
+So Zoe just means animated life which of course generally you know the word we use to describe life particularly materially. We know materially we have physics, chemistry, then we have life forms, biology, but within biology we have plants as living things and then animals as living things.
 
 And the word for plants as living things will be botney, herbs, those type of things. But then when we're talking about animal life, the word that will be used in this case would be zoology, zoo. And that's where the word Zoe, you know, that's what is related with that Greek word is what's mutating to the English word for zoologology, zoo, etc. of that kind.
 
-So is is not automatically the word Zoe, divine life, but there is no doubt um an explanation in God's word that there is divine Zoe. All right? So there is divine Zoe. And don't forget, you know, language is the way it is. We tend to define things over time and it's it's okay. It's just that when we are within the realm of studying the scriptures, we must be exact with the terms lest when people are reading it, they misinterpret things based on assumptions earlier made.
+So is not automatically the word Zoe, divine life, but there is no doubt an explanation in God's word that there is divine Zoe. All right? So there is divine Zoe. And don't forget, you know, language is the way it is. We tend to define things over time and it's okay. It's just that when we are within the realm of studying the scriptures, we must be exact with the terms lest when people are reading it, they misinterpret things based on assumptions earlier made.
 
-So within scriptures, Zoe is not automatically divine life. But you know, it can become an acceptable description or cliche today to talk about divine life. But even that word life as Zoe divine life you know it needs to be explained because the the presentation of scripture is that this life is something to be entered into as a future reality is being in the kingdom of God is being in a new world and world entirely.
+So within scriptures, Zoe is not automatically divine life. But you know, it can become an acceptable description or cliche today to talk about divine life. But even that word life as Zoe divine life you know it needs to be explained because the presentation of scripture is that this life is something to be entered into as a future reality is being in the kingdom of God is being in a new world and world entirely.
 
 ## Eternal Life as a Future Reality
 
-So you know and that's the idea when we say we are entering into divine life. It's talking about the the the way the world will be in the new heavens and new earth. The way God intends for the world to be you know when man has received his purpose. So it's ordinarily a future reality and I think we have shown several texts to describe that.
+So you know and that's the idea when we say we are entering into divine life. It's talking about the way the world will be in the new heavens and new earth. The way God intends for the world to be you know when man has received his purpose. So it's ordinarily a future reality and I think we have shown several texts to describe that.
 
-The the kinds of texts that make this clear is where we see that there is this contrast being made between eternal life and the fates of those fity the fate of those who would be damned. Right? I think one example we saw earlier is Map 25. So those are texts and there are a number of them of that kind that make it clear that the understanding of eternal life in its fruition in its fullness is a new world.
+The kinds of texts that make this clear is where we see that there is this contrast being made between eternal life and the fates of those fity the fate of those who would be damned. Right? I think one example we saw earlier is Map 25. So those are texts and there are a number of them of that kind that make it clear that the understanding of eternal life in its fruition in its fullness is a new world.
 
 ## Inheriting the Kingdom: Matthew 25
 
-Okay. So Mark 25 and in verse so verse 34 says it says come you blessed of my father inherit the kingdom prepared for you from the foundation of the world. Do you see that? Now I mean you you could recall already now Matthew 19 that talks about that you may inherit eternal life. Right? But here it says inherit the kingdom prepared for you from the foundation of the world.
+Okay. So Mark 25 and in verse so verse 34 says it says come you blessed of my father inherit the kingdom prepared for you from the foundation of the world. Do you see that? Now I mean you could recall already now Matthew 19 that talks about that you may inherit eternal life. Right? But here it says inherit the kingdom prepared for you from the foundation of the world.
 
 Now I want you to see verse 46 of say Matthew 25. It says this will go away. He's talking about those who are not of faith and that are not of righteousness. And it was seen in their conducts as well. So he says, "This will go away into everlasting punishment, but the righteous into eternal life."
 
@@ -66,7 +66,7 @@ These will go away into everlasting punishment, but the righteous into eternal l
 
 So if you understand that that life we speak of is in its fullness, a future reality is an entire new world. It's not just what is in you. It's about a world and the way that world is when I say world just in cosmos. The way an entire cosmos is is what is being described as eternal                                                                                                                                                                                                                                                                   life. A cosmos in which righteousness or life dwells.
 
-Then you have the proper understanding of life as a whole. Which means you understand that life is not just internal conditions but also external conditions. So we can speak of life in water, life on dry land, life in here. And you can speak of life within people as well. That's the old way to think of the way life the way life is in the way um the scripture presents.
+Then you have the proper understanding of life as a whole. Which means you understand that life is not just internal conditions but also external conditions. So we can speak of life in water, life on dry land, life in here. And you can speak of life within people as well. That's the old way to think of the way life the way life is in the way the scripture presents.
 
 ## The Present Reality of Newness of Life
 
@@ -76,13 +76,13 @@ There's this question we have if we have entered into life we have passed from d
 
 And many believers in their unawareness of this reality simply hold on to the barest minimum available rather than all that is possibly available. And in explaining and in teaching on what we're looking at the newness of life, we want to see what is fully available that we may walk in it because it might be available and we do not walk in it.
 
-So Paul was telling them the salvation you have does not just give you forgiveness of sins. It makes you able to walk in your character to be able to live right to to be changed to do right by by um by your nature. You know he was saying that your the no the no life you have come into is not just righteousness as justification is not just forgiveness of sins you know is not just a state of no condemnation in sense of damnation it's not just any of that it's you also can live right that's one of the things in life we have but we need to fully examine what is really available in the life we have.
+So Paul was telling them the salvation you have does not just give you forgiveness of sins. It makes you able to walk in your character to be able to live right to be changed to do right by your nature. You know he was saying that your the no the no life you have come into is not just righteousness as justification is not just forgiveness of sins you know is not just a state of no condemnation in sense of damnation it's not just any of that it's you also can live right that's one of the things in life we have but we need to fully examine what is really available in the life we have.
 
 ## What is Available Now?
 
 What I want us to do is we want to do like a little bit of mathematics here. We want to say the life we have in his full state is the is an entire cosmos having that life. Okay. So what is available today based on what Christ has done? So we can subtract what is not available.
 
-What is not available right now? And so what is available? What is the fullness of life available to us right now? We know the fullness of life as should be is an entire cosmos with the life of God. what is available now and what is not. We started to see that in the last um episode and we were looking at immortality is available in this life but is not yet available now.
+What is not available right now? And so what is available? What is the fullness of life available to us right now? We know the fullness of life as should be is an entire cosmos with the life of God. what is available now and what is not. We started to see that in the last episode and we were looking at immortality is available in this life but is not yet available now.
 
 We saw that from 2 Timothy chapter 1 and verse 11. It says what Christ has done has brought life and immortality which of course what he's simply doing there is showing the inclusion of immortality in this life. It says Christ has abolished death. But you can say, "Oh my god, Christ has abolished death."
 
@@ -92,7 +92,7 @@ But we still see death in different forms, even in sinful conduct, right? People
 
 2 Corinthians, I want us to see and chapter 5. We looked at 1 Corinthians 15 the last time and we would still go back there. But I want us to see 2 Corinthians chapter 5. Once we can draw that line, we can speak to all that is available to us today.
 
-In 2 Corinthians chapter 5, you know, Paul speaking here, he said, we know in verse one, if our earthly house, this tent is destroyed, talking about our bodies. Um, we have a building from God, a house not made with ants, eternal in the heavens. For in this we grown earnestly desiring to be clothed with our habitation which is from heaven. If indeed having been clothed, we shall not be found.
+In 2 Corinthians chapter 5, you know, Paul speaking here, he said, we know in verse one, if our earthly house, this tent is destroyed, talking about our bodies. We have a building from God, a house not made with ants, eternal in the heavens. For in this we grown earnestly desiring to be clothed with our habitation which is from heaven. If indeed having been clothed, we shall not be found.
 
 It says naked. For we who are in this tent. Now I want you to pay attention. We're in the verse I want us to see. So he's saying we are in this house our bodies. What we want to do is not to lose our bodies. Rather we want to our bodies to be in a better state. Okay.
 

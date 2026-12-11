@@ -20,7 +20,7 @@ That means it is divine. It is natured after God in righteousness and holiness o
 
 Not righteousness and holiness as divine defined by modern standards, not righteousness and holiness as defined by any given particular culture. He says it's defined by truth. So, it behooves him to explain to us how exactly truth reveals or explains or submits righteousness is. He would also show that he does mean business with this righteousness being a truth issue in Ephesians chapter 5 8 to 10.
 
-And we saw all of that where Paul explains the truth Ephesians 1:13, Romans 1 and the truth issue shows is what reveals the reality of God's existence, but also the nature of that God as well. In Romans 1:21, the visible things of God are clearly seen being understood by the things that are made even his eternal power and Godhead. So, if we can understand those two things, the power that's caused the cosmos, that is the person of God, and also his nature, Godhead divinity, we can understand from the cosmos. We can understand by observing and and and reasoning on the cosmos.
+And we saw all of that where Paul explains the truth Ephesians 1:13, Romans 1 and the truth issue shows is what reveals the reality of God's existence, but also the nature of that God as well. In Romans 1:21, the visible things of God are clearly seen being understood by the things that are made even his eternal power and Godhead. So, if we can understand those two things, the power that's caused the cosmos, that is the person of God, and also his nature, Godhead divinity, we can understand from the cosmos. We can understand by observing and reasoning on the cosmos.
 
 Now, we already made a conclusion that when we reason and observe the cosmos, we can tell that God's nature must necessarily be light or life, something the scriptures affirm regularly. What Paul just does in Romans 1 is to show that this conclusion of the scripture is not merely a matter of revelation, it's also a matter of reason. It's something that we can know by rational truth. So, many believers can accept it as a matter of revelatory truth, and that's absolutely fine.
 
@@ -46,7 +46,7 @@ It's because when God offered to man is truth, purpose, nature, life to receive 
 
 From that point where that happens, God having the role as judge, being that he's creator and he's sovereign as creator. Now, we shouldn't think of sovereign as he could literally do things contrary to himself, but he's the right to do anything he wants to do. We know he's going to act consistent with his nature, but he has the right to have framed the world in a way where there wasn't choice, where there wasn't free will, where there wasn't an offer of his purpose given to man. But, he's sovereign and he creates a world where there is choice, there is consequence, and there is also eventual judgment.
 
-Once he frames a world of that kind, and he has the role as judge, then at that point the issue of status comes into play because the way we are seen in his sight now counts. The way we are seen in the sight of the one who has made this world and will judge this world counts. And that's why we see words that talk about about how we are seen in his sight. I've given us some text on that already.
+Once he frames a world of that kind, and he has the role as judge, then at that point the issue of status comes into play because the way we are seen in his sight now counts. The way we are seen in the sight of the one who has made this world and will judge this world counts. And that's why we see words that talk about how we are seen in his sight. I've given us some text on that already.
 
 Romans chapter 3 verse 20 that the whole world may become guilty before God. Ephesians 1 and 4 will say that we should be holy and without blame before in love. Your standing before God matters because of his role relative to his world. There's also Colossians 1:22 that we should be unblamable and without reproving I'm correct in his sight.
 
@@ -76,13 +76,13 @@ I will not go contrary to that.
 
 ## Abraham, Law, and the Difference Between Covenants
 
-Now, I'll show us to text of scripture. Genesis 18 and Genesis 26. Let's start with Genesis 26 26 where where when the Lord was speaking to Isaac, he tells him how Abraham had obeyed his laws. laws.
+Now, I'll show us to text of scripture. Genesis 18 and Genesis 26. Let's start with Genesis 26 26 where when the Lord was speaking to Isaac, he tells him how Abraham had obeyed his laws. laws.
 
 In Genesis chapter 26 and verse 5, the earlier verses are said why those nations would be given to the descendants of Abraham. Verse 5 then adds, "Because Abraham obeyed my voice, kept my charge, my commandments, statutes, and laws." That means Abraham was of faith and then he walked in accordance with my laws. You can say in accordance with my nature or in accordance with life or in accordance with righteousness because righteousness is life. So, he obeyed my voice, kept my charge, my commandments, statutes, and laws.
 
 You can look at Genesis chapter 18 as well. Genesis 18 and in verse 19, he says, "For I have known him, Abraham, in order that I may command his children and his household after him, that they may keep the way of the Lord and do righteousness and justice that the Lord may bring to Abraham what he has spoken to him." Abraham's person and example is teachers would be such that is pointing people to redemptive faith and also to walk in the light of that. So, if Abraham is saying, "We know something has gone wrong with our world. God is going to fix it.
 
-What he wanted initially is not exactly what we are seeing. His life is going to be restored. We should walk in accordance with that nature and life of ease." This is how we conduct ourselves in this situation, which is the same thing the law of Moses Moses is going to embody. He's going to embody the need for redemptive faith, believing in God and believing in redemption in the first four commandments, and then the need to walk in accordance with God's nature and life from inception.
+What he wanted initially is not exactly what we are seeing. His life is going to be restored. We should walk in accordance with that nature and life of ease." This is how we conduct ourselves in this situation, which is the same thing the law of Moses is going to embody. He's going to embody the need for redemptive faith, believing in God and believing in redemption in the first four commandments, and then the need to walk in accordance with God's nature and life from inception.
 
 Now, one thing is clear. The law did not begin with Moses. So, why does the law of Moses gain this reputation for imputing sin? Why does it gain this reputation or like we've seen the law already in Abraham's time?
 
@@ -94,6 +94,6 @@ So, there's a contract made where the same law is discussed and leads to a parti
 
 And yet, why the New Testament text still calls the law good it over and again? Well, that one is simple. We already seen why it calls it good. It's of God.
 
-It's reflecting God's nature and life. But, why the agreement that leads to the law of Moses upon which the law of Moses is based is problematic to cause certain things that we we would see. When we are done with all of these resolving issue of status, we'll be able to focus on nature and how we walk in our nature. I know it has been a long ride on our righteous nature in Christ, but it's necessary to clarify some details on this particular subject matter because it could be a bit turning.
+It's reflecting God's nature and life. But, why the agreement that leads to the law of Moses upon which the law of Moses is based is problematic to cause certain things that we would see. When we are done with all of these resolving issue of status, we'll be able to focus on nature and how we walk in our nature. I know it has been a long ride on our righteous nature in Christ, but it's necessary to clarify some details on this particular subject matter because it could be a bit turning.
 
 All right, for now, God bless you, fulfill God's purpose, and see you on the next one.

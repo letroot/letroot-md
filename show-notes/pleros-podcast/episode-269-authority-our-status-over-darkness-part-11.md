@@ -28,11 +28,11 @@ So, there's the reality of darkness for certain, and we can see the reality of d
 
 So, you can say it originated from man's rejection of God's purpose or it was perpetuated or sustained. There are kinds of arguments there by man's rejection of God's purpose. So either way we go, the scripture holds man to account about how we are in a world where there is sin, death, and darkness. And the effects are the things we have been examining that concern us. How do we have all of these?
 
-What are the effects that come from this reality of of darkness? We've seen number one, the effect and our beliefs. First, the fundamental salvific beliefs that we hold. Number two, the effect it has that the reign of darkness has on our spiritual nature. So it will be said that we are dead in trespasses and sins in which we once walked. So that state of being dead is also the state of being in darkness.
+What are the effects that come from this reality of darkness? We've seen number one, the effect and our beliefs. First, the fundamental salvific beliefs that we hold. Number two, the effect it has that the reign of darkness has on our spiritual nature. So it will be said that we are dead in trespasses and sins in which we once walked. So that state of being dead is also the state of being in darkness.
 
 ## Ephesians 2:1 said we were dead in trespasses and sins
 
-Ephesians 2:1 said we were dead in trespasses and sins. Then Ephesians 5:8 says, "You were once darkness, but now you are light in the Lord." So you're seeing it describe our spiritual nature as an effect of the reign of darkness. We also see one of the effects of darkness to be its effects on physical nature, which would be mortality for the human body, corruption for the for matter, for the earth, for the entirety of of the material world. That's the third effect, but the fourth one we said is the most important one and we're going to make that case better today as well as the implication it has with the way it shows up. And that's the complete world view or belief system that we hold.
+Ephesians 2:1 said we were dead in trespasses and sins. Then Ephesians 5:8 says, "You were once darkness, but now you are light in the Lord." So you're seeing it describe our spiritual nature as an effect of the reign of darkness. We also see one of the effects of darkness to be its effects on physical nature, which would be mortality for the human body, corruption for the for matter, for the earth, for the entirety of the material world. That's the third effect, but the fourth one we said is the most important one and we're going to make that case better today as well as the implication it has with the way it shows up. And that's the complete world view or belief system that we hold.
 
 So this is the fourth effect of darkness and it's the major one. The first effect of darkness, which is the most serious because of its eternal implication, is the fundamental salvific beliefs that we hold. The second one is the spiritual nature that we have. The third one is the physical nature that has been affected by death and darkness. And the fourth one is the complete world view or belief system that we have.
 
@@ -40,7 +40,7 @@ So this is where we see the work of the enemy or the work of darkness show up th
 
 And here we are about to say that the reality of devil demons as much as angels is primarily a matter of revelation. There's a way we can make a case from observation and reason. When we see the coordinated intelligence behind both good and evil, how we can see coordinated occurrences of good and coordinated occurrences of evil that in peculiar cases can be so striking, in some cases may not be. And there's an intelligence that seems to put these pieces together. And we often give glory to God for the orchestrated or coordinated intelligence of goodness, which is manned by angels as the scripture teaches.
 
-And as we saw when we studied favor in the newness of life. But there's also coordinated intelligence of evil, of of death, of darkness, of sin, and things like that as well. And this one is manned by the devil and his angels. Even [clears throat] though you is we we could make that note by observation and reason, it's not enough. So it's a matter of revelation for us to accept.
+And as we saw when we studied favor in the newness of life. But there's also coordinated intelligence of evil, of death, of darkness, of sin, and things like that as well. And this one is manned by the devil and his angels. Even [clears throat] though you is we could make that note by observation and reason, it's not enough. So it's a matter of revelation for us to accept.
 
 And then there's now another case of observation for the person that has had direct experiences, you might say. And we are not talking about visions, we are talking about experiences that have to do with the effect on people. So experiences with the works of darkness, particularly the supernatural works of darkness or the oppressive works of darkness, you might want to say. But, when it comes to the authority and the activities of these beings, these supernatural beings, there are three major things that we note about them. And, first one is their core role is deception.
 
@@ -52,7 +52,7 @@ And, is his core role because when he gets people to be deceived, then he's able
 
 ## So, walks about is the activities
 
-So, walks about is the activities. Even though he's using a singular, the implication will not apply just to the individual being the devil, you know, the leading entity in in the activities, but it's going to apply to the entire scope of their operation, of the activities. So, they are busy. They walk about. They are actively orchestrating deception, actively orchestrating oppression. They are making the road of deception.
+So, walks about is the activities. Even though he's using a singular, the implication will not apply just to the individual being the devil, you know, the leading entity in the activities, but it's going to apply to the entire scope of their operation, of the activities. So, they are busy. They walk about. They are actively orchestrating deception, actively orchestrating oppression. They are making the road of deception.
 
 ## So, when you read a text like Ephesians chapter 2 that says,...
 
@@ -84,7 +84,7 @@ And they hold it as though No, they are not affected by the devil. It's just tha
 
 ## So, when people hold this total rejection of the devil and of...
 
-So, when people hold this total rejection of the devil and of evil, we start to see this show up. If there's no evil, there's no devils, and there's no objective morality, and you are invariably buying the deception of the enemy that is going to oppress oppressed individual. And And that's something we should be aware of.
+So, when people hold this total rejection of the devil and of evil, we start to see this show up. If there's no evil, there's no devils, and there's no objective morality, and you are invariably buying the deception of the enemy that is going to oppress oppressed individual. And that's something we should be aware of.
 
 ## Now, the other part is the exaggerated view of the devil or...
 
@@ -108,9 +108,9 @@ People need to stand their ground and oppose him. But deception is his major wor
 
 ## So, you'll notice in 2 Corinthians 10:3, Paul says, "Though we walk...
 
-So, you'll notice in 2 Corinthians 10:3, Paul says, "Though we walk in the flesh, we do not war after the flesh. For the weapons of our warfare are not carnal, but mighty in God for pulling down strongholds." They are not carnal, but mighty in God for pulling down strongholds. And he explains what the strongholds are, casting down argument. The word here is logismos and he's just talking about the reasoning process that people have, the logic that they hold to, the worldview that they hold to. There's a kind of logic and reasoning people hold to, the kind of logic that says there is no no God or the kind of logic that says there's no evil, things like that that is of the enemy, is a stronghold on their mind.
+So, you'll notice in 2 Corinthians 10:3, Paul says, "Though we walk in the flesh, we do not war after the flesh. For the weapons of our warfare are not carnal, but mighty in God for pulling down strongholds." They are not carnal, but mighty in God for pulling down strongholds. And he explains what the strongholds are, casting down argument. The word here is logismos and he's just talking about the reasoning process that people have, the logic that they hold to, the worldview that they hold to. There's a kind of logic and reasoning people hold to, the kind of logic that says there is no God or the kind of logic that says there's no evil, things like that that is of the enemy, is a stronghold on their mind.
 
-You know, and it comes up in different ways. Like, we can't even touch on all the possible ways because this is the thing about lies. When there's the truth, there can be a billion lies with respect to the truth, but there's just one truth. And there are so many ways people create all these kind of logic that hardens them against the truth. They are more concerned with many, many things to decide and then they ignore the truth. And this is how how the enemy operates. And we must then be effective with the weapons of our warfare to deal with the way the devil operates in this way.
+You know, and it comes up in different ways. Like, we can't even touch on all the possible ways because this is the thing about lies. When there's the truth, there can be a billion lies with respect to the truth, but there's just one truth. And there are so many ways people create all these kind of logic that hardens them against the truth. They are more concerned with many, many things to decide and then they ignore the truth. And this is how the enemy operates. And we must then be effective with the weapons of our warfare to deal with the way the devil operates in this way.
 
 ## So, casting down logic, the kind of logic people hold, and every...
 

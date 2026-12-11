@@ -22,7 +22,7 @@ Right? Or we could say it another way. He gave an instruction to them to discipl
 
 All right? So it's not enough that we know God's purpose that we know there is the need for growth that we even recognize that the growth happens to the inner man or hidden man and that is the Eden man that determines our work. is now important that we know what that man is meant to be developed in. What that man is meant to grow in.
 
-What that man is meant to be strong on or about. And in Ephesians 4, he says, "Oh, they are to bring us to the unity of the faith, knowledge of the son of God, perfect man, measure of the stature of the fullness of Christ. " At that point, we still don't have enough to work with. But later down within the same um chapter, he would say other things like we'll grow up into Christ in all things.
+What that man is meant to be strong on or about. And in Ephesians 4, he says, "Oh, they are to bring us to the unity of the faith, knowledge of the son of God, perfect man, measure of the stature of the fullness of Christ. " At that point, we still don't have enough to work with. But later down within the same chapter, he would say other things like we'll grow up into Christ in all things.
 
 So we start to get the sense that they are really teaching a whole lot to make us like Christ in growth. Okay. So it already is already a point to the fact that what we are learning is the very reality of who Christ is which is pointing to the fact that it speaks about who we are as well. But if we are still in any doubt what would this scope of their teaching emphasis entail for our growth?
 
@@ -30,11 +30,11 @@ Verse 17 downwards starts to say we must walk differently because our mind is no
 
 What is futile on their mind? What are they losing the or what do they lack the light on? What are they ignorant of? What are they blinded to?
 
-What exactly is that thing? Then verse 20 answers us and tells us we have not so learned Christ if indeed we have heard him and have been taught by him as the truth is in Jesus that we put off. All right. So he's showing us that what we what we are ought to have um on our minds that truth we have learned in Christ is this reality of putting off concerning our former conversation the old man that grows corrupt according to deceitful lust and being renewed in in the spirit of our mind and that we put on the no which is created after God in righteousness and holiness of truth.
+What exactly is that thing? Then verse 20 answers us and tells us we have not so learned Christ if indeed we have heard him and have been taught by him as the truth is in Jesus that we put off. All right. So he's showing us that what we what we are ought to have on our minds that truth we have learned in Christ is this reality of putting off concerning our former conversation the old man that grows corrupt according to deceitful lust and being renewed in the spirit of our mind and that we put on the no which is created after God in righteousness and holiness of truth.
 
 ## Romans 6 and Walking in Newness of Life
 
-That is in short the emphasis that is meant to be on our mind is that of the new creation. the reality of the new creation. This is something you also see in Romans chapter 6 and in verse four Paul will say the redemption Christ has accomplished is to the end that walk in the newness of life. Um Romans 6 and4 therefore we were buried with him through baptism into death.
+That is in short the emphasis that is meant to be on our mind is that of the new creation. the reality of the new creation. This is something you also see in Romans chapter 6 and in verse four Paul will say the redemption Christ has accomplished is to the end that walk in the newness of life. Romans 6 and4 therefore we were buried with him through baptism into death.
 
 That's just as Christ was raised from the dead by the glory of the father even though we should walk in the newness of life. The reason why he did what he did is to bring us to this place where we walk in the newness of life. Now, so we could call this teaching the new creation. We could call it the newness of life.
 
@@ -46,7 +46,7 @@ This is no by no means condemning the content of the law which is a message of f
 
 So we have seen the new man. We have seen the newness of life. We have seen the newness of the spirit. Okay.
 
-And in contrast it it says and not in the wholeness of the letter. You don't even have to be under the law to function in the old man. You know functioning with the old man under the law is just but one way to function in the old man. You could function with the old man without the law.
+And in contrast it says and not in the wholeness of the letter. You don't even have to be under the law to function in the old man. You know functioning with the old man under the law is just but one way to function in the old man. You could function with the old man without the law.
 
 ## What Life Means in the Newness of Life
 
@@ -68,7 +68,7 @@ So there's also the sense of sight that pertains to the divine if you want to pu
 
 There is the internal conditions of the life as well as the external conditions of that life. And one example is we have spoken about the eagle or now we could speak about maybe a whale. A whale cannot function on dry land because it's designed to function in the sea or in you know in water. Now if you speak about the life of that whale, you'll be speaking about the things that are possible by the internal conditions of the whale.
 
-you know how is how how it's functioning internally you know digestion reproduction all these things that are possible to the whale but also the fact that it only happens within water that's the condition in which it can function all right so the same thing is true when we talk about the eagle you know there are things there are spaces where the ego can function that some other animals can't function there without help or it's not natural to them to do so now this is so important so when we talk about the life of God. We are not simply saying the life of God in you. In fact, for the most whenever the scripture speaks about life zu, it is saying the conditions of a world that people are living in. And that's why it was speaking of it in most instances as a future reality.
+you know how is how it's functioning internally you know digestion reproduction all these things that are possible to the whale but also the fact that it only happens within water that's the condition in which it can function all right so the same thing is true when we talk about the eagle you know there are things there are spaces where the ego can function that some other animals can't function there without help or it's not natural to them to do so now this is so important so when we talk about the life of God. We are not simply saying the life of God in you. In fact, for the most whenever the scripture speaks about life zu, it is saying the conditions of a world that people are living in. And that's why it was speaking of it in most instances as a future reality.
 
 And sometimes we could say that well it was speaking about it future when the Lord was present. But that's not true. Even after the resurrection, eternal life was still considered a future reality because we are not yet living in a world where eternal life is default. Eternal life is not the default state of this world.
 
@@ -80,15 +80,15 @@ But it has not yet been realized fully. yet has not yet been it has not yet been
 
 Okay. Now I want us to pay attention. You remember we ran through several texts and I'm going to do that and then we'll start to get to a particular point. Now we ran through several text on showing life not just as internal conditions but also external conditions like Mark 7:4 is the way that leads to life.
 
-Not talking about what's in you but a world you enter into. Mark 16, what shall I do to inherit eternal life? Those who do this, I will tell them enter into eternal life. Blessed are you um enter into eternal life.
+Not talking about what's in you but a world you enter into. Mark 16, what shall I do to inherit eternal life? Those who do this, I will tell them enter into eternal life. Blessed are you enter into eternal life.
 
-Mark 25 I think 34. When we get to John, John starts to use life in these two ways as well. On the first hand, he told us in him is life. So this reality of life we are speaking of at all is something that is possible only in Christ by God because it is his reality is God's nature that is now um that was offered to man from the beginning rejected bringing in death but to be restored by redemption.
+Mark 25 I think 34. When we get to John, John starts to use life in these two ways as well. On the first hand, he told us in him is life. So this reality of life we are speaking of at all is something that is possible only in Christ by God because it is his reality is God's nature that is now that was offered to man from the beginning rejected bringing in death but to be restored by redemption.
 
 Okay. So in him is life. This reality of life both internal and external condition is only possible in him only by him. That is how he is.
 
 That's his nature. That's what he can give. By the time we go to John 3:16, there are debates about whether it's internal, external or both. You know, I think of course we should just say it's both there.
 
-Uh for God so loved the world gives us his name should not perish but should have everlasting life. It seems future. So is but if you believe in him, you do have life now and then you would have life. But because of should not perish as a future reality but have everlasting life.
+For God so loved the world gives us his name should not perish but should have everlasting life. It seems future. So is but if you believe in him, you do have life now and then you would have life. But because of should not perish as a future reality but have everlasting life.
 
 We can choose to read it that way. Even though a text like John 10:28 will give us read reasons to read it differently. It says those who hear his voice, he gives them eternal life and they shall not perish. So in having eternal life, they do not perish.
 
