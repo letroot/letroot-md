@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 2)
 
+## Authority: Our Status Over Darkness (Part 2)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome Back and Study Recap
@@ -54,15 +56,21 @@ So there's a relationship that you have had with darkness. You were under the bo
 
 They give room and opportunity to the enemy, to the agents of darkness, to the personalities that have the rulership of darkness to function. And we're coming to all of those details patiently. I don't want us easily get there, but I want us to patiently get there. They give that opportunity to them to reign because they don't have that reckoning of what Christ has done. that truly we were under darkness but surely we have been set free from it and even more importantly we have authority over darkness we have authority over darkness remember the work of the Lord Jesus was to set us free from darkness with his light let's run through some text redemption seeing us in bondage sets us free Christ sets us free from that bondage of death and darkness in Matthew chapter Four, Matthew records about the Lord in Matthew 4:14, that it might be fulfilled that which was spoken by Isaiah the prophet, saying, "The land of Ze Zebelon and the land of Nefali, by the way of the sea beyond the Jordan, Galilee of the Gentiles, the people who sat in darkness, I have seen a great light, and upon those who sat in the region and the shadow of death, light has done." So you can see the interplay between death and darkness there.
 
+## Light for Those in Darkness
+
 People who sat in darkness have seen a great light. Those who were in the region or in the shadow and shadow is to reflect darkness where light has been blocked. So those who were in the darkness of death, light has dawn. Life has come. Light has dawn on them.
 
 All right. So the Lord came to set us free from the authority of darkness, from the reign, from the dominion of darkness, the dominion of death, sin and darkness, and to change our status with respect to death, darkness and evil. This same thought is expressed in Luke 1 and verse 79. In Zechariah's prophecy Luke 1 and verse 79 it says to give light to those who sit in darkness and the shadow of death to guide our feet into the way of peace. So to give light to those who sit in darkness is saying that the work of John will point people to the lord by which we are going to receive this light for people who sit in darkness shadow of death and to guide our feet into the way of peace.
+
+## Life and Light in John 1
 
 So very core in the work of the lord Jesus is setting us free from death and darkness and that's to give light. We have not yet seen the mention of the authority over death and darkness. But we are seeing freedom from death and darkness. We now have life. You see further down in John 1, John chapter 1 and in verse one speaking about the person of the Lord.
 
 Jesus said in the beginning was the word. Word was with God. The word was God. It was in the beginning with God. All things were made through him and without him was not anything made that was made.
 
 In him was the life and the life was the light of men. So for humanity found in darkness, we find the name life. Humanity found in death, we find the name life. And that life is the light of men. Taking them out of the contradiction of darkness.
+
+## Darkness Cannot Overcome the Light
 
 The light shines in darkness. And the darkness comprehends it not. The darkness cannot resist, cannot overpower, cannot stop it, cannot handle it, cannot contain it. The darkness comprehends it not, cannot manage it. The light shines in darkness and the darkness comprehends it not.
 
@@ -83,6 +91,8 @@ For the fruit of the light is in all goodness, righteousness and truth, finding 
 We once darkness now we are lies in the Lord. How? By the work of redemption Christ has done. He has delivered us from the authority of darkness. Brought us into the kingdom of his son.
 
 So if we are talking about our status with respect to darkness, we can first say deliverance is our status with respect to darkness. But that would be incomplete because not only are we delivered from death and darkness, we now have authority over death and darkness. And that's the important detail we are going to get to. But lastly in this episode, let's see 1 John chapter 1. And he initially begins by describing what was at the beginning.
+
+## Fellowship and Light in 1 John 1
 
 That means that which is self-existence as life. That which was from the beginning which we have heard, which we have seen with our eyes, which we have looked upon with our hands and have handled concerning the word of life. The life was manifested to us which we have seen and we bear witness declared to you that eternal life that was with the father and was manifested to us. So he's describing the self-existent reality as life that which we have seen and we declare to you that you may have fellowship with us. You may share in the same thing and truly our fellowship is with the father and with his son Jesus Christ.
 

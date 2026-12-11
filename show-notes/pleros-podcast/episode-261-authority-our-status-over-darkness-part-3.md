@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 3)
 
+## Authority: Our Status Over Darkness (Part 3)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome Back and Series Recap
@@ -68,17 +70,23 @@ So when we say we have been delivered from the authority of darkness from the po
 
 But it's very much possible that people still have that mindset and they can have the mindset in two ways. Where they are the oppressed in darkness or where they are the oppressors with darkness where they are the ones who do the works of darkness either in conduct or in the supernatural or where they see themselves as oppressed under darkness. Now these two things need to be addressed. So first we have been delivered from the reign, the dominion, the authority of darkness. We no longer have that nature as believers.
 
+## Bondage and Freedom Compared
+
 So the first status we say we we have we had with darkness was a status of bondage under darkness. The second status we have now today with darkness is freedom from darkness. But even more than that as we're going to see we have authority over darkness. So first we had bondage to darkness. Now today we have freedom from darkness.
 
 Freedom from its reign. freedom from his nature which should now lead to freedom in our minds and our conduct. So we have freedom already from his reign, from his authority, from his dominion. We have freedom from now when you say we have freedom from his reign, what does that mean? He has no right over us anymore.
 
 Of course, there's the automatic fact that it means we no longer have that nature of darkness as well. But the freedom from his authority means it has no right over us. You are free from someone's authority. It has no rights. Now he could still have power and without his rights enforce his power if you don't exercise your rights over it now but it has no right anymore.
 
+## Darkness Has No Right Over Us
+
 That's the meaning of the freedom we have from darkness. Darkness has no right over us. We don't speak to darkness or to the personalities in darkness as though we are negotiating as though it still had a right then we are negotiating freedom. No. Darkness has no right anymore.
 
 We were under bondage darkness. We have been set free from darkness. It has no right on grounds of redemption. Darkness has no right. And therefore we ought to speak that way, act that way when we speak or when we speak about the things of darkness.
 
 Let me put it this way. We are talking about darkness in terms of conduct which can be things like sinful conduct, sinful habits, sinful addictions. Listen, you are not under the authority of darkness. Those sinful conducts have no rights. They have no right but then you have to exercise your authority as we are going to get into.
+
+## Walking as Children of Light
 
 So we are in a state where darkness has no right over us. And even more we don't have the nature of darkness anymore. Therefore there's one more thing we should ask. Why then do we still see darkness at play even in the lives of people who no longer have that nature? For example when Paul is writing Ephesians chapter 5 he's talking to them saying that you are now light in the Lord.
 

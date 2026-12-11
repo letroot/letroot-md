@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 1)
 
+## Fellowship: Our Status Before God (Part 1)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome and Recap
@@ -18,9 +20,13 @@ And this is part of our study on the newness of life. If you may recall when we 
 
 And essentially that framework was just to point out that when we speak of the abilities we are speaking more to the supernatural. When we speak of our character we are speaking to the righteous character that we have as well as the character of love that we have. So those two things majorly and you could see the defense we made of them from the scriptures from the writing of John, Paul, you know, you can see the emphasis on righteousness and love the Lord Jesus as well. If you recall from the from the study we did when we saw him describing the prophets and the law as a call to walk in love as to do unto others as one done to us essentially summed up in righteousness and in love. But then there was a part we didn't look at all the while which ordinarily should be the first part of our study on the newness of life which is our status.
 
-And that's because when you are someone's child which we saw in our study of God's purpose we are children of God or when you have someone's life the very first thing you want to look at is just ordinarily what it means the place you now have what the implication is from the standpoint of your status before we go into the substance that you possess the character the nature that you have the abilities you have on and on [snorts] but there's a reason why we chose that route and is because usually The things we had to see, things that pertain to abilities that pertain to character like healing, preservation, favor, then righteousness, love, supernatural are usually more relatable. And so they able to help to recognize the new creation better to know these are the things that pertain to the new life and nature I have in Christ. And sometimes people may not have a good appreciation of where to place the status of the new creation if we don't start with clearly relatable ones. And I'm saying that to say that the place of our status as new creations is really very important. And as we'll see because there are a number of ways the status of the new creation needs to be understood from the standpoint of the status we have before God.
+## Why Status Matters
 
-the status we have [snorts] with respect to darkness or death or the devil which we are going to see next and even the status we have amongst men all of these are very vital details about how we ought to appreciate the new creation or the newness of life so that's why I'm making that introduction so we can realize how important our status as believers [snorts] is the status that we have as believers how important it is and how we are supposed to pay attention ention to appreciate it to see it have its fruit and its effect in our lives in the different ways that is meant to as we would see going forward. So again one thing is clear that upon the redemption accomplished in Christ God has brought us into his purpose and into the newness of life. Redemption was not done merely to forgive our sins to ensure that we don't go to hell or we are not damned. It was done particularly with the intention to bring us into God's original purpose. What he had in mind from the start, what he always wanted.
+And that's because when you are someone's child which we saw in our study of God's purpose we are children of God or when you have someone's life the very first thing you want to look at is just ordinarily what it means the place you now have what the implication is from the standpoint of your status before we go into the substance that you possess the character the nature that you have the abilities you have on and on but there's a reason why we chose that route and is because usually The things we had to see, things that pertain to abilities that pertain to character like healing, preservation, favor, then righteousness, love, supernatural are usually more relatable. And so they able to help to recognize the new creation better to know these are the things that pertain to the new life and nature I have in Christ. And sometimes people may not have a good appreciation of where to place the status of the new creation if we don't start with clearly relatable ones. And I'm saying that to say that the place of our status as new creations is really very important. And as we'll see because there are a number of ways the status of the new creation needs to be understood from the standpoint of the status we have before God.
+
+the status we have with respect to darkness or death or the devil which we are going to see next and even the status we have amongst men all of these are very vital details about how we ought to appreciate the new creation or the newness of life so that's why I'm making that introduction so we can realize how important our status as believers is the status that we have as believers how important it is and how we are supposed to pay attention ention to appreciate it to see it have its fruit and its effect in our lives in the different ways that is meant to as we would see going forward. So again one thing is clear that upon the redemption accomplished in Christ God has brought us into his purpose and into the newness of life. Redemption was not done merely to forgive our sins to ensure that we don't go to hell or we are not damned. It was done particularly with the intention to bring us into God's original purpose. What he had in mind from the start, what he always wanted.
+
+## Good Pleasure and God's Purpose
 
 We could see that from Ephesians and chapter one that before the foundation of the world, God had his purpose very clear. And that purpose was what he also planned out, you know, by his for predestination in action to give to us. You see Ephesians on chapter one and in verse 9, having made known unto us the mystery of his will according to his good pleasure which he proposed in himself. So God has made known his good pleasure what he likes. The mystery of his will what he wants according to his good pleasure which he proposed in himself.
 
@@ -44,6 +50,8 @@ That's just what he likes. You can say why is that his purpose and say well beca
 
 That's the meaning good pleasure. What you just like because it is his good pleasure. So creation our existence created existence is God's good pleasure you know for his purpose sunship he just wants us as his own sunship right we still a lot of some translations might use the word adoption and we must be careful how we appreciate that word today in the light of how we think of adoption right so but that word sunship we see it used very often for people's children that are given a responsibility. One clear example is in the book of Galatians and chapter 4. So Galatians was picturing a child when the child is still young and unable to hone the resources of the father.
 
+## Sonship as Responsibility
+
 So he's not yet an is already the child of that father but he's young. So later on he's able to function as an when the father hands over that responsibility to him when he comes of age. That's a picture of sunship. You are someone's child. then now made the person's hair.
 
 So because sunship often speaks more to the here part of the equation, you are being given responsibility. The entering into the responsibility can be pictured as an adoption taking on to be in the responsibility. Another instance is because the here might not be a child like with Abraham and then you are choosing that person to be your hair even though the person is not your child. But the ordinary understanding was the person is first your child and then your hair. And that understanding is also true in the Christian faith when we say God's purpose is sunship.
@@ -66,9 +74,13 @@ There are realities of the new life. When you become a child of God, when you be
 
 We've seen realities about our character such as righteousness and love as our very nature. We have seen realities about abilities we have like the supernatural. But then what about the status we have as new creations? As those that are in the newness of life, as those that have entered into God's purpose, the status that we have, just the fact that we are children of God, what's the status we have before God? What does it mean?
 
+## Our Status as Creatures Before the Creator
+
 Because there's the status we have as creations or as creation rather. There's the status we have as creation to creator. Every creation has a status before his creator. And we have that status as well before God. And it's ordinarily a status that causes us to be in awe and submission to God.
 
 And we can never lose that reality of that status. We are created by God. He is the creator. But there is more he has done to us beyond making us or creating us. And the status that comes with that has certain effects.
+
+## Questions About Standing Before God
 
 The way we then stand before God. The emotions with which we stand before him. How we relate with him. How we think about our interaction with him. Is it far?
 

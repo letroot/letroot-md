@@ -8,7 +8,7 @@ type: solo
 
 # Favour in the Newness of Life (Part 5)
 
-## Introduction
+## Favour in the Newness of Life (Part 5)
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are continuing on our study on favor in the newness of life and it's such an important subject matter. I believe it's something we ought to know about. We ought to be strong in and walk in as well. And from what we've been studying it's clear from God's word that we have a role to play in how this particular truth takes its effect on our life or plays out in our walk. And it's the more reason why we need to pay attention to it.
 

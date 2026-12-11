@@ -8,6 +8,8 @@ type: solo
 
 # Natural Assignment in God's Purpose (Part 10)
 
+## Natural Assignment in God's Purpose (Part 10)
+
 Welcome to Pleros podcast.
 
 You are about to be blessed by the teaching ministry of Pastor Akim.

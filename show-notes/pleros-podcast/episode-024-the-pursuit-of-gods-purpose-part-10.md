@@ -8,6 +8,8 @@ type: solo
 
 # The Pursuit of God's Purpose (Part 10)
 
+## The Pursuit of God's Purpose (Part 10)
+
 We continue our exploration into the pursuit of God's purpose. We have previously established that God's purpose centers on sonship, meaning He desires us to be His children and, by extension, His heirs.
 
 As children of God, we are called to walk in fellowship with Him, reflecting His nature and character. However, if purpose were limited to just this, one might wonder, "What is the ultimate point?" This question is not unusual; it stems from a fundamental human disposition, acknowledged by Scripture, that we are wired for more than mere existence.

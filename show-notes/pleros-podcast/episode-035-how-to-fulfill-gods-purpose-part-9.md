@@ -8,6 +8,8 @@ type: solo
 
 # How to Fulfill God's Purpose (Part 9)
 
+## How to Fulfill God's Purpose (Part 9)
+
 ```markdown
 ---
 tags: [podcast, pleros-podcast]

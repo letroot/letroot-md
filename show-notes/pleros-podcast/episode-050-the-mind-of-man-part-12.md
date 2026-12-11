@@ -8,6 +8,8 @@ type: solo
 
 # The Mind of Man (Part 12)
 
+## The Mind of Man (Part 12)
+
 Our journey began by recognizing that God's purpose for us is sonship, where we walk as His children and heirs in fellowship with His nature and character. To carry out our natural and spiritual assignments, we must understand how this purpose unfolds through our daily devotional life and the roadmap of discipleship.
 
 ## The Necessity of Spiritual Preparation

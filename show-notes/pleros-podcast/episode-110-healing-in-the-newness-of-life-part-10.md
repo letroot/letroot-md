@@ -8,7 +8,7 @@ type: solo
 
 # Healing in the Newness of Life (Part 10)
 
-## Summary
+## Healing in the Newness of Life (Part 10)
 In this episode, Pastor Akim continues the series on walking in the newness of life, focusing specifically on healing. He establishes that while immortality of the body will be fully realized at Christ's return, healing is available right now through redemption. He emphasizes that healing is not dispensed arbitrarily at God's discretion, but is actively effected by faith, pointing to the ministry of Jesus and the early church as proof that believers must walk in this reality.
 
 ## Key Insights

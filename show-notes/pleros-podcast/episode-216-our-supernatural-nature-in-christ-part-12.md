@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 12)
 
+## Our Supernatural Nature in Christ (Part 12)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction
@@ -52,6 +54,8 @@ I think in John chapter 3 there might be a reference, but I'm not too sure. in J
 
 In John 3, when John was confronted by his disciples that, oh, he's going on to have his own disciples, he responded to them that he who believes on the son has eternal life, and he who does not believe the son shall not see life, but the wrath of God abides on him. You could read all of that. is again affirming him as the one who gives life or gives the spirit. Now let's focus on what the Lord taught on the spirit. John chapter 3 and verse 5 6 and 8 he mentions the spirit but you could read backwards from John 3 and verse one.
 
+## Nicodemus and Birth of Water and Spirit
+
 Nicodemus came to him no one can do these signs except God be with him. He's like how can I have God with me? You know, and he says, "Most assurely I say to you, unless one is born again, he cannot see the kingdom of God." He said, "How can a man be born when he's old? Can he enter a second time into his mother's womb and be born?" So, he's thinking about natural birth and natural ontology. This is another issue entirely.
 
 Then he says to him, "Most assurely, I say to you, unless one is born of water and the spirit, he cannot enter the kingdom of God." There's usually this connection of water and the spirit in the book of John rather than a distinction. It seems to be more of a connection than a distinction. That means they are used as together they are separated. Unless one is born of water and the spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh.
@@ -61,6 +65,8 @@ What is natural is natural. That which is born of the spirit is spirit. So natur
 The wind blows where it wishes or listed. You hear the sound, you can't tell where it comes from or where it goes. So is everyone that is born of the spirit. So he's saying spiritual birth is not naturally visible, but eventually descendable. You can't tell where the wind is coming from or going to, but you can descend the wind.
 
 You can feel the wind. So you can tell the effect. So he talks about the spirit relative to birth. Very important. Now in John 7 we saw that in verse 37 on the last day the great day of the feast Jesus stood and cried out saying if anyone thirst let him come to me and drink.
+
+## Rivers of Living Water
 
 So he has water to give. If anyone thirst let him come to me and drink. He believes in me as the scripture said out of his heart will flow rivers of living water. That doesn't look like a very complete sentence to us. So arguably the best understanding will be this is he that believes in me as the scripture has said out of his heart will flow rivers of living water talking about the waters flowing from him and the person who believes in him is the one who comes to him and drinks that water.
 

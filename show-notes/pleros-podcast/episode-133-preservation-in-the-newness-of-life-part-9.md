@@ -7,6 +7,8 @@ url: https://www.youtube.com/watch?v=g649UW34Z6s
 
 # Preservation in the Newness of Life (Part 9)
 
+## Preservation in the Newness of Life (Part 9)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
 Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this particular episode, we continue our study on preservation in the newness of life. We have already seen that it's an important subject matter, and the context of our study has been how we fulfill God's purpose. We know that to fulfill God's purpose, we need growth. We have seen what we are to grow in is the newness of life, but this life itself must then be studied and examined to know the things that are available in this life for us.
@@ -28,6 +30,8 @@ We have established the reality of preservation from several texts. We saw the a
 There is the instance of the storm when they were in the boat on the sea, and he said, "Peace be still." Matthew 8:23-26, and Mark 4 verse 39 downwards as well. Then we saw the other text, Matthew 14, where the Lord was walking on water, and then Peter seeing the wind get and the seas get boisterous, he was in fear, then the Lord helped him, and when they got into the boat, the winds calmed or became still. So, this was one instance where he was walking by faith or authority without speaking a word. In the other instance, he spoke. So, there is such kind of faith where you have spoken and then you are just holding fast and you didn't not see anything. You could say something, it doesn't take away from it, but didn't have to say anything as well.
 
 So, we are seeing instances where we see preservation happening by the command of faith. By words spoken. Another instance, of course, is the Lord taking authority over the cosmos relative to the fig tree, Matthew 21, Mark 11. And this was by the command of faith. He spoke words. In Acts 27, Paul had his the deliverance of himself and the other people with him on the boat, and we don't see this happening by words spoken. We rather see a pointer to prayer, something Paul would reference in 2 Corinthians chapter 1 as well.
+
+## The Ministry of Angels in Preservation
 
 So, we have established that there is preservation in the midst of life. We have seen the role of the ministry of angels in this in this regard. You recall Paul mentioning that an angel of the Lord stood by him and spoke to him about the preservation of himself and all those in that boat or in that ship.
 
@@ -60,6 +64,8 @@ Now, I want to take us through the text. In the last episode we already saw Acts
 Let's quickly look at that 2 Corinthians again, then we look at other texts immediately after. 2 Corinthians chapter 1 he said and verse 8, "We do not want you to be ignorant, brethren, of our troubles, that's persecution which came to us in Asia, that we were burdened beyond measure above strength, so that we despaired even of life. Yes, we had the sentence of death in ourselves, that we should not trust in ourselves but in God who raises the dead." So, notice the basis of the trust, the redeeming God, God who raises the dead. Who is able to redeem from the state of mortality, corruption, evil that world.
 
 Now, verse 10 says, "Who delivered us from so great a death and does deliver us." So, God delivers us, it does deliver us, in whom we trust that he will still do what? Deliver us. So, it's a constant faith said in whom we trust he will still deliver us. Very important, but how? Verse 11, "You also help in together in prayer." So, it means Paul himself was praying. Then he's saying, "You folks in Corinth, you are helping together in prayer for us that thanks may be given by many persons on our behalf for the gifts granted to us through many." And there's a reason why this is important because when we are preaching the gospel there is more contention at play than just the regular order of our lives. And so there's a need to supplicate in that regard. I'll show us other texts that would that would communicate the same thought.
+
+## Prayer for Deliverance in Paul's Letters
 
 2 Thessalonians chapter 3 and in verse 1, "Finally, brethren, pray for us that the word of the Lord may run swiftly and be glorified, just as it is with you. The word of the Lord runs with and be glorified just as it with you, that we may be delivered from unreasonable and wicked men, for not all men have faith."
 

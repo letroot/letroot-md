@@ -8,7 +8,7 @@ type: solo
 
 # Preservation in the Newness of Life (Part 2)
 
-## Introduction to the Pleros Podcast
+## Preservation in the Newness of Life (Part 2)
 
 Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
@@ -28,9 +28,13 @@ We have that which is of the age to come. The spirit of God in us. But then is n
 
 For instance, Paul told us that in this life there is immortality and that the very work that the Lord has done has completely abolished death. Yet the same person Paul said in 1 Corinthians 15, the last enemy death will be defeated. And he's talking about that final death we see that involves mortality corrupt that we can see in the world today. So truly life has been death has been abolished life and immortality has been made available to us by the spirit but it would be affected by the Lord at the end.
 
+## Immortality and Incorruption Not Yet Effected
+
 Very important. So one thing we know is immortality is not something we can effect or walk in today. incorruption is not something we can effect of matter of the cosmos is not something we can affect or walk in today. Unfortunately, there are those who say that we can walk in immortality today.
 
 If they really mean that, then it means they are in the same breing. We can walk in the incorruption of matter today. I don't think the records show that at least any progress has been made in that regard. The world is going to grow old until it's folded.
+
+## The Aging Cosmos in Hebrews 1
 
 As Hebrews 1 says, showing us the corruption that is in the cosmos is going to grow old. is going to be folded then it will be changed. So it's not going to get better, right? It's going to I mean innovation wise it's going to get better for sure.
 
@@ -48,11 +52,15 @@ It's not talking about give healing to our bodies. So he's going to give immorta
 
 The next set of verses will go on to emphasize how that spirit came to dwell in us because of God's purpose sunship being fulfilled. We now have the spirit of sunship. A said that from Romans 8:12 downwards to 17 showing you used to have the flesh now you have the spirit. Something he had also said earlier from Romans 8:1.
 
+## Romans 8 and the Waiting Creation
+
 Actually when he was done talking about oh you have that spirit so by that spirit dwelling in you this will be done. When we get to Romans 8 and verse 18, he starts to show that what the spirit will do will not only affect our bodies but also affect creation or the cosmos as well. So look at Romans 8:18. For I consider that the sufferings of this present time are not worth it to be compared to the glory that will be revealed in us.
 
 All right? for the earnest expectation of the creation eagerly wait for the manifestation or revealing of the sons of God, the unveiling of sons of God. Now sons of God have the life of God. There should be nothing of death in them.
 
 So he's saying that what we have now is a phase of sunship for the sake of God's plan. Right? Is God's plan that he completes his redemptive mission on the earth and then this age will close. So it tells us the creation is waiting for the full unveiling of the sunship in us when by the Lord Jesus and by the spirit it will beffected the immortality in our bodies.
+
+## Creation Subjected to Futility
 
 But the creation is waiting because it's at the same time that incorruption will beffected on matter itself. So look at verse 20. The creation was subjected to futility. Now that word fertility can best be read in this case as degeneration is something losing what it's supposed to have.
 
@@ -61,6 +69,8 @@ All right. So the it's like something emptying itself of what it substance is. I
 hope. All right. Now it means that for some reason creation is experiencing degeneration. Now I should say this as far as the biblical account goes that is put that the blame of that if I may frame phrase it that way is put on man because man could have decided in the direction that would have put the creation in a state of life.
 
 All right. But that blame is put on man in scripture. Now verse 21 says because the creation itself also will be delivered from the bondage of corruption. So at that instance when immortality will be affected in our bodies we are told that the cosmos the creation will be set free that were delivered elario will be set free from the bondage of corruption.
+
+## Corruption in Romans 8 and 1 Corinthians 15
 
 So the creation is bound by corruption. The creation is bound by corruption by this degeneration. The interesting thing is that this word corruption being used for the cosmos is also used for our physical bodies as well. 1 Corinthians 15:42 will use it for our physical bodies.
 
@@ -76,11 +86,15 @@ We can simply say they walking in death. So corruption is simply another descrip
 
 We have passed from death into life. Second Peter 1 and verse4 by which was given us exceeding great and precious promises that by these you may be partakers of the divine nature. So by what God had promised and planned to fulfill redemption in Christ, we will now become partakers of divine nature. We have the life of God in us.
 
+## Escaping Corruption Through the Divine Nature
+
 We have that nature of God in us. Having escaped the corruption that is in the world through lust. Having escaped the corruption that is in the world through lust. Can you imagine?
 
 Said we have escaped that corruption. We have come out of the reign of death and darkness. So corruption is simply another word to describe death darkness. And it says it is in the world through lust of course through man yielding to sin through man sin enter the world dead by sin.
 
 Romans 5:12. So we have escaped the corruption that is in the world through lust. Okay, I don't want to take us to other text on that. There second Peter 2:19 where he showed people walking in corruption.
+
+## Slaves of Corruption
 
 They are slaves of corruption. So we could say that we were slaves of sin, we were slaves of corruption. Romans 6 also has the same idea. But we have escaped that in terms of our spirits being changed.
 
@@ -93,6 +107,8 @@ We have sorted that out in the earlier study that we had. is the same way there 
 We saw that the Lord did not just exercise authority and power against sickness and disease in the bodies of people. We saw him exercise authority and power against certain things that pertain to the cosmos or against certain states of the cosmos, against disorderly chaotic states of the cosmos, which is like instances of the cosmos being sick. Because the way mortal bodies can have physical sickness, corrupt cosmos can have times of sickness, things happen chaotically. What people may call natural disaster.
 
 Unfortunately, people sometimes call it acts of God which is not biblical at all because it's not put on God that the cosmos is in that state. So where we see things like natural disasters just different kind of ills and evils happening in this world because the world is sick. Now one instance where we saw the Lord face up with a situation like that is Matthew chapter 8 and verse 23. 23.
+
+## Calming the Storm in Matthew 8
 
 Matthew 8 and vers 23. And I'm reading Matthew's account just because it's the first. There are other accounts that record the same thing. Also, I want to read it because of the expressions, the expression made by the disciples here in Matthew chapter 8 and verse 23.
 

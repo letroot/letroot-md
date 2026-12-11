@@ -8,6 +8,8 @@ type: solo
 
 # Natural Assignment in God's Purpose (Part 1)
 
+## Natural Assignment in God's Purpose (Part 1)
+
 Welcome to Pleros podcast.
 
 You are about to be blessed by the teaching ministry of Pastor Akin.
@@ -96,9 +98,13 @@ We're going to go to Colossians chapter 3 where we see that word inheritance use
 
 So he's talking to employees, right? Don't just do what you do out of eye service, do it sincerely, do it genuinely, knowing that it's something you have received from God, right? He's not saying don't be accountable. You should be accountable as you have sincerely done the work, but he's saying don't have a wrong motive to what you do.
 
+## Doing Everything Heartily as to the Lord
+
 Now in verse 23, "And whatever you do, do it heartily, as to the Lord and not to men, knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ." He's saying what you're doing is an inheritance given to you by the Lord. He will give you the reward of the same because you are serving him.
 
 Now no doubt you still have masters in the flesh, right? He's going to talk about that. But he says your mentality, your mindset must be that this is an assignment given to you by God. What you're doing in the natural is God's allotment, God's assignment to you, what he has given to you to do.
+
+## Introducing the Natural Assignment Study
 
 And that's our introduction today because we're going to be studying our natural assignment in God's purpose. When you say I'm in God's purpose, I'm a son of God, you're not just his child, you're his heir, and as an heir, you have natural assignments to pursue and fulfill.
 

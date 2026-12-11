@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 4)
 
+## Our Supernatural Nature in Christ (Part 4)
+
 Welcome to the Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word taught today.
 
 ## The Supernatural Nature in Christ
@@ -18,15 +20,21 @@ I recall that what we have been studying of recent are the realities of the newn
 
 We have seen that we have a righteous nature in Christ. Also we have seen that we have a love nature in Christ. Those two things all together define our character as new creations. We have a righteous nature and we have a love nature.
 
+## The Ability We Have in Christ
+
 Now we are particularly taking it forward and we're looking at the ability we have in Christ where we are seeing the supernatural nature that we have in Christ. Now what we have seen is that every reality of the new life or of the newness of life is enabled or powered by the Spirit. Whether it's healing, immortality, whether it's preservation or incorruption, whether it's favor, it's powered by the Spirit. Sometimes alongside the ministry of angels, many times I should say alongside the ministry of angels, which is anyway done at the base of the power and authority of the Spirit.
 
 Then we also have been seeing that righteousness is by the Spirit of God within us. So we'll say we are new creations where the righteousness of God is by the Spirit of God in us. We've seen that the love nature is also by God's Spirit in us. That one was abundantly explained by John in his book, 1 John, where he mentioned 1 John 3:15.
+
+## Eternal Life and the Love of God in Us
 
 The eternal life does not abide in the man that hates his brother, nor does the love of God abide in that man, 1 John 3:17. But when you love your brother by God's nature in you, he's telling you eternal life is in you, love of God is in you. 1 John 3:9 says the seed of God is in us. 1 John 3:24 tells us God is in us and we are in him by the Spirit that he has given us.
 
 So when we're talking about eternal life being in us or the love of God being in us or the seed of God being in us, we are talking about the Spirit of God being in us. 1 John 4:12–13 says the same thing. God is in us and we are in him because he has given us all his Spirit. So to be precise about what it means to have the righteous nature or the love nature is to say we have the Spirit of God in us.
 
 1 Corinthians 6:17 says it that he joined to the Lord his one Spirit with him. Also Peter says we are partakers of divine nature. So I'm going to say we have fellowship or we have the same thing as the Father and the Son. We are fellowship of the Father and the Son.
+
+## Fellowship of the Spirit
 
 We are saying that we have the Spirit. 1 Corinthians 1, 9 Paul said God has called us to the fellowship of his Son. So to have the same things you know with him. So this is something we should be very much aware of.
 
@@ -41,6 +49,8 @@ Now with that said we saw that one of the things the Spirit of God in us does in
 We've been seeing that the works in this case are miraculous works. In Matthew 11:20 he says, Began to rebuke the cities in which most of his mighty works had been done because they did not repent. Then 21 says, Woe to you, Chorazin. Notice he had mentioned earlier mighty works.
 
 So mighty works are works of power. They are miraculous works. They are explosive works. So he says, Woe to you, Bethsaida.
+
+## Chorazin, Bethsaida, and Mighty Works
 
 For if the mighty works which were done in you had been done in Tyre and Sidon, they would have in Tyre and Sidon. They would have repented long ago in sackcloth and ashes. He's just trying to spell out how unjustified they are not to believe. It will be a separate debate to talk about did these people have equal opportunity with these people.
 
@@ -64,15 +74,21 @@ Now verse 12, so we can focus on what we're here. It says, Most assuredly, I say
 
 So the person will have such a nature as to be able to do miraculous works. But then he tells us here, greater works than these shall he do because I go to the Father. So what happens when he goes to the Father? Verse 16.
 
+## Another Comforter
+
 I will pray the Father and I will give you another comforter that he may abide with you forever, the Spirit of truth. So when he goes to the Father, I will give us the Spirit. That's why we'll be able to do the works that he is doing and greater works. When he goes to the Father, he will give us the Spirit.
 
 John 14:26. The comforter or helper, the Holy Spirit, whom the Father will send in My name, he will teach you all things and bring to your remembrance all things I've said to you. So when he goes to the Father, he will give us the Spirit. John 15:26.
 
 When the comforter or the helper comes, whom I shall send to you from the Father, the Spirit of truth, who proceeds from the Father, he will testify of me. So when he goes to the Father, what he will give us is the Spirit. John 16:7. Nevertheless, I tell you the truth is to your advantage that I go away.
 
+## The Advantage of Christ's Departure
+
 For if I do not go away, the helper or comforter will not come to you. So he has to go to the Father for the helper or the comforter to come to us. But if I depart, I will send him to you. So when John 14 says, because I go to my Father, you would be able to do these works and greater is because I will send the Spirit when I go to my Father.
 
 If I don't go, I will not send him to you. So and he's saying that it's advantageous that he leaves us physically so that he can give to us the Spirit. When he gives us the Spirit to be in us, one other thing is going to happen. By that Spirit, we will make up the home of God.
+
+## The Father and Son Make Their Home
 
 And therefore, the Father and the Son will make their home with us. We're going to see this later when we're looking at the status of the new creation. But you could see it in John 14:23. The Father and the Son make their home with us.
 
@@ -90,6 +106,8 @@ So he's showing us that this is not just a naturally generated human being. This
 
 And how he was generated into humanity was by the Spirit Luke 1:35. Now, that's not exactly something we experience except we want to compare it to the new birth, which, you know, in some sense would work other than the fact that you were not God become man. But in that sense, we have the regeneration of the Spirit from death into life. You know, he's regenerated from his state as being God into now being man where he's laying aside his divine privileges.
 
+## The Spirit at Jesus' Baptism
+
 Now, the next interaction we're going to see between the Lord and the Spirit is at his baptism. And I want us to see Luke's account because I believe Luke's account is more detailed, helpful rather here. We see an interaction between the Lord and the Spirit in Luke chapter 3 and in verse 21. And this is why it's important when the Lord says we send a Comforter and which is the Spirit.
 
 We can note that he's not talking about sending himself or giving himself because there is a known interaction between him and the Spirit as well. In Luke 3:21, he said here, when all the people were baptized, it came to pass that Jesus also was baptized. And whilst he prayed, the heaven was opened and the Holy Spirit descended in bodily form like a dove upon him. So this is like, this is the way he was seen.
@@ -104,9 +122,13 @@ The next experience we are going to see him have with the Spirit is in Luke 4:1.
 
 But that's not exactly what the Lord means by the works I do, you would do also. This is more of a personal thing, but very useful when we talk about our supernatural nature in Christ to be led by the Spirit. It's something that God's Spirit in us helps us with. And we're going to see that later.
 
+## Luke 4:14 and the Power of the Spirit
+
 But in Luke chapter 4 and verse 14, he heard, and Jesus returned in the power of the Spirit to Galilee. And the news of him went out, threw out all the surrounding regions. Now this one thing I want you to know, he said he returned in the power of the Spirit. So we are getting into the realm of mighty works.
 
 He returned in the power of the Spirit. There were things he would then be seen to do with this power when he returned in that power. He healed the sick. He cast out demons.
+
+## Luke 4:18 and Anointed to Preach
 
 He's going to explain to us in Luke 4:18, the Spirit of the Lord is upon me because he has anointed me to preach the gospel to the poor. He has sent me to heal the brokenhearted. He has to proclaim liberty to the captives and recovery of sight to the blind, to set at liberty those who are oppressed and to proclaim the acceptable year of the Lord. So something is clear.
 

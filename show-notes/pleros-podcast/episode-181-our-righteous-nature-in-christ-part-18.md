@@ -8,11 +8,13 @@ type: solo
 
 # Our Righteous Nature in Christ (Part 18)
 
-## Recapping Righteousness and Truth
+## Our Righteous Nature in Christ (Part 18)
 
 All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're continuing our study on our righteous nature in Christ. We have seen some things already.
 
 We have settled that we have a righteous nature from Romans 6:4 downwards in the newness of life. The emphasis Paul was directly making there was a righteous nature, not even the external realities which we have studied, even though we can make that case from scripture. So, we have a righteous nature. When we say we are partakers of divine nature 2 Peter 1:4, we can emphatically mention it including a righteous nature.
+
+## What Righteousness Is
 
 Question then is what exactly is righteousness? And we saw that Paul's understanding of righteousness was what he describes as a righteousness of truth in Ephesians 4 and verse 24. He told us that we should put on the new man on our mind or on our hidden man, which is created after God. So, this hidden man is created after God.
 
@@ -21,6 +23,8 @@ That means it is divine. It is natured after God in righteousness and holiness o
 Not righteousness and holiness as divine defined by modern standards, not righteousness and holiness as defined by any given particular culture. He says it's defined by truth. So, it behooves him to explain to us how exactly truth reveals or explains or submits righteousness is. He would also show that he does mean business with this righteousness being a truth issue in Ephesians chapter 5 8 to 10.
 
 And we saw all of that where Paul explains the truth Ephesians 1:13, Romans 1 and the truth issue shows is what reveals the reality of God's existence, but also the nature of that God as well. In Romans 1:20, the visible things of God are clearly seen being understood by the things that are made even his eternal power and Godhead. So, if we can understand those two things, the power that's caused the cosmos, that is the person of God, and also his nature, Godhead divinity, we can understand from the cosmos. We can understand by observing and reasoning on the cosmos.
+
+## Observing God's Nature in the Cosmos
 
 Now, we already made a conclusion that when we reason and observe the cosmos, we can tell that God's nature must necessarily be light or life, something the scriptures affirm regularly. What Paul just does in Romans 1 is to show that this conclusion of the scripture is not merely a matter of revelation, it's also a matter of reason. It's something that we can know by rational truth. So, many believers can accept it as a matter of revelatory truth, and that's absolutely fine.
 
@@ -50,6 +54,8 @@ Once he frames a world of that kind, and he has the role as judge, then at that 
 
 Romans chapter 3 verse 20 that the whole world may become guilty before God. Ephesians 1 and 4 will say that we should be holy and without blame before in love. Your standing before God matters because of his role relative to his world. There's also Colossians 1:22 that we should be unblamable and without reproving I'm correct in his sight.
 
+## Righteousness Reckoned to Believers
+
 Of course there's the one that speaks you know, positively of those who have believed the gospel. Jude 24 talking about our standing before him at the end. Now, all of this said, we have seen why the status of righteousness gains that prominence in the biblical narrative because upon that instance of God offering redemption to people, when people believe, when they have redemptive faith, righteousness will be reckoned to them. Romans 4:23-24 relative to Abraham.
 
 It will be reckoned to them even though their nature is not fulfilled in the full sense God wants it to be. Hebrews 11:39-40. They are not yet in the state God wants them to be entirely, yet righteousness is being reckoned to them. And also there is a temporary working of God's spirit made available to them.
@@ -62,11 +68,15 @@ God's role as judge involves him judging two things. Involves him judging our na
 
 One thing is true, even if we received life, like we have done now in Christ, because free will choice is part of how God framed us to be, we have the right to choose what to do per time. And that means his role as judge extends to our conduct as well. But now, this is where the place of God's role as judge towards our conduct becomes very important when we see the law of Moses coming to play. Remember we saw the text Acts chapter 13 and verse 39, where he mentioned that by him we are justified, talking about by Jesus' work of redemption, we are justified by all things that we could not be justified by the law of Moses.
 
+## The Law Highlights the Nature Problem
+
 The law of Moses only served to highlight the problem with our nature via our conduct. By our conduct, it only helped to highlight the problem with our nature even further. Romans 3 and verse 19 20 will mention that, "Now we know that whatever the law says, he says to those who are under the law, that every mouth may be stopped and the whole world may become guilty before God. For by the deeds of the law no flesh shall be justified.
 
 For by the law is the knowledge of sin." And then, Romans chapter 5 and verse 12 and 13 shows that the law imputes sin. It makes the nature of sin more glaring and accounted to people via the conduct once it has outlined what righteousness looks like, what having the life of God is like, and then you deviate from that, you can clearly tell something is wrong, for which reason you are found having those conduct. So, sin was already in the world, but with the presence of the law, there is now a clear way with divine backing and authority because you are saying God gave the law that sin is now being imputed to people. Let us have this in mind.
 
 The law of Moses made the righteous nature more pronounced by imputing and lighting unrighteous conduct. Those conduct only serve to show that something is wrong with the nature. But there's a question people might ask at this point. Is the law of Moses the introduction of the law of God?
+
+## The Law Existed Before Moses
 
 And the answer is no. In Genesis 26:5, it's already clear that God has spoken his law to Abraham. But we could even go earlier than that. From inception, God has spoken his law.
 
@@ -84,9 +94,13 @@ You can look at Genesis chapter 18 as well. Genesis 18 and in verse 19, he says,
 
 What he wanted initially is not exactly what we are seeing. His life is going to be restored. We should walk in accordance with that nature and life of ease." This is how we conduct ourselves in this situation, which is the same thing the law of Moses is going to embody. He's going to embody the need for redemptive faith, believing in God and believing in redemption in the first four commandments, and then the need to walk in accordance with God's nature and life from inception.
 
+## Why the Law of Moses Stands Out
+
 Now, one thing is clear. The law did not begin with Moses. So, why does the law of Moses gain this reputation for imputing sin? Why does it gain this reputation or like we've seen the law already in Abraham's time?
 
 And we're going to see the reason why the law of Moses gains that reputation is because of the kind of agreement or covenant that that law upon which that law was given. So, there was a covenant and agreement that was made upon which that law was given. That is different from the kind of covenant and agreement that was made upon which the law was being discussed with Abraham or with any other person prior. This is very important.
+
+## Old and New Covenants Differ
 
 When we say there's an old covenant and a new covenant, they are not the same. One is not a refreshing or a renewing of the other. They are two distinct things. The word covenant there is an agreement or a contract.
 

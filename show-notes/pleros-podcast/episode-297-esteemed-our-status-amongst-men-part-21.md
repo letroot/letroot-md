@@ -8,6 +8,8 @@ type: solo
 
 # Esteemed: Our Status Amongst Men (Part 21)
 
+## Esteemed: Our Status Amongst Men (Part 21)
+
 Welcome to Pleros podcast.
 
 You are about to be blessed by the teaching ministry of Pastor Akim.

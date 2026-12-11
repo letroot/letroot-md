@@ -8,7 +8,7 @@ type: solo
 
 # The Pursuit of God's Purpose (Part 7)
 
-## Understanding God’s Purpose as Sonship
+## The Pursuit of God's Purpose (Part 7)
 Welcome back to the Pleros podcast, where we provide the daily dose of God's word needed for the renewal of your mind and transformation to fulfill His purpose. Presently, we are looking at the pursuit of God's purpose, which is built on the fact that God's purpose for us is sonship. He made us to be His children and His heirs, meaning He wants us to walk in fellowship with Him and reflect His nature and character. As His heirs, we are also called to carry out and fulfill the specific natural and spiritual assignments He has given us.
 
 A central text in this regard is 1 Corinthians 7:17, where Paul states, "As God has distributed to each one, as God has called each one, so let him walk." This means that whatever conditions you were in when you were saved or realized God's purpose, those are the conditions where you are to begin your walk. For the believer, the natural state you are found in should be regarded as where God begins to unfold His work. So long as your current situation is not sinful, it serves as the starting point for your natural assignment.

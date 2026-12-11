@@ -8,7 +8,7 @@ type: solo
 
 # Our Righteous Nature in Christ (Part 1)
 
-## Introduction to the Pleros Podcast
+## Our Righteous Nature in Christ (Part 1)
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
@@ -24,11 +24,15 @@ Again, our righteous nature in Christ. Now, first thing I want to clarify is tha
 
 But, what I want to do is to take us all the way back. When we get to this point, you know, where I'm going to start looking at the subject of righteousness, which is very important. We're going to have a good appreciation of why it is important. So, our righteous nature in Christ is not separated from the very origins of our study on this podcast.
 
+## The Gospel and God's Purpose of Sonship
+
 You remember we started out on the podcast looking at the place of the gospel in our lives, which we said the place of the gospel is the place of truth. So, the gospel is not just occupying a place as something we must dogmatically believe, but that which we ought to believe because it proves itself to be the truth. Now, with that said, we went on to answer another question, which is the question of what is God's purpose. So, if we know the truth of our existence that there is God, he made us, but we're in a world where something has gone wrong, and by death and resurrection of Jesus, we have been redeemed, then the question we need to ask is why are we here?
 
 And we asked that what God's purpose is. Clearly from God's word, we saw God's purpose is sonship. God wants us to be his child and his heirs, which means he wants us to walk in fellowship with him. He wants us to walk in his nature and character, then he wants us to fulfill the assignments he gives to us.
 
 So, it's the heir part of that equation that speaks to the sense of pursuit, accomplishment, and fulfillment that God wants us to have. He didn't just make us his child, he also made us his heirs. We then said from that juncture, if we are going to fulfill God's purpose, being that we are his children and his heirs, having his very life and nature, it's going to be dependent on our growth. And our study helped us to see that this growth we speak about, spiritual growth that's supposed to happen to us, happens on our mind.
+
+## The Mind of Man and Faith Stand
 
 We took a study on the mind of man. We put emphasis on one particular part of the mind of man, which we saw is the hidden man of the heart or mind, the hidden man of the heart. We saw it's also called the inner man. And it's different from calling the spirit of man the inward man, all right?
 
@@ -36,15 +40,19 @@ There's a point where we call the spirit of man the inward man, and then there's
 
 We studied on faith stand. When we are growing, strengthening ourselves, adorning ourselves, depositing on our hearts by faith, then we are going to be able to fulfill God's purpose for our lives. Fulfilling God's purpose is dependent on our growth. In fact, the very example of our Lord Jesus, God become man, who came to redeem us, but also showed us the example of the life we are supposed to live, reflects the same thing.
 
-Already being God that came man, he [snorts] bears the fullness of divinity in himself. But in the Colossians 2:9, yet we saw he had to grow because he's functioning as a man in this case, laying aside his divine privileges. By setting aside his divine privileges and functioning as a man in his incarnation earthly walk, then we can see he had to grow. Luke 2:40 and Luke 2:52, he had to grow.
+Already being God that came man, he bears the fullness of divinity in himself. But in the Colossians 2:9, yet we saw he had to grow because he's functioning as a man in this case, laying aside his divine privileges. By setting aside his divine privileges and functioning as a man in his incarnation earthly walk, then we can see he had to grow. Luke 2:40 and Luke 2:52, he had to grow.
 
 And this growth again pertains to the mind because we are told that it was filled with wisdom, he increased in wisdom and stature, etc. So, growth becomes necessary to fulfill God's purpose. But we now to answer a very important question. What are we meant to grow in?
+
+## Growing in the Newness of Life
 
 What is supposed to increase or grow in our life? And the answer we give is we are to grow in the newness of life. Now, the reason why we chose to approach it that way, okay, let me show us the text we started out with when we studied that is Romans chapter 6:4. When the Romans wrote Paul about the state of their walk, maybe a dissatisfaction with their walk, where they still noticed certain ungodly conduct, unrighteous conduct in their walk despite their faith, Paul responded to them first by affirming what is true about them, but calling them to grow in what is true about them.
 
 And what he describes as what they are to grow in is the newness of life or the newness of life, anyone is fine. Romans 6:4 says, "Therefore we are buried with him through baptism into death, that just as Christ was raised from the dead by the glory of the Father, even so we should walk in the newness of life." What Christ has done is redemptive work and the resurrection has brought us into a new reality. So, there's a reality we used to have, the oldness of death, all right, where we can speak of the old man, we can speak of the oldness of the law. It now says by the work of Christ we have been brought to this place where we are to walk in the newness of life, where we are to walk in the newness of life.
 
 Now, I want you to pay attention. Okay, so we are to walk in the newness of life. You remember that by the time we started asking the question, "What is this new life about?" What we arrived at was the life being spoken of here is not just something within us. It's something external and internal.
+
+## External and Internal Realities of Life
 
 The life God offered to man from inception is a reality both external and internal. And it's the way we think about life today. You remember we looked at the word zoey at that point. It's essentially talking about zoological life, but we can use it to picture life generally.
 
@@ -56,6 +64,8 @@ Notice that it's someone entering into life. So, life here is a world or an exte
 
 When life is in full manifestation, if you want to use that word, then it affects an entire world, not just people. It's going to affect the cosmos entirely. So, there's such a thing as entering into life. But then there is life within as well.
 
+## Eternal Life in John and First John
+
 And that becomes clear from the book of John particularly. John will show us the Lord saying that in John chapter 5:24 he said that either he has my words and believes on that sent me that's like a possession everlasting life and shall not come into judgment but has passed from death to life. So on one hand he says he has everlasting life as a possession but he then says he has passed from death to life. In other texts in the book of John you will see if anyone is like this he doesn't have eternal life or if someone is like this the person has eternal life.
 
 Now on those particular lines notice 1 John 3 and verse 14 and 15. We have seen it before when we are studying the oneness of life as a subject matter itself but we need to look at it again. It will help us understand why we then call this our righteous nature. It's still part of the life we are speaking of but we are moving now from the external into the internal.
@@ -66,15 +76,19 @@ Now that's external for sure. You have passed from death the domain the world th
 
 Whoever eats his brother is a murderer and you know that no murderer has eternal life abiding in him. Did you see it? He says we have passed from death to life as though an external reality but verse 15 says whoever eats his brother is a murderer and you know no murderer has eternal life abiding in him. So not only are we in life eternal life is also in us.
 
+## Realities Available in This Life
+
 We do not have an awesome understanding of this life that God offered to man initially which has been fulfilled in what Christ has done and will be fully consummated at his coming, we do not have an appreciation of that life if we don't recognize that it is an external reality as well as an internal one. We enter into life and life is in us. It's in that sense that we began our study on the newness of life by first looking at what are the things in the newness of life externally. All right, what are the things in the newness of life externally?
 
-Externally, [snorts] when we speak of this life, let's go again to the text. Second Timothy chapter 1. What are the things available in this life? Second Timothy chapter 1 and verse 10 says, "But has now been revealed." Let me read from 9.
+Externally, when we speak of this life, let's go again to the text. Second Timothy chapter 1. What are the things available in this life? Second Timothy chapter 1 and verse 10 says, "But has now been revealed." Let me read from 9.
 
 He said, "Who has saved us and called us with a holy calling, not according to our works, but according to his own purpose and grace which was given to us in Christ." So, he's talking about God. He has called us to a holy calling because of his purpose and he did it via his grace redemption that was done in Christ. Now, verse 10. In Christ Jesus before time began.
 
 Verse 10 says, "But has now been revealed by the appearing of our Savior Jesus Christ." He's talking about the incarnation. "Who has abolished death and has brought life and immortality to light through the gospel." So, he's saying the work of redemption Christ has done has abolished. Katargeo means defeated or rendered it null, brought it to zero. "Has abolished death and has brought life and immortality to light." Now, if you read this and you think, "Well, if Christ has done this I'm still seeing death.
 
 Is that not a contradiction?" It's because what Christ has made available in redemption still requires effecting, some of which would only be effected by him at the very end. So, he has already accomplished the work making life and immortality in corruption available, but in corruption will be effected at the end according to 1 Corinthians chapter 15. I don't want us to go into all those details. We have seen them in other studies like healing in the newness of life, preservation in the newness of life.
+
+## External Realities in Newness of Life
 
 So, for now, the point we are making clear is this life includes external realities such as immortality for our body, incorruption for matter. These are external realities towards, all right? Cuz we say immortality for our bodies because our bodies are part of us as human beings. We are called inward man and outward man.
 
@@ -86,6 +100,8 @@ Like thinking you can exercise your faith towards immortality is not Bible think
 
 But, there are things that are not within our own control. Now, we have mentioned the things that we are responsible to walk in, like healing, like preservation, like favor. We have a role to play in faith, in prayer, in our walk in the spirit, in things like on relative to things like that. But, there are things that are not just external to this life we have in Christ.
 
+## Internal Realities in Romans 6
+
 In fact, Romans 6, talking about the newness of life, was referring to internal realities more than external ones. Now, thankfully, we have used that sermon as Paul presented it because he says, "When Christ was raised from dead by the glory of the Father, even so we should walk in newness of life." We have extended it within biblical boundaries for things that are beyond the immediate context of what he was talking about, and we gave righteous explanations for that. That is, we took us to 2 Timothy chapter 1 to show us that that life includes immortality. Even 1 Corinthians 15 will make that clear.
 
 So, the life that Christ has won extends beyond just the immediate context of what Paul was talking about in Romans 6:4. And so, we can say the newness of life includes healing, includes preservation, includes favor. But, in Romans 6:4, his concern here was primarily something internal based on what the roots were in him. So, he used the general terminology known as newness of life, but as you read further, you see he's zooming into something within them.
@@ -95,6 +111,8 @@ I'm going to read Romans chapter 6 again. He said in verse 2, "Certainly not. Ho
 "How shall we who died to sin live any longer therein"? Verse 3 says, "Or do you not know that as many of us as were baptized into Christ have put on Christ"? He says, "Therefore, if we are baptized with him through baptism into death, that just as Christ was raised from dead by the glory of the Father, we should walk in newness of life." What is he talking about in verse 5? "For if we have been united together in the likeness of his death, we shall certainly also be in the likeness of his resurrection." Look at verse 6 where you can see the points.
 
 "Knowing this, that our old man was crucified with him, that the body of sin might be done away with, that we should no longer be slaves of sin." Do you notice old man? So, he's talking about the person we used to be and the change that has happened to that person. That old man is dead, and now the new man is what is in us. What is going to hold the new creation in Christ?
+
+## New Creation and the Road Ahead
 
 2 Corinthians 5:17, "If any man be in Christ is a new creation." And here he's not speaking of that life including the external realities, even though the new creation functions in the external realities of the inner self life, he's speaking about the person himself and the nature he has. Therefore, we are looking at our righteous nature in Christ. You see that this new man involves the righteous nature we have from verse 13, where he says we also present our bodies going forward as instruments of righteousness. Time has run on us here.
 

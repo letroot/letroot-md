@@ -8,6 +8,8 @@ type: solo
 
 # Our Love Nature in Christ (Part 6)
 
+## Our Love Nature in Christ (Part 6)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
 
 We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to the Pleros podcast.
@@ -24,6 +26,8 @@ Said, "My old man has been crucified with Christ. The body of sin has been done 
 
 How we now are instruments of righteousness and we should present ourselves as such. So this life where we speak of the life is both a life we are in and a life that is in us. We have entered into life and also the life of God is in us.
 
+## 1 John 3 and the Love Nature
+
 And 1 John 3 points that out very clearly and even leads us to see how love is part of this life. 1 John 3:14 to 17. We have been looking at the text in this teaching lot in 1 John 3:14. It says in 13 it says, "Do not mind if the word hates you.
 
 We know we have passed from death to life because we love the brethren. He who does not love his brother abides in death." We could argue for the unique love of the saints in this text and that that kind of love that pertains to the saints will not be seen by those who are not saved. That's one thing to note from the text as well.
@@ -32,9 +36,13 @@ You see a lot of emphasis on your love towards the saints in the epistle of Paul
 
 You know that no matter life abiding in him. So you see the case of we are passed from death to life. Then in the other text verse 15 eternal life is not abiding in the person that does not love.
 
+## The Love of God Abiding in You
+
 Verse 17 would also then mention that there is such a thing as the love of God abiding in you. And here we're talking about your nature. Eternal life abiding in is your nature and the love of God abiding in is your nature as well. 17 says, "But whosoever has this world's good sees his brother in need and shuts up his heart from him." How does the love of God abide in him?
 
 The love of God in us makes it difficult for us not to act in a certain way. So he mentions there's eternal life or this new life abiding in you. There's the law of God abiding in you.
+
+## The Seed of God in Us
 
 In 1 John 3:9 he's going to say the seed of God abides or remains in you. 1 John 3 and:9 whoever has been born of God does not sin for the seed of God remains or abides in him for his seed remains in him and he cannot sin because he has been born of God. So there is that nature. There's the righteous nature.
 
@@ -46,6 +54,8 @@ Nor is he who does not love his brother. Whoever does not practice righteousness
 
 You are seeing here that we can tell the seed of God in you because of your walk or practice of righteousness or your walk in or practice of love. So love and righteousness are the core of who we are in Christ. We have this nature of God and it means righteous nature and love nature.
 
+## We Are Love Beings in Christ
+
 They are the core of who we are in Christ. We are love beings in Christ. We are righteous beings in Christ.
 
 It's a part of our very makeup. The very nature we have is righteous. The very nature we have is a love nature.
@@ -54,11 +64,15 @@ It's a part of our very makeup. The very nature we have is righteous. The very n
 
 Now, we've also added that love is the fulfillment of the law. And this is important because of what we studied on righteousness where we saw the relationship between righteousness and the law. How the law was instructing righteousness but did not make righteous for one to be able to walk in those instructions of righteousness.
 
+## Galatians 3:21 and the Goodness of the Law
+
 And it will lead Paul to say in Galatians 3:21, "Is the law against the promise of God? Certainly not giving you the instructions is not against the promise of making you able to walk in the instructions." They are not against each other. But are there been a law that could have given life?
 
 Righteousness would have been by the law. So was the law righteous? No.
 
 No way. You see it said that the law is holy, good, righteous, is spiritual. So the law is righteous but it is instructing righteousness not giving righteousness or giving life that would have caused people to walk in righteousness.
+
+## Love Fulfills the Law in Romans 13
 
 Now therefore we are told that love is the fulfillment of the law. We are seeing this relationship between love and righteousness that we ought to pay attention to if we are going to understand what love is. And we see love as the forment of the law in Romans 13:8 downwards I believe to about like 10 or 11.
 
@@ -67,6 +81,8 @@ It says, "Oh, no one anything but to love one another. He who loves has fulfille
 For the commandments, you shall not commit adultery, you shall not murder, you shall not steal, you shall not bear false witness, shall not covet. If there's any other commandment to any other judgment you make are all summed up in this, namely, you shall love your neighbor as yourself. Love does no harm to a neighbor.
 
 Therefore, love is the fulfillment of law." So all the instructions of righteousness we find in the law is saying are instructions of love particularly remains like the last six instructions of the ten commandment. The first four are describing faith. So the law is spelling out the instructions of love.
+
+## 1 Timothy 1:5 and the Great Commandment
 
 You could also see this in first Timothy 1:5 where Paul said the purpose of the commandments or the law is love out of a pure heart sincere good conscience or sincere faith. So the law is I want you to have faith that produces this work in love. It's the same commandment you'll see John talk about in 1 John 2 also later in John 1 John 3 where he said that this is the commandment we read from the beginning and it was eventually says to believe on his son Jesus Christ and to love one another is having redemptive faith and then walking in love as a result that God commanded that was God's truth being given to man you know including the moral truth of what we are supposed to do we also saw the Lord Jesus talk about this man chapter 22 when he was asked what's the greatest commandment of the law.
 
@@ -80,9 +96,15 @@ The priest saw him and did not help. The Levites saw him and did not help. Then 
 
 The Samaritan was the one who helped him and he points out who was a neighbor to him. He said the one who showed him mercy. So what we see here is that love is relational righteousness.
 
+## Love Is Relational
+
 There is a neighbor in view when we're talking about love. Love your neighbor. Love is relational righteousness.
 
+## Righteousness Versus Love
+
 Now righteousness is to do life. We have seen that when righteous nature to do life to do what is first or initial to do what is orderly not chaotic. So what is initial first what is of God's nature is to do righteousness to do righteousness to just do right in a particular situation.
+
+## An Example of Not Cheating
 
 Let me give you an instance now. So say you are writing an exam and you don't cheat. Now there is nobody in view per se that you are hurting by cheating.
 
@@ -94,11 +116,15 @@ It could be developing a product and it doesn't have to affect anyone. Something
 
 You do right, you do what is original. You do what is first. You do what is initial, what is of order, what is of righteousness.
 
+## Love as Relational Righteousness
+
 But when we're talking about love, it's always relational. So love is relational righteousness. That means you are doing what is of life.
 
 What is original in view of someone else is relational righteousness. And both of them make up who we are. Such that John said 1 John 3 and verse 10 downwards it says in this the children of God and children of devil are manifest.
 
 He who does not practice righteousness not of God nor is he who does not love his brother. So if we have that nature we not only do non relational righteousness we also do relational righteousness. And relational righteousness is at the heart of righteousness.
+
+## Love at the Heart of Righteousness
 
 Is the big deal is at the heart of righteousness. In fact, look at the case I mentioned now about cheating. Someone could try to push you to cheat and say you are walking in love when you do that.
 
@@ -110,13 +136,19 @@ The person is trying to gaslight you into thinking that what you are going to be
 
 You are not going to do something that is contrary to truth order the way things should be originally or life just because someone wants to gaslight you into thinking it's for their good. All right. Yet relational righteousness is at the heart of our walk in righteousness.
 
+## Colossians 3:13 and Walking in Love
+
 Is at the heart of our walk in righteousness. I want us to see Colossians 3 and in verse 13 is at the heart of our walk in righteousness. Now why do we say is at the heart of our walk in righteousness.
+
+## Righteousness Without Love
 
 We have people whose picture of living righteously and holy is without a walk in love. Their picture of living righteous and holy does not include that's what I intended to say. Their picture of living righteously and holy does not include walking in love.
 
 Have you seen such people before? Yeah, there are people like that. And in fact, they live righteously and holy, you know, with very clear disregard for other people.
 
 Their nose are raised up. Their face is hardened. Their mood is moody.
+
+## The Attitude of Loveless Holiness
 
 Their general attitude is just off and weird. is non relational and in that sense it looks like oh yeah I'm walking righteously non-reational righteousness but that is unrighteous if your walk in righteousness does not include walking in love and this is why love becomes an emphasis when righteousness is spoken of that love is even the goal so we walk in non relational righteousness but we are not walking in righteousness or in the law if we are not walking in love in relational righteousness in having in mind the furtherance life for other people. So Colossians 3:14 says, "Above all these things, put on love, which is the bond of perfection." If you're using K, put on charity, which is the bond of perfection.
 

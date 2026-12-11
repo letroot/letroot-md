@@ -8,6 +8,8 @@ type: solo
 
 # Esteemed: Our Status Amongst Men (Part 3)
 
+## Esteemed: Our Status Amongst Men (Part 3)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Pleros Podcast
@@ -30,11 +32,15 @@ So he said I've been given the prelet to preach you unsearchable riches of Chris
 
 To make also was the fellowship of the mystery which from the beginning of ages has been hidden in God who created all things through Jesus Christ. Is having this responsibility to make everyone see what we have in common. And I said we could run backwards and see his use of the word fellow to have an idea of what he's revealing. He's revealing a sameness or you might say a unity that is shared by the saints. You can see this in Ephesians 3 and verse 6 where he says that the Gentiles should be fellow hearers of the same body and partakers of the promise in Christ through the gospel of which I became a minister.
 
+## Fellow Citizens in Ephesians 2:19
+
 You could also see Ephesians 2:19 it says you're no longer strangers nor foreigners but fellow citizens with the saints. You see that fellow citizens, fellow hearers, showing what we have in common. And in this case, he says the reason why he's showing this that it was hidden in God to the intent that now the manifold wisdom of God, that's verse 10 of Ephesians 3, that now the manifold wisdom of God might be made known by the church to the principalities and powers in heavenly places. So the natural and the spiritual world, the leadership thereof as well, the entire framing of natural and spiritual world, the entire order of the natural and spiritual world can witness God's intention may be made known by the church to the principalities and powers in heavenly places according to the eternal purpose which he has accomplished in Christ Jesus our Lord. So his purpose reflecting his wisdom, how he wants things to be, how he wants things to operate is now being revealed by the church by who we are and by what we do.
 
 When they see the reality of who we are, oh while he intends that every person across these different realities share the spirits and how we now conduct ourselves in that light, it reflects his wisdom and his purpose. And so when we speak about esteemed, our status among men, it's a big deal. Not just our status before God, but our status amongst men is a big deal for our walk in God's purpose and for our responsibility to reflect God's wisdom. Right after he makes all these points he was trying to make, he would go on to say in Ephesians 4 and verse one that we should walk worthy of the calling where which we're called with all loneliness and gentleness with longsuffering, bearing with one another in love and davoring striving to keep the unity of the spirit in the bond of peace. This is a noble responsibility, a noble vocation.
 
 What we are called to, we must strive to reflect the esteem that we are meant to have. So I'll put it this way that the gospel is meant to affect the esteem of every person that comes in contact with it because as long as we are in this world, this world would have either inflated or deflated our esteem in our righteousness. So it's either we will find people with an inflated esteem from the natural standpoint or a deflated esteem from the natural standpoint. And there is a need to have that righteous estimation of who we are. That sense of what we are worth.
+
+## One Body Beyond Race, Gender, and Class
 
 No matter where you're from, no matter what race you belong to, no matter what gender you have or no matter what class you fall under, there is that need for that righteous recognition, that righteous estimation of yourself. You as worth any other human being and in the new creation you are worth every other person in the new humanity. We're going to come to that. So he says endeavor to keep the unity of the spirit in the bond of peace. And he shows us all the reality of the spirit that no matter your gender, race or class, we have one body.
 
@@ -58,6 +64,8 @@ Verse 28. For there is neither Jew nor Greek race. There is neither slave nor fr
 
 And if you are Christ then you're Abraham season according to the promise. This is so important that one of the things that happens to us at salvation is not just the status of now being a child of God and an air of God is not just the status of now being seated far above all principalities, power, might and dominion. Is also the status that alongside every person that is a believer. We are the same. We have the unity of the spirit.
 
+## Implications for All Humanity
+
 Now this is a reality of the new creation. But you're going to see that it has a an implication for humanity generally, right? where it must affect how we see the worth of human beings. That is all humans are the same naturally. We're not talking about metaphysically now spiritually you might say you know naturally we are the same in the likeness of God and we can then proceed to say you know in the new creation in the new humanity by salvation we are again found the same spiritually.
 
 You might now say if you want to depending on your arguments on this matter in the image of God we are the same. So whether it's in the likeness of God and or in the image of God we can say God intends equality. In the new creation he didn't bring this differentiation along the lines of gender, race or class. In the new creation, he ensured equality along the lines of gender, race or class, showing what he expects in humanity itself. So our understanding of what he did accomplished or enforced, you might say, in the new creation, well, we can't say enforced since it's just automatically done at redemption.
@@ -65,6 +73,8 @@ You might now say if you want to depending on your arguments on this matter in t
 But what he affected I should rather say in redemption which is an equality along the lines of gender, race and class is a message to all humanity about what he expects of humanity across the lines of gender, race and class. That is his intention and all this gist is to take us all the way back to the beginning where we see in Genesis 1 his intention for humanity. He placed the same worth, value, weight, substance, being across those lines, whether gender or race or class, male and female created them in his image after his likeness. That is so important. This is so important that we understand the worth of every person that we learn to fix our esteem that is affected because we're going to come to that how our esteem has gotten damaged by sin.
 
 You know how the selfishness of sin, the work of the flesh has damaged our esteem one way or the other. Either it damages it towards superiority or it damages our esteem towards inferiority. across these lines. How redemption is meant to fix that damage and get us functioning in the right esteem where we now are righteously esteemed as we understand in Christ. Now I'm going to take us to James again.
+
+## James 1 on Rich and Poor
 
 I we wrapped up with this text but we're pretty late on that so we're rushing off in James 1 and in verse 8 n rather James was making the exact same point. And he said, "Let the lowly brother." So we can say, "Let the brother who is lowly in the natural glory in his exaltation." That means upon his recognition of his of his standing as a new creation, in the newness of life, he realizes that as touching my natural standing, I am exalted. So I no longer feel that loneliness I would have felt in natural about my person. So let the lowly brother glory in his exaltation. But the rich in his humiliation.
 
@@ -81,6 +91,8 @@ There's been in a state of life and in a state of death. But in terms of what ou
 I'll come back to that. But in this session, I want to wrap up with one other text that speaks on this. Hopefully in the coming sections, we section put better order to the teaching where we'll look at what God's intention was at the beginning. What messed it up? How it affected our interaction across gender, race, and class where we start to see across redemptive history that sin starts to take his effect in inequality along these lines.
 
 But then we see redemption's intention to fix this. And then we'll be able to appreciate that sometimes when we read some things happening across redemptive history and human history that is we should understand that these are effects of sin are not reflections of God's original intention. Now the text I want take us to wrap up is 1 Corinthians 7 and in verse in verse 21 it says were you called? Let me start from 20. Let each one remain in the same calling in which he was called.
+
+## Called While a Slave
 
 Were you called while a slave? Do not be concerned about it but if you can be made free rather use it. And we can use this to talk about natural assignment, but we're not doing that here. For he who is called in the Lord whilst the slave is the Lord's freed man. Likewise, who is called whilst free is the Lord's slave.
 

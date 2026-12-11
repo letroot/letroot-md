@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 8)
 
+## Fellowship: Our Status Before God (Part 8)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
 
 ## Welcome and Recap

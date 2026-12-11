@@ -8,7 +8,7 @@ type: solo
 
 # healing in the newness of life (Part 4)
 
-## Introduction
+## healing in the newness of life (Part 4)
 
 Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
@@ -69,6 +69,8 @@ Now I want us to go to Luke and in chapter 4. He did it by the spirit of God. In
 Now, but then there's this event of his baptism and the central focus is the Holy Ghost being received for a work to do. And the Lord doesn't shy away from talking about that. In Luke chapter 4:14, then Jesus returned in the power of the spirit to Galilee and news of him went throughout all the surrounding regions. We're told he returned in the power of the spirit.
 
 The news of him went throughout all the surrounding regions and he taught in the synagogue being glorified all. Then the next thing we saw it was in Nazareth preaching and what did he preach? Verse 18, the spirit of the Lord is upon me. So the same spirit that is going to affect immortality and corruption is what he was functioning in the same spirit was available.
+
+## The Spirit Who Defines New Life
 
 The spirit of the lord is upon me. It is this spirit that defines the new life we have. Right? Okay. So when we say we're in the newness of life, we are simply saying we have received the spirit. We are now to walk in newness of life. We are to walk in the spirit. And we see that with this spirit, the Lord did not just teach.
 

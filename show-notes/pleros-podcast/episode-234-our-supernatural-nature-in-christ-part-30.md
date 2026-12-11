@@ -8,7 +8,7 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 30)
 
-## Introduction to the Pleros Podcast
+## Our Supernatural Nature in Christ (Part 30)
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're continuing our study on our supernatural nature in Christ and we have made some very important conclusions. Today we want to get to why then tongues, right? And we're doing that because having seen that the supernatural nature is one of the realities of the new life in Christ.
 
@@ -74,11 +74,15 @@ All right? That the church may receive edification. He keeps going on and on abo
 
 In verse six it says but now brethren if I come to you speaking with tongues what shall I profit you unless I speak to you either by you notice again if I come to you speaking with tongues he doesn't conceive of an actual scenario here which would mean is more in the exception if is to be included in tongues but there are some that seek to put it as a supernatural phenomenon outside of tongues that's just a case you would have to make separately if you want to put the entire data together and play it safe without trying to stretch beyond what is available it would be better to consider of that scenario as an exception in tongues and not the normative nature of tongues itself.
 
+## Interpretation and Understandable Words
+
 So speaking with tongues, what shall I profit you unless I speak to you either by revelation so I need to go further right bring the meaning to you either by revelation which is what's happening by interpretation he says by revelation knowledge prophesying or teaching which is simply the interpretation is revealing something making you know something I'm then prophesying and I'm teaching what I have said this is his normative conception of tongues even things without life whether flute or harp when they make a sound unless they make a distinction in sound how will it be known what is piped or played. For the trumpet makes an uncertain sound, it says who will prepare for battle.
 
 So likewise you unless you utter by the tongue words easy to understand, how will it be known what is spoken? For you'll be speaking into the air. So he goes on and says there are many kinds of languages in the world. Therefore if I don't know the meaning of the language I shall be a foreigner to him who speaks and he who speaks to me a foreigner. So if you do the gifts of the spirit let it be for the edification of the church. That leads to his counsel in verse 17. Therefore let him who speaks in a tongue pray that he may interpret. So he understands tongues as something not understood naturally and then the need for interpretation to help the understanding of people.
 
 So two things tongues is conceived as non-human language in Paul's theology and tongues is considered god word primarily in Paul's theology. So the man situation that we can see in acts chapter 2 would be in the exception which brings us to another why then tongues and time has really run on us but I want to lay a foundation here. Many of the things that we have upon the resurrection of the Lord Jesus that were not found in the old are simply to perfect to complete to bring to fullness what God intended from the beginning and that was available before Christ came.
+
+## Resurrection Realities Bring Fullness
 
 So whenever we see things that are absolutely unique in the resurrection, they bringing to perfection or they are bringing to fullness what God originally intended and that was available before Christ came. That is what they always do. Let me give you an example. The regeneration is bringing to completion, perfection and fullness what God originally intended. Available in the pre-resurrection era and then now brought to perfection, completion and fullness in the in the resurrection of the Lord Jesus. Which is why Hebrews 11:39 will say they without us could not be made perfect. So anything that is so unique has this role of perfecting, completing or bringing to fullness what God had intended originally and what was available prior to the resurrection. The same is arguably true of tongues.
 

@@ -8,7 +8,7 @@ type: solo
 
 # healing in the newness of life (Part 3)
 
-## Introduction
+## healing in the newness of life (Part 3)
 
 Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
@@ -62,9 +62,13 @@ The Greek word is Zoe po. And there are two words there. You know, we see the Zo
 
 So this present mortal life would be replaced by an immortal life at his coming. So look at what it says. The spirit of him that raises Christ from dead dwells in you. He who raised Jesus Christ, he who raised Christ from the dead rather will give life to your mortal bodies through his spirit that dwells in you. So he's going to give this immortal life as it was done with Christ as the first fruit.
 
+## Life Given to Mortal Bodies
+
 He's going to do it to us as well at Christ coming. He will give life to your mortal bodies through his spirit that dwells in you. How is he going to do it? Did you notice he said he's going to do it how? Through his spirit. That is so important. And the cosmos itself will benefit from that work that will be done to our bodies because it's at the same time the work will be done to the cosmos of it being swallowed up by incorruption.
 
 So corruption will be swallowed up by incorruption. It will be delivered from the bondage of corruption to the glorious liberty of the children of God. So it is through the spirit that he's going to give life to our mortal bodies at his coming. He's going to give this immortal life to our mortal bodies at his coming, you know. So he's going to do that by the spirit. And we are looking at something that will happen at Christ coming.
+
+## Being Further Clothed With Life
 
 I want you to also see 2 Corinthians chapter 5 and verse 4. These are all future realities we are looking at and not at our own beest. They are going to be done at Christ's own command in fulfillment of God's plan. Now in 2 Corinthians chapter 5 and in verse four he said we who are in this tent and the tent is talking about is our mortal body grown being burdened not because we want to be unclothed.
 
@@ -76,9 +80,13 @@ And what I want us to notice is in speaking about the kingdom as a future realit
 
 We enter into the age to come, you know. So now look at what he says in verse 50. Now this I say brethren that flesh and blood cannot inherit the kingdom of God. And he's talking about a state where eternal life eternal life is in full effect as the kingdom of God being inherited. You know, he's talking about the age to come as the kingdom of God being inherited.
 
+## The Kingdom as a Present Reality
+
 Now, there's the use of kingdom of God as a present reality. Several texts on that like Colossians 1:13, etc. And yet, kingdom of God can be spoken of as a future reality like we see here also in Acts chapter 14. It says flesh and blood cannot inherit the kingdom of God nor does corruption inherit incorruption. He calls that kingdom incorruption. And we are presently in a phase where there is corruption, mortality.
 
 Now I want us to go to Matthew and in chapter 12 we are looking at healing in the newness of life. So this life brings about immortality and corruption. This life we are to enter into eventually and that is already available to us presently is called the kingdom of God. In Matthew chapter 12, the Lord had just cast out a demon. And he made a very important statement in verse 28.
+
+## Casting Out Demons by the Spirit
 
 He said, "But if I cast out demons by the spirit of God, surely the kingdom of God has come upon you." I don't know if you see this. We are just seeing that the spirit of God is the one who will give us immortal life. Swallowing up this mortal life we have. He's going to give life to our mortal body. It's going to conform us to his glorious body. It's the spirit of God that will do that.
 

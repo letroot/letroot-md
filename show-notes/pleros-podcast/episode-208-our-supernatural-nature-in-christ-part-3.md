@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 3)
 
+## Our Supernatural Nature in Christ (Part 3)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word taught today.
 
 Let's get right into it. Welcome to the Pleros podcast. This is your daily dose of God's Word transforming you to fulfill God's purpose for your life.
@@ -22,9 +24,13 @@ However, we saw that when we study extensively what Paul and Bible entirely teac
 
 So there's a new life we have and more importantly is that we are called to walk in that life. Now what we have seen is that this life is what God offered at the beginning which would fully be fulfilled at the end. That is we'll see the complete fruition of it at the end when we are going to have an immortal body, an incorruptible cosmos. We're going to have a brand new world, new heavens and new earth, just the way that God desires.
 
+## Realities Available in This Age
+
 But in this present age, we are seeing what is available to us in that life. We have identified that we can have healing in our mortal bodies today. Also we can have preservation within a corrupt cosmos and sick world that it is right now. Equally we have seen that there is favor in newness of life.
 
 But we have been putting much attention on the internal realities of this new life for a while. We started out by seeing righteousness as our nature, our righteous nature in Christ. Then we saw our love nature in Christ. But now we're looking at something that is not particularly about character.
+
+## What Supernatural Nature Means
 
 Even though our character as well is a supernatural character. Here we are looking at our supernatural nature in Christ and we could say our miraculous nature in Christ but to be more relatable we are going to use the term our supernatural nature in Christ. And what we intend to examine is how we have a nature that can affect the world supernaturally. Or maybe we should put it more precisely, how we have a nature that causes us to do things beyond what is naturally possible to us as humans.
 
@@ -64,6 +70,8 @@ We have this new nature in Christ and it's a matter of having the spirit of God 
 
 Now I'm saying that one of the realities of having the spirit of God in us is that we have a supernatural nature. And the text we are starting with to examine this is John chapter 14. I think it's probably the best text for us to start with amongst the options to start with what the Lord said himself when he began making the promise of the spirit in this indwelling sense.
 
+## John 14 and Seeing the Father
+
 He was explaining here John chapter 14. They had some back and forth the Lord and his disciples where he had told them that he's the way the truth and the life. No one comes to the Father except through him and that they have seen him. They have seen the Father which is evidently talking about the nature of God.
 
 This is notwithstanding the fact that he is God himself become man. But that's the sense in which he's speaking. He said don't you know I'm in the Father and the Father in me. He's also going to say the same thing about us and we are not God become man.
@@ -73,6 +81,8 @@ In this sense he was saying when you have seen me you have seen God you have see
 Now for him there is a interaction between the Father and the son that is eternal that we do not have but when he says you have seen me you have seen the Father we mustn't think of it as he's saying in that sense I am the Father because he did not say that ever and neither is that the correct submission to make. We can speak of the relationship they have that we don't have. He doesn't seem also to be drawing that illusion here. He says, "I have been with you so long and you have not known me, Philip, neither has seen as in the Father that you should know that we have the same nature.
 
 How can you say show us the Father? Do you not believe I am in the Father and the Father in me?" Remember, he's going to say the same things about us in verse 20. At that day, you will know that I am in the Father, you in me, and I in you. If you read 1 John 3, we referenced already.
+
+## God in Us and Us in God
 
 We talk about God being in us, we being in God. I said the Father being in us, we being in the Father. John 17 as well, we talk about that. So it's about the union we have where we are speaking about the fellowship we have this having the same nature.
 
@@ -88,6 +98,8 @@ Now, in verse 11, it says, "Believe me that I am in the Father and the Father in
 
 and greater works than these shall he do because I go unto my father. So he's referencing works that are the basis of faith. Works that are the basis of faith. That is works that he has been doing that should be the grounds that are given as evidence of believing or signs that point us to the message that should be the basis of one believing.
 
+## Matthew 11 and Mighty Works
+
 We're going to see an example of the Lord speaking this way in Matthew 11 and verse 20. In Matthew 11:20, then he began to rebuke the cities in which most of his mighty works had been done. And of course, mighty works again are talking about works of power or miraculous works. So these are things that are extraordinary.
 
 You could say they are abnormal. They are explosive. That's the implication of the word mighty or power that is used there. So where mighty works had been done because they did not repent.
@@ -95,6 +107,8 @@ You could say they are abnormal. They are explosive. That's the implication of t
 And he said, "Woe to you Chorazin. Wo to you Bethsaida. For if the mighty works which were done in you had been done in Tyre and Sidon, they would have repented long ago in sackcloth and ashes. But I say to you to be more tolerable for Sidon in the day of judgment than for you.
 
 And you Capernaum who are exalted to heaven will be brought down to a warning, for if the works which had been done in you had been done in Sodom, they would have remained until this day. I say to you is more tolerable for the land of Sodom in the day of judgment now than for you. So he's using like a figure of speech you know that any sane person ought to believe at the instance of these works because there a sign pointing to the message they are giving evidence of the message and it's the same thing he's telling them here when he says believe me for the sake of the works themselves and then he goes on to say Most assuredly I say to you he believes in me and that he there is a singular pronoun is not for the body of Christ as a collective nor for this combination of several believers it's talking about the individual believer in him. He that believes on me, the works I do, he will do also.
+
+## Greater Works and Asking in His Name
 
 And greater works than these shall he do because I go to my father. So he's saying the miraculous works that he did we can do. And the reason is because he goes to the Father. So the question we ought to ask is all right what happens when you go to the Father that makes us able to do these miraculous works that you do.
 
@@ -106,11 +120,15 @@ Now verse 15 is going to answer the question we just asked. Why is it that when 
 
 If you love me keep my commandments which of course is what he just said in verse 12. He that believes in me. So his commandment is to believe in him. John 14:1 as well he had given an instruction or commandments to believe in him.
 
+## The Commandment to Believe and Walk in Love
+
 Same thing 1 John 3:23 into 24. His commandment is to believe in him and to walk in love. So when he says if you love me keep my commandments. Faith is loving God or loving the redeeming God.
 
 That means we are persuaded of him and we are positively disposed towards him. That's theological. We are persuaded of him and we are positively disposed I should say towards him. You know the state of our emotion towards him is positive.
 
 It's an affection. We are going to believe in him not just as creator but as redeemer. Now if you love me keep my commandments and I will pray the Father. So the person who believes in me, I'll pray the Father and he will give you another comforter that he may abide with you forever.
+
+## Another Comforter
 
 So when he goes to the Father, he will pray the Father and he will give us another comforter that may abide with us forever. He says the spirit of truth whom the world cannot receive because he neither sees him nor know him. But you know him for it dwells with you and shall be in you. So there's a sense in which the spirit of God was with them.
 

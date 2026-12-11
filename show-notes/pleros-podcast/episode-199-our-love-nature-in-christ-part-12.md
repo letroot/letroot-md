@@ -8,6 +8,8 @@ type: solo
 
 # Our Love Nature in Christ (Part 12)
 
+## Our Love Nature in Christ (Part 12)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
 
 We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to the Pleros podcast.
@@ -30,6 +32,8 @@ So, we could say here that there is such a thing as love of God abiding in someo
 
 Okay? So, if you are born again, if you have believed the gospel, you have faith in Christ, you are born of God, then the life of God is in you. 1 John 3 and verse 9 says that whoever is born of God does not sin or does not live on repentant living sin, for his seed remains in him and he cannot sin because he has been born of God. So, the seed of God is in us is another way of saying eternal life is in us, another way of saying the love of God is in us.
 
+## Children of God and Children of the Devil
+
 And that's why he goes on to say in verse 10 and 11 that in this the children of God and the children of the devil are manifest. He who practices righteousness is of God. He who does He who does not practice righteousness is not of God, nor is he who does not love his brother.
 
 So, righteousness and love are proof of the life and the nature of God in us. So, there's a righteous nature in us. There's a love nature in us.
@@ -44,15 +48,21 @@ Romans 8:2-4. Which also means that if the law is about working righteousness, i
 
 Then he adds that love does no hurt to his neighbor. Therefore, love is the fulfillment of the law. We then have to define what love is.
 
+## The Greatest Commandment
+
 You may recall that we saw where the Lord Jesus was talking about the greatest commandment. He said to love the Lord your God with all your heart is the greatest commandment. Then there's a second that's like unto the first, which is love your neighbor as yourself.
 
 And he adds, upon these hangs all the law and prophets. So, the entirety of what the law reflects is our faith in God, in the redeeming God, and then our love for our neighbor. And this is what defines love, this relational fact about love.
+
+## Personal Holiness Without Love
 
 So, we could speak of righteousness as non-relational, which we could call personal holiness. Then we could speak of righteousness as relational, where we have another person in view. And relational righteousness is the most dominant, most emphatic, primary part of our walk in righteousness.
 
 If all you're concerned about is personal holiness, you are definitely walking in unrighteousness because that is self-righteousness. You are only concerned about self. You're not really concerned about reflecting the life and the nature of God.
 
 You know, you are just a self-preservative person. I don't want anybody to affect me. So, there is this I don't want anybody to affect me.
+
+## Pride and Self-Righteousness
 
 Then there's also there's a way you keep scoring yourself. Well, I think I'm doing well, you know, personally. There's that self-righteousness and the pride of it.
 
@@ -70,7 +80,11 @@ It should be preset, not only what we're angry about, but also how we express th
 
 You're displeased about darkness. So, we should have preset anger. We should also have preset expression of anger which is what is it called?
 
+## Responding to Displeasure
+
 We should in a in a case we witness displeasure our first instinct should be to persuasively explain why that is wrong to the person who is doing that then correctly remind them again or I have told you this is not right and so on and so forth before we sharply rebuke because there comes a point where you know, maybe the person is not paying attention enough or the person is now being deliberately you know, or rebellious about it and you have to sharply rebuke believing and hoping that they would repent. But after a while there's nothing more you could do than to simply withdraw like God does leave them to the consequences of what they are doing.
+
+## Seeking Justice
 
 This will be different where is the case where justice should be sought. I'm talking first on the relational side interacting with people but there are situations where justice should be sought and many times in those ones might not even have any business persuasively explaining you need to seek justice and you should do that by the authority of the state which God has given to humanity to have. Romans 13 says that there are many texts we'll see when we look at civic responsibility in God's purpose but that's a separate matter.
 
@@ -92,6 +106,8 @@ And there may be the place for that, but it must not be our primary disposition.
 
 You The other text on that where I don't want to use this side of me. So, it cannot be our primary response to be hard and harsh even where there's the place for sharp rebuke. That will be meanness if you are primary like that.
 
+## Tenderness and Kindness as Our Disposition
+
 We should be given to tenderness, kindness, and love, but there's usually the place for that as well. That's the second point we made about the expression of love. We saw 1 Corinthians 13 give us an awesome picture of love where we are not all about self.
 
 Because we are about self, there will be pride. There will be boastfulness and arrogance. But it told us that love is patient, is kind, is not boastful, does not seek its own, is not easily provoked, is not provoked.
@@ -104,9 +120,13 @@ But, we'll start first with first Matthew 5, which is loving our enemies. Very i
 
 You have heard that it was said, "You shall love your neighbors and hate your enemies." So, you will notice if you have a text that does that that they would quote they would put love your neighbors in quotes, then hate your enemies is not in quotes, because hating your enemies was a conclusion they made from the fact that they needed to bring justice to certain people who were regarded as oppressive. And that's a an entirely different subject in its own right, where what they should do about working in righteousness as a matter of justice was now taken as, "Oh, so we are just supposed to love our neighbor and then hate our enemies." And the Lord had to correct this, you might say, interpretative error that had happened in their mind.
 
+## Wrong Conclusions About Enemies
+
 They had drawn a wrong conclusion that they have the right to now hate people that are not good towards them, even though the issue of the basis of making that conclusion was a matter of justice towards people that were regarded as oppressive. You know, those who were a particular group in certain places that they were supposed to bring justice to. Now, then he corrects them and says, "But I say to you, love your enemies." So, your heart should never be against anybody, should never be seeking the worst or harm of anybody, even those for whom we seek justice against.
 
 Right? We have different kind of horrible people in the world who are doing awful things to people and we want justice to be meted out against them. And yet in our hearts we still must hold that tension of justice must be done for the sake of the life of others, yet I don't hate these people.
+
+## Blessing and Praying for Enemies
 
 I don't hate these people. So, it says, "But I say to you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who spitefully use you and persecute you." That you may be sons of your father in heaven. And I want us to notice the practical nature of this like we said.
 
@@ -114,13 +134,19 @@ It says, "Bless those who curse you." You bless them. Yeah. It says you mention 
 
 You pray for them and you do good towards them. That you may be sons of your father in heaven. The primary nature of this text is more on the relational side than the seeking justice side, but don't forget it is never unrighteous or unloving to seek justice where it needs to be sought.
 
+## Justice Is Part of Love
+
 So, allowing people to continue to execute death on others is not love nor justice. That's not righteous. That's not love for those who have been hurt as well.
+
+## The Relational Side of Loving Enemies
 
 Well, this text is primarily on the relational side even though I've explained the side of justice as well. So, let's keep it on the relational side. If people do you hurt or harm relationally, this is not a matter of where justice needs to be sought.
 
 They are unfair towards you. They betray you. There's no time for you to sit down and make a whole fuss around it, but to remember that you need to extend love towards them.
 
 I mean I mean it. Of course Of course it does, but if you stay there you're going to start walking in the flesh. You have to actively respond to it.
+
+## Bless, Pray, and Do Good
 
 It says, "Bless them, pray for them, do good." Those are the three things he said to do. Bless them, pray for them, do good. Bless them is speak well of them, pray for them.
 
@@ -136,11 +162,15 @@ Now, this issue extends towards forgiveness.
 
 And I'll show us two texts on forgiveness. We're going to pick it up. And after we see forgiveness, reconciliation, that would help us to conclude with how we walk in love.
 
+## Forgiving Seventy Times Seven
+
 Look at Matthew and chapter That's the text now, Matthew and chapter 18 and verse 21. Okay. Peter came to him and said, "Lord, how often shall my brother sin against me and I forgive him?
 
 Up to seven times?" Then the Lord says, "I do not say to you up to seven times, but 70 times seven." Then he goes on to tell the parable about forgiveness. Another text I want to show you, and there's something that leads up to how long shall my brother sin against me, which is Matthew 18 from 15 to 20 leads up to it and is a very, very, very important text on forgiveness. But I'll show you the second text in this regard, which is Luke chapter 17.
 
 Then we'll wrap it up. Pick it up from the next episode. Luke chapter 17 and verse three.
+
+## Luke 17 and Forgiveness With Repentance
 
 "Take heed to yourself. If your brother sins against you, rebuke him. But if he repents, forgive him.
 

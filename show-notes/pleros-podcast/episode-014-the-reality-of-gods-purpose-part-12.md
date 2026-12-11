@@ -8,6 +8,8 @@ type: solo
 
 # The Reality of God's Purpose (Part 12)
 
+## The Reality of God's Purpose (Part 12)
+
 Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## The Foundation of Revelation
@@ -59,6 +61,8 @@ You know that word share is the word *metron*. It's quite interesting because th
 Each of us have grace given unto us according to the measure of Christ. You have grace. That's why he spoke about the effectual working by which each part does a share, because that term effectual working is often used for the grace of God which is like an extra working despite your own work. You have grace given unto you according to the measure of the gift of Christ. 
 
 The gift he gave, as seen in verse 11, is what he calls the apostles, prophets, evangelists, pastors, and teachers, which are essentially leadership ministry terms. So whilst there's the general reality of ministry, he uses in this context leadership ministry terms and he says you have grace for leadership in ministry. So it gets even serious, but I don't think we can delve into that fully at this point in our study. You are not excluded from ministry, and even more, leadership in ministry.
+
+## Ministry of Reconciliation
 
 Now I want us to wrap up with 2 Corinthians 5 from verse 17 downwards. All of us have a part in ministry. He says if any man be in Christ, he's a new creation; all things have passed away, and all things have become new. All things which have become new are of God who has reconciled us to himself through Jesus Christ and has given us the ministry of reconciliation. So you cannot miss that. 
 

@@ -8,6 +8,8 @@ type: solo
 
 # The Reality of God's Purpose (Part 7)
 
+## The Reality of God's Purpose (Part 7)
+
 By now, you should know that God's purpose is sonship. In this episode, we will make substantial progress in understanding this reality.
 
 ## The Foundation of Sonship and Purpose

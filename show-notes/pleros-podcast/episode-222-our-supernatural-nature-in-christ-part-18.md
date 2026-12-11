@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 18)
 
+## Our Supernatural Nature in Christ (Part 18)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Achieng. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction
@@ -44,11 +46,15 @@ So, we saw first the reception of the spirit that happens at the instance of fai
 
 John 14 itself is one of the texts. If you read from John 14:12 to 17, you see that when you believe on the Lord Jesus, you receive the spirit to be in you. If you also read from John 14:15 to 17, you see the same thing because he said, "If that a Lord will keep my commandment, then I'll pray the Father I'll give him the comforter or the spirit to be in him." And the commandment there has to be faith, even though there's a continuing effect of the commandments in our walk in righteousness and love. You can see the same thing in 1 John 3 and verse 22 to 24 as well. There's one that says that speaks like that in John 4. But I don't want to I don't want to struggle with that.
 
+## Romans 8 and 1 Corinthians 6 Texts
+
 Now, we see other texts like first like Romans 8:9. He that has not the spirit of Christ is none of his. So, you can't say you're Christ and if you don't have the spirit.
 
 So, which means everyone that believes in Jesus has the spirit. 1 Corinthians 6:11. Our being washed, sanctified, justified at the instance of salvation is in the name of the Lord and by the spirit. 1 John 1 Corinthians 6:17. He that is joined to the Lord is one spirit with him.
 
 1 Corinthians 6:19. Our body is the temple of the Holy Ghost who is in us, right? Who is in us? Galatians 3:2. Receive the spirit not by the works of the law but by the hearing of faith.
+
+## Galatians, Ephesians, and Titus Texts
 
 Galatians 3:14. The Gentiles receive the promise of the spirit through faith. Galatians 3:26. We are all sons of God through faith in Jesus Christ. And then Galatians 4:6. As sons of God, God sends the spirit of his son into our hearts crying Abba Father.
 
@@ -78,7 +84,7 @@ So, we can take it that after this entire episode, even though Matthew just reco
 
 ## Mark's Account
 
-Let's see how Mark records that. Mark 16, the order might differ because we'll see John's order differs from what we are seeing here, but the point remains in Mark 16 and verse 14, we understand that well in critical text, the inclusion of this is debatable but I mean, as some history so and is valuable  [snorts]  and in agreement with other text. So, we could read John's Mark 16 and verse 14. Later he appeared to the 11 as they sat at the table and he rebuked their unbelief and hardness of heart because they did not believe those who had seen him after he was risen from the dead.
+Let's see how Mark records that. Mark 16, the order might differ because we'll see John's order differs from what we are seeing here, but the point remains in Mark 16 and verse 14, we understand that well in critical text, the inclusion of this is debatable but I mean, as some history so and is valuable   and in agreement with other text. So, we could read John's Mark 16 and verse 14. Later he appeared to the 11 as they sat at the table and he rebuked their unbelief and hardness of heart because they did not believe those who had seen him after he was risen from the dead.
 
 So, we could take here that he's correcting them to bring them into faith and that they must have come into faith. In John's own accounts, we know he appeared first to about 10 of the of his of his 12 disciples. Judas not been there and Thomas not been there. They were doubting that there was an actual physical resurrection. They took it to be just an apparition of sorts, you know, a vision and he asked for them for food to eat to show that it was an actual physical resurrection.
 

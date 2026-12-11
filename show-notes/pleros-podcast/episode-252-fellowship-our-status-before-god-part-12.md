@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 12)
 
+## Fellowship: Our Status Before God (Part 12)
+
 Welcome to Pleros podcast. by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
 
 ## Recap of Our Status Before God
@@ -108,7 +110,7 @@ What does this mean for us individually? John chapter 14. What does this mean fo
 
 In John 14, in the very same text where it talks about preparing a place for us in the Father's house, he told us in verse 21 down to 23. I want you to pay attention. He who has my commandments and keeps them, it is he who loves me. And he who loves me will be loved by my Father. And I will love him and manifest myself to him.
 
-All right. Said he's going to manifest himself to us. And they understood the word manifest I think I've fun here to [snorts] mean something that is now brought to light. If everywhere was dark, you couldn't see. Now that the light is shining, you can see what is there. Something is brought to light.
+All right. Said he's going to manifest himself to us. And they understood the word manifest I think I've fun here to mean something that is now brought to light. If everywhere was dark, you couldn't see. Now that the light is shining, you can see what is there. Something is brought to light.
 
 So, the question is if you are manifesting yourself to us, how would other people not readily see you? John 14:22. Judas not Iscariot asked him, "Lord, how is it that you manifest yourself to us and not to the world?" If you are obvious to us, you are perceptible to us, you are visible, audible to us, how would that not be the case for every other person? If we can re- If we can contact you with our senses, he's saying, "Why would other people not be able to do that?" And Jesus answered and said to him, "If anyone loves me, you keep my word, and my father will love him, and we will come to him, the father and the son, we will come to him and make our home with him." So, it's in the reality of this house in the spirit that he's saying it will be manifest to us.
 

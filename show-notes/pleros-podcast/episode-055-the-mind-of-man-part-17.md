@@ -8,6 +8,8 @@ type: solo
 
 # The Mind of Man (Part 17)
 
+## The Mind of Man (Part 17)
+
 We are examining the mind of man, and specifically today, the consciousness part of the mind. We will zoom in on this aspect, exploring what scripture says about it, using biblical texts to explain it clearly.
 
 We began by referring to this part of our mind as the reckoning or presenting part. It is also the affirming part, distinct from the knowing part. What we know is what we then reckon and affirm. We use the word "consciousness" to lead into a particular word, "conscience," which aptly describes this reality.

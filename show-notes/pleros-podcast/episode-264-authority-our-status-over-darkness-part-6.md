@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 6)
 
+## Authority: Our Status Over Darkness (Part 6)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
 
 ## Welcome Back and Recap
@@ -36,7 +38,7 @@ So, three ways we could see darkness, we could see darkness in beliefs, we could
 
 Now, having those details in mind, we have to we have to go further in our explanation to see what else do we need to know about the reality of darkness? So, we know darkness shows up in beliefs, darkness shows up in our spiritual nature. You were once darkness, now you are light in the Lord. You were dead in trespasses and sins, you have been made alive in Christ. Right?
 
-Darkness shows up in conducts, character, morality. Darkness [snorts] shows up in nature, mortality and incorruption. Right? And corruption, I'm sorry. Messiah and corruption darkness shows up there.
+Darkness shows up in conducts, character, morality. Darkness shows up in nature, mortality and incorruption. Right? And corruption, I'm sorry. Messiah and corruption darkness shows up there.
 
 But darkness also can show in activities, supernatural works. There can be supernatural works of darkness. Just like there can be supernatural works of light, there can be supernatural works of darkness. And we want to see a couple of texts to just establish that we can't see all the text that it's possible for people to function in the supernatural world from the point of darkness. Like people can function in the supernatural world from the point of light.
 

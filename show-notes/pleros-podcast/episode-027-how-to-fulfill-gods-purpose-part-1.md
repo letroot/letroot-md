@@ -8,6 +8,8 @@ type: solo
 
 # How to Fulfill God's Purpose (Part 1)
 
+## How to Fulfill God's Purpose (Part 1)
+
 If you have been following our series, you will have seen how we are transitioning to a new but related topic. We began by examining the place of the gospel in our lives, establishing that the gospel is truth.
 
 From there, we explored the reality of God's purpose. We didn't just understand the truth about the world, its current state, and how we are saved from its contradictions, but we also addressed the crucial question of purpose: Why are we here? What is the reason for our existence, and what is the reason for our lives? From Ephesians 1:5 and 9, we understand that God's primary purpose for humanity is sonship.

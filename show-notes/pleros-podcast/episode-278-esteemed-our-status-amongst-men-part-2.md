@@ -8,6 +8,8 @@ type: solo
 
 # Esteemed: Our Status Amongst Men (Part 2)
 
+## Esteemed: Our Status Amongst Men (Part 2)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Pleros Podcast
@@ -72,7 +74,7 @@ That means what we share as a reality at our core is the spirit. We have this sh
 
 So the reality of the new creation and the estimation it gives to us causes us to turn up where in the natural we are ordinarily down. And it causes us to tone down quote and unquote where in the natural we're ordinarily up. What I'm going to explain is not deliberately denigrating oneself or puffing up oneself is that when you see who you are, you are naturally noticing that I'm just like this person in the natural. And the person that is high up in natural is like I'm just like this person that is lowly in the natural as well. Automatically both of them are gloring either in the exaltation or imilation because they are gloring in the spirit.
 
-They are gloring in the new creation. They are gloring in the shared reality of being sons of God, of having the spirit. They are not boasting in anything in the natural. This is so important that we have God's own value and estimation of ourel. We are esteemed, equally esteemed and that's our status amongst ourel as new creation affects how we see ourel amongst men and [snorts] even the differences we make naturally and spiritually.
+They are gloring in the new creation. They are gloring in the shared reality of being sons of God, of having the spirit. They are not boasting in anything in the natural. This is so important that we have God's own value and estimation of ourel. We are esteemed, equally esteemed and that's our status amongst ourel as new creation affects how we see ourel amongst men and even the differences we make naturally and spiritually.
 
 ## Closing Charge
 

@@ -8,20 +8,22 @@ type: solo
 
 # Healing in the Newness of Life (Part 18)
 
-## Introduction to the Pleros Podcast
+## Healing in the Newness of Life (Part 18)
 
-Welcome to Pleroma's podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
 
 
 ## Immortality Later, Healing Now
 
-Let's get right into it. Well, welcome back to the Pleroma's podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at a very important subject matter, healing in the newness of life, and I trust I have been following and receiving we are examining this subject matter because we have established certain things already.
+Let's get right into it. Well, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at a very important subject matter, healing in the newness of life, and I trust I have been following and receiving we are examining this subject matter because we have established certain things already.
 
 First is we are here, we exist to fulfill God's purpose, and second is we can only fulfill that purpose by growth. And we've recognized that this growth happens on our mind, we might say particularly the hidden man. But moving from that, our concern has then been what are we to grow in, which is the third point, and we have arrived at the conclusion that we are to grow in the newness of life. Now, with that said, the next question is what are the realities of the newness of life?
 
 What we establish from the study of the newness of life is this life is the entirety of what God intended from the beginning, which will be fully effected at the end. And that means we can describe this life as the world to come, you know, eternal life that is to come. And we are looking at the full extent of what is going to happen, the new heavens and the new earth. So, even though the life that we are in now and that we have received is this far-reaching, yet there are certain things that are not available to be effected today.
 
 And we have also seen those things. So, it's quite true that we have life and immortality which has been brought to light by the work that the Lord Jesus has done. But we find from text like 1 Corinthians 15, you know, we saw that from about 20 to 23 etc., that immortality and incorruption, which are realities of the newness of life that are available, will not be effected until the Lord's coming. So, the newness of life is this very full scope of things, but in this present age certain things are not available owing to God's own redemptive plan.
+
+## Immortality Not Yet Available
 
 All right. So, healing Well, I'm sorry, immortality and incorruption are not available in this age. However, the question then is, all right, immortality for our body and incorruption for matter or the cosmos is not available now. What then is available to us in this age?
 
@@ -36,15 +38,21 @@ Then, that is also the next question, all right, which is is there anything avai
 
 And it's so obvious from the ministry of the Lord Jesus as well as of the church after his resurrection. So, when the Lord was around, emphatically the ministry of healing became prominent, and the purpose was to express the kingdom of God. Now, you will recall that we saw from 1 Corinthians 15 and verse 50 that the kingdom of God does not allow for immortality and incorruption. So, healing becomes this pre you know, this point out before time, this preceding reality to what the kingdom of God holds and has for us, which is immortality and incorruption.
 
+## Matthew 12:28 and the Spirit's Power
+
 So, you we saw for example Matthew 12:28, the Lord Jesus said, "If I by the spirit of God cast out demons, which includes healing. If I by the spirit of God cast out demons and heal the sick, then he says, "Then the kingdom of God has come to you." So, this reign of life over death, you know, this reign of light over darkness has come to you if I heal the sick, if I cast out demons, if we are able to gain victory over death in any regard even before the full fulfillment of that. So, we need to have this in mind that healing is a clear reflection of the new life that God has brought to us, that God intended for us and has brought to bear in the redemptive work of the Lord Jesus Christ. All right, there are other texts we looked at like Luke chapter 4 said Jesus returned in the power of the spirit.
 
 The baptism was to show his endowment or indument with the spirit, and then he returned in that power of the spirit. Remember it is by this power that we are going to, you know, be raised from the dead. When I say raised from the dead, we are going to come out of mortality into immortality. But what did that power do?
+
+## Power to Heal in Luke
 
 Luke chapter 5, the power of the Lord was present to heal. Luke chapter 6, you know, we saw people receive of that power for their healing. The woman who had the issue of blood, it was said that virtue went out of him for her healing. I believe that's Luke chapter 7.
 
 Let me quickly confirm. And Luke chapter 7. I believe I'm not too sure now. Or Luke chapter 8 and verse 40 eights, yeah.
 
 Luke chapter 8 and verse 48, you know, power went out of him and it healed her. So, very, very important verse 46, the Lord said someone touched me and I perceived power going out from me, which we know is the power of the spirit. In fact, we could add other texts like Luke chapter 9 and verse 1, Jesus gave them power and authority to cast out demons and to heal the sick. So, the power of the spirit that he had, you know, we see is for healing in this age whilst it's also going to effect immortality in the coming age.
+
+## Healing Within the New Life
 
 So, healing is in the newness of life. That's basically what we are saying. In this new life that we have come into and that is in us, healing is available there. Now, it's important we point out that redemption has only made healing available, it has not effected it.
 
@@ -59,6 +67,8 @@ That's a wrong disposition. There's always some people might idolize science, wh
 
 It's the same way you do so many other things in the natural that we have come to understand, we know by research as humans that are good for our health, they are good for our walk. And there's no evil in that. The cosmos was put under man to manage for good. And we should embrace everything that is good for our health, you know, as is available in God's created world.
 
+## The Place of Supernatural Healing
+
 That's settled, you know. So, what then is the place of supernatural healing? Supernatural healing holds its very important place as a defense against sickness and disease. We saw that Exodus chapter 15 and verse 26.
 
 It's also a response to sickness and disease when or if it shows up. All right, it's a defense against sickness and disease. It's a response to sickness and disease if it is present or it shows up. And sometimes it might be the only solution in line.
@@ -72,21 +82,29 @@ Some other times some people do things in the natural and they still find they a
 
 So, we must view the supernatural healing as a defense, you know, when we say it's a defense, it's also alongside what you do in the natural. It's a response and sometimes it's the only solution in some situations and therefore we must not joke with the place of healing in the knownness of life for the sake of our walk in God's purpose. Now, with all of that said, we are really on the main issue and I don't want us to lose sight of that which is how is healing effected? So, it's available in the knownness of life as effected and we have made that very loud, clear, resounding conclusion from God's word that healing is effected by faith.
 
+## Healing as a Gift
+
 All right? Healing is available in the spirit. In fact, the description of it as gift of healing, you know, is a very plausible pointer to the fact that it is not a discretionary issue. It has already been given.
 
 So, it is not something that is being controlled from the you know, if I give you a gift, it is not being controlled from my side anymore. So, as touching healing, it's a given gift, you know. All the other gifts of the spirit don't have this particular label or being described as a gift. If you check 1 Corinthians chapter 12, except healing.
 
 So, that description seems to make it clear that when we are dealing with healing, we shouldn't think of it as something controlled on God's side, something that is a matter of his discretion. Yeah, he's telling us I have given it. It's a matter of our effecting and our receiving. Amen.
 
+## Staying Unwavering in Faith
+
 So, I think this is so important so that we don't oscillate in our faith. We can stay strong, firm, and unwavering when it comes to this subject matter of healing. You know, it's quite different when you're talking about word of knowledge. You really you can't dictate word of knowledge.
 
 You can only optimize for it. Like Elisha will say, "Call me the minstrel." Also, he can receive the word for the kings, right? So, you can optimize for it. But, for healing, we need to have that sure and firm foundation which every time we looking at this matter in God's word, we are not giving the idea that well, it's a discretionary issue and that must be our disposition as well.
+
+## The Overwhelming Scriptural Evidence
 
 Let us be resolute in faith for healing. Now, we mentioned very clearly that you can never mistake the Lord for any other thing than a faith healer. It wasn't the case that you'd have said it was healing by magic and you can't say it was healing without faith being at work. It's not representative of both his teaching and his conversations with people.
 
 He would many times tell them, "According to your faith be it unto you." When he cursed the fig tree which we're going to go back to, he told his disciples that he did it by faith which is reflexive of when he ministers to people. When they brought someone, I should have even used that example in Matthew 17, he the disciples, the other nine who did not go up to the Mount of Transfiguration with him, he told them, "You are faithless and perverse." And then he goes on to heal the child and when he's done, he says, "Why could they ask why could we not cast it out?" He said, "Because of your unbelief." You cannot say from the life, the teaching, the example, the conversations of the Lord Jesus with people that he wasn't a faith preacher or a faith healer. He made it clear that he was healing by God's power, by the power of the spirit, but faith was at work effecting the healing. This is very important to be ignored would be to be dishonest with the text of scripture.
 
 The evidence is just simply overwhelming. I mean, it's absolutely in on this matter. You don't even have the wiggle room for saying it just happened any other way. He repeatedly makes it clear it is happening or it's being effected by the power of God, but clearly by faith.
+
+## Acts 10:38 and Faith in Healing
 
 All right? So, when Acts 10:38 says, "God anointed Jesus of Nazareth with the Holy Ghost and with power and went about doing good and healing all who were oppressed of the devil." When we go into the experiences, the narrative and we read, we see that it's being effected by faith. So, clearly faith is how healing is effected. And another conclusion we have made that we are now going to be building on practically from the next episode is that the faith in question can be the faith of the minister, the faith of the recipient, or the faith of a third party.
 
@@ -104,6 +122,8 @@ All right. We've already made some things clear that there are there is the full
 
 We saw that healing is available to our body today and we'll see later on what is available to us relative to matter or the cosmos. Now, we have established healing as available. We have seen the role of this supernatural healing in the knownness of life alongside natural healing. And in doing that, we have set the place of healing in the knownness of life is that of a defense, a primary and joint response, as well as in some instances, the only solution to the condition.
 
+## Healing in the Newness of Life Recapped
+
 So, this healing in the knownness of life is meant to be a defense, is meant to be a primary and joint response in the instance of sickness or disease, and might be in certain instances, the only possible solution. And that's the reason why we have to understand and receive healing in the knownness of life. Having said that much, I want us to proceed in this particular teaching to see how healing is effected as we've already done. We saw it is effected by faith.
 
 We saw it could be the faith of the minister, could be the faith of the third party, and could be the faith of the recipient. So, all the parties, any of them can be responsible for that and that's a call for all of us to grow and be full of faith. All right? The minister being full of faith, recipients being full of faith, and third parties as well.
@@ -112,27 +132,37 @@ Particularly now as we're teaching it for the new creation, you know, you should
 
 Of course now, for the new creation, you could receive just hearing the word on your own without anyone ministering to you, but nothing stops you from doing everything at your disposal to receive healing by faith in the knownness of life. Okay. Now, the question is what is this faith that effects the healing that is available to us? We saw that the Lord explained this faith in two instances where he taught on faith.
 
+## The Lord's Teaching in Mark 11
+
 Matthew 17 and then Ma- Matthew 21. So, he taught in Matthew 17 and The Matthew 21 account is also seen in Mark 11, right? So, it's seen in Mark 11. Thank you, Lord.
 
 So, you notice the Lord in Mark 11 taught on faith. And I said that instance is a very straightforward teaching. If you have faith, have faith in God. Whosoever shall say to this mountain, "Be removed, be cast into the sea." shall not doubt in his heart, but shall believe that the things which he saith shall come to pass, he shall have whatsoever he saith.
 
 What things soever ye desire when ye pray, believe ye receive them, and ye shall have them. It's very straightforward. There's very little tension there, but there's little tension there where it says, "Does not doubt, but believes that the things he saith shall come to pass." But there is very obvious and evident tension in Matthew 17, because these people were pushing and attempting for what they had done before, and yet the Lord told them, "Ye are faithless of us. How long shall I be with you?
 
+## Matthew 17 and Unbelief
+
 How long shall I be with you?" And he still doubled down and said, "It's because of your unbelief. If ye have faith as a mustard seed, you know, you say to this mountain, 'Be removed because I seen thee, and it shall be done.'" You know, how could it be that these people that have walked in faith, have walked in the power of God, have healed the sick, are said to be in unbelief? How do we resolve such tension? Where you do not doubt, but believe.
 
 Someone that has ministered to the sick is said to be in unbelief. We said from mind, Romans 4 and verse 19 20, we can see this tension at play relative to how Abraham himself received healing to conceive a child. So it was told us in Romans chapter 4 and 19 that he was not weak in faith. Abraham was not weak in faith by considering his age, his being old.
 
+## Reading Romans 4:19-20
+
 Let me go to that text and read it again. Romans 4 and verse 19. And not being weak in faith, he did not consider his own body already dead, since he was about 100 years old, and the deadness of Sarah's womb. He did not waver at the promise of God through unbelief.
 
-And I said if you read the sentence structure of that particular verse 20 as [snorts] it is originally written by Paul, which you find in the manuscripts, it should read like this. However, at the promise of God, he did not waver in unbelief. So that waver and unbelief were used together. In fact, there's no clear preposition there.
+And I said if you read the sentence structure of that particular verse 20 as it is originally written by Paul, which you find in the manuscripts, it should read like this. However, at the promise of God, he did not waver in unbelief. So that waver and unbelief were used together. In fact, there's no clear preposition there.
 
 And because it's a parallel, I would believe it's better to read at the promise of God, he did not waver in unbelief, but was strengthened in faith. Because if we use through, then we'll say he did not waver through unbelief, but was strengthened through faith. Well, both would be right, but it seems the thoughts there being parallel or an antithesis anyone would be like saying he did not waver in unbelief, he was strengthened in faith. Did not waver in unbelief, he was strengthened in faith.
 
 And there are many ways to skin it. There is you he did not waver in unbelief such that he goes into unbelief, waver because he's in unbelief, but was strengthened in faith. He was in faith and got stronger in it, right? So because verse 19 has said he was not weak in faith, it would mean that he could have wavered in unbelief and be weak in faith, and be of little faith, as we started to see from the last episode relative to the narrative we went to.
 
+## Peter Walking on Water
+
 And we're going to look at another narrative as well today to show this issue of a tension in faith versus unbelief, and also what I'm calling spectrum of faith. And I want us to quickly see it because of limited time. Let's see. You remember we looked at Matthew 14, Peter walking on water.
 
 Must have started out in faith, but the wind got boisterous, and then seeing the wind, he became afraid. His emotions changed, right? And he said, "Lord, save me." The Lord caught him, right? Which is very important.
+
+## Graciousness Toward Weak Faith
 
 Instead of condemning when people are weak in faith, we are supposed to help when people are weak in faith. It makes no sense to be judgmental about the state of people's faith. It's an indictment on whoever is doing that because every time we see where people were weak in faith, the Lord came in. And if you cannot, that's an indictment on you, and that calls for graciousness.
 
@@ -144,9 +174,13 @@ And we're called to walk like him. We're called to the measure of the stature of
 
 We need to be gracious. All right? So in Matthew 14, the Lord stretched out his hand and he saved him, then he said, "O ye of little faith, why did you doubt?" It's impossible to say here that Peter was of no faith. All right?
 
-Now, I think the reason why sometimes people think of little faith as no faith is trying to make a connection between Matthew 8 and Mark 4, which were telling the account of when Jesus was sleeping on the boat, and they woke him up, and Jesus said, "O ye of little faith." And then [snorts] I you know, Mark recorded, "Why is it that you have no faith?" Mark could as well have said, "Why is it that you are in unbelief?" Okay? And it will bring us to that same tension where someone we know that is of faith, should be in faith, can be said to be in unbelief in a particular instance like Matthew 17. It doesn't mean little faith means no faith. Little faith is best to be thought of as weak faith, because all these are just analogies to show measures or degrees of faith.
+## Little Faith and Degrees of Faith
+
+Now, I think the reason why sometimes people think of little faith as no faith is trying to make a connection between Matthew 8 and Mark 4, which were telling the account of when Jesus was sleeping on the boat, and they woke him up, and Jesus said, "O ye of little faith." And then I you know, Mark recorded, "Why is it that you have no faith?" Mark could as well have said, "Why is it that you are in unbelief?" Okay? And it will bring us to that same tension where someone we know that is of faith, should be in faith, can be said to be in unbelief in a particular instance like Matthew 17. It doesn't mean little faith means no faith. Little faith is best to be thought of as weak faith, because all these are just analogies to show measures or degrees of faith.
 
 And you cannot you cannot escape the idea of measures and degrees of faith in the Bible. You cannot escape that. People being said to be full of faith, people being said to be weak in faith, strong in faith, little faith, people starting in faith and being said to be having little faith later on. I'll show you another instance I want us to look at, and this was the case of Jairus' daughter.
+
+## Jairus and His Daughter
 
 Let's look at Mark chapter 5. Now, clearly this man came to Jesus in faith that his daughter could be healed. Mark chapter 5 and verse 35. While he was still speaking, that's talking about how Jesus was still speaking, some came from the ruler of the synagogues' house, and those I wanted to show you from to verse 20 two.
 
@@ -160,6 +194,8 @@ He was in faith for his daughter. Now, something else came. This one is death. I
 
 And as soon as Jesus heard the word that was spoken, he said to the ruler of the synagogue, "Do not be afraid." Oh, you need to look at this. Only believe. Only believe. Do not be afraid.
 
+## Parallels With Peter
+
 Do you see the same thing with Peter? He was afraid. The emotions changed. His consciousness changed.
 
 What he was reckoning changed. He's reckoning Jesus I said I should come on water, it's fine. But later he began to look at the winds because the atmosphere changed. Another information caught his attention.
@@ -168,11 +204,15 @@ He began to look at that, and then he was in fear. The same way the Lord quickly
 
 That's like saying, "Have faith alone. Believe only. Don't add wavering to this. Don't add wavering to this.
 
+## Only Believe
+
 Don't add doubts to this. Don't add another consideration to this. Only believe." And he permitted no one except Peter, James, and John, brother of James. And he came to the house.
 
 And he This is amazing. The Lord said, "The child is not dead, but sleeping." I'm telling you, that's that itself is a statement of faith. Glory to God. Anyways, long and short is to say this, faith effects healing, and we are saying faith is on a spectrum.
 
 Faith is on a spectrum. It is possible that Jairus' daughter, who was in faith, could on that spectrum go into fear because of something. He could go into fear. He could go into fear.
+
+## Hebrews 3 and Unbelief
 
 Now, there's one more text I'd like to show you about this issue of the spectrum of faith when it comes to effecting healing before we would wrap up and say, "So what do we do? How do we effect healing?" Which is to stay in faith until it's done. You refuse to go down in the spectrum of faith. We'll get to that.
 

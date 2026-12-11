@@ -8,6 +8,8 @@ type: solo
 
 # Esteemed: Our Status Amongst Men (Part 13)
 
+## Esteemed: Our Status Amongst Men (Part 13)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to the Pleros Podcast. This is your daily dose of God's word. transforming you to fulfill God's purpose for your life. In this episode, we continue our study on esteemed our status amongst men. And we've seen how this is such an important study because how we view ourselves affects not only our confidence to pursue God's purpose, but also our interaction with other people. In fact, it doesn't just affect our confidence, it affects our personality, whether it's in righteousness or righteousness. And we find that many people that actually act in or have personalities that have unrighteousness would usually have those personalities from their sense of worth from the esteem that they have of themsel what they are worth. All right? And that's why we are looking through scripture to see what the scripture says about our worth and what should then form our esteem of ourel. So that we can we can function as we are tonight. 
 
 ## Esteem and Our Sense of Worth

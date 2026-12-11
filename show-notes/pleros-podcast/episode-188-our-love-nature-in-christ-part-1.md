@@ -8,7 +8,7 @@ type: solo
 
 # Our Love Nature in Christ (Part 1)
 
-## Sonship and God's Purpose
+## Our Love Nature in Christ (Part 1)
 
 In this episode, we are beginning a new study, a new subject matter, and that is our love nature in Christ. Our love nature in Christ. I'll just start off by saying that this study is a continuation on what we've been seeing on the newness of life. We have been looking a lot at the newness of life, and there's a reason for that.
 

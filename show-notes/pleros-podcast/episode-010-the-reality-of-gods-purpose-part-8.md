@@ -8,6 +8,8 @@ type: solo
 
 # The Reality of God's Purpose (Part 8)
 
+## The Reality of God's Purpose (Part 8)
+
 Welcome to Plaros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 Brothers and sisters, you are on the Pleros podcast, your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we've seen a lot about God's purpose of recent, so I trust you're keeping up with it. We've seen from Ephesians 1:9 and 5 that God's purpose is sonship. Romans 8:15-17 shows that sonship means we are children of God and heirs of God.

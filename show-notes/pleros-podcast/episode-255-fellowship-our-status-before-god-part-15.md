@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 15)
 
+## Fellowship: Our Status Before God (Part 15)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akin. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
 
 ## Recap of Our Status Before God
@@ -98,7 +100,7 @@ So he wants to be present in that space. He wants to build the house within that
 
 So when we speak of by now there should be at least five understanding or five realities that we call heaven. Two of which are natural, that is the atmospheric heaven where the birds fly, the stellar heaven where the stars are. Then three of which are metaphysical, God's self-existent state called heaven is throne, which I mentioned as Isaiah 66:1 also I think Matthew chapter 5 maybe 34. Then Acts 7 also there about as that heaven is my throne as well. So God's self-existent state called heaven.
 
-Then we have the created heaven where angels function that can be best explained from Genesis 1:6 downwards. The firmament, the raquia, was called heaven, the space overlapping the earth called heaven. And then the third and final metaphysical heaven will be God's intended heaven, the church, which is God's authority, God's dwelling, the God whose throne authority is heaven, or who himself he might have not in the same breath because of his simplicity and his deity. Who himself [snorts] is heaven, dwelling in and amongst his people, his desired dwelling place. That place as well is called heaven, now.
+Then we have the created heaven where angels function that can be best explained from Genesis 1:6 downwards. The firmament, the raquia, was called heaven, the space overlapping the earth called heaven. And then the third and final metaphysical heaven will be God's intended heaven, the church, which is God's authority, God's dwelling, the God whose throne authority is heaven, or who himself he might have not in the same breath because of his simplicity and his deity. Who himself is heaven, dwelling in and amongst his people, his desired dwelling place. That place as well is called heaven, now.
 
 I know there will be questions about things like what happens when these things die. I know that we'll make some reference to that from Luke 16 to show that these spiritual world overlapping the natural can have different places and those places can have very fixed boundaries. Yet, we can see interactions despite the fixed boundaries. But, all of this we'll see in next episode, even though we're not going into detail on them. We want to focus on where do we have access to? How should we conceive of his hand? What's the reality of it?
 

@@ -8,6 +8,8 @@ type: solo
 
 # The Reality of Sonship and Purpose
 
+## The Reality of Sonship and Purpose
+
 ```markdown
 ---
 tags: [podcast, pleros-podcast]

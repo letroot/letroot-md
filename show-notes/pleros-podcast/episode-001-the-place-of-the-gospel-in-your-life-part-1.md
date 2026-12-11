@@ -8,6 +8,8 @@ type: solo
 
 # The Place of the Gospel in Your Life (Part 1)
 
+## The Place of the Gospel in Your Life (Part 1)
+
 ```yaml
 ---
 tags: [podcast, pleros-podcast]

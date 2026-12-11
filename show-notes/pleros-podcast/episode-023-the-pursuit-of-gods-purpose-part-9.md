@@ -8,7 +8,7 @@ type: solo
 
 # The Pursuit of God's Purpose (Part 9)
 
-## The Foundation of Sonship and Purpose
+## The Pursuit of God's Purpose (Part 9)
 
 Based on Ephesians 1:9, we have seen that God's purpose is rooted in sonship. Romans 8:15-17 clarifies that this means He wants children and heirs, desiring us to be in fellowship with Him. As children, we possess His very life and nature, allowing us to relate to Him with a certainty and familiarity that removes any doubt about our value. He reproduces His very seed in us so that we can walk in His nature and character.
 

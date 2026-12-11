@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 13)
 
+## Fellowship: Our Status Before God (Part 13)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Recap of Our Status Before God
@@ -43,6 +45,8 @@ All right, so that's our status before God. But let's leave that and move on to 
 So, that status before God as well, guilty before God. In the relational sense, we're enemies of God, and we needed to be reconciled We So, we all of these issues happening. There's the first one which is ontological where slaves of sin were in bondage under sin and we are in the condition of sin's reign, right? And there's this there's a judicial one where we are guilty before God. There's the relational one where we are enemies of God.
 
 So the kind of friendly interaction we should have you know, at the very least, you know, you are in a you are in a friendly state is gone. Relationally we are in the worst possible state where enemies. Judicially we are guilty. Ontologically we are bound. And that was the we were bound.
+
+## Righteousness Made Available in Romans 3
 
 That was our condition under sin. But then redemption has now been wrought. Righteousness has been has been made available by our Christ has done. And so Romans 3 from that judicial standpoint now says that there's a righteousness of God apart from the law and the prophets. Apart from the law that has been revealed by the law and the prophets.
 
@@ -96,7 +100,7 @@ So, there is the physical heaven that they understood the best to fly in, as wel
 
 ## Isaiah 66 and God Beyond Creation
 
-So, you see Isaiah [snorts] chapter 66, I believe, on verse 1. Is this 66 or something? That says, "Heaven is my throne. The earth is my footstool." So, God's authority can be called heaven. Yeah, "Heaven is my throne, the earth is my footstool.
+So, you see Isaiah chapter 66, I believe, on verse 1. Is this 66 or something? That says, "Heaven is my throne. The earth is my footstool." So, God's authority can be called heaven. Yeah, "Heaven is my throne, the earth is my footstool.
 
 Where is the house that you build for me?" So, I'm beyond I'm beyond. There is nothing material you could use you could use to house me. And in this sense, he's not yet talking about his desired house. He's talking about his self-existent house, which is essentially talking about himself. I'm self-existent.
 

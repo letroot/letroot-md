@@ -8,6 +8,8 @@ type: solo
 
 # Esteemed: Our Status Amongst Men (Part 17)
 
+## Esteemed: Our Status Amongst Men (Part 17)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on esteemed our status amongst men. It's an important study for ourselves personally, our confidence to walk in God's purpose as well as our effectiveness in relating with other people. So, it's important on those two fronts. It's important to give us the right value worth of ourselves as well as the value of others when we see them when we relate with them.
 
 ## Esteeming Ourselves and Others

@@ -8,7 +8,7 @@ type: solo
 
 # Preservation in the Newness of Life (Part 1)
 
-## Introduction to the Pleros Podcast
+## Preservation in the Newness of Life (Part 1)
 
 Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
@@ -42,6 +42,8 @@ And is there even any reason to believe that preservation is available in the ne
 
 We are talking about something more natural, physical, earthly. And I want us to pay attention to that as well. I don't know if it has to be said because whenever we have to address things like healing, preservation, such natural subject matters, there are those who might think we are going away from the things that are part of the message of the gospel. And this is not true at all.
 
+## Idolizing Signs and Wonders
+
 Now, it's true that there are those who idolize natural things that God's power can do. That is there are those who idolize signs and wonders. We can say, you know, I mean, it's just the way of humanity. The Lord said that himself.
 
 So, it's just the way people can tend to be. And when we know that that's the truth about people, we shouldn't play on it, but we should help people grow out of it. Notwithstanding, the Lord himself who said you may not misbelieve signs and wonders this generation seeks for signs and wonders showing the natural tendency of humanity not just of his time is just what is common with humanity was not found speaking low or speaking against to our size these things and I think he had the right to speak on them because also he was ministering the same to people freely. So when we talk on things that are maybe we can make all that crowd benefits of the power of God of redemption because redemption is what makes available the power of God in this regard is what makes available the more life that we have.
@@ -49,6 +51,8 @@ So, it's just the way people can tend to be. And when we know that that's the tr
 There are those who want to really about how that takes away from the glory of the person of Christ and the beauty of what he has done that is meant to be our focus and meditation and so on and so forth. I think there might be some genuine concern there with some people and I also think they might just be like a self-righteous speak for some other people. If we're going to be awesome as the Lord was, we can point out this idolatrous tendency of people without speaking low on the reality of what we have and our walk in the same at the same time. We don't need to be bogged down by a critical spirit that tends to be what that tends to be how people communicate this way speak.
 
 We must preach all of the word, the whole counsel of God's word and there is no doubt as we are going to see as we go on in this study that preservation in this of life is a reality spoken of in God's word that is not to be ignored that is meant to be taught within the boundaries of how the word of God presents it and how we are meant to effect as we'll see also by faith. We are not to be ignorant of. So just as we should not be ignorant of the believers authority, we should not be ignorant of healing and the doneness of life, the same is true of preservation in the doneness of life. Do not have a It's not advisable and if you choose to well it's your choice to make but it's not the way of God's word.
+
+## A Critical Spirit and the Sabbath Healings
 
 So, have a critical spirit that is looking for what is wrong in everything that is said, in everything that is spoken of in God's word for what might look like a virtue signaling that you are all about just the beauty of the work and the person of Christ because the Lord himself is not hard-hearted to deny these natural benefits that are available in the newness of life. When people talk that way and sorry, I'm taking a bit of time on that. They almost have to sound like the folks in Luke 13, I believe, where the Lord was told the man to stretch out his hand. I know he's also in Mark 3, but is he only in Luke 13?
 
@@ -63,6 +67,8 @@ So, having said that, I think we can move forward as we look at preservation in 
 I mean, once you hear that, it's quite challenging. It takes like how could Paul say that said he has abolished death? Can you imagine? Said he has abolished death.
 
 And you're like, Paul, are you sure you are noticing the world you are in? There's still death going on. But Paul was away indeed and he had brought life and immortality to light. Well, yes, he's saying he has made these things available.
+
+## Mortality Ends at the Resurrection
 
 He's not saying they are going to be effected now or that they will be effected by us because Paul himself would explain as he would do in 1 Corinthians chapter 15 that it is the Lord who is going to effect the defeat of death in finality at his coming, which is the defeat of mortality and corruption in the world. In that 1 Corinthians 15, he's going to explain that mortality of the body and corruption of matter or the cosmos remains until the end when the Lord defeats death in this particular regard. So, he established that to us in 1 Corinthians chapter 15. It's at the end at the last trump that mortality will put on immortality and corruption put on incorruption and then the end will come.
 

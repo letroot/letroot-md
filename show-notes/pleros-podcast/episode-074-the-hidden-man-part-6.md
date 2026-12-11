@@ -8,12 +8,14 @@ type: solo
 
 # The Hidden Man (Part 6)
 
-## Introduction
+## The Hidden Man (Part 6)
 Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
 Let's get right into it. All right, welcome back to the Pluros podcast. This is still your daily dose of God's word committed to transforming you to fulfill God's purpose for your life. We're looking at the subject matter, the hidden man.
 
 And it's an important one because as we have said in final analysis, it is the state of your hidden man or inner man that determines if you are fulfilling and would fulfill God's purpose. If you are walking in God's purpose right now, it's because of the state of your man. If you are strong or weak in terms of your prayer life, strong or weak in terms of your walk in your character and nature, if you are strong or weak in terms of how you carry out your natural assignment as well as your spiritual assignments, is all a matter of the state of the strength or the state of the weakness of your Eden man. So it's very important that we understand this.
+
+## Studying Man as Inward and Outward
 
 Now studying the Eden man means we are again studying man like we did when we studied the mind of man. And you recall that in studying man, one of the paradigms that God's word gives us is to think of man as inward man and outward man. And the text that does this particularly is 2 Corinthians 4:16. So Paul says the outward man is perishing but the inward man has been renewed day by day.
 
@@ -25,6 +27,8 @@ The way we can wholesomely think of the inward man and outward man is to think o
 
 We must pay keen and close attention to our mind because it determines the extent to which what we can do will be done. What is possible in our spirit will be seen in our work or in our expression. But even in paying attention to our mind, there is a reality of the mind that is critically important to our work. And that is the hidden man.
 
+## The Hidden Man in 1 Peter 3
+
 And it's an aspect of the mind. We can call it the mind man that is so important. Peter referenced that first Peter chapter 3 particularly verse 4. He had been talking to the wives and he told them to ensure that their conducts are righteous so that they can attract rather than repel their spouses particularly unbelieving ones towards the message.
 
 Right? And so he tells them that and he says so ensure that you are not only adoning yourself outwardly but you also adoning the hidden man of the heart. So there's a person or a man of the heart or of the mind that needs to be addressed. Now clearly we said that when he says don't just adorn your outward man he's saying don't just adorn your body that one is very obvious because he mentioned wearing of cloth he mentions wearing gold or placing of the hair or arranging of the hair.
@@ -33,11 +37,15 @@ So he's talking about don't just beautify your body and we can think about this 
 
 I hope you understand because the mind in the context of which we speak is a part of the spirit. So if you're not looking good spiritually something is wrong. Now you could say I'm looking good spiritually because I'm a new creation and you're right. But Peter is saying the issue is not your spirit man in how you look to people.
 
+## Adorning the Hidden Man
+
 The issue is your mind man or your hidden man in how you look to people. And that is the part that needs to be addressed. Your hidden man or your inner man needs to be addressed. He needs to be beautified.
 
 He needs to be adorned. You need to wear the right things there. And he gives an example to the wives of what to wear on the Eden man. He tells them to wear a gentle and quiet spirit.
 
 Where is that coming from? It's coming from their nature. Of course, it's coming from their spirit. So, they put on their mind what is already a reality of their spirit.
+
+## Ephesians 3 and the Inner Man
 
 Okay. Now, if that is the case, then I want us to proceed from here to Ephesians 3. So, we have more time to go further. In the book of Ephesians, Peter has told us about this thing called the Indian man.
 
@@ -49,6 +57,8 @@ I mentioned I believe in the earlier episode that it's you can think about this 
 
 Verse 11 then says strengthened with all might. So I want you to be strengthened with all might. So it's the same prayer. how according to his glorious power.
 
+## Strengthening the Mind With Might
+
 No one needs to tell us that the glorious power is the spirit of God in us. So a part of us is strengthened with might. And if you notice the part of us that he has been praying for is our mind because he says I want you to be filled with the knowledge of his will in all wisdom and spiritual understanding so that you will walk is the state of your mind that determines your walk. This is also classic Ephesians 4:17 where it says you should no longer walk as the rest of the Gentiles do.
 
 How are they walking in the futility of their mind? Their mind is determinant of their work because they have their understanding darkened. They are alienated from the life of God because of the blindness of the heart and the ignorance that's in them. All right?
@@ -58,6 +68,8 @@ So again, when it says you are to be strengthened with all might according to hi
 that power that is in our spirit. Ephesians 1 talks a lot about that power that we have received. Ephesians 3:20 as well according to the power that is at work in us. So there's a strengthening that needs to happen.
 
 There's not just an enlightenment that needs to happen on our mind where we are receiving the knowledge of God's word in all wisdom. There's a strengthening that needs to happen on our mind. And the part in our mind that needs to be strengthened is the inner man, the Eden man. And we want to identify clearly what is this inner man or hidden man.
+
+## Seven Aspects of the Mind
 
 Because if you recall when we studied the mind of man, we saw that there are seven aspects of the human mind. There are seven aspects of the human mind. Number one, there is there is the reasoning, consideration, perceptive or observing part of our mind. This like the front door of our mind.
 
@@ -71,6 +83,8 @@ Someone says what do you think on this issue? Well, this is my position. Someone
 
 But beyond your conviction there is also your reckoning or your consciousness which often is what makes for what we call which exactly is what makes for what we call conscience. Okay. So that conscience or consciousness or reckoning part of our mind is really what is being called the inner man when Peter is saying adorn yourself put this on it's only going to happen it's only going to happen by faith stand when you are reckoning or presenting yourself okay so I've gone to Ephesians 3 we have seen Ephesians 4 as well when Ephesians 4:13 says 13 sorry says we are to come to the perfect man you So when he says that he's simply saying in our mind that hidden man part or inner man part of our mind we are to come to the perfect man. Okay.
 
+## Ephesians 4 and the Futile Mind
+
 Now we are getting to the to another important juncture. Ephesians 4:17 I quoted it earlier. He says I don't want you to walk like the rest of Gentiles walk anymore. So you used to walk that way but you shouldn't walk that way anymore because they walk that way in the futility of their mind.
 
 But you guys, the church is doing his work towards you. It is perfecting you as saints and is bringing you to the unity of the faith, knowledge of son of God, perfect man. So your mind is changing. Not only the conviction of your mind is changing, but the hidden man of your mind of your heart is changing.
@@ -81,11 +95,15 @@ Your understanding is not darkened. You are not alienated from the life of God. 
 
 It says the Gentiles walk that way because they in that state. But look at verse 20. He tells them, he says, but you have not so learned Christ. So the knowledge we are receiving has changed our own mind.
 
+## Not So Learned Christ
+
 So we have no reason to be like that. Our minds have been enlightened. You have not so learned Christ to still be seeing yourself the same old way or the default way of this world. You have not so learned Christ to just yield to the flesh to just be in self-righteousness or in self-indulgence or in any other thing that is of self.
 
 You have not so learned Christ if indeed you have heard him and have been taught by him as the truth is in Jesus. You have heard the message of redemption that you have been brought out of death and darkness into his light. So you know something has changed about you. And now what should you do about that?
 
 You have not so learned Christ. If indeed you have heard him and have been told by him as the truth is in Jesus 22 that you put off. Do you see that the same idea of adornment is happening? Wearing of clothes as Peter was talking about.
+
+## Putting Off the Old Man
 
 He said that you put off concerning your former conversation the old man. Where are you putting off the old man? Definitely not in your spirit because the old man is already dead and gone. He had talked about that in this same material particularly Ephesians 2.
 
@@ -94,6 +112,8 @@ He told us Ephesians 2:1 you were dead in trespass and sins in which you once wa
 From your mind, from the hidden or inner man in your mind, you put off the old man which grows corrupt according to this laws and be renewed in the spirit of your mind. be renewed in the spirit of your mind and you put on the new man on your mind that is created after God in righteousness and holiness of truth. Notice that this act of putting off and putting on is described in verse 23, the middle verse between those two things where he said put off then put on. It says be renewed.
 
 So you put off to be renewed in the spirit of your mind. That means to be a new in the spirit of your mind. So your the spirit of your mind used to be clothed with the old man. Now you want to be renewed with in the spirit of your mind.
+
+## The Spirit of the Mind
 
 So you put that off and you put the new man on. What is the spirit of the mind? Time has run on us, but the spirit of the mind is the hidden man or the inner man. The use of the word spirit to talk about an invincible reality that has visible effect.
 

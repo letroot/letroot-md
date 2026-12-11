@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 10)
 
+## Authority: Our Status Over Darkness (Part 10)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome Back and Recap
@@ -32,17 +34,23 @@ But for a good number then as a matter of experience and we are talking about re
 
 And Ephesians 2 shows us that even though we had this nature, we only did this conduct according to the cause of the world, which is according to the prince of the power of the air. So they are spirits sponsoring beliefs you know via orchestrations all kinds of things that are propagating pushing influencing pressing and impressing beliefs upon people and people yield to these things you sometimes unwittingly they will say things that would further take people away from truth take people away from their fellowship with God their walk with God you know their establishment in the truth their pursuit of God's purpose and there's there is the intelligence behind the scenes for that just like there's intelligence also for the reign of God's own truth for redemptive truth to reign we must also acknowledge that and in fact it is winning all right so there is that's the major work of the devil and his words deception then there's oppression and then there's orchestration and the effect of the deception of the enemy is to form a world view a belief system, a stronghold on the minds of people against truth. Usually the stronghold will make them exaggerate the devil himself. You've ever heard people say, "Oh, there's a stronghold in their father's house." Now, they might be right, you know, but often times is the devil himself giving them the impression of that which he had given to other people as well that has affected their work. Now he's giving them the same impression, the same world view, the same belief system is installing the same thing into them and they are just going to leave it out like that.
 
+## Core of Spiritual Warfare
+
 And this is where the core of the work of spiritual warfare is in dealing with the worldview, the belief system that the enemy puts on the mind of people. Okay. So I'm going to read again 2 Corinthians 10. We're going to see Ephesians 4 and we would address what does freedom look like and what does authority address. You know the freedom that Christ has given us, what does it look like then?
 
 What is the authority he has given us men to address? In 2 Corinthians 10:3, it says, "For though we walk in the flesh, we do not walk according to the flesh. For the weapons of our warfare are not canal, but mighty in God for pulling down strongholds." Okay? So the weapons are strong enough to pull down the fortresses of falsehood, the strongholds of falsehood on the minds of people. It could be all kinds of strongholds, right?
 
 It could be strongholds of false belief systems. We could say contrary belief systems like atheism, agnostism, panentism, non-redemptive truths. The word of God is strong enough to pull down those strongholds. We could talk about strongholds in terms of morality, character, conduct that people have formed on their minds. You know the word of God is strong enough to pull down strongholds to renew their mind to fix their inner man Eden man as has been influenced.
 
+## Casting Down Arguments and Persuasions
+
 Okay. So is mighty in God for pulling down strongholds casting down imaginations or arguments and this word is like thorough reasoning the complete reasoning that people have. So I think should be dialogismos here. You know the complete framework of thinking that they have made on their mind. the imagination, the picture of life, the way they view life, the world view that they have, the belief system, the framework of belief, beliefs that they have on their mind.
 
 It casts down arguments. It casts down persuasions. which cast down imaginations and every eye thing that exhausts itself against the knowledge of God, bringing every thought into captivity to the obedience of Christ and being ready to punish all disobedience when your obedience has been fulfilled. So it has a salvific effect and also a disciplehip effect when people believe it still deals with the other things that may be lingering on their mind. When one truth is established and later on in their work, certain things show up.
 
 God's word can deal with these things. So the weapons of our warfare here is not talking about anything else but God's word is like when you go to Ephesians chapter 6 and it's talking about the whole armor of God. Every bit of what he spoke about there is still the truth of the word whether it's the guarding our ways with the message of truth. You know it's still about the truth of God's word. The breastplate of righteousness is still about what we have come to know in God's word that guards our hearts.
+
+## God's Word Against Falsehood
 
 The element of the element of salvation which is that expectation of the salvation at the end. We are talking about the glorification the close of this age. Every detail there is about God's word. Every truth of God's word is what is needed to contest against the falsehood that is in the world. Now let's see Ephesians chapter 4.
 
@@ -66,11 +74,15 @@ So what exactly was the freedom we got and what has not been done that is left t
 
 What we believe in terms of fundamental salvivic beliefs and two our spiritual nature and standing. We have moved away from here to here. What he has done has not affected our mind. that one is on us. Now what he has done is going to affect our physical nature.
 
+## Freedom Affects Beliefs and Nature
+
 So the deliverance that we have, the freedom that we have from darkness is a freedom that affects our fundamental beliefs. Now we know that redemption has been done and we have accepted it in Christ Jesus. It's been done. We have accepted it. We are confident in that fact of our salvation.
 
 We know that we no longer have the old spiritual nature. We are not under the reign of sin, death, and darkness. We are now in the kingdom of the son of his love. But there are things that have not yet been done. We know something will be done about our physical nature.
 
 There will be immortality and incorruption at the end. At his coming at his own be not on us. Of course, we have the responsibility to extend the day of the Lord by doing our part in his assignments given to us. But then there are things that have not yet been done. There are things that have been done.
+
+## Work Left Relative to the Mind
 
 And there are things that have not yet been done. And one of it is relative to our mind. It's quite interesting in this Colossians one right after Paul says he has delivered us from the power of darkness, conveyed us into the kingdom of the son of his love. That when you get to verse 24, he says, I now rejoice in my sufferings for you and fill up in my flesh what is lacking in the afflictions of Christ for the sake of his body which is the which is his church. I don't know if you got that.
 

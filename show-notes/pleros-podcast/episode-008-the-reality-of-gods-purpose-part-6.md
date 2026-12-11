@@ -8,6 +8,8 @@ type: solo
 
 # The Reality of God's Purpose (Part 6)
 
+## The Reality of God's Purpose (Part 6)
+
 We are still unearthing God's purpose for our life. We have seen thus far that God's purpose is sonship. Ephesians 1:9 states that God has made known to us what he desires. Ephesians 1:5 clarifies that what he desires is sonship. Romans 8 explains sonship as being God's child and God's heir. The spirit of sonship, when examined, reveals these two realities.
 
 First, we are children of God. The Greek word *technon* (from *titco*) signifies being birthed or reproduced by God. Second, as a child of God, we are an heir of God.

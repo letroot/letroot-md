@@ -8,6 +8,8 @@ type: solo
 
 # The Mind of Man (Part 13)
 
+## The Mind of Man (Part 13)
+
 We continue our study on the mind of man, focusing on how it relates to God's purpose for our lives. God's ultimate purpose is for us to walk in sonship, both as his child and as his heir. As a child, we are called to walk in fellowship with him, embodying his nature and character. As an heir, we are entrusted with assignments, both natural and spiritual, with the spiritual assignments taking priority due to their eternal worth and weight.
 
 Fulfilling God's purpose involves a specific journey, often described as a "race" in the New Testament. Paul, in 2 Timothy 4:7, declares, "I have finished the race," and Hebrews 12:1 exhorts us to "run with patience the race that is set before us." This signifies a defined path, but simply knowing the path is not enough; we also require the strength for the race itself.

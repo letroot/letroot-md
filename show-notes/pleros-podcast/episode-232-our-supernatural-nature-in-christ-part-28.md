@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 28)
 
+## Our Supernatural Nature in Christ (Part 28)
+
 Welcome to Pleros podcast. You are about to be blessed  by the teaching ministry of Pastor Akin. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Pleros Podcast
@@ -42,7 +44,7 @@ So, but we said there's a place of initiative, there's the outpouring of the spi
 
 Now, when we take initiative to have outward manifestations for the baptism of the Holy Ghost like we saw in the book of Judges, Samson took initiative, right? For all those supernatural outward manifestations that we saw happening. He told us the mechanism by which he had been doing what he did. Even before now, if you go read the earlier things he said, you can see that he was usually taking initiative, but it is was expressly clear in Judges 16 and in verse 20 when he says, "I will go out as before at all the times." That has been his modus operandi. That's the way he had always been operating.
 
-He [snorts] was taking initiative based on the spirit on him now. But, unfortunately, he didn't realize what he had had a wind of. He had lost what he had had had lost his consecration that kept him filled with the spirit, as it were.
+He was taking initiative based on the spirit on him now. But, unfortunately, he didn't realize what he had had a wind of. He had lost what he had had had lost his consecration that kept him filled with the spirit, as it were.
 
 We will see parallels to this when we go further down in our walk in the supernatural. So, yeah, what he had had a wind of, you know, it was going to it was going to come back later and leading to his final exploiting, I say, at the end of his life. So, but he didn't know that the Lord had departed from him. He had become weak, so if he was taking any initiative, it was not it wasn't going to be effective by this point, right? But, we are saying when we ask God for the Holy Ghost, we receive, we know we have, and then we can take initiative as we see it's a pattern in God's word. And what happens at the instance of baptism of the Holy Ghost is outward manifestations, things like prophecy, things like visions and revelation accompanying the baptism of the Holy Ghost.
 

@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 9)
 
+## Fellowship: Our Status Before God (Part 9)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
 
 ## Recap of Our Status Before God
@@ -47,6 +49,8 @@ We know that there's a way we relate with people that we share certain realities
 And there's a way they relate on that premise. Sometimes people also have that kind of sense of fellowship across ethnic or tribal lines. Even sometimes gender. People just feel like I can relate with you because we have the same gender. I mean, across different lines, right? There's this sense of fellowship that you have. And even as human beings that are fellow humans, right?
 
 We should have that sense or people that have the same nationality could have that sense as well. Now, you see now as believers, we have fellowship with one another. Ontological fellowship 1 John 1 1 to 3. But then we see that there's relational fellowship amongst believers. Very clear from Acts chapter 2:42.
+
+## Relational Fellowship in Acts 2
 
 Right after the apostles preach on day of Pentecost, 3,000 souls received. They said they continued steadfastly in the apostles' doctrine and in fellowship. That is relational fellowship. Because they continued. This is activity going on in the apostles' doctrine, fellowship, breaking of bread, prayers.
 

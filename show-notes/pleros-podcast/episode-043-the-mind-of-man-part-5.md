@@ -8,7 +8,7 @@ type: solo
 
 # the mind of man (Part 5)
 
-## Pursuing Maximum Productivity in God's Purpose
+## the mind of man (Part 5)
 
 At the core of the roadmap for our purpose is the need for maximum productivity. You need to be maximally productive and give your all, spending all the time required for each assignment. Don't just let the time pass you by or be found merely marking presence; you must do the real thing.
 

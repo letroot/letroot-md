@@ -8,7 +8,7 @@ type: solo
 
 # the newness of life (Part 11)
 
-## The Newness of Life: Fulfilling God's Purpose
+## the newness of life (Part 11)
 
 Welcome back to the Plleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Presently, we're looking at the newness of life and I trust that the teaching has been blessing you. We're seeing that this reality of the new creation or the new life that we have is an emphasis that ought to be made in the church is an emphasis that ought to be made towards every believer.
 
@@ -96,9 +96,13 @@ In 2 Corinthians chapter 5, you know, Paul speaking here, he said, we know in ve
 
 It says naked. For we who are in this tent. Now I want you to pay attention. We're in the verse I want us to see. So he's saying we are in this house our bodies. What we want to do is not to lose our bodies. Rather we want to our bodies to be in a better state. Okay.
 
+## Being Clothed With Immortality
+
 So look at verse four. For we were in this tent grown being burdened not because we want to be unclothed. We don't want to be without our bodies. We don't want to be disembodied spirit beings. It says but further clothe. Okay. So further clothe out that immortality which is the present reality of our body is the present clothes or tents we are wearing over our spirit may be swallowed up by life.
 
 So immortality in life 2 711 is going to swallow up the present mortality that we have. So today we know that mortality is still the modus operandi of this world and it is not going to be removed by our walk in life. It is present until the time. Now remember 1 Corinthians 15 told us that this mortality is going to be swallowed up of life when the Lord comes.
+
+## Order of Resurrection and Corruption
 
 Verse 23 of 1 Corinthians 15. But each one in his own order Christ the first fruit afterward those who are Christ is coming. That's when this mortality will be swallowed up of life. So that means mortality is still operative. immortality is not yet operative in our world.
 

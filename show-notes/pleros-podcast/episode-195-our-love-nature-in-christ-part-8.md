@@ -8,6 +8,8 @@ type: solo
 
 # Our Love Nature in Christ (Part 8)
 
+## Our Love Nature in Christ (Part 8)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
 Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We continue our study on our love nature in Christ.
@@ -48,6 +50,8 @@ Same thing we see in Matthew 7:12 and then in
 
 Luke 10 the Lord explains this concept of the neighbor is just relational righteousness seeking life for others is not a particular defined neighbor now there's responsibility priority of responsibility towards those who are your own first Timothy 5:8 you have responsibility for yourself you have responsibility for your family you have responsibility for those of the household of faith there's variety of responsibility your spiritual family in the local church. Yet there must be relational righteousness, love towards neighborhood which is towards others generally showing up in all we do even in our natural assignments and natural pursuits. What we do, how we do it. So it's very important that we recognize that we have this love nature that is the fulfillment of the law.
 
+## Love Is Seeking Life for Others
+
 And what it means to walk in love is not just the feeling of love. Even though the words used for love are words about feeling in the Hebrew and the Greek, they're words about the way you feel, the compassion, the rush of emotion that you feel when we speak of when you want to seek life for other people, which is the way God has designed us. When we seek life for people, there's usually a sense of emotion that comes with it. That rush of emotion that comes with it is used to describe love.
 
 But love at its core is seeking life for others. Is the intention to seek life for others and the expression that does that. Now remember law follows the same process as righteousness in expression in practice where we said there is moral truth, moral intention, moral judgment or instruction, moral expression and moral outcome. Love follows the same process.
@@ -58,11 +62,15 @@ What you're doing is you're seeking life. Now that can be the norm where that's 
 
 Very important. We seek life for all users. So love is relational righteousness. What we've been doing is I've been looking at the expression of love.
 
+## Expressions of Love in Ephesians 4
+
 And we started out with Ephesians 4. Looking at the expressions of love across the text of scripture. Ephesians 4, we see Colossians. Then we go to 1 Corinthians 13.
 
 That takes quite some time on that. So in Ephesians chapter 4:24, Paul says, "And that you put on the new man which is created after God in righteousness and holiness of truth." We should put on new man. And look at the next thing. He says, "Therefore, put away lying.
 
 Let every man speak the truth with his neighbor, for we are members one of another." You could argue that's non relational righteousness. You could also argue it is relational righteousness. Verse 26, it says, "Be angry and do not sin. Do not let the sun go down on your wrath.
+
+## Righteous and Unrighteous Anger
 
 So anger can be righteous and can be unrighteous. That's why we see the wrath of God. Anger can be righteous and can be unrighteous. And usually when you see the wrath of God is preset anger, whatever God is angry about or displeased about to explain what the word anger or rot means is displeasure.
 
@@ -72,19 +80,27 @@ You could see someone being hurt seriously, unjustly, and you have no displeasur
 
 Now, any form of earth under that category of death, against furthering death, it ought to be a displeasure you already have. Now God's anger against death, against what is not of him, against what is not of life is eternal, is not reactive. Even though the reaction shows up at the instance of it happening, it's already set. That's how hungar to be for the believer.
 
+## Expressing Displeasure Rightly
+
 Also, what he will do in the instance of displeasure is set. We are not just supposed to be reactionary and just do anything impulsively at the moment. It should be what you know to do, how you're going to express that displeasure. There's a way you express the displeasure.
 
 So, you could be displeased already about something, but there's a way you should express the displeasure. In some other episode, probably we'll get into that about how we're expected to express displeasure biblically, particularly when we see forgiveness and reconciliation as part of love. He says, "Be angry and do not sin. Do not let the son go down with your wrath, nor give place to the devil.
 
+## Stealing and Corrupt Speech
+
 Let him that stole steal no more. rather let him labor working with his hands that which is good that you may have to give to him as a need. So on one hand you might think well don't steal his non relational righteousness but it's also relational you are hurting someone but on the non-reational side you are doing something that is not right. Verse 29 let no corrupt communication proceed out of your mouth but that which is necessary for edification.
 
-This is not using curse words of our language even though you can also include that because I mean it does not edify. It makes people lose light when you speak that way. But he's [snorts] speaking about words that don't build, corrupting words, injuring words. They shouldn't proceed out of our mouth, but that which imparts great enablement to the hearer, he strengthens people to act.
+This is not using curse words of our language even though you can also include that because I mean it does not edify. It makes people lose light when you speak that way. But he's speaking about words that don't build, corrupting words, injuring words. They shouldn't proceed out of our mouth, but that which imparts great enablement to the hearer, he strengthens people to act.
 
 He says, "Do not grieve the Holy Spirit of God by whom you were sealed for the day of redemption." So when we act in ways contrary to God, if you are born of God, you feel griefed on the inside. Your conscience should feel grief, remorseful. Let all bitterness, wrath, anger, clamor, and evil speaking be put away from you with all mal. So he's speaking against rage, all ungodly anger here.
+
+## Kindness and Walking in Love
 
 Be kind to one another, tendered, forgiving one another even as God in Christ forgive you. Then the next statement says, be imitators of God as their children. What does God do? He walks in love.
 
 walk in love as Christ has loved us, given himself for us as an offering, a sacrifice to God for a sweet smelling aroma. So he says to exemplify God and he uses the Lord Jesus Christ as an example there of course showing his divinity. That's the expression of love. Another text to show us the expression of love will be Colossians chapter 3.
+
+## Colossians 3 and Non-Relational Unrighteousness
 
 You will see Paul speak about relational and non-reational righteousness in Colossians 3 when he says in verse 5, "Put to death your members which are on earth." This is relative to spiritual growth, not your nature. Your nature already of God. Fornication, uncleanness, passion, evil desires, covetousness, which is idolatry. Greed, for example, might be non relational righteousness.
 
@@ -92,9 +108,13 @@ It might not be being greedy for someone's stuff. Is just being greedy. Excessiv
 
 That is unbreed desire. That is unrighteousness. It may not be relational but it's still unrighteousness. Now it says because of these things the wrath of God is coming upon the sons of disobedience in which you yourself once walked when you lived in them.
 
+## Conduct as Proof of Our Nature
+
 Now he's saying you once walked and he has to instruct them on it. He's trying to say that's not the way you are. And if you are kind of walking in it, you need to repent, fix up, get straight, get right, live right, or else there will be questions raised about your faith and the nature of God in you rightly. So then verse 8 it says you can't want to have assurance when you act in ways that contrary to the faith.
 
 You can't. It is expected that your conducts are proof and an assurance of the fact that you're saved. Now verse 8 says but now you yourselves are to put off all these anger, wroth, malice, blasphemy. Feel the language out of your mouth.
+
+## Putting Off the Old Man and Forgiving
 
 Do not lie to one another since you have put off the old man with his deeds and have put on the new who is renewed in knowledge according to the image of him that created him where there is neither Greek drew circumcised nor uncircumcised barbarian sealed and slave or free but Christ is all in all. Therefore, as elect of God, holy and beloved, put on tender mercies. You see, when he talks about holiness, he's still talking about relational righteousness. Tender mercies, kindness, humility, meekness, longsuffering, bearing one another, forgiving one another.
 

@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 16)
 
+## Fellowship: Our Status Before God (Part 16)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Recap of Our Status Before God
@@ -20,6 +22,8 @@ And then we have to be fixed so that we can come to him in a reconciled manner. 
 
 So now we are reconciled to him. We are no longer in a state where we our posture towards him isn't right. Okay. So fine that means we are saying what Christ has done has fixed us ontologically that is by our nature in our nature. What Christ has done has fixed us before God as judge.
 
+## Access Beyond Reconciliation
+
 And now he has fixed us relationally. We have peace with God. We are reconciled to God. But even more relationally he gives us access to him. We've seen that Romans 5:2 it says through him we have access by faith into this grace wherein we stand in the public glory of God.
 
 Then Ephesians chapter 2 and verse 18 it says for by for through him we have access by one spirit to the father to the father. Yeah. So recall that or remember that we've said that if we have access by one spirit it means our access is not by a card. Our access is not a legal thing. Access is again ontological that is is by birth.
@@ -28,13 +32,17 @@ The same way a child has immediate access to their parents as a function of birt
 
 But the use of fellowship particularly with respect to God in scripture for us was primarily ontological. We can now descend that that ontological fellowship would have an equivalent relational fellowship. If we are of his kind ontologically then relationally since he has given us access to interact to him to come to him then that fellowship ontologically extends to that. So we can freely use the word I have fellowship with the father in a relational way today knowing that we are talking about a fellowship that rests upon this ontological reality the fact that our nature has been changed. All right.
 
-And [snorts] our focus now in seeing this fellowship we have with God is okay Christ has given us access. Who did he give us access to? Pretty straightforward to God. Where did he give us access to? That's the part we need to examine.
+## Understanding Heaven as God's Dwelling
+
+And our focus now in seeing this fellowship we have with God is okay Christ has given us access. Who did he give us access to? Pretty straightforward to God. Where did he give us access to? That's the part we need to examine.
 
 There's the general consensus or understanding that we have that oh God is in heaven and it's not wrong at all to think that way because you see several text that say our father who art in heaven and the question really will be what heaven are they talking about because the ordinary understanding of heaven was natural. The first primary understanding of heaven is natural like the birds of heaven the stars of heaven. So there is now the use of heaven as old. A place that is beyond where the birds are is beyond to man ordinarily. Now today by function of all kinds of technology we have been able to crush the boundaries and distance between us and the heaven of the atmospheric and stellar heavens.
 
 But understand the standpoint of the biblical authors and audience. They are thinking of heaven as a place beyond. The very word itself is speaking to that an height somewhere beyond somewhere above, somewhere that influences what happens below such that there can be rain from heaven and the stars affect the times and seasons. So the above is affecting the below. That's the kind of idea they had about heaven.
 
 And so naturally they take that same thought in understanding the truth of the self-extend creator and say you know what he's in heaven. There's nobody that is more beyond than him that has control over everything because from his beyond place he made this world. And therefore the thought heaven is my throne. The earth is my foottool. You would say which heaven there is self-existence state the highest heaven you might want to say.
+
+## Isaiah 66 and Matthew 5 on Heaven
 
 And that same thought is affirmed by the Lord Jesus. So Isaiah says Isaiah 66:1 the Lord Jesus affirms it. U Matthew chapter 5:34 if I'm correct. And then let's quickly check. And then Acts 7 as well uses submits the same thing in Matthew chapter 5 and verse 34.
 
@@ -60,13 +68,17 @@ Praise him in the heights. Praise him all his angels. Praise him all his host." 
 
 It says, "Praise him son and moon. Praise him you stars of light. All this pointing to angels. Praise him you heavens of heavens and you waters above the heavens. So they can also be described as waters above the heavens.
 
+## Heaven Overlapping the Earth
+
 All right. So there's that sphere that we are spoken of and from just from Jacob's vision we see that that sphere is extremely connected to the earth interacts with the earth a lot. He says there's a ladder connecting it you know there's an interaction angels ascending descending etc. But now these are angels of God, angels of light and with Jacob they are interacting with that world. The Lord Jesus made a reference to this John 1:51 which is to say that of course is the is the first person completely exemplifying what God intended being God himself become man to exemplify what the new creation would look like in his humanity that is and he says after this you see the angels ascending and descending upon the son of man.
 
-So the way they are supposed to have the activities on the earth is via you know the vessel of man. [snorts] and also we can see the way what's it called angels in darkness if you want to put it that way the devil and his courts have their activities also via man. One of text that makes this clear Ephesians 6:12 it says we do not wrestle against flesh and blood because when they were seeing what was happening via people they were assuming it was just those people but he was telling them there was something behind the scenes. So via the vessel of man we are seeing the activities of even the angels of darkness. We don't wrestle against flesh and blood but against principalities, powers, the rulers of the darkness of this world and spiritual wickedness in the heavenly.
+So the way they are supposed to have the activities on the earth is via you know the vessel of man. and also we can see the way what's it called angels in darkness if you want to put it that way the devil and his courts have their activities also via man. One of text that makes this clear Ephesians 6:12 it says we do not wrestle against flesh and blood because when they were seeing what was happening via people they were assuming it was just those people but he was telling them there was something behind the scenes. So via the vessel of man we are seeing the activities of even the angels of darkness. We don't wrestle against flesh and blood but against principalities, powers, the rulers of the darkness of this world and spiritual wickedness in the heavenly.
 
-So there are people in the heavenly the spiritual world overlapping the natural that have an effect in the natural as well. So there is that heaven as a created space overlapping the natural space and it's a very important detail. So how do we think of this fourth heaven right please this doesn't count for what is called third heaven in scripture it's just within our own taxonomy our own way of explaining heaven so [snorts] this fourth heaven is to be seen that is this created heaven the heaven god made that overlaps the natural is anywhere there is a natural world we can take it that there's a spiritual world overlapping the same for example a man goes to the to space or is in the international space station for months and they believers there. If there are men there, there are men that can have spiritual activity going on there. They can communicate with God.
+So there are people in the heavenly the spiritual world overlapping the natural that have an effect in the natural as well. So there is that heaven as a created space overlapping the natural space and it's a very important detail. So how do we think of this fourth heaven right please this doesn't count for what is called third heaven in scripture it's just within our own taxonomy our own way of explaining heaven so this fourth heaven is to be seen that is this created heaven the heaven god made that overlaps the natural is anywhere there is a natural world we can take it that there's a spiritual world overlapping the same for example a man goes to the to space or is in the international space station for months and they believers there. If there are men there, there are men that can have spiritual activity going on there. They can communicate with God.
 
 The father and the son make their own with them. But also there are men that are not of faith. Then activities of darkness can also happen there as well. So wherever there is a natural world, it is over overlapped by spiritual world. Which means any place there's a natural world, spiritual activity can happen there as well.
+
+## Boundaries in the Spiritual World
 
 Now we don't have the full understanding of how this heavenly world is. And we don't know that they are boundaries. So if we ask the question when do where do people go in he when we say they go to heaven where they die or even in this heavenly world where there's wickedness people go to a we don't have the full details of the exact where and there's a real where because if you read the account the lord gave us in Luke 16 there's a real where there's a sense of Lazarus being carried into Abraham's bosom. There's another sense of the rich man being in torment in Hades and there are boundaries in that world. He said there's a great gulf fixed between us.
 

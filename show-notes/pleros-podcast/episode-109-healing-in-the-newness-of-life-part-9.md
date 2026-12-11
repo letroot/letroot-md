@@ -8,6 +8,8 @@ type: solo
 
 # Healing in the Newness of Life (Part 9)
 
+## Healing in the Newness of Life (Part 9)
+
 Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
 Let's get right into it. &gt;&gt; Welcome back to the Plus podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking this time around at the healing and the newness of life.
@@ -17,7 +19,7 @@ We're continuing, you know, on our study and we have seen that what we are meant
 We are starting with healing because of his primary you know the way it relates with all of us as human beings in a very primary way. We all we all need healing you know we all need to walk in healing and walk in health. And it's also you know because of how relatable it is we can use it to explain other things. So that's why we are starting from here.
 
 
-## Topic: Cannot
+## Recap of What Is Available to Our Body
 
 
 Now what we saw about the newness of life is that all the realities of the life God intended for man at the beginning which will be fully affected at the end is available to us right now except immortality of our body and incorruption of matter. All the realities, all the realities, all the realities of the life God intended for man at the beginning which would be fully affected at the end is available to us right now except for the immortality of our body and the incorruption of matter. We have done study on that in earlier episodes. So if that's the case that our body cannot have immortality until the coming of the lord as scripture says and matter cannot have incorruption until the coming of the lord what then is available to our body also what is available to us relative to matter relative to the cosmos now we are focusing on our body first so we saw how immortality will beffected in us we concluded that it's going to happen by the spirit Romans 8:11 you know 2 Corinthians 5:4 and verse life is going to happen by the spirit, by the power of the spirit.
@@ -31,7 +33,7 @@ Very important. So if the kingdom has come onto us, there will be healing. When 
 All right? I mean, we could go on and on about that. The fact that the same spirit that effects immortality, the same spirit is clearly from scripture said to effect healing. Such as there's Acts 10:38, how God anointed Jesus Christ of Nazareth with the Holy Ghost and with power.
 
 
-## Topic: Ching
+## Gifts of Healing in 1 Corinthians 12
 
 
 That is the power of that spirit. He went about doing good and healing all that were oppressed of the devil. Now another important text I mentioned by the way I don't think I've dwelt on it well enough is 1 Corinthians chapter 12 talking about the gifts of the spirit talking about the gifts of healing. Ching with that text like I did mention in an earlier episode is people try to make the availability of healing discretionary.
@@ -45,7 +47,7 @@ So you know words of knowledge will sort of be discretionary. There's not every 
 But that qualification of healing seems to move it away from discretionary to settled available given for our receiving. Now that said, let's just get back to what we're looking at. So healing is affected by the spirit the same way immortality and incorruption will be affected by the spirit at the lord's coming. Now in the last episode we began to see I think we first clarified that redemption makes available healing.
 
 
-## Topic: Episode
+## Natural Healing as Man's Responsibility
 
 
 It has not affected it affecting it is our own responsibility. How we are to affect it is what we're going to begin to see probably from the later part of this episode. But presently we want to settle this issue of the place of natural healing. And I know we did that from the last episode and we said that natural healing is a responsibility put on man.
@@ -59,7 +61,7 @@ And that is not anti- good by any means. You know, there are people who like to 
 You know, that's not just proper thinking. The natural world is God's world. It's been messed up by sin and death. But I mean there is good in it in its corrupt state that should be announced for good.
 
 
-## Topic: Supernatural
+## Supernatural Healing's Primary Role as Defense
 
 
 All right? And so you must have that mindset to embrace it. Now I said but we're talking about supernatural. Supernatural is primarily meant to play the role of defense.
@@ -73,7 +75,7 @@ The realities that God makes available written in the Old Testament text are rea
 So when we see the realities available in God or in his life, we shouldn't shy away from them even if they are so written in the Old Testament text. Now in Exodus 15:26, the Lord is recorded as speaking by Moses or by the author. It says in verse 26, "If you diligently heed the voice of the Lord your God and do what is right in his sight, give yes to his commandments and keep all his statutes, I will put none of this disease on you." Now, for one reading it through the lens of the New Testament of faith, keeping the commandments is faith in redemption. All right?
 
 
-## Topic: Promises
+## Keeping the Commandments and the Promises
 
 
 And of course, faith in redemption leads to keeping the commandment of love as an ongoing reality. Now, think about it. If you have to keep the commandments, you have to use your entire lifetime to prove that you have kept the commandments even if it's love. Then the promises availing you will then not be able to avail you at all in this lifetime.
@@ -81,6 +83,8 @@ And of course, faith in redemption leads to keeping the commandment of love as a
 Which will mean the problem is you misread or misunderstood what they meant by keeping the commandment which they expect its faith that has the subsequent effect of your walk in love. But we are not getting into that. We'll talk about the system of the law some later time. So here he says if you keep the commandment which I encourage you to read as faith that has the effect of love.
 
 He says I will put none I will put now that's a defense none of the diseases on you which I have brought on the Egyptians for I am the Lord who heals you. So we see the idea of healing as a defense. Healing as humility you could also say and as a promise reality available in the life of God. All right.
+
+## Healing as a Response
 
 So, but healing could be a response. There could be something gone wrong and healing can be a response. You know, Psalm 103 and verse 3 and 4. Psalm 103 and verse 3 it says, "Who forgives all your iniquities, who heals all your diseases, who redeems your life from destruction, which is a matter of preservat, Psalm 103 and verse 3 and 4. Psalm 103 and verse 3, it says, "Who forgives all your iniquities, who heals all your diseases, who redeems your life from destruction, which is a matter of preservation, something we'll see later, and crowns you with loving kindness and tender mercies."
 
@@ -165,9 +169,13 @@ Now I said, but we're talking about supernatural. Supernatural is primarily mean
 
 I could say a joint response because we could also have a natural response when there is sickness and disease. So there is the defense as the default state of our walk. We are walking in healing and health as a defense against sickness and disease which is the mindset in Exodus 15 and verse 26. Let me quickly go there.
 
+## Exodus 15 and Old Testament Promises
+
 Exodus 15 and verse 26. The realities that God makes available written in the Old Testament text are really not far different from the things available in the New Testament text. What's different is sometimes the system by which it is available to them. While sometimes people just walk in it as a matter of faith in the New Testament or those who have that mindset, we find that often the system of the law will make people walk in it as a matter of maybe some qualification or the other, some relationship covenantally maintained, or sometimes some demands met, obedience met, etc.
 
 Some of those things might be mirroring faith, but maybe do not exactly capture it. So when we see the realities available in God or in His life, we shouldn't shy away from them even if they are so written in the Old Testament text. Now in Exodus 15:26, the Lord is recorded as speaking by Moses or by the author. It says in verse 26, "If you diligently heed the voice of the Lord your God and do what is right in His sight, give ear to His commandments and keep all His statutes, I will put none of this disease on you."
+
+## Keeping the Commandments by Faith
 
 Now, for one reading it through the lens of the New Testament of faith, keeping the commandments is faith in redemption. All right? And of course, faith in redemption leads to keeping the commandment of love as an ongoing reality. Now, think about it. If you have to keep the commandments, you have to use your entire lifetime to prove that you have kept the commandments, even if it's love.
 

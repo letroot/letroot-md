@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 4)
 
+## Authority: Our Status Over Darkness (Part 4)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome Back and Recap
@@ -26,11 +28,15 @@ In him was life. Talking about in Christ was life and the life was the light of 
 
 All right. So we're seeing here that darkness and death are equated. So when Romans 6 is telling us about walking in newness of life, he's talking about the newness of his light. When he's speaking about death as the precursor to life to the life that we now have to new life that we have, he's speaking about darkness as the condition we were in for which we now have this new life. Now the reason why the word darkness is important is because when darkness is spoken of it opens us up into the different realities at play in that darkness.
 
+## Death Versus Darkness in Scripture
+
 Usually when death is spoken of the authors tend to stick with just the ontological state of things that there is death in the world. There's corruption in matter and so on and so forth. Here and there you might see personalities of death mentioned like the devil and the squads as we saw in Hebrews chapter 2:14 in the last episode. but more with darkness. Darkness is pictured as this domain and world with personalities in it with actions happening therein that we are supposed to explore.
 
 And so in Colossians chapter 1 and in verse 13, Paul says he has delivered us from the power or the authority of darkness and conveyed us into the kingdom of the son of his love. So now we are starting to see that there's a status we have with respect to darkness. There's a status we have with respect to God is our creator. Right? So if there's any entity we have a status with is God that is we could have we can imagine a world in which we have no status with respect to darkness but we have respect to God now but because he's creator right so there's a status we have with respect to God is creator we there's a status we have with respect to him under sin and that we now have in righteousness also because man has sinned and there is now the reign of sin and death.
 
 There's a status we have with respect to darkness. So he has delivered us from the power of darkness and has conveyed us into the kingdom of the son of his love. You know we have redemption through his blood, the forgiveness of sin. So via redemption having born the consequences of sin, death and darkness, he has now legitimately moved us out of his reign into life into light into his kingdom. So at this point we have to ask you know what is darkness all about?
+
+## Bondage to Darkness and Freedom
 
 You know we have had this status of being in bondage to darkness. Now we have this status of being delivered or free from darkness. And we are now going further to say we have a status of having authority over darkness. We are going to get to that. So what is entailed in this reality of darkness?
 
@@ -54,11 +60,15 @@ You are now light in the Lord. Okay. So we see this picture given unto us about 
 
 Go to that 1 Corinthians and chapter 10. 1 Corinthians and 10. And we're going to see in this text that 1 Corinthians chapter 10, we see Paul here talk about having fellowship with demons. 1 Corinthians chapter 10. And he says this from the standpoint of being involved in their worship.
 
+## Feasting With Unbelievers
+
 All right. So he has said there's no big deal. you could go, you know, to feast with people that are not believers because there were people that were making a force of, you know, not relating with people that are not believers in Christ. And he was like, hey, you could go eat with them. You could go fish with them.
 
 You shouldn't make a force about it, right? He says maybe if there are people around for the sake of their conscience, you may not want to do that. Who would be bothered about that? You may not want to do that. But there's no problem with that.
 
 But he was warning about the possibility of those who are involved in their worship who might think what he's saying is that you can engage in their worship and not just that you can celebrate with them. And so he warns them against that thought or against that you know against that conduct and he tells them in 1 Corinthians 10 and verse 18 observe Israel after the flesh are not those who eat the sacrifices partakers of the altar. What am I saying then that an idol is anything or what is offered to an idol is anything? He says no that's the point he's making. That's a rhetorical question.
+
+## Sacrifices to Demons
 
 So he says, "Rather that the things which the Gentiles sacrifice, they sacrifice to demons and not to God. And I do not want you to have fellowship with demons. You cannot drink of the cup of the Lord and the cup of demons. You cannot be a particle of the Lord's table and table of demons." So he's saying there's a real interaction with spiritual beings on the side of darkness when they are engaging in their worship. Just like if you are praying and fellowshipping with the father, relational fellowship, you are really relating and fellowshipping with the father.
 
@@ -74,7 +84,7 @@ We must also be aware that when we speak of the devil as a personality under dar
 
 So he's mentioning multiple personalities, multiple persons as being involved in the management of darkness. There is the ontological reality of darkness and their personalities. They are persons that are involved in the management in the rulership in the leadership of darkness. So he speaks about the rulers of the darkness of this age spiritual wickedness in heavenly places and we are supposed to wrestle against them.
 
-In Ephesians [snorts] chapter 2 and verse 1 and 2:2, he said, "You were dead in trespasses and sins. This is your nature in which you once walked according to the course of the of this world." So you're walking in that nature according to the course of this world, you know. So that nature in you, you're dead in trespass and sins as an external influence. You're walking according to the influence that is in this world. Then it shows you where that influence is from according to the prince of the power of the air.
+In Ephesians chapter 2 and verse 1 and 2:2, he said, "You were dead in trespasses and sins. This is your nature in which you once walked according to the course of the of this world." So you're walking in that nature according to the course of this world, you know. So that nature in you, you're dead in trespass and sins as an external influence. You're walking according to the influence that is in this world. Then it shows you where that influence is from according to the prince of the power of the air.
 
 So the influence of this darkness is managed by these persons. The spirit that now works in the sons of disobedience. So you won't be wrong to say oh people walk in sin in moral works of darkness because of the nature of darkness. And you won't be wrong to say people walk in sin or in moral works of darkness because of the persons, the leaders, the rulers in darkness because of their managed influence of things that are happening in darkness.
 

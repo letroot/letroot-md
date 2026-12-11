@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 12)
 
+## Authority: Our Status Over Darkness (Part 12)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome Back and Recap
@@ -23,6 +25,8 @@ Romans 5:12 being one example. But then we see that when the man rejects God's p
 We saw texts like Hebrews and chapter 2:14 to 15 speak about this. There are other texts we could look at like Luke 4 as a possible illusion to that you know the devil having that authority. Then there's Colossians 2 where we saw that he has been disarmed. He has lost his right because the Lord Jesus has borne the consequences of sin dead and darkness. He has lost his right to act but not the power but the right to act.
 
 So he has been the sand of his right to hurt people to do damage to people and we must be aware of this. So I haven't seen this. We're concerned with the effects of darkness and we gave seven of them. The first effect of darkness is the effects it has in the fundamental salvific beliefs that people hold. The second effect it has is in the spiritual nature of man and angels as well.
+
+## Darkness in Nature and Supernatural Works
 
 Then the physical nature is also affected by dead and darkness. Then we saw the effect of darkness in the most fundamental effect the worst rather effect of darkness the strongest effect of darkness in the world view or belief system that we hold. This is the place where the major work of the enemy is seen. If his work is deception this is where he wants to influence and affect people. Then we saw the darkness in character works of darkness.
 
@@ -50,6 +54,8 @@ This is sad but this is true that there are people like that. Don't you see it a
 
 the kind of things people can allow themselves to be put through. But yes, it happens, right? So it says they are tossed to and fro by every wind of doctrine, by the trickery of men and calling crapness of deceitful plotting. Okay? So there are people who are speaking for the enemy.
 
+## Falsehood Upheld Despite Weak Points
+
 They are upholding falsehood. Now sometimes it amazes you. You could see someone talking about a world view. And now this not to say that every world view may not have their own strong case. I mean almost every worldview can make a strong case even if you can show where they fail.
 
 But there are some people that will speak about the world view so terribly so weakly like their points are so weak and yet you see people deceived by it. You feel so sad like and you can't you read through what this person said is not it's not working. But they are children easily tossed by every wind of doctrine. And it ought to grieve us and make us more serious about shining the light so that particularly most successible people are not affected and damaged by the errors that people put out there. We cannot afford to be careful when darkness is not that means when I say to be careful now we should we should be cautious.
@@ -57,6 +63,8 @@ But there are some people that will speak about the world view so terribly so we
 We cannot afford to be secondguessing ourselves all the time when darkness is not holding back in putting out falsehood. Right? The devil is so busy churning out all sort of things and you can sometimes find at least whatever degree of light you have. It might help somebody. Put it out Yeah.
 
 Put it out there. Things that are coming from darkness are far worse, far less refined, far less thought out. So if it's going to help someone, you got to put it out there to help someone from being damaged. But let's leave that. So we see here for sure there's deception.
+
+## The Church Growing Us Past Deception
 
 And he's saying the work of the church is to grow us into that place that we can no longer be affected by deception. So there's a state people can be in that they can yet easily be affected by deception. Second Thessalonians chapter 2, we've seen this text a couple times in this teaching. In second chapter 2, he speaks about the mystery of lawlessness that is already at work, which we know is the working of sin and darkness and death. So he says, "For the mystery of lawlessness is already at work.
 
@@ -78,15 +86,21 @@ So, deception is the major work of the enemy. And for some people, this deceptio
 
 Once you go that route, you are soon going to land in oppression. Now you're soon going to land in bondage because you are going to be unable to speak to evil to be able to spell out what is right and what is wrong. societies that go like that eventually, you know, in that kind of liberal mode of doing things, the specific kind of mode I'm talking about liberal, nothing wrong in itself, u usually end up in bondage, the unthinkable kind of things that that would follow like no love of truth to be present anymore and you see people doing the craziest things that you never have imagined could be done, Right now in 2 Corinthians chapter 10 and that's one kind of stronghold. Then we see another kind of stronghold. Those who exaggerate the workings of the enemy.
 
+## Fear Versus Authority
+
 Sometimes even when what they are saying is true, they are doing more to put fear in people than help them walk in authority. It's as though it just helps them feel maybe adds to their relevance or helps them to be needed and is not helpful for the faith at all because every believer ought to recognize the authority that they have and walk in it. So before we get into 2 Corinthians 10, it's important to mention that when we speak about freedom from darkness, freedom from darkness is a different package from authority over darkness. That we have been freed from darkness is that darkness has lost his right, his authority. His power is still present but it has lost his right.
 
 And we are now given we were given authority over the power of darkness. Even though the authority of darkness has been taken away. So freedom of darkness from darkness doesn't mean you have nothing to do. No, you do. It just means now your salvific beliefs are right and also your spiritual nature is right.
 
 Then eventually your physical nature will be fixed. But then your worldview needs to be addressed. Your mind needs to be addressed so that it can have an effect on your character. So that it can have an effect on your walk in the supernatural. so that you can take authority over the devil and his cause when they are found acting you know in the lives of people or anywhere.
 
+## Freedom Does Not Remove Responsibility
+
 Freedom from darkness does not ex exempt you from authority over darkness and this is a mistake people can make particularly when they accept the right of the new creation. They might speak about their freedom from darkness but fail to be involved in actively taking authority over darkness. No. No, no, no, no, no, no, no. Freedom from darkness does not exempt you from authority over darkness.
 
 You now have to take authority over darkness. Sin shall not reign in your mortal body. He says Romans 6:12. Therefore, do not le your mortal body that you obey in his laws. We have to stand our ground.
+
+## Renewing the Mind
 
 That means we now have to renew our mind. We have to affirm what is true about us and walk in the life and light that we have. So 2 Corinthians will show us the kind of work we have to do. 2 Corinthians 10:3 for we do not walk for though walk in the flesh flesh here is the natural not not the conduct not the nature of sin we do not war after the flesh for the weapons of our warfare are not canal but and he spoke about the old weapon the old armor the word weapon here opon and the old armor is just from the word pass and oplon panopia so the old armor is seen in Ephesians 6 so the weapons are not limitless where we now start talking about oh tons of weapons no they are very specific we see them in Ephesians And we can sum them up as the as all of God's word, you know, is what we use to combat the falsehood, the deception with the element, all of God's word in all it lights. So the weapons of our warfare are not cannal but mighty in God for pulling down stronghold casting down arguments.
 

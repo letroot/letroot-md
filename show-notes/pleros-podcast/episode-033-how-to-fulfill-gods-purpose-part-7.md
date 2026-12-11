@@ -8,6 +8,8 @@ type: solo
 
 # How to Fulfill God's Purpose (Part 7)
 
+## How to Fulfill God's Purpose (Part 7)
+
 Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 Welcome to another episode of the Plus podcast where I'm still feeding you your daily dose of God's word, helping you to fulfill God's purpose. Today we are looking at how to fulfill God's purpose. You recall that we have already seen the reality of God's purpose and the pursuit or the journey of that purpose. We've seen that God's purpose for our life is sonship, which means to be God's child and to be God's heir.

@@ -7,9 +7,13 @@ url: https://www.youtube.com/watch?v=t3xGFKpLCEI
 
 # Favour in the Newness of Life (Part 18)
 
-Welcome to Plural's Podcast. You are about to be blessed [music] by the teaching ministry of Pastor Akim. It is going to be an enlightening [music] time in God's word, renewing your mind and transforming your life to fulfill [music] God's purpose. We pray for you that you are established in all the truths of God's word [music] taught to be.
+## Favour in the Newness of Life (Part 18)
+
+Welcome to Plural's Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
 
 Let's get right into it. &gt;&gt; Welcome back to the Plural's Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We intend to conclude our study on favor in the nowness of life in this particular episode.
+
+## Favour in Jesus and the Church
 
 We've come a long way in this study. We've seen that there is such a thing as favor. It's right from the person of the Lord Jesus, from the church, as well as from the people of Israel. In the case of the Lord Jesus, it was said in Luke chapter 2:52 that he increased in wisdom and stature, as well as in favor with God and with men.
 
@@ -19,15 +23,21 @@ In the case of the church in Acts 2:47, it said that they are they were praising
 
 Of course, the word it's a bit open when it said they had favor with all the people, but the immediate reference points in that direction. In the case of Israel, when they mentioned that they had favor, you will see that it caused the Egyptians to grant them good things, to be good to us them. Now, the question to ask is, how does this favor work? How does it operate?
 
-And we've seen that this favor works operates in two ways. First, by the spirit of God in an ordinary man, and second, by the ministry of angels. Now, in the case of the spirit of God, when we are growing and walking in the spirit, it increases our attractiveness or the attractiveness of our persona and character. It increases [snorts] our attractiveness.
+## How Favour Works by the Spirit
+
+And we've seen that this favor works operates in two ways. First, by the spirit of God in an ordinary man, and second, by the ministry of angels. Now, in the case of the spirit of God, when we are growing and walking in the spirit, it increases our attractiveness or the attractiveness of our persona and character. It increases our attractiveness.
 
 Also, it increases our distinctiveness and effectiveness in our work. If a man is diligent in what he does, even in natural, something will be distinct and effective about him. But in the spiritual, there's usually grace for our part where it will just show this person is called for this. He has the grace for this thing and something is distinct and effective about the person in that regard.
 
 Like they saw about Paul, all right? Last thing we see, apart from attractiveness and distinctiveness plus effectiveness, is the leading of the spirit aids favor. You can be led by God to lead to a favorable or successful outcome. We saw the example of Jacob in the last episode in that regard, even Isaac as well.
 
+## Romans 8:28 and Angelic Orchestration
+
 Now, favor can also work by the ministry of angels. They'll go before us, going before us, orchestrating events. And I said the text Romans 8:28 can be seen as an exhaustive description of God's favor. That is, the entire working of God throughout this age is described in that text as all things work together for good to those who love God, to those who are called according to his purpose.
 
 Now, the specific good in that text was the glorification of our body or the incorruption of the cosmos at the end. That is, everything is working together for the fulfillment of God's plan in this age. That's the overall picture. But that means that there's there are these sub pictures that includes your life, my life, you know, the life of the people of faith where it's all working together, our own part plays, yet, it the church as a whole where we fulfill the mission that the Lord has given us leading to the eventual consummation of his plan where there is the glorification of our body and then the incorruption of the cosmos.
+
+## Favour and Natural Welfare
 
 Now, we're going to leave all of that and go back to where we are. Presently, we are looking at the different examples of the working of God's favor. Recall that we have seen how favor interacts with things like finances, money, wealth, prosperity, natural welfare, provision. And we have explained that the direct instruction of God's word is we are to be productive alongside the working of his favor for our natural well-being.
 
@@ -39,11 +49,15 @@ You have to be productive for your natural well-being. That one is scriptural. 2
 
 " You should expect God's favor for that and you should be productive for that. Now, you can choose to go beyond that or it can so happen that you get beyond that. That's also fine. But that's clear on when it comes to our finances?
 
+## Financial Prudence and Stewardship
+
 Let me just add There's a lot of instruction and correction and rebuke and guidance in God's word about financial prudence, management, or stewardship. So, beyond just being productive, we are told to use our resources in a godly way, which means you have your priority of how you use finances. You cover your needs like feeding, accommodation, those kind of needs, transportation, all those type of things. You give to the church.
 
 You plan for the future, investment, savings. Those are scriptural things in God's word. You see texts in Proverbs that even talk about that. Just general wisdom.
 
 In fact, the Lord rebuked someone in a parable, even though it's talking about something spiritual, for hiding money that could have been kept in a bank for interest. I mean, he's saying that there's a way you can be prudent common sensically that should also tell you about how to be prudent with your life, with your time, and so on. With the gift things that you have of God. And it's on that premise that I think we should note there's the place for prudence, for management, that God's word endorses, presupposes, you know, as well.
+
+## Enjoying Our Resources
 
 And let me just add this one as well. The Bible supports, endorses, in fact, encourages enjoying your resources. So, if you have been financially productive, financially prudent, you have all the right to enjoy your resources. God is the one who made pleasure.
 
@@ -55,11 +69,15 @@ Enjoy is scriptural. It is biblical. You have the right to enjoy your wealth. It
 
 That's what you should do when you have been a faithful financial steward. You've been productive and you have been prudent. That said, we want to go back to looking at areas where the favor of God works. We saw the favor of God works for humanity's fulfillment of God's purpose and plan in Genesis 3:24, which we said is still related to Exodus 23:20 as well.
 
+## Recap of Favour Examples
+
 We saw the case of Noah Genesis 6. We saw Hagar and her son Ishmael Genesis 16 and Genesis 21. We saw Abraham being hospitable to those three men, turns out to be angels Genesis 18 and 19. We saw Isaac being led by the spirit Genesis 26.
 
 Jacob was productive and had the blessing of God upon him. So that Laban took note of the same Genesis 30 and 31. He was led by the spirit to an angel who spoke to him, you know, guiding what he did. We saw Genesis chapter 39, the case of Jacob, and he was working in favor of the Lord.
 
 We saw Genesis chapter 48. Sorry, I meant mention this statement and that's Joseph, not Jacob. He was He was a prosperous man everywhere he was, even when he was a slave, when he was in prison, and eventually Acts 7:10 says he had favor before Pharaoh. We saw Genesis chapter 48, Jacob mentioning that the Lord has fed me all my days long till this day.
+
+## Giving God Credit for Prosperity
 
 And I said that should be how we speak as believers. We should give credit to God for our natural well-being, our natural welfare, our prosperity, our wealth. We should give credit to God that we even exist, that we have the ability to do what we do, that we have a spirit to be diligent, disciplined, effective in what we do, that we have his orchestrations supernaturally aiding what we do. We should have that testimony.
 
@@ -67,9 +85,13 @@ Deuteronomy 8 also shows that it says you should remember is the Lord who gives 
 
 We must give credit to God for that. It is God who gives you gives me a sense in Christ the power to get wealth. It is God who is good to the just and the unjust, allows his sun and his rain to shine on them naturally and we can also argue or induce spiritually. That said, we see favor mentioned with the Israelites Exodus 3:21.
 
+## Favour in Israel, Ruth, and Samuel
+
 It said I'll grant them favor before in the sight of the Egyptians. Exodus 11:3 and Exodus 12:36. In the book of Ruth, we also see God's orchestration at work. I'm not going to go into all those details.
 
 I'm actually trying to jump through some of them. In 1 Samuel chapter 2:26, it was said that Samuel grew and he had favor with God and men. 1 Samuel 2:26. So, very similar to the case of the Lord Jesus.
+
+## David's Favour in 1 Samuel 18
 
 I may just take some time to show us his 1 Samuel 18:5, 14, 15 and 30. Consistently in this text was talking about David. 1 Samuel 18 and verse 5, 14, 15 and 30. And he mentioned that David behaved wisely.
 
@@ -81,6 +103,8 @@ In verse 14, "And David behaved wisely in all his ways, and the Lord was with hi
 
 And because he went out and came in before them. Then also in verse 30, it is written again, "The princes of the Philistines went out to war, and so it was that whenever they went out that David behaved more wisely than all the servants of Saul, so that his name became highly esteemed. " So, we can see when you are walking in the spirit, you are walking in wisdom. It affects your personal character such a way that you enjoy God's favor amongst men.
 
+## Favour in Psalms and Proverbs
+
 Very important. We see in the book of Psalms and Proverbs a number of references to the favor of God. We see in the book of Psalms and Proverbs a number of references to the favor of God. I think the first one is Psalm 5 and I think it's the last verse.
 
 Psalm chapter 5. In verse 12, it says, "For you, oh Lord, will bless the righteous, and with favor you will surround him like or as a shield. " So, favor surrounds us like a shield. It's something God has given to us in the newness of life.
@@ -91,9 +115,13 @@ We see it also in Psalm 30 and verse Psalm 30 and verse 5. Let's go into run thr
 
 It says, "God is greatly to be feared in the assembly. " 17, sorry, not 7. "For you are the glory of their strength and in your favor our horn is exalted. All right, so let me wrap up here.
 
+## How We Walk in Favour
+
 We see very well established the truth of favor in scripture. We see how it happens by the spirit and by the ministry of angels. The real question we have is how do we walk in this favor that we have in this new life? How do we walk in this favor we have in this new life that we have in Christ?
 
 The answer is simple. By faith, by prayer, and by walking in the spirit. Now, by faith when we are growing spiritually, we are procuring or attracting favor as Proverbs 11:27 says. By faith, so when you are growing spiritually, you are doing that.
+
+## Believing Directly for Favour
 
 But we can also be in faith for supernatural favor itself. So we can be in faith for supernatural favor itself that God's favor works for us meeting needs because provision needs to be met it's under the purview of what we call in favor or now. So God's power working to meet our needs, to arrange our steps, to orchestrate events is part and parcel of God's favor. When Abraham says, "The angel of the Lord will go before you and you'll find a woman.
 
@@ -106,6 +134,8 @@ My steps are arranged. Events are orchestrated in my favor to fulfill God's purp
 You can cast your cares. "Lord, Lord, I trust you about these needs and burdens. " That's trusting God's favor. Because when you trust God for your needs, the way it's going to work out is by his favor.
 
 Either by your own productivity being aided supernaturally or the generosity of men being stirred towards you, events happening in your favor, etc. There is such a thing as the favor of God. It is scriptural and seen over and again. Don't speak against it.
+
+## Favour Across All Areas of Life
 
 You can credit all of your life to God's favor. You won't be wrong as long as you understand what it means because God's favor includes your walk in spirit, your walk in love, your walk in diligence, your walk in decency. We must understand God's favor includes our generosity. So, when we see people in need by external circumstances, we know that it should compel our generosity towards them.
 
@@ -121,6 +151,6 @@ I hope it's clear. I hope you understand the truth of it, the boundaries of it. 
 
 It's rather working with how God has instructed us to work in this world across all areas of our lives. On that note, God bless you. Thank you. Fulfill God's purpose and see you on the next one.
 
-&gt;&gt; We trust you were blessed by today's [music] episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit [music] pleroma. org.
+&gt;&gt; We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma. org.
 
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst [music] on our website, don't forget to join the pleroma community channel on WhatsApp. And follow us on all our social media handles &gt;&gt; [music] &gt;&gt; at pleroma_org. Now, stay blessed and keep walking in [music] his purpose.
+You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp. And follow us on all our social media handles &gt;&gt; &gt;&gt; at pleroma_org. Now, stay blessed and keep walking in his purpose.

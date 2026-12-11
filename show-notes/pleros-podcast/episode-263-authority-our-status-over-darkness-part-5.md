@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 5)
 
+## Authority: Our Status Over Darkness (Part 5)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome Back and Recap
@@ -68,6 +70,8 @@ Genesis 1, which the reason he's doing that is like a premise that what we have 
 
 So in the work of redemption accomplished in Christ Jesus, he has caused light to shine in our hearts. And by the knowledge of that, that's how the light shines in our heart. Redemption already has brought in light out of darkness, which is the resurrection, life out of death. And now by the knowledge of that work that Christ has done by the knowledge of the glory of God in the face of Jesus or in the person of Jesus, now light shines in our own heart. The message of his resurrection, that message shines light in our hearts.
 
+## Darkness Traced to Rejecting God
+
 So again the first proof of darkness is in beliefs. So there's the reality of darkness in the world is the same thing as talking about death. Remember we saw that in Matthew and chapter 4 and verse 16 as well as Luke 1:79 where Isaiah is coded or referenced and it speaks about those dwelling in the regions of darkness or abiding under the shadow of death. So you're seeing darkness and death being used together. The regions of darkness is called the shadow, the dark places of death.
 
 And it's all being traced back to an origin accounts that man has rejected God's truth, purpose, and nature, plunging humanity and creation into death and darkness. And the first sign of that death and darkness is contrary beliefs. Man refusing God's truth and purpose at the beginning. That's the first sign of darkness. Now the second proof of darkness in our world is contrary character, contrary morality.
@@ -76,11 +80,15 @@ So if someone asks, are we in a world where there is darkness? Now I know we lik
 
 Then when you see certain things that are contrary to life which you should take as contrary to good as we explained under the teaching righteousness where we saw the truth of morality. If you hold a completely naturalist view, it means if you see someone who is a terrorist, you see someone who is a murderer, someone who is a serial killer, someone who demonizes people and all those type of things, you will say this is not necessarily bad nor good. It's just someone acting as he feels like doing and that will be absolutely absorbed. When we see certain conducts, character, certain ways of acting, immoral ways of acting is a proof of darkness reigning in our world. So darkness reigning our world is first seen in beliefs then is seen in conducts and character and we saw that couple of texts that talked about the works of darkness.
 
+## Works of Darkness in Ephesians 5
+
 We have seen those steps that talk about the works of darkness. Ephesians and chapter 5 it says you were once darkness your beliefs and then your nature and so your conducts. You were once darkness now you are light in the Lord. Okay your beliefs have changed and therefore your nature has changed. Then he goes on to say walk as children of light.
 
 Walk as children of light. So walk in this nature character of light. You have to now walk as such. So glory to God. Your beliefs has changed and that's light in itself.
 
 Yeah. You have the truth on your heart. You no longer have falsehood rooted in your heart, embedded on your heart as your conviction. But you got to walk as children of light for the fruit of the light. Now you're saying you have light in your heart, beliefs, you have light in your spirit is your nature.
+
+## Unfruitful Works of Darkness
 
 But you got to have the works of light in your conduct, your walk. So he said the fruit of the light is in all goodness, righteousness and truth, finding out what is acceptable to the Lord. But verse 11 goes on to say, have no fellowship with the unfruitful works of darkness. So he talks about the unfruitful works of darkness. They have no gain.
 

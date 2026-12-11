@@ -7,7 +7,9 @@ url: https://www.youtube.com/watch?v=g8OMJ2hOrd0
 
 # Preservation in the Newness of Life (Part 5)
 
-Welcome to Plural's podcast. [music] You are about to be blessed by the teaching ministry of Pastor [music] Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill [music] God's purpose. We pray for you that you are established in all the truths of God's word [music] taught to be.
+## Preservation in the Newness of Life (Part 5)
+
+Welcome to Plural's podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
 
 Let's get right into it. Welcome back to the Plural's podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life.
 
@@ -17,6 +19,8 @@ We are looking at preservation in the newness of life, and we have been we have 
 
 We could even go further in the foundation to look at what we have seen on God's purpose and how that God's purpose requires growth to fulfill. We saw that that growth happens on our mind, and then we also concluded that what we are meant to grow in is the reality of the new creation or the reality of the newness of life. So, once we have that settled, what we need to understand is what is this life exactly that we are talking about. And we saw that our understanding of life needs to be wholesome.
 
+## External and Internal Life Realities
+
 When we speak of life, there will be external and internal realities to that life. For example, if you talk about the life of a human being, there are external realities that pertains to the life that we have, as well as internal ones. Ordinarily, we are terrestrial creatures, animals, beings, any way you want to use in this case. case.
 
 We're terrestrial beings We But by the internal life that we have, we can subdue water, we can subdue the air, and in fact, we can now subdue space. So, we can speak about the external realities of the life we have, and then the internal realities of the life that we have. It's the same way when we speak about this new life that the Lord Jesus has brought to us. That life is what God offered to man at the beginning and will be fully consummated at the end.
@@ -25,7 +29,7 @@ And that life is often spoken of as a world that we have to enter into. It's why
 
 You'll notice that from text like Romans 6 and verse 4, it said Jesus died rose to the end that we should walk in the newness of life. So, we have to walk in all that he has brought us into the new life he has brought us into the new life that is also inside us. And we began examining the realities of that life one after the other. We have seen healing in the newness of life.
 
-Now, we're looking at preservation in the newness of life. The way we have gone about this study is to see it that in this new life that the Lord has given us, everything that will be available at the end is available now except immortality to our bodies and incorruption of matter or incorruption of the cosmos. You could also say incorruption of creation. &gt;&gt; [snorts] &gt;&gt; Every other thing is available except those two things.
+Now, we're looking at preservation in the newness of life. The way we have gone about this study is to see it that in this new life that the Lord has given us, everything that will be available at the end is available now except immortality to our bodies and incorruption of matter or incorruption of the cosmos. You could also say incorruption of creation. &gt;&gt; &gt;&gt; Every other thing is available except those two things.
 
 ## What Is Available Relative to the Cosmos
 
@@ -34,6 +38,8 @@ With that in mind then, the question is what is available to our bodies today? A
 So, there will be events that just happen reflecting the sickness in the world, you know, what people may call natural disasters. Unfortunately, some people call it acts of God. And these different things are They are things that reflect things that They are things that can be They can be They can have negative impact and implications on humanity particularly. Now, the understanding we have from God's word is not to be indifferent about it and have a Q sera sera attitude to it.
 
 We are rather shown that there is an attitude to the saints in Christ, one who is in the new life ought to have about things like this. We saw the Lord's reaction to a corrupt world. So, whilst he's not yet effecting in corruption to the world, he was able to restrict, restrain, tame the sickness that could show up in the corrupt world that we are in. One very clear example of that was when they were in a tempest was wind tempest was or a storm, let's just say they were in a storm in Matthew and in chapter 8 or Mark chapter 4.
+
+## Mark's Account of the Storm
 
 Maybe we should go to Mark. We've been looking at it from Matthew. Mark is where it was recorded that he had no faith. Matthew just said they were of little faith.
 
@@ -55,17 +61,23 @@ It's either that was something only the Lord could do, or he's saying it's the r
 
 How is it that you have no faith? Matthew's account makes it clearer, you know, says, "Why are you so fearful? " I believe. "O ye of little faith.
 
+## Further Examples of Authority Over Creation
+
 " That means you could have done something about this. Another instance we may argue is when the winds got boisterous when the Lord was walking in the water. And Peter got into fear, and the Lord said there was no business for that. So, we see him exercise authority, dominion over this sick cosmos.
 
 He was able to put it in check. We could also point to the instance of the Lord cursing the fig tree, which is like cursing the curse. So, it was not bearing fruit, but was bringing leaves. You might argue maybe it's to the end of a renewal, even though it was cursed from its root.
 
 Or whatever other case you might try to make, but he addressed a sick situation in the world and he did something about it. So, we clearly see that there's authority and power over that. And immediately he did when the disciples marveled about it, he told them he did it by faith. Very important.
 
-Now, today people like to make a lot of excuses. God will do what he wants to do it and so on and so forth, but you won't have been walking with Jesus and had that sense about a number of things that he did. He did [snorts] seem that he was telling nonsense. When you see sick situations in the world, your faith in Yahweh, the redeeming God, is basis of addressing those things.
+## Excuses and Discretionary Miracles
+
+Now, today people like to make a lot of excuses. God will do what he wants to do it and so on and so forth, but you won't have been walking with Jesus and had that sense about a number of things that he did. He did seem that he was telling nonsense. When you see sick situations in the world, your faith in Yahweh, the redeeming God, is basis of addressing those things.
 
 Now, there are discretionary miracles, no doubt. I think I've been saying this from when we have been looking at healing. Healing is spoken of very strongly in God's word as readily available. But there are discretionary miracles.
 
 The Lord was not walking on water all the time. He wasn't multiplying loaves and fishes. He had food from the natural world as he should normally. But there are things that then are in the realm of the right to exercise authority over.
+
+## Paul and the Angel of the Lord
 
 Particularly when we see sickness and disease now, not only in the body, but also in the cosmos. Another instance we looked at was that of Paul. Acts chapter 27, he knew by the spirit there was going to be there was going to be a disaster up front and he thought it was going to affect their lives as well. And eventually the angel of the Lord spoke to him that their lives would be preserved.
 
@@ -81,13 +93,15 @@ In 2 Corinthians 1 and in chapter 1, Paul shows his faith. Let's use that word e
 
 I don't want to get into other texts that talk about preservation as well, but it's something that seemed to be normative in the faith of the apostles about what God does. Now, in 2 Corinthians 1 and 8, he was talking about all the experiences he has he has had, the discomforts, the sufferings, the persecution. For we do not want you to be ignorant, brethren, of our trouble when we came to Asia, that we were burdened beyond measure, above strength, so that we despaired even of life. Yet, so I mean, it is so terrible what they were going through that they were like, "Oh boy, I'm like, you know, sometimes maybe it's better off not to be alive.
 
-" Imagine that's so serious because it sounds like he's talking about depression. &gt;&gt; [snorts] &gt;&gt; And it's good to know that they had the emotions through the experience, yet they were still in faith. Now, verse 9 says, "Yes, we had the sentence of death in ourselves, that we should not trust in ourselves, but in God who raises the dead. " So, it's the situation was so bad that there was nothing they could do but trust in God.
+" Imagine that's so serious because it sounds like he's talking about depression. &gt;&gt; &gt;&gt; And it's good to know that they had the emotions through the experience, yet they were still in faith. Now, verse 9 says, "Yes, we had the sentence of death in ourselves, that we should not trust in ourselves, but in God who raises the dead. " So, it's the situation was so bad that there was nothing they could do but trust in God.
 
 Then verse 10 says, "We should trust in God who raises the dead. " Look at that. Is that not very important? He's making a connection between redemption, the resurrection, and preservation and deliverance.
 
 Verse 10, "Who delivered us from so great a death and does deliver us, in whom we trust he will still deliver us. " This was Paul's faith. "You also helping together in prayer for us. " So, you are saying this is a fixed stand.
 
 Who delivered us, does deliver us, will deliver us, and it's happening in the place of prayer. For you helping together in prayer for us that many thanks may be given by many persons on our behalf for the gift granted to us through many. There are so many texts on this. Our prayer plays a role here.
+
+## Preservation in the Lord's Ministry
 
 I will get to that later. But for now, still talking about prayer, preservation, let's look at the Lord Jesus. We saw this the last episode as well. Matthew chapter 26 and I want you to take us to the Old Testament text where would make a final settlement of the reality of preservation in the new life that we have.
 
@@ -105,6 +119,8 @@ So, we are seeing it said that Yahweh does these works is in the context of the 
 
 His truth or faithfulness shall be your shield and buckler. You shall not be afraid. " So, there is your part in faith of the terror by night, nor the arrow that flies by noonday, nor the pestilence that walks in the darkness, nor the destruction that lays waste at noonday. "A thousand shall fall at your side, 10,000 at your right hand, but you it shall not come near you.
 
+## Making the Most High Our Dwelling
+
 Only with your eyes shall you look why? They are in faith in Yahweh. Now, for those who are experiencing that, there's a case where it says, "You shall look and see the reward of the wicked. " But there are some other times where it's just that they are not walking in preservation, unfortunately.
 
 So, it's not God picking people, it's people walking with God. Verse 9, "Because you have made Yahweh your refuge, even the Most High your dwelling place, no evil shall befall you. When you are in the newness of life in this place of fellowship with Yahweh, he's telling us you're in a state where there is preservation. This is a reality that we have and that we also affirm.
@@ -115,8 +131,8 @@ In their hands they shall bear you up lest you dash your foot against a stone. A
 
 And for now, it is very clear in God's word that there is such a thing as preservation in the newness of life. It's not to be ignored. It's meant to be acknowledged. We are meant to be in faith for it and we are meant to walk in it.
 
-All right, thank you. God bless you. Fulfill God's purpose. We trust you were blessed by today's [music] episode.
+All right, thank you. God bless you. Fulfill God's purpose. We trust you were blessed by today's episode.
 
-Do stay in faith about all you've heard to walk in it. &gt;&gt; [music] &gt;&gt; To learn more of God's word, visit plurals. org. You will find answers to your questions [music] on the gospel, God, his purpose, and how to fulfill it.
+Do stay in faith about all you've heard to walk in it. &gt;&gt; &gt;&gt; To learn more of God's word, visit plurals. org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
 
-Whilst [music] on our website, don't forget to join the Plurals community channel on WhatsApp. And follow us on all our social media handles at [music] plurals_org. For now, stay blessed and keep [music] walking in his purpose.
+Whilst on our website, don't forget to join the Plurals community channel on WhatsApp. And follow us on all our social media handles at plurals_org. For now, stay blessed and keep walking in his purpose.

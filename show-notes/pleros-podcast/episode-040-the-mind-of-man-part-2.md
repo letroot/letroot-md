@@ -8,6 +8,8 @@ type: solo
 
 # The Mind of Man (Part 2)
 
+## The Mind of Man (Part 2)
+
 We continue our exploration of the mind of man. We are studying this subject because we have identified God's purpose for our lives: Sonship. He has called us to be His children and heirs, meaning He has given us assignments to fulfill as we walk in fellowship with Him and embody His character.
 
 ## The Roadmap of Purpose and the Necessity of Growth

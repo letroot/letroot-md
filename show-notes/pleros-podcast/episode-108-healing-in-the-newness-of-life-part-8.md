@@ -8,6 +8,8 @@ type: solo
 
 # Healing in the Newness of Life (Part 8)
 
+## Healing in the Newness of Life (Part 8)
+
 Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
 Let's get right into it. &gt;&gt; Welcome back to the Pluros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at healing in the newness of life in this particular episode.
@@ -17,7 +19,7 @@ Now, we've seen that what Christ has done, the work of redemption has brought us
 You recall that this no life has external realities as well as internal realities. And so we need to begin to look at the different realities that pertain to this life so that we can walk in it. Now to draw the boundaries on what is available to us today, we did quite some study to see that everything in this life God intended at the beginning and which will be fully affected at the end. Everything in that life is available now except immortality of our body and incorruption of matter.
 
 
-## Topic: Focus
+## Our Body and Immortality's Timing
 
 
 So we need to know what is available to our bodies as well as to us relative to matter. Today we are starting with our body. We'll talk about that which is available to us relative to matter in the very next subject matter we are studying you know. So focus on our body.
@@ -31,7 +33,7 @@ All right. So what is the working is going to do? Romans 8 and verse 11 tells us
 The quickened there which is just the word to make alive. You have to look at what is dead that is going to be made alive. Because I know people think it's like rejuvenating our bodies but that's not actually what the word means is to make alive because he uses that word zoo po which is to make us alive. Now there's a life we are lacking now which is immortal life.
 
 
-## Topic: Spirit
+## The Spirit Working Healing in Bodies
 
 
 So we do have mortal life right now but in that sense we are going to be made alive having this immortal life by the working of the spirit and that is also made clear to us in 2 Corinthians 5 and in verse 4 where he told us that mortality will be swallowed up of life and God has given us the spirit as a guarantee for that. Okay. So it will be affected by the spirit we can say. So if it's the spirit that effects immortality which is available in the newness of life, what does the spirit do to us today?
@@ -45,7 +47,7 @@ That what this power at work in us can do is even beyond everything we could pos
 Of course within the framework and limitations of our present world is able to bring about an entirely new world. Now I know on one hand you can say I can imagine a new world but you have to stick with his intention there which is everything you would find necessary for this world is able to go beyond that by the power at work in us. And that should make us think that the power at work in us can do so many things now and would even do things it cannot do now which is bringing forth an entirely new world later is going to do exceedingly abundantly the things we can even seek in this world because it's going to bring forth an entirely new world. I think recognizing that that power is in us is at work in us you know should open our minds to what is possible.
 
 
-## Topic: Scriptures
+## Ephesians 3:20 and Open-Minded Expectation
 
 
 There are people that like to be closed minded. Oh, nothing is available. You know, we're just going to walk like people don't have anything going for them. You know, that's not the tone of the scriptures.
@@ -59,7 +61,7 @@ When we get to looking at the cosmos, another one for sure is preservation. Thes
 It's a reality in the newness of life. It's available for us to walk in it. So just like we have a new character, right? We do have a new character in the newness of life.
 
 
-## Topic: Episode
+## Redemption Makes Healing Available
 
 
 And later down is one of the things we really want to look at. You know we also have healing newness of life. And just like people may not walk in the new character that is theirs in Christ, people also may not walk in the healing that is available to them in Christ. Now in the last episode we clarified that redemption has made healing available.
@@ -73,7 +75,7 @@ We are healed. We're no longer slaves of sin. We are now under the reign of God.
 We shouldn't throw away the relationship between redemption and that they are trying to point to as well. But we must not say what they are not saying otherwise we create dishonors in people frustration disappointment and altogether a disservice to the walk we should have in the newness of life. With that said we began to talk about what about natural healing because of course what we're talking about is supernatural healing. Healing by the power of the spirit in us.
 
 
-## Topic: Intention
+## Man's Management of the Cosmos
 
 
 That is not natural healing that is very much available in this world. Now to be clear, one thing that is undisputed in scripture and indisputable as a whole is that the entire cosmos was put under man's management. The cosmos was put under man's man management. And that's God's intention.
@@ -87,7 +89,7 @@ But let's leave that and talk about the cosmos in its natural sense. All right. 
 Okay. So, he's meant to manage the physics, the chemistry, the biology of this world for good. That's the responsibility we have. And this thought is retreated in scripture a lot.
 
 
-## Topic: Birds
+## Genesis 1 Dominion and Vegetation
 
 
 I mean, what I'm saying now is Genesis 1, right? He gave him dominion over the cosmos, over the fish of the sea and so on. You are seeing the biology mentioned and by implication the biology by that I mean the animals and the and you know the animals both on land and in the sea and in the air and by implication is the cosmos as well. Says over all the birds of the hear that's both the birds and the hair over all the fishes of the sea both the fishes and the water over the animals the creeping things and so is showsman's authority in that regard as well so man is made the manager of the cosmos is meant to harness an you know manage utilize the physics chemistry and biology of this world for good now on a more direct note you will see how the Bible writers thought which is how people of faith thought about the management of the cosmos or the earth of the world for good and I want you to look at Psalm 104 and see what was said there's that understanding of the cosmos makes certain things available to us that we are supposed to and use the world makes that available so in 4 and in verse 14 The psalmist here says he causes the grass to grow for the cattle and the vegetation for the service of man.
@@ -101,7 +103,7 @@ So you can see the rose of different things. It brings food. It brings wine that
 Bread that strengthens man's heart. The trees of the Lord are full of sap, the cedars of Lebanon which he planted. So I'm reading some 4 and verse 14 downwards. I think now I've got to verse 17.
 
 
-## Topic: There
+## Natural Healing Is Not Unbiblical
 
 
 So you can see that in man's management of the cosmos taking advantage of everything that exists therein the botanical good in the world I mean the any other form of good entirely the physics the chemistry and the biology of the world is given to man to for good everything it was for is for good for man's benefit the bible therefore has nothing against natural healing. In fact, we all are partaking of natural healing one way or the other. If you do cream your hair, cream your body, take your bit with soap, any of these things you do on the regular, you are partaking of natural healing. There is something completely strange about the inner aversion that some people are mental aversion they have towards natural healing.
@@ -115,7 +117,7 @@ It's not the way of the word at all. Nobody goes taking poison and saying they i
 So there needs to be a proper thinking on the matter. There needs to be the understanding that we are to anest the natural world for good and that is everything that is available. The intelligence we have in the natural. So whether it's processes like solder etc that sometimes people may want to undergo it's okay.
 
 
-## Topic: Continuation
+## Supernatural Healing as Defense
 
 
 There's nothing wrong with natural healing at all. It's of God. It's righteous. It's of life.

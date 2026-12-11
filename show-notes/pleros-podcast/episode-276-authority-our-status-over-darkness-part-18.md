@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 18)
 
+## Authority: Our Status Over Darkness (Part 18)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Pleros Podcast
@@ -18,9 +20,13 @@ Our status over darkness. So we're going to run a quick recap on things we have 
 
 Darkness seen in it spiritual nature in physical nature seen in the world view of belief systems that people hold. Darkness seen in character works of darkness also in super supernatural works of darkness. And lastly darkness seen in the authority and activities of the devil and demons. Now I haven't seen those things. We gave explanations along the way particularly for the ones that are likely to raise questions like supernatural works of darkness and the authority and activities of the devil and his court.
 
+## Supernatural Works of Darkness
+
 So we saw supernatural works of darkness spoken of circumstania speaking of the signs wonders of the light miracle signs and wonders of the light. seen examples of this with Simon Magos Elimas the prophet and the lady who had the spirit of divination and you can see that much of the supernatural is usually on the side of revelation and then also power so it's called Elim the prophet that you are saying is one that would receive revelation and give utterances from darkness the lady who had the spirit of divination the word divination there was also about utrances the spirit of a serpent or something from the way the word is but it was about divination speaking forth so the idea of whispering speaking similar to how you see with a snake so it's about revelation and all trans and of course she spoke by revelation about Paul even though he descended that he was not of God and that she was oppressed and then he ministered to her so utterance and revelation is very common just as it is on the side of light as well and then there's power with Simon mangos especially we and they send the working of power there. So that's what we see under the end of supernatural works of darkness. We are warned about fellowshipping with demons which is fellowshipping in darkness just as you could fellowship in light like we spoke about under fellowship our status before God. So we fellowship with God.
 
 People could fellowship with demons in the assumption that it is of light. And that's why our belief system should lead to our fellowship or our prayer or our worship. Such that by the time we see contradictions in whatever experience we have in our spiritual experiences, we are able to discern it and act on it as well. So that's very very important. I haven't seen that much.
+
+## Denial and Exaggeration of the Devil
 
 We also spoke about the reality of devil and his court and how you can have a denial of these entities also an exaggerated view of these entities. So both of these things are wrong and are damaging. If you have a denial you find situations where people could act about something and they would be unable to act. And then if you have a if you have an if you have an exaggerated view of these folks then they become bigger in people's lives that they than they should be. They become more imposing more present.
 
@@ -36,15 +42,21 @@ So this is where we now need to speak about the authority over darkness. And the
 
 All right. So now sometimes we have to war against oppression. So we have to you know minister to people where there's such a situation. But the major thing we do in contending with the devil is waring against the deception of the minds of people. So Paul talks about that in 2 Corinthians 10:3.
 
+## 2 Corinthians 10 and Deception
+
 He says though I walk in the flesh or in the natural we don't war after the flesh we still have a spiritual issue to deal with. The weapons of our welfare are not cannal but they are mighty in God to the pulling down of strongholds. So the tools Paul says is using here they are mighty to pull down strongholds. But what stronghold is he pulling down? Is Paul like is he ministering things and casting out things you know in this sense that that like in the sense of ministry where an oppression is a blade?
 
 No, he was talking about deception there not oppression. Does it mean Paul doesn't address oppression? Come on. We've already seen Acts 13 and Acts 16. So there's oppression.
 
 But here the primary work of the minister is dealing with deception. Second Corinthians 10 3 all the way to 6 is dealing with deception. And there is usually is usually the case that an oppression is at play because there is deception in place. All right. So the primary work we have to do is to deal with deception.
 
+## Dealing With Deception in Your Mind
+
 The same way for yourself. First thing you have to do about darkness is to deal with deception on your mind. So you are not allowing either character works of darkness or other activities of oppression of any kind in your life. So you have to deal with deception. That's the primary thing you need to do.
 
 You have to deal with deception more than any other thing. Now if someone is experiencing an oppression, it depends depending on nature of the oppression. It may not be the case that they have to first deal with deception first. they may need help first and when they get help then you can now talk about dealing with what's it called with the deception because the Lord Jesus shows us someone can be free from the oppression of the enemy and yet because their mind is still unattended to they are still open to the deception of the enemy they can get themselves in a worse state we saw that in Matthew chapter 12 so there is nothing worse than deception oppression is not as bad as deception but if someone is expressing an oppression they need is an emergency they need to deal with they need to deal Again, like we said, not every case is a demon. And we need to know that some cases are simply natural.
+
+## Discerning Oppression and Healing
 
 And that happens even in healing. There will be bodily cases that only by revelation will be known to be an oppression of the devil. And there are some that are not and we simply just believe God's power all the same. But there are cases where you would have to discern. And sometimes you might even know how it came about to be and then know what to do about it.
 
@@ -58,21 +70,29 @@ It has a lot to do with renewing your mind because they have been talking about 
 
 And usually when you go so far in an unrepentant state or in an addent state that it can become accommodating or such. So he said give no place to devil. Do not let the song go down on your ro. Don't allow things to fester beyond limit. This role of dealing with deception and is also we can also see reference in first Peter 5 says be sober vigilant your adversary the devil goes about like a roaring lion seeking with the ball.
 
+## Guarding the Heart Against the Enemy
+
 So there's always the activity of the enemy but you have to be you have to be constantly on the watch guarding your heart. Now not looking out for him but keeping your heart guarded. Be super vigilant resisting steadfast in the faith. So your groundedness that word steadfast is rootedness solidness steadfast in the faith. You have a strong def defense a fortress being ready to punish your disobedience where your obedience is fulfilled.
 
 You have a strong defense. You have put your defense in place. Right? So there's a pulling down struggle dealing with what's already there then putting your defense in place constantly when you get loose light in a world constantly offering sin death and darkness you can be permissive of things. So resisting steadfast in the faith knowing that the same sufferings are experienced by your brotherhood in the world.
 
 We can think here about persecution. We can think about even temptation of sin. everything that comes with sin, death and darkness as part of the sufferings and learning how to put a defense against these things. So we the first thing we've said is the knowledge on your mind and then your faith stand is how we take authority over darkness. There's freedom from darkness just like the instance of faith.
 
+## Authority by Knowledge of the Word
+
 The change in belief, change in reign or authority, then change in nature. But then there's taking authority by receiving the knowledge of God's word, the stand of faith. And then we come to the exercise of that authority, the command of faith. So again, we've seen this text earlier. Luke and 10.
 
 Don't forget in the change in nature, we have authority. We are raised up with Christ. referable all principalities power mind dominion name that named we are seated together with him Ephesians 1 Ephesians 2 but that authority we have is to be exercised so when our mind is renewed I have authority over darkness I'm not one who needs to go and be fighting an enemy somewhere on stronghold in something I refuse to accept that narrative you renew your mind you take your place you recognize your authority there are instances where we need to exercise the command of faith all right about an issue. So the authority we have that we have the name of Jesus that we have all authority in heaven and on earth and we can go therefore in that authority is for us to exercise it by the command of faith. So there are instances you have to exercise and it says resist the devil they will fe from you when you exercise the authority you don't need to second guessess yourself you exercise it by faith like you should do on every other thing.
+
+## Luke 10:19 and Our Authority
 
 So Luke 10:19 it says, "Behold, I give you the authority to trample on serpents and scorpions and over all the power of the enemy." Interestingly, he gives us authority, the word exusia, over the power dunamis of the enemy. So the devil has no authority, right? He's been stripped of his authority, but he still has power. And we have authority over that power. Of course, authority is valuable because there's power backing our authority.
 
 There's the power of God, power of redemption back in our authority. So we can be confident when we exercise that stand of faith. I give you authority to trample. You have to exercise it to You have to exercise that authority to trample. Not to look at the authority, but to exercise it to trample on serpents and scorpions over the power of the enemy.
 
 Now here they were ministering to others. And so it's applicable there. So either for ourselves or for others, we must learn how to exercise authority by the command of faith. You can especially learn this lesson from what the Lord taught about faith in Mark 11, right? We can learn how to exercise this by the command of faith because when he dealt, let me quickly take us to Matthew 17.
+
+## Faith and the Demon in Matthew 17
 
 When he dealt with a demon in Matthew chapter 17, he referenced faith again in that instance. So come back to Mark 11 afterwards and we wrap up with that. The command of faith when we are in faith we keep it at that. Once we have exercised our authority we keep it at that. Now when the Lord came down from the mountain when he had come down to the multitude the man came to him kneeling down to kneeling down to him and saying Lord have mercy on my son for he's an epileptic and suffers severely for he often falls into the fire and often in the water.
 

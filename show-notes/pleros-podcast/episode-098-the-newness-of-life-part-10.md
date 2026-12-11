@@ -8,7 +8,7 @@ type: solo
 
 # the newness of life (Part 10)
 
-## The Newness of Life: Growing in God's Purpose
+## the newness of life (Part 10)
 
 Welcome back to the Play Rose podcast. This is still your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at the newness of life, the newness of life. And we have seen that the emphasis of the church has to be this reality of the new creation or the newness of life. We saw that from Ephesians chapter 4. By the Lord Jesus bringing us back into his purpose. He wants us to grow to fulfill that purpose. And what he wants us to grow in is in this newness that we have. He wants us to grow in this reality of the new that has come. All right? That's what he wants us to grow in.
 

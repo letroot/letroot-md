@@ -8,7 +8,7 @@ type: solo
 
 # Faith Stand (Part 12)
 
-## Introduction: Wrapping Up Faith Stand
+## Faith Stand (Part 12)
 
 Welcome back to the Plleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And in this particular episode, we'll be wrapping up our study on faith stand. I believe after this, we want to look at another important subject matter, the inner man. And from there, this will lead us to like a wide variety of things that we want to see about who we are in Christ.
 

@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 11)
 
+## Fellowship: Our Status Before God (Part 11)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Recap of Our Status Before God
@@ -19,6 +21,8 @@ And the implication it had to have on us is with respect to our status. Status b
 When we receive the spirit of sunship, something has changed about the way we then interact or relate with God. And to establish our understanding of our status before God, we had to go all the way back to see what is the status we have before God as his creatures and then what's the status we had before God under sin before what we presently have as children of God. We read a portion of Romans 1 where we saw that every human being ought to arrive at this point where they are in awe of the glory of God where they glorify God as creator. They see the reality of his place, his majesty, his vastness, his greatness as the creator and they are in awe. They glorify him as such.
 
 rejecting this for any reason whether atheistic agnostic reason or even on lesser level rejecting it for idealist reasons. He's taking away the glory from God and putting it on the creation. Sometimes people even do that putting that glory on humans like Paul said they exchange the glory of incorruptible God for the image made after corruptible men or animals. We find people who say, "Oh, nature, the universe, and use such attributions meant for God, for the contingent and the finite world, things that are only meant for the class of the nonontingent, the necessary, the infinite one." We've already examined all of that. We ought to be in all of God's majesty.
+
+## Our Status Under Sin
 
 One, two, under sin. We saw our status under sin. We were under the bondage of slavery of sin. were found guilty before God. So we are speaking from a judicial or a jeridical standpoint and that's because of something that was wrong in our nature in our very being.
 
@@ -44,6 +48,8 @@ We know the is very important and scripture says so that we know the where. Is i
 
 We should simply take it for granted when we say God is in heaven. Like how can people be discussing what about heaven? But that way of talking is actually not expected of us as human beings. We are a people born with zero knowledge and started to understand our world, you know, and to find God in our world and to walk with him. So even when you bring up the word heaven, you need to explain what do you mean by heaven.
 
+## Heaven as a Natural Term First
+
 And if you go by how men came to understand God's dwelling or God's abode or God's standing where he is, you might say, you'll find that the term heaven is first understood from a natural point before a spiritual point. Now in our world today, we often understand he from a spiritual point before a natural point. But historically and if you are studying through any language, you'll find that their understanding of heaven was first natural before it was spiritual. Let me explain what I mean. When they look up to the sky, they call the sky, we say, "Oh, that's the sky." They will call it heaven.
 
 That was the ordinary word. It wasn't anything spiritual. It was that place up is heaven. This place down is earth. And this was when they were talking about birds.
@@ -53,6 +59,8 @@ Birds are in the shaman or if you are not in the Greek the oranos they are sayin
 Right? That would be a good way to explain this transcendent then you can now maybe later explain that chooses to be immanent being. That will be a way for you to explain that at that point. It will be your best way to explain it because now you have something that is easy for people to grasp. This person is beyond, is above, is great, you know, and you choose to use that term, his throne, is heaven.
 
 So the way you understand the vastness, the greatness, the beyondness, the orderness, the aboveness of heaven, you use it to describe his person or his throne or his authority. And it's important at this point that we recognize this a description. You can't say God has one particular place he was originally dwelling because he does not. Otherwise, the question comes which one came first, the place or him? Of course, we know it's him.
+
+## Where God Dwells and the Third Heaven
 
 He's self-existent. So did he make a place for himself? Why would he have to do that when he's self? Then what point does he decide he wants to make a place for himself to dwell? Now did he now create heaven and earth?
 
@@ -78,6 +86,8 @@ Ephesians 2. Then we come back to John 14 and see the way it works with the coll
 
 Well, you might say himself. There's no he just his. But where is his desire dwelling? What he wants? He wants to dwell amongst his children.
 
+## Ephesians 2 and the Desired Dwelling
+
 That is his desired dwelling. That is his temple. That is the house the Lord went to build. So in Ephesians chapter 2:18 it says through him we have access by one spirit to the father now therefore you are no longer strangers nor foreigners but fellow citizens with the saints and members of the household of God having been built on the foundation of the apostle. He says we have been built we are living stones as Peter would say we make up a building.
 
 This is not some strange thing. This is something confirmed across all the apostles. You can see their mindset about who we are collectively. We are his temple. We are his building.
@@ -85,6 +95,8 @@ This is not some strange thing. This is something confirmed across all the apost
 We are his dwelling place. Not you are. Now you won't find a text of scripture referencing the idea of the father dwelling in you. You might see God is in you. You are in God.
 
 Describing your nature shared fellowship. But God's dwelling place is believers collectively. So we have been built on their foundation of the apostles and prophet Jesus Christ himself being the chief cornerstone in whom the old building being fitted together grows into an holy temple in the Lord. All of us put together. We make up God's dwelling place in whom we are being built together.
+
+## The Church as God's Dwelling Place
 
 The dwelling place of God in the spirit. God's desired dwelling place is his family. The church is his desired dwelling place. His family the church. If you say what is his original dwelling place, you might as well say himself.
 

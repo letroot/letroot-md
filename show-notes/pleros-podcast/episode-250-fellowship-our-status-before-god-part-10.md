@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 10)
 
+## Fellowship: Our Status Before God (Part 10)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Recap of Our Status Before God
@@ -19,6 +21,8 @@ And that fact ought to address the estimation that we have of oursel first befor
 How do we see ourselves before God as believers? But for us to appreciate how we see ourselves before God in Christ, we have to start with how we see ourselves before God from creation under sin and then upon redemption. Now we saw in Romans 1 already that from creation there is the that we ought to have of God. the fear, the horror, the reverence that we ought to have of God, recognizing the fact that his creator when we look at his majesty, his vastness, his greatness, his weight, it ought to dawn on us, how incomparable absolutely incomparable he is, his self-existence. And that is just the line that that is drawn between him and everything else because nothing else but him is self-existent.
 
 And that places every other thing in the domain of created existence contingent and existing only at his beest. So it's on that note that we ought to have this whole reverence of God. And yes, it's not an evil thing and it's not something we it's not an emotion would ever lose about God because it's always going to remain true. Then under sin we have this status before God that is guilty that is unrighteous that is not the way we are supposed to be and alongside that comes fear you know the sense of unworthiness condemnation and all these other things but we've seen what redemption has done from a judicial standpoint redemption has given us a righteous standing before God as judge so in the face of the righteous judge of the world of the universe. The righteous judge of all created existence.
+
+## Redemption's Judicial and Ontological Change
 
 We are now rendered right because of the work that the Lord Jesus has done. His redemptive work has borne the consequences of sin and death and as a result we stand righteous before him. But not just that, he has by nature made us right. We have his life and therefore we're right. But that's not all that redemption has done.
 
@@ -32,6 +36,8 @@ Romans 5:2 showed us that from verse one. And he said, "Therefore, being justifi
 
 in Ephesians 2 and in verse se and verse 16 it says and he and that he might reconcile that's talking about the Lord Jesus that he might reconcile both to God in one body through the cross thereby putting to death the enemity so we see by the work he has done he has reconciled both Jews and Gentiles to God putting to death the eneity that exist between us and God as much as he did the enemity that exist in the law between Jews and Gentiles. So the kind of separation that the law made between Jews and Gentiles for the sake of picturing God's purpose, then he has ended that that enmity by what he has accomplished. So we find that both Jews and Gentiles are in reality part and parcel of God's purpose. We are fellow hearers of what God wants. Then from his redemptive work, we don't only see that reconciliation between Jews and Gentiles in from the standpoint of God's purpose, but we also see a reconciliation between humanity and God.
 
+## Access by One Spirit
+
 And now in verse 18, he had for through him we both have access by one spirit. So imagine someone does a work maybe pays the bill for you to have access to someone or have access to an event then gives you the card to access the event. Now we're having the sense that the work Christ has done gives us the card. But here interestingly the card is not a thing. The card is now who we are.
 
 So it's who we are that brings us into this state of access because it says is by the spirit. The regenerative work of the spirit in us causes us to be these people qualified to access God to relate with him. So as a matter of who you are by the spirit you now have access to God. So we can say by the redemption that Christ has done, we both have access as a function of who we are to the father. Wow.
@@ -39,6 +45,8 @@ So it's who we are that brings us into this state of access because it says is b
 By the life he has given us, he said I'm the way, the truth, the life. By that life, when we believe in the truth of him being the way, we have access to the father. We can now relate with him. So this ontological chain brings us into a relational state. And that's why we've said that the ontological fellowship we have with God which is that we are we have in common with God by nature that ontological fellowship spoken of in 1 John 1 from verse 1 to3 brings us into a relational fellowship the change we have in our nature that giving the of the spirit unto us having the seed of God in us the spirit of God in us that from whence we can say God is in us and we are in him you know is the access to the father.
 
 Can you imagine that? The ontological fellowship brings us into relational fellowship. All right? It's like we have ontological fellowship with one another as believers, but it ought to bring us into relational fellowship as Acts 2 and verse 42 says. But now our big question is fine, we have access to God, but God where?
+
+## The Father's House and Its Many Rooms
 
 Is a beautiful thing to know we have access to God. But if we are going to function in this relational fellowship, if we don't answer the where, there's going to be something missing in how this interaction with God goes on. And that's why whenever we talk about fellowshipping with the father, fellowshipping with God in prayer, for some people, it doesn't seem to be what is meant to be because they are facing an instringment as it were from God. Not because they don't think redemption has been fully accomplished, not because they think their sins are not forgiven, but they still think God is far. the where there's a distance in their mind about the where God is somewhere away from them and then they have to do something to get to where he is every time they want to communicate with him and that's not the submission that we're going to find in God's word to see John chapter 14 when the Lord Jesus speaks about our interaction with the father our access to the father in John 14 and verse one he says let not your be troubled you believe in God Believe us in me in my father's house are many spaces.
 
@@ -53,6 +61,8 @@ I want to go make it ready in actuality. Are you seeing that? So there's a thoug
 And he said to those who sold doves, "Take these things away. Do not make my father's house a house of merchandise." He was calling the physical temple at the time the father's house. He said, "Don't make my father's house a house of merchandise." But later on they asked him, "What sign are you going to show us since you do these things? You are acting the imageries. you are acting out the imageries we have in scripture of the one who is the Christ.
 
 What signs are you going to show us? You doing all these things, you know, telling us that it's about time. You can say for the third temple for the fulfillment of God's promise and the Lord answered them in verse 19, destroy this temple and in 3 days I will raise it up. Can you imagine? So he's saying that the father's house which he just called the temple remember verse 15 he was in the temple he drove them out of the temple he now called the temple in verse 16 the father's house it shouldn't be made a house of merchandise he said destroy this temple which is this father's house and in 3 days I'll make raise it up so you have pictured where the father has always wanted to dwell in this temple you have made but the real one I need to go build it so at this point you are saying the idea that the lord is giving us is the father's house is a plan, an architectural plan that you have exemplified or symbolized in the temple, the first and second temple that you built.
+
+## Symbolic Temples and the Desired House
 
 The first one being Solomon's or you could even say you have symbolized in the tabernacle of Moses in the temple built by Solomon in the second temple that they have built. But hey, I need to go build the real thing. I need to go build the real father's house. This means the idea of the father's house is not God's eternal dwelling because there is no place that is God's eternal dwelling. If there was a place that is God's eternal dwelling that he found then the place is God and not him because his self-existence he doesn't have a eternal house on his own.
 

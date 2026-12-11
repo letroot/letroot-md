@@ -8,6 +8,8 @@ type: solo
 
 # Our Love Nature in Christ (Part 13)
 
+## Our Love Nature in Christ (Part 13)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
 
 We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to the Pleros podcast.
@@ -19,6 +21,8 @@ This is your daily dose of God's word transforming you to fulfill God's purpose 
 When Paul used the term newness of life in Romans chapter 6 and verse 4, he was focused on internal realities of the life that we have more than external realities. Of course, we've established that there are external realities in the new life such as in corruption of matter, immortality of our body which will be affected at the end. We have also seen that those realities have a foreshadowed implications today in healing in our bodies, preservation within this corrupt and sick world, as well as favor in the new life.
 
 But then, our focus now is on the internal realities. The first thing we saw is the righteous nature we have in Christ. But when we speak of the internal realities, it does not just include righteousness.
+
+## Love in 1 John 3:14-17
 
 It also includes love. This is particularly clear from 1 John chapter 3 and verse 14 where John says, "We know we have passed from death to life because we love the brethren." So, we have changed domains and that is proven by love. He that does not love his brother abides in death.
 
@@ -74,11 +78,15 @@ We should be kind whilst that is. Mentions our love is not proud. Our love is no
 
 Our love is not provoked. And many other important details. Then we moved on to Matthew chapter 5 where the Lord Jesus spoke about loving our enemies.
 
+## Loving Enemies in Expression
+
 And it was not saying to just love them by intention. We We should love them in expression. And he gave us three clear expressions of love towards our enemies.
 
 He says to bless them, speak well of them. He says to pray for them. So, we really want good for them.
 
 And then to do good towards them. And that's important. I did have to make a difference between where it is absolutely righteous to seek justice.
+
+## Justice and Compassion Together
 
 It's out of righteousness. There's seeking justice. And yet there is loving the people who are treated wrongly whilst that is.
 
@@ -88,9 +96,13 @@ And even when you seek justice, you can still have compassion and say, "Well, ho
 
 We must intentionally speak well of people, pray for them, and then do good towards them even when they are our enemies. Now, that's not our enmity towards people. It's their enmity towards us.
 
+## Seeking Justice for Those Causing Harm
+
 For those who are causing physical harm, we ought to absolutely seek justice. Very important. It's part of love so that they don't keep hurting people.
 
 If we do love those people, even if we love them as well, we should get them out of that kind of a behavior. But relationally, when people act this way where there is hate towards us, they try to oppose us, or they betray, or they speak evil words, then we just have to love them even though they're acting as enemies, and then we still believe the best of them. Now, but there's the part of forgiveness that we have to examine.
+
+## Luke 17 on Rebuke and Forgiveness
 
 So, we began to see that in the last episode. I'll take us to Luke chapter 17, then we'll go to Matthew 18, where the subject of forgiveness is discussed. In Luke chapter 17 and verse three, the Lord speaking, he said, "Take heed to yourselves.
 
@@ -98,11 +110,15 @@ If your brother sins against you, rebuke him. But if he repents, forgive him." H
 
 And said, "If he repents, forgive him. If he sins against you seven times in a day, and seven times in a day returns to you, he repents, saying, 'I repent,' you shall forgive him." And that's very important. I want you to now see Matthew's account, that happens to be more detailed.
 
+## Luke's Account and Seventy Times Seven
+
 But it's important to see Luke's account because it seems from Luke's account that the Lord made that statement first before Peter asked this question in Matthew 18 and verse 21. Then Peter came to him and said, "Lord, how often shall my brother sin against me and I forgive him? Up to seven times?" So, it seems after that statement made by the Lord, Peter asked this question, and I want us to see the answer, then we go back to see what led up to it.
 
 Jesus said to him, "I do not say to you up to seven times, but 70 * 7." So, we must recognize that the Lord is saying we ought to always forgive. But you notice he says if the person repents, then you forgive. On one hand, you know, we are gracious, we always forgive people, but this other end of forgiveness seems to be more than your heart is forgiving towards the person.
 
 This second part seems to be more of reconciliation. You receive the person back. You are reconciled and you are restored in fellowship.
+
+## Matthew 18 and Confronting a Brother
 
 What leads up to this is Matthew chapter 18:15. Moreover, if your brother sins against you, go and tell him his fault between you and him alone. If he hears you, you have gained your brother.
 
@@ -112,6 +128,8 @@ But, if he will not hear, take with you one or two more, that by the mouth of tw
 
 If he refuses to hear the church, let him be to you like a heathen or a tax collector. I surely I say to you, whatever you bind on earth shall be bound in heaven, and whatsoever you loose on earth shall be loosed in heaven. It's talking about ecclesial authority.
 
+## Church Judgment Is Binding
+
 So, if they pass the judgment that he's supposed to be treated as such, then it's binding. Again, I say to you, if two of you on earth shall agree concerning anything they may ask, it shall be done for them of my Father in heaven. He extends the discussion to start talking about the church because of the authority just spoke about.
 
 For where two or three are gathered together in my name, there I am in the midst of them. But, the core discussion is about reconciliation. Verse 15 to 17.
@@ -119,6 +137,8 @@ For where two or three are gathered together in my name, there I am in the midst
 The other part, 18 to 20, is because he has mentioned the church and he starts to talk about the authority of the church. Peter comes back to the discussion about forgiveness, reconciliation with a brother who has offended. So, we see the first step is to go and tell him his fault between you and him alone, verse 15.
 
 This doesn't become a matter of gossip first before you take two or three witnesses, so that it can be proven beyond just one person's mind. Other people can also attest to the fact that oh there's a wrong here and you ought to repent. Then verse 17, if he refuses to hear them, tell it to the church and if he doesn't hear the church, let him be as an heathen and a tax collector.
+
+## Love Seeks Reconciliation
 
 Now we have some things we ought to unpack here. One thing is clear, love seeks reconciliation. On one hand you can say love has already forgiven.
 

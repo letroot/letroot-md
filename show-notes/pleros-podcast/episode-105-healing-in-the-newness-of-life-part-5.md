@@ -8,7 +8,9 @@ type: solo
 
 # Healing in the Newness of Life (Part 5)
 
-Welcome to Ple [music] Rhodes by the teaching ministry of Pastor [music] Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill [music] God's purpose. We pray for you that you are established in all the truths of God's word [music] taught to be. Let's get right into it.
+## Healing in the Newness of Life (Part 5)
+
+Welcome to Ple Rhodes by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
 
 All right, welcome back to the Ple Rhodes Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the newness of life, healing in the newness of life. And what we've seen from our study is the real- the realities we are meant to grow in to fulfill God's purpose are the realities of the newness of life.
 
@@ -19,7 +21,7 @@ And we can sum up everything we have to grow in this one truth, the new creation
 But there is the reality of that life available today to be received. And we have to draw the line to see the boundary of what is available in that life today and what is not. So we said what is entirely available in the newness of life is the life of God today plus immortality plus incorruption. We see that from 2 Timothy 1:9 and 10.
 
 
-## Section 2
+## Immortality Accomplished but Not Yet Effected
 
 But that reality of immortality and incorruption is not effected today. It has been accomplished and won by what the Lord has done, but it is not going to be effected today until the coming of the Lord. And we know that from 1 Corinthians chapter 15 verse 21, 22, etc. So he told us that there's an order in which both immortality and incorruption will be effected.
 
@@ -32,7 +34,7 @@ We said to get a good sense of that is important to see how immortality will be 
 But how is he going to do that? We can see that from Romans 8:11 as well as 2 Corinthians 5:4. It will be done by the spirit. So the spirit will give immortal life to our mortal bodies or our mortality will be swallowed up of life, which is immortality or immortal life that the spirit gives.
 
 
-## Section 3
+## The Spirit's Power of the Age to Come
 
 So it is the working of the spirit or we can say it is the power of the spirit that is going to effect these things. And that's why we are we are taught we are described as believers, as those who have received the power of the age to come. You see that in Hebrews chapter 6 verse 4 as well as 5. It says we have tasted our minds have been enlightened, we have tasted of the heavenly gift, we have become partakers of the Holy Ghost, we have we have received of the power of the world to come.
 
@@ -45,7 +47,7 @@ So we are not talking about a resurrection from what's it called? From mortally 
 What is available in that power to our bodies today? And we have already begun to see good reason from God's word to submit that in the newness of life or in the power of the spirit. Don't forget the newness of life is two things, the life in us and the life we are in. Remember that explanation when we were looking at the word Zoe.
 
 
-## Section 4
+## Different Kinds of Life and God's Life
 
 There's life in water and there's the life of different species of sea animals. Amen. Okay, so there's life on land and land animals. So the life in a dog is different from the life in a cat.
 
@@ -58,7 +60,7 @@ And this is very obvious from what we see in the ministry of the Lord Jesus. Ano
 But in this age where those things are not yet effected as touching the timeline of God's plan, healing is available. We must have a very settled understanding of how healing is available, not as just a matter of chance, but as a matter of the life we are in, not as a matter of just an interruption available, but as a matter of the kingdom that has come and that will be fully effected at his coming. So healing is available as a settled reality in the newness of life as a result of redemption. Healing is available as a settled reality in the newness of life and as a result of redemption.
 
 
-## Section 5
+## Matthew 12 and the Kingdom's Healing
 
 Let's look at Matthew 12 again and we're going to see more texts today. And hopefully we can make it much clearer and then we'd look at how do we walk in healing today? And the general tone of God's word about that. In Matthew and in chapter 12, you notice in verse 22 we read that after the Lord had cast out demons cast out demons from a particular blind and mute person and he got not just free from the demon, but healed of that condition, he spoke and he saw.
 
@@ -71,7 +73,7 @@ There's Luke chapter 4. In Luke chapter 4, you recall that the Lord said there O
 In fact, it's so clear they wanted us to know that all he did was by the power of the spirit that the very essence of the baptism of John is to point that fact out, is receiving the spirit for ministry. All right. So and we are told that after the 40 days of his fast, he returned in what he had initially received. And that's the point of that word there, returned.
 
 
-## Section 6
+## Jesus Ministering in the Spirit's Power
 
 He came back to a place in the same power of what he had received at the baptism. He returned in the power of the spirit to Galilee. And when he was preaching, we saw him say that, you know, in verse 18, "The spirit of the Lord is upon me. " Clearly pointing out all he's doing is doing by the spirit.
 
@@ -84,7 +86,7 @@ So, they came to hear and to be healed. To be healed by him of their infirmities
 " So, that power of the spirit we see has in it healing. You know, the same power that has immortality in it has in it healing as well. Healing is available in that power. Whenever that power or in there are a number of instances where that power is mentioned alongside healing happening or instances of healing.
 
 
-## Section 7
+## Healing in the Power of the Spirit
 
 So, Luke chapter 6 and verse 19, it says, "And the multitude sought to touch him, for power" Some texts use virtue, but it is the very same word dunamis, "went out of him and healed all. " And healed all. So, the power of the spirit, the same power that raised Christ from mortality into immortality, that same power has in it healing. Healing is the work available for our body in this present stage of the kingdom of God before we reach the full stage or state of that kingdom, the full effect of that kingdom.
 
@@ -97,7 +99,7 @@ So, clearly, in this newness of life, where we have received the spirit of God i
 I think equally you can also see Matthew 10 and verse 1. Yeah, he gave them power over unclean spirits. But that word there should be authority. Well, you will see the word both power and authority in Luke 9:1 and 2, which would be the power of the spirit, and also Mark 3 and verse 15, to have power to heal sicknesses and cast out demons.
 
 
-## Section 8
+## How Healing Is Available in Redemption
 
 So, when we think about healing, it would be strange if we said, "Well, because of redemption, the way we say I'm a new creation, we just say I am physically healed. " Because that's not the way healing is available in the redemption. I will going to explain that in some other episode, particularly when we go to texts like 1 Peter chapter 2:24, "By his stripes we were healed. " And things are automatically applied texts like "We are free from sin" or "We have become new creation.
 
@@ -107,10 +109,10 @@ It's not a matter of our nature, but is a walk we can consistently have. And yes
 
 And we're going to see that in the next episode. For now, God bless you. Be healed. See you in the next episode.
 
-We trust you were blessed by today's [music] episode. Do stay in faith about all you've heard to walk in it. &gt;&gt; [music] &gt;&gt; To learn more of God's word, visit pleroma. org.
+We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. &gt;&gt; &gt;&gt; To learn more of God's word, visit pleroma. org.
 
 
-## Section 9
+## Closing Remarks and Community Invitation
 
-You will find answers to your questions [music] on the gospel, God, his purpose, and how to fulfill it. Whilst [music] on our website, don't forget to join the pleroma community channel on WhatsApp. And follow us on all our social media [music] handles at pleroma_org. For now, stay blessed and keep walking in &gt;&gt; his purpose.
+You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp. And follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in &gt;&gt; his purpose.
 

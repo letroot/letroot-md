@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 7)
 
+## Authority: Our Status Over Darkness (Part 7)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome Back and Recap
@@ -56,6 +58,8 @@ And we take this as a matter of revelation. again when you have had maybe some e
 
 So in this case we are saying that the these beings work behind the scenes. They are these spiritual beings that work behind the scenes influencing things that happen in darkness. And then they are they are also sometimes found working on the scene. They are working on the scene as well. Okay.
 
+## Colossians 2:14-15 and Lost Authority
+
 So another reference we could point to it will be Colossians chapter 2 and verse 14 to 15. He was talking about the work of redemption that the Lord has accomplished. How the work of redemption has set us free from sin, death and darkness completely. But in talking about that freedom we have from sin debt, darkness, the bondage of being under the demands of the law, you know, having to do it ourselves in self-righteousness. I haven't spoken about that.
 
 He then goes on to show how this means the rulership in that place have lost their right. They have lost their authority. Not that they have lost their power, but they have lost their right. So in verse 14, it says, I haven't wiped out the handwriting of requirements that were against us, which was contrary to us. He has taken it out of the way.
@@ -64,11 +68,15 @@ having nailed it to the cross. Then verse 15 says, I haven't discerned principal
 
 The reign of sin and death has lost his right over us. We are no longer dead in sins and trespasses. We have experienced the circumcision. We have put off death. Now we have received God's life.
 
+## Disarmed Rulers and the Resurrection
+
 But he also says those who were rulers in this realm have been disarmed. That means their right and authority has been lost because he has fully legitimately borne the consequences of sin, death and darkness. So he says he has disarmed them and he has given proof of that disarmament. You might say by his resurrection. He has given proof of it by his resurrection.
 
 The fact that he could die and come out of the dead. Now we're not talking about being raised back to mortality but being raised out of mortality into immortality. That is proof that he has that death has lost his hold is right. So they have been disarmed. Death authority is lost.
 
 This is not a case of lacking power. This is a case of taking away authority. So when I say he destroyed he that had the power of death. That word kajil to bring to zer to bring to nothing means they have lost their rights. They have lost literally all authority.
+
+## Defeat as Stripped Authority
 
 Okay. And that's so important for us to note. The defeat of darkness is that the authority of darkness has been completely stripped away. The power still exists. And the more reason why we must know about our own authority over that power.
 

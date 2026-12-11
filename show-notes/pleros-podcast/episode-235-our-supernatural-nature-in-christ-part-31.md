@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 31)
 
+## Our Supernatural Nature in Christ (Part 31)
+
 Welcome to Pleros podcast. You are about to be blessed  by the teaching ministry of Pastor It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Pleros Podcast
@@ -46,6 +48,8 @@ This is what's happening by the spirit. That's why we are speaking supernaturall
 
 The safest bet by the biblical data that we have is to take it as part of speaking with tongues, but by time we extend our study of speaking with tongues across all of the New Testament text, what comes out as much more primary in speaking with tongues is the conception of it as non-human language, which we'll say is Paul's conception of tongues, but we could preferably say it's the biblical conception of tongues. The value of tongues as speaking human languages is very likely null in Cornelius's household. We can understand the value in Acts 2 where people got up from so many nations and then they were surprised to see them speaking languages, which you might say is not of their activity being that they are Jews, but they were also proselytes, but of their residence, right? And they were surprised to see them speaking all those languages. But in Acts 2 it'd be strange, you know, Cornelius and his household speaking to Peter and the other six folks that followed him.
 
+## Why Acts 2 Differs From Other Accounts
+
 It'd be pretty strange to think that they were speaking to Peter and in the Jewish language. What language exactly? How many of those languages were they speaking? Then the numbers of people speaking versus the people they are speaking to, they outnumber the people they will be speaking to. It's very difficult to conceive of tongues in that way and very unlikely that it was the case that the value we saw in Acts 2 is the same value of tongues that is playing out in Acts 10.
 
 Same thing with Acts 19 as well. Paul is ministering to these folks. Very likely doesn't have his typical entourage with him. There will there will be people with him but not the same number. He had left Priscilla and Aquila.
@@ -64,7 +68,7 @@ I want to make a point on what we take initiative on because I recall using the 
 
 ## Impulse When the Spirit Is Upon a Man
 
-So, I'm going to call that word what happens when the spirit is upon a man. I'll call it impulse.  [snorts]  Impulse. There's an impulse to do, speak, act, you know, to see, to receive something that is upon a person at the instance of the this external empowering work of the spirit when a man is filled with the Holy Ghost, intoxicated with the Holy Ghost. There's an impulse to do something or to receive something or to say something that the man has at that moment. This is very, very important.
+So, I'm going to call that word what happens when the spirit is upon a man. I'll call it impulse.   Impulse. There's an impulse to do, speak, act, you know, to see, to receive something that is upon a person at the instance of the this external empowering work of the spirit when a man is filled with the Holy Ghost, intoxicated with the Holy Ghost. There's an impulse to do something or to receive something or to say something that the man has at that moment. This is very, very important.
 
 So, the flow of the baptism of the Holy Ghost, you receive the baptism of the Holy Ghost because God pours out his spirit. You are in faith, so you receive the baptism of the Holy Ghost on you, then there will be an impulse. In Acts chapter 2 verse 4, we see this impulse described, you know, to us by Luke. Acts 2 verse 4 it says, "They were all filled with the Holy Ghost and began to speak with other tongues as the spirit gave them utterance." So, you can see that they are doing it on impulse. The spirit gives them utterance, then they begin to speak with tongues.
 
@@ -92,7 +96,7 @@ So, there's a discretionally available impulse of falling into a trance or enter
 
 ## Receiving in Faith and Taking Initiative
 
-So, we know for sure that when one receives the outpouring of the spirit in faith, receives the Holy Ghost upon them in faith, there will be an impulse to speak with tongues. If there is [snorts] no impulse, the person is not in faith. There can't be answers about that because God has already poured out his spirit to be available to us. And it was pretty clear from Indoctrinate clear, at least we can say from the book of Acts that people can then take the initiative upon the impulse of the spirit to speak with tongues. And there's a reason why speaking in tongues has this primary role, something we're going to get into subsequently because we are about to wrap up the study on supernatural nature in Christ.
+So, we know for sure that when one receives the outpouring of the spirit in faith, receives the Holy Ghost upon them in faith, there will be an impulse to speak with tongues. If there is no impulse, the person is not in faith. There can't be answers about that because God has already poured out his spirit to be available to us. And it was pretty clear from Indoctrinate clear, at least we can say from the book of Acts that people can then take the initiative upon the impulse of the spirit to speak with tongues. And there's a reason why speaking in tongues has this primary role, something we're going to get into subsequently because we are about to wrap up the study on supernatural nature in Christ.
 
 So, I want us to pay attention to the details we'll see afterwards because they'll be important. So, there's a role of when we do anything supernaturally, we are not doing it just by human will. Initiative is initiative on the impulse available. You are acting on a naturally available or a discretionally available impulse of the spirit to then do what you do, not just by human will acting without the enablement of the spirit. Otherwise, you kind of are like fooling yourself or just doing something that is not of the spirit.
 

@@ -8,7 +8,7 @@ type: solo
 
 # The Pursuit of God's Purpose (Part 12)
 
-## The Nature of Our Spiritual Assignments
+## The Pursuit of God's Purpose (Part 12)
 
 Presently, we are focusing on our spiritual assignments. God's ultimate purpose for us is sonship: to be His children and heirs. As His children, we are called to fellowship with Him and embody His character. This 'child' aspect is primarily fulfilled through devotion – prayer, reading, and hearing God's Word. Renewing our minds with Scripture profoundly impacts our prayer life and shapes our character, aligning our walk with God's nature.
 

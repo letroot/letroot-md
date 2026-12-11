@@ -8,7 +8,7 @@ type: solo
 
 # the hidden man (Part 1)
 
-## Introduction
+## the hidden man (Part 1)
 
 Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
@@ -64,6 +64,8 @@ That said, we began to see that the growth that we are to have as believers happ
 
 When we speak about spiritual growth, we must be clear to point out that it doesn't happen in our spirit. And the reason is because our spirit is already in a complete, perfect, and divine state.
 
+## Where Spiritual Growth Happens
+
 Now, if spiritual growth doesn't happen in our spirit, where does it happen? We've said it happens on our minds. It happens on our minds. And the challenge we have had is that we often think of our mind in one way. We think of our mind only as natural. And our mind is both natural and spiritual. In fact, we saw that the way the believer in Christ ought to think about their mind is that they have a mind to their spirit as they have a brain to their body.
 
 We understand our brain to be like the controlling center of our body. Whatever you're doing—maybe you're moving, you choose to stand up, walk around—all these activities are happening from the brain. And I think that's scientifically correct as well. The central nervous system, which is the brain and the spinal cord and the nerves I guess sending all the signals to the different part of your body to do what it's supposed to do, is exactly the same way we should think of our mind relative to our spirit.
@@ -87,6 +89,8 @@ Then we saw conviction as a part of our mind. Things we have agreed to be true.
 Further down we saw consciousness or reckoning as part of our mind, which is so important to what we'll be studying.
 
 We saw other things like emotions and then conscience/judgment as part of our mind.
+
+## Mind Components Versus Growth
 
 Now let's come back a little. We have seen that we have our spirit. Our spirit has a mind that is the controlling center of the abilities of our spirit. But it's the extent to which our mind is developed that is able to channel and use and act on all these abilities of our spirit. It's so important that we understand where exactly in our mind we should account for growth. So what aspect of our mind exactly accounts for growth?
 

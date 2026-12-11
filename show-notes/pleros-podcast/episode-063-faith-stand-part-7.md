@@ -8,7 +8,7 @@ type: solo
 
 # Faith Stand (Part 7)
 
-## Introduction: The Purpose of the Gospel
+## Faith Stand (Part 7)
 Welcome to Pleroma Podcasts. You are about to be blessed by the teaching ministry of Pastor Akin. It is going to be an enlightened time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word, taught to be. Let's get right into it.
 
 Welcome back to the Pleroma Podcasts. This is your Daily Dose of God's Word. It tries for me to fulfill God's purpose for your life. Every time we are trying to remind you what God's purpose is and equip you with what you need in the knowledge of God's Word, to be able to fulfill all that the Lord wants you to do.

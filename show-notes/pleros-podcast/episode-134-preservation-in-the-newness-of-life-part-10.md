@@ -7,6 +7,8 @@ url: https://www.youtube.com/watch?v=xSwrMNPbGhQ
 
 # Preservation in the Newness of Life (Part 10)
 
+## Preservation in the Newness of Life (Part 10)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We're still in our study on preservation in the newness of life. And it's an important subject matter that affects our walk seriously, and so we should treat it that way.

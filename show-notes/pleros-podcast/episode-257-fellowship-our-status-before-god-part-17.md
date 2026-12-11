@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 17)
 
+## Fellowship: Our Status Before God (Part 17)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Recap of Our Status Before God
@@ -40,11 +42,15 @@ We have the idea of God's original and actual dwelling which we can say is it se
 
 We have heaven as where the birds fly, the birds of heaven and heaven as where the stars are, which is just a place that is above or beyond, a lifted place, a place that is hop. And then in that same sense, you can imagine the biblical audience, authors, thinkers saying, "Oh, imagine God who is selfexistence, his relationship with everything that he made, his authority, his throne is heaven." So this is not a seat that he sits on because to raise the question did he find the seat was the seat before him then he found the seat then he's now able to rule no he's describing his very own authority so God's self-existence state itself is described as heaven heaven is my throne the earth and in that sense it will mean everything created is my foottool so this is one spiritual understanding of heaven heaven as God's self existent authority but then there's another understanding of heaven that we see very common which is heaven as where spiritual entities function. So we see host of heaven worship you angels of heaven. The stars of heaven not as natural beings but spiritual beings. We see texts like Job 38:7 downwards.
 
+## Spiritual Beings in Heaven
+
 We see text like Sams 148 1 2 3 thereabout. All of these describing the activity of spiritual beings in heaven. When it comes to New Testament text we see the same thing. Text like Ephesians 6 and verse 12. We rest not against flesh and blood, but against principalities, powers, rulers of darkness of this world or age, and spiritual wickedness in the heavenly.
 
 So there's a spiritual world where we see these beings function. And that raises the question, where is this spiritual world where these beings function? If we read through the text of scripture properly, we start to have the idea or the understanding that this spiritual world overlaps the natural world, which is what Ephesians 6 was pointing to. Don't think what's going on is just from flesh and blood. There are spiritual entities whose activities influence what is happening here.
 
-So this spiritual worldaps the natural world. We especially explain from Genesis chapter one how this spiritual worldaps the natural world. That explanation that was made when it says let there be firmament between the waters which is let there be space and expanse between the waters dividing the water above which today we'll call the clouds from the water beneath. Then he called the firmament heaven [clears throat] completely different from heaven as where the stars are which is above the clouds in this sense you know by way of explanation you see in Genesis 1:14 he's talking about the stars of heaven which would determine days times and seasons that one is above the clouds but he called the space between the cloud and the sea and the land he called that space heavens which is literally where you are right now and clearly this space is a natural space is simply to make the points that the spiritual world overlaps the natural world. A beyond world heaven and above world is overlapping a natural world.
+So this spiritual worldaps the natural world. We especially explain from Genesis chapter one how this spiritual worldaps the natural world. That explanation that was made when it says let there be firmament between the waters which is let there be space and expanse between the waters dividing the water above which today we'll call the clouds from the water beneath. Then he called the firmament heaven completely different from heaven as where the stars are which is above the clouds in this sense you know by way of explanation you see in Genesis 1:14 he's talking about the stars of heaven which would determine days times and seasons that one is above the clouds but he called the space between the cloud and the sea and the land he called that space heavens which is literally where you are right now and clearly this space is a natural space is simply to make the points that the spiritual world overlaps the natural world. A beyond world heaven and above world is overlapping a natural world.
+
+## Heaven and Earth in Genesis One
 
 And so the dry land was called earth. The very dry land that appeared when the waters receded was called earth. But the space in between was called heaven which only passes across the point that a spiritual world is understood to overlap the natural world. We can also get this understanding from Jacob's own vision in Genesis chapter 28. He saw a ladder reaching up to heaven, angels ascending and descending.
 

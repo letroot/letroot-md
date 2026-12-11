@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 19)
 
+## Our Supernatural Nature in Christ (Part 19)
+
 Welcome to Pleros podcast. You are about to be blessed  by the teaching ministry of Pastor Akin. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction
@@ -40,7 +42,7 @@ Now, one text or two texts, John 14 and 16 and then 26 tell us that the Father s
 
 ## Receiving the Spirit at Redemption
 
-So, with all of those details in mind, our question has been, when the Lord pours out his spirit, when the Father pours out the spirit, when they give us the spirits, what does the reception of the spirit look like? What exactly does the reception of the spirit like? Do we then say, "Oh, now the spirit has been poured out. God, please let us receive the spirit." How does the How does the reception pan out? And what we notice is there are There is more than one reception of the spirit when we run through scripture. The very first contact we're going to see with the redemption of the spirit is not us requesting the spirit, it's rather  [snorts]  us receiving on account of our faith in redemption.
+So, with all of those details in mind, our question has been, when the Lord pours out his spirit, when the Father pours out the spirit, when they give us the spirits, what does the reception of the spirit look like? What exactly does the reception of the spirit like? Do we then say, "Oh, now the spirit has been poured out. God, please let us receive the spirit." How does the How does the reception pan out? And what we notice is there are There is more than one reception of the spirit when we run through scripture. The very first contact we're going to see with the redemption of the spirit is not us requesting the spirit, it's rather   us receiving on account of our faith in redemption.
 
 So, when we believe in the work of redemption Christ has done, we automatically instantly receive the spirit at that point, not by requesting the spirit, but by reason of our faith in redemption, by reason of salvific faith, then we receive the spirit in us. So, the giving of the spirit is clear. The Father, you could say, or the Lord Jesus gives the spirit. He pours out the spirit. This is going to happen when redemption is done, when I've gone to the Father and I've done the work of redemption. On account of me, the spirit will move sending my name, or when I pray to the Father, I will send the spirit, or I will give the spirit that proceeds from the Father. On account of me, the spirit will be given in redemption.
 
@@ -94,7 +96,7 @@ Wait for it that you may be endued with power from on high. This is about empowe
 
 ## Acts 1:4 and the Promise of the Father
 
-In Acts 1 and in verse 4, again, the Lord said to wait for the promise of the Father, which he said you have heard from me. For John truly baptized with water, but you shall be baptized with the Holy Spirit not many days from now. So, there's going to be something beyond salvific reality with respect to the Spirit that will happen to you. You'll be [snorts] baptized with the Spirit not many days from now. And this empowering work of the Spirit is so important that it is distinctly highlighted by John, by the Lord Jesus, and by the apostles.
+In Acts 1 and in verse 4, again, the Lord said to wait for the promise of the Father, which he said you have heard from me. For John truly baptized with water, but you shall be baptized with the Holy Spirit not many days from now. So, there's going to be something beyond salvific reality with respect to the Spirit that will happen to you. You'll be baptized with the Spirit not many days from now. And this empowering work of the Spirit is so important that it is distinctly highlighted by John, by the Lord Jesus, and by the apostles.
 
 It's that important. He says, "You shall receive power, verse 8, when or after the Holy Ghost has come upon you." So, at this instance, then there is an empowerment that takes place. You receive power when the Holy Ghost comes upon you. For we can pretty much sum it up there are two receptions of the spirit. There's an internal regenerative reception and there's an external empowering reception of the spirit. This is reflected not only scriptures as we're still going to see yet again in subsequent episodes, but also reflected also visible rather in the history of the church even though the expression that follow the practice of these two receptions of the spirit might seem to have changed from the Bible through history. And that may be a call for us to pay attention to something we might have lost sight of, we might have quenched, and that we need to ensure we maintain.
 

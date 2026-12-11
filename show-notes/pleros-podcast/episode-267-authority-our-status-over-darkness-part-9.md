@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 9)
 
+## Authority: Our Status Over Darkness (Part 9)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome Back and Recap
@@ -40,9 +42,13 @@ It does seem very consistently that in this second Thessalonians 2 the use of re
 
 So if the lawless one is already active, this is something we must then be careful of because coming here would then take a connotation more of presence which is very possible with the word parosia. The lawless one is already at work is going to be exposed at the end. And then the presence of the lawless one, that which is already at work is seen in the working of Satan with all power, signs and wonders of the lie which we saw already in the book of Acts. We saw the presence of lawlessness in the supernatural dimension in the person of Elimus. Simon Magazu got saved thankfully.
 
+## Lawlessness Evident in Acts 16
+
 We saw it with the lady in Acts chapter 16 who had the spirit of divination. So there is the presence of lawlessness. You can say sin because it's the same thing. You see first John say sin is lawlessness. Paul talk about who were slaves of lawlessness.
 
 Romans 6. So it's exactly the same point. Part of the reality of sin. You could even say death. You could say darkness.
+
+## Darkness Exposed and Judged
 
 Darkness is already working but he's going to be exposed at the end and then he's going to be judged when he's exposed. And the presence of darkness, the presence of sin, the presence of lawlessness is according to the working of Satan with all power signs and wonders of the light and with all unrighteous deception among those who perish. So it's all present tense these things are going on. So we don't just have character works of darkness, we do have supernatural works of darkness as part of the effect of darkness in our world today. So I'm going to try to count down again the different ways we have seen the works of darkness. Fundamental scific beliefs we see darkness there.
 
@@ -84,17 +90,23 @@ But the biggest work of the devil is deception which is going to take us back to
 
 These are all part of the orchestrations that can happen. Is often the case that oppression can not happen without deception. That's why deception is the worst part of it. And in fact, orchestrations happen because deception is already been allowed and is being further powered. The orchestration that would keep the person in that kind of a deception.
 
+## The Deceiver in Revelation 12
+
 Deception is the biggest deal of what the devil does. His major role is the deceiver. I'll quickly run to revelation and chapter 12 is his major description, the major activity and the simulated of which is seen from Genesis 3 itself. In Revelation 12 when he was describing the devil in verse 9 it says so the great dragon was cast out the serpent of hold called the devil and Satan who deceives the whole world and it was cast to the earth. He didn't say who oppresses the whole world.
 
 It says who deceives the whole world not who orchestrates evil but who deceives. That's the primary role he has deception. In 1 John chapter 4 every other thing is built off the back of deception. 1 John 4 and verse one it says beloved do not believe every spirit but test the spirits whether they have God. So spirits sponsor beliefs.
 
 Beliefs are sponsored by spirits. They are usually working to make people believe things. And we can see that idea in Ephesians 2 which we have referenced a couple of times and I'll then take us to the text we are going to be wrapping up with here. And that will lead us to better explanation on our freedom from darkness and also our authority over darkness. But we need to understand the effects of darkness to know what exactly we became free from when the Lord delivered us from the authority of darkness and what he expects us to then walk in authority over.
 
+## Ephesians 2 and the Prince of the Air
+
 There are things we are automatically free from and there are things that we have the responsibility to walk in authority over. Now in Ephesians 2:1 Paul says and you he made alive who were dead in trespasses and sins. So you can see spiritual nature here as one of the effects of darkness. But he then goes on to say in which you once walked in that nature. This will be character works of darkness and supernatural works of darkness.
 
 In which you once walked according to the cause of this world according to the prince of the power of the air. So he's saying the cause of this world is according to the prince of the power of the air. It means that there are spiritual forces behind the scenes that are fueling sponsoring enabling deception. There are spiritual forces behind the scenes that are fueling that are sponsoring and enabling deception. The course of this world, the road or the journey of this world is according to the prince of the power of the here.
 
 Here there is atmosphere. The idea is heavenly. The heavenly world overlapping the natural. The spirit that now works in the sons of disobedience. So there's this influence behind the scenes.
+
+## Ephesians 6 and the Gospel Contest
 
 And it's the same thoughts in Ephesians 6 when it says we wrestle not against flesh and blood. We are not dealing with just the people we are talking to when we go and preach the gospel. Remember the whole armor of God there was about our spiritual assignment, the work of ministry. Which is why he said let your feet be shaw with the preparation of the gospel of peace. Then he said the sword of the spirit is the rama the rama of god the word of god the preaching of the message of the gospel.
 

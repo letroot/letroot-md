@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 34)
 
+## Our Supernatural Nature in Christ (Part 34)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome and Recap
@@ -24,9 +26,13 @@ So the reception of the spirit at the point of redemptive faith is a regenerativ
 
 But then there's another reception of the spirit. There is an external empowering reception of the spirit that the Lord wants us to be aware of. There's the external empowering reception of the spirit. And we saw the Lord talk about that to those who believed on him. His apostles being first in Luke chapter 24, Acts chapter 1 and When this occasion or event of them being empowered by the spirit eventually happens, what we notice was they had this new phenomenon, a new phenomenon at least from the context of redemptive history where they spoke with new tongues or other tongues or we could say new languages or other languages.
 
+## Acts 2 and Human Languages
+
 The question at that point is what languages are in view here in Acts chapter 2. There's no doubt about the fact that they spoke human languages of all kinds and that's what surprised the people that were there. Not the fact that they spoke languages that they did not know but languages that they knew and they were a bit baffled about it. We could argue for other occurrences that could have happened there but you know it's going to be weak but it's also possible. But after we saw that we then saw other instances of this new phenomenon of speaking in tongues and it's difficult to make a case for what happened in acts 2 happening there as well.
 
 We know they did speak with tongues but is it human languages and how does it fit with what happens what happened in acts 2 is going to be a whole difficult to see for acts 10 acts 19 or even acts chapter 8. So we had to go further into the epistles to see the conception of tongues that the apostles had, particularly Paul. And the reason why Paul's conception is important is because it's also very likely or undebatably Luke's conception of tongues as well. And with seeing Paul's conception of tongue, one of the major things we can note is Paul defines not merely describes tongues as God word as being towards God rather towards man. 1 Corinthians 14:2, he who speaks in a tongue does not speak to men, but to God.
+
+## Paul on Tongues Directed Toward God
 
 Like he simply said does not speak to men because they don't understand. Be like, oh, he's failing to talk to them because they don't get him. But he says he's he does not speak to men. He speaks to God. He speaks to God, you know.
 

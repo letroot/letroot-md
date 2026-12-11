@@ -8,7 +8,7 @@ type: solo
 
 # how to Fulfill gods purpose (Part 6)
 
-## Understanding Our Inheritance as Sons
+## how to Fulfill gods purpose (Part 6)
 
 Romans 8:15-17 makes it clear that we have received the spirit of sonship, which is often called adoption. While "adoption" refers to the position we occupy, we are natural children of God. That is why the Spirit gives witness or evidence that we are children of God and heirs of God. When you are a son of God, it is not a matter of gender. 
 

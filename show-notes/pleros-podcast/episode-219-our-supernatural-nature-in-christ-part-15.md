@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 15)
 
+## Our Supernatural Nature in Christ (Part 15)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
 
 ## Introduction
@@ -60,7 +62,7 @@ So, in Acts 1 and verse 4 it says, "When they were assembled together, I command
 
 Titus 3 and verse 4 5 and 6 tells us that. It said, "When the love and kindness of God our savior appeared unto us not of the works of righteousness which we have done, but according to his own mercy saved us through the washing of regeneration and the renewing of the Holy Ghost whom he poured out abundantly on us through Jesus Christ our savior." The outpouring of the spirit brings us into this state of salvation, regeneration, and renewing by the Holy Ghost. And that brings us to this point. When Jesus gives the spirit and we receive the spirit, is there one reception of the spirit or is there more than one reception of the spirit? Because in John 14:16-17 it says, "When I give you the spirit, he's no longer going to just be with you.
 
-He will be in you. [clears throat] So why do we now see the spirit you'll be endued with power? The external sort of like an reception with an external effect. Texts that say things like that.
+He will be in you. So why do we now see the spirit you'll be endued with power? The external sort of like an reception with an external effect. Texts that say things like that.
 
 ## Having the Spirit upon Christ's Work
 

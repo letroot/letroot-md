@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 13)
 
+## Our Supernatural Nature in Christ (Part 13)
+
 Welcome to Pleros podcast. You are about to be blessed  by the teaching ministry of Pastor A. Akin. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction
@@ -30,7 +32,7 @@ So, what exactly will happen when he goes to the Father? We have seen several te
 
 So, when he gives us the Spirit, we'll be able to do the works he does and greater. Then we see John 16 and verse 7 as well. It says, "It's to your advantage that I go away. If I do not go away, I will not send the Helper or the Comforter to you." So, he's going to the Father is to the end that he gives us the Spirit. And this is so important.
 
-Well, when he gives us the Spirit, the Spirit that enables new life, you know.  [snorts]  Well, as Romans 7:6 would say, we should serve in the newness of the Spirit. When he gives us the Spirit, we'll be able to function in the supernatural.
+Well, when he gives us the Spirit, the Spirit that enables new life, you know.   Well, as Romans 7:6 would say, we should serve in the newness of the Spirit. When he gives us the Spirit, we'll be able to function in the supernatural.
 
 We'll be able to do supernatural and miraculous works like him. And then he says, "Greater." So, it that there's an interaction between him, that is Lord Jesus, and the spirits that made him able to do those supernatural works. And in that same breath, he's telling us we would also have this reality of the spirit and be able to do supernatural works. And for that reason, we did quite a study on the work of the spirits or the interaction between the spirit and the person of Jesus. We saw the spirit at his birth in Matthew chapter 1 18 and 20, as well as Luke 1 and verse 35.
 
@@ -62,7 +64,7 @@ But there's an emphasis we're finding in the book of John. It is Jesus who gives
 
 John 7, John 4. In one sense, John 6 and verse 63 when he was speaking about eating his flesh and drinking his blood and he said, the flesh profit profits nothing. So, I'm not speaking in natural. The words I speak to you, they are spirit and they are life.
 
-So, he was talking about the giving of the spirits to be in people of faith in redemption. We want to go into that text with all the arguments around it. So, [snorts] we see that in John 6 as well. We could reference John 6:63.
+So, he was talking about the giving of the spirits to be in people of faith in redemption. We want to go into that text with all the arguments around it. So, we see that in John 6 as well. We could reference John 6:63.
 
 ## The Spirit Taught in John 14
 
@@ -90,7 +92,7 @@ So, he has this rule as the giver of the spirit. And this is a rule that is reco
 
 ## Receiving the Spirit
 
-So, when the spirit is given, we are then supposed to receive the spirit.  [clears throat]  But, we are going to notice that there a number of receptions of the spirit and that not every receiving the spirit is the same, but there is one giving of the spirit. Let's see some other texts that we'll talk about the giving of the spirit. Acts chapter 2 33. Then a very important one, Titus chapter 3 and then we'll wrap it up for now on this episode.
+So, when the spirit is given, we are then supposed to receive the spirit.   But, we are going to notice that there a number of receptions of the spirit and that not every receiving the spirit is the same, but there is one giving of the spirit. Let's see some other texts that we'll talk about the giving of the spirit. Acts chapter 2 33. Then a very important one, Titus chapter 3 and then we'll wrap it up for now on this episode.
 
 ## Acts 2:33 and the Promise of the Spirit
 

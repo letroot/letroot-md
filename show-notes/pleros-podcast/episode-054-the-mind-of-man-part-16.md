@@ -8,6 +8,8 @@ type: solo
 
 # The Mind of Man (Part 16)
 
+## The Mind of Man (Part 16)
+
 Welcome back to another episode of the Pleros podcast. This is still your daily dose of God's word transforming you to fulfill God's purpose for your life. There is nothing more fundamental than for a believer to recognize that they exist for God's purpose. Our conviction, our philosophy, our theology, our worldview, and our persuasion affects the whole of our life. 
 
 Once we recognize the truth that we are here as a result of God and have been redeemed by the work of the Lord Jesus Christ, we must answer the question of why we are here. We have seen that a more developed answer to that question is sonship. Sonship is an encompassing word that entails the fact that we are children of God called to fellowship with our Father, relating with one another as siblings while walking in our divine nature and character.

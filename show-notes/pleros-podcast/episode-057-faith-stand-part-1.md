@@ -8,6 +8,8 @@ type: solo
 
 # Faith Stand (Part 1)
 
+## Faith Stand (Part 1)
+
 Our primary focus is God's purpose. We began by examining the place of the gospel in our lives, understanding that the gospel is truth.
 
 ## The Foundation of God’s Purpose and Sonship

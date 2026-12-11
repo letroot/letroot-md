@@ -7,6 +7,8 @@ url: https://www.youtube.com/watch?v=q2_xKFHhLDk
 
 # Preservation in the Newness of Life (Part 12)
 
+## Preservation in the Newness of Life (Part 12)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are concluding in this very episode the study on preservation in the newness of life. I think we have done enough to establish preservation as a reality available to us today in the new life we have as a result of the redemption that Christ has wrought. I think with the explanation we have made, and if you have followed through, you realize it's not a matter of seeking to use God or use redemption, but rather receiving of the goodness of God which he has willingly, generously, lovingly provided even as we walk in fellowship with him and his assignment.

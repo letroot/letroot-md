@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 33)
 
+## Our Supernatural Nature in Christ (Part 33)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Pleros Podcast
@@ -42,17 +44,23 @@ Acts 2:4 says they were filled with the holy ghost and began to speak. It was th
 
 They were scattered abroad. So they were native to certain places in terms of residence and they notice them speaking languages from there. They also they were procelites. So those who were not Jews also noticed them speaking languages from there. And it's something we cannot take out of that text that there was this phenomenon of supernaturally speaking human languages.
 
+## Acts 2 Versus Acts 10 and 19
+
 However, we find that what happened in Acts 2 is difficult to account for in other instances of speaking with tongues in the book of Acts like Acts 10 and Acts 19. Just by conception is difficult to account for. How could the same scenario in Acts have happened in Acts 10? Seeing that there were more people that were being ministered to by Peter and his crew than the people they were ministering to. You know in Acts 2 there were fewer people speaking with tongues than the audience that he subsequently had which is 3,000 plus people because 3,000 were saved.
 
 We can assume that more than 3,000 people were there. Probably even more people were unsaved than were saved. But we can take it for granted that in Acts 10 that's difficult to picture. It's just very unlikely that was the case. So you can't make sense of the same scenario playing out there in Acts 19 as well.
 
 Then are they all speaking now all of them have to speak the Jewish language or am I quit Peter knew we are not too sure he knew the Greek or Latin or any other thing which language would they have to speak then don't these people also know the same languages as well so it's kind of very difficult to see how that plays out in Acts 10 or in Acts 19 very unlikely to see that but that's not even as important as what Paul teaches about tongues in 1 Corinthians 14 that leads us to the conclusion that tongues is primarily understood by Paul Luke who also wrote the book of Acts as a non-human language, not the supernatural speaking of human languages. Even though we must therefore accommodate supernaturally speaking human language as part of tones on account of the fact that it is part of the biblical data, we cannot twist and strong the text to the conclusion that it is not there. It's there is a phenomenon that can still always happen as happened. So it's very much clear therefore that from Paul's conception of tongues it is God word towards God is speaking towards God unlike what we saw in acts 2 that was towards men about God now this is not to say that even prophecy cannot be towards God because the psalms are prophecy supernaturally speaking you know these words that you understand and it is towards God so there's such a thing that can happen in prophecy that is not just directed at people it can be towards God but tongues is specifically said to be towards God primarily really right which for the case of prophecy would probably not say that we say it's primarily towards men inspirational speaking towards men even though could also be the other way so it's the same way we must think of tongues as it's primarily towards God can serve the purpose of taking that communication towards God to minister to men you can receive details that would now be useful and be of a blessing to men and it could also be that in tongues they're supernaturally speaking human languages for the benefit of the hearer which would A very discretionary case of tongues as happened in Acts chapter 2 detail that must not lose sight of that there are gifts of the spirit that are discretionary. Now we also saw how baptism of the Holy Ghost happens.
 
+## Impulse and Initiative in Receiving
+
 God has poured out the spirit. We are in faith about it. We ask him Luke 11:13 text like that. We're in faith about the fact that he has poured out his spirit and that we choose to receive. And when we do choose to receive, then there would certainly on the faithfulness of God's word be an impulse to speak in tongues.
 
 There will be an impulse to speak in tong. So acts to fall. They were filled with the holy ghost began to speak with other tong as the spirit gave them utterance. So we see the initiative of speaking was on the part of the apostles but the impulse was from the spirit. So they began to speak in other tongues as the spirit gave them utterance.
 
 So there will be an impulse from the spirit and then we take the initiative and we speak. We studied this reality of impulse versus initiative from Samson as well. And we also made a case for what we can call naturally available impulse that is always typically present versus discretionarily available impulse. The Lord wasn't turning water to wine every place. He wasn't multiplying loaves and fishes everywhere.
+
+## Naturally Available Impulse for Tongues
 
 He wasn't walking on water every time. We have good reason to believe that some of these miracles are happened by God's own discretion. You might want to say sovereign will or you might want to say it's providence. But there are discretionary available impulse you can have to then take an action that bets a miraculous work in a situation and that you can't just decide that you want to do that. And then we must distinguish that they are naturally available impulse.
 
@@ -64,6 +72,8 @@ Hebrews 11 will also affirm that. And if tongues is uniquely seen in such an err
 
 And so seeing that he providentially gives us this specifically when redemption is accomplished. And we know it's the era where there's completion, there is the fullness, there is perfection, there is the greater and the better. As we've seen in all those texts, Matthew 11:11, Hebrews 11:39:40, even John 14:12, seeing that that's what he's doing, we must say, "In what way is tongues perfect, complete, better than what obtained before?" Well, if it's about communication with God or prayer, then we can look at all the faces of prayer. Prayer is about what you are doing, what you are saying, what you want to communicate, what you want to pray or what you want to communicate. You might just want to fellowship with God.
 
+## Tongues and Prayer Aided by the Spirit
+
 Then prayer is about how you then do it. You might want to worship God and then you might feel short of how to go about it. You might feel ineffective. You might seem to run out at a point. So prayer is about what you're praying about how you're praying.
 
 And it can also be to the degree that you do it because if you have not experienced it before or some of us have where you want to pray, you've prayed but then you have run out of what to say and you're just like yeah I wish I could just still be there. The staying power in prayer is another part of what is involved in prayer. There is what you're praying, how you're praying and the degree to which you are praying or you're staying in prayer. And this is something that tongues uniquely resolves and brings to completion perfection of fullness. We are aided even in what we pray.
@@ -71,6 +81,8 @@ And it can also be to the degree that you do it because if you have not experien
 Even if we know what we want to pray about, we are aided in getting a full picture of it by the spirit. We are aided in how we pray, the words to speak. This can happen by prophecy. So you can imagine the limitation of the spirit of God having to use our vocabulary compared with speaking with tongues as what we now have in its place today. Then of course we are also hated in how well or to the degree that we pray in terms of staying power you might run out of what to say in understanding and you could just be there still in fellowship with God.
 
 I know there are ways people do that even with praying in the understanding and I would not necessarily say it's equal to vain repetition because vain repetition seem to be about mindless prayer and also tongues can be observably repetitive in some instances. So but definite limitations that praying in your understanding has that are noticeably not present with praying in the spirit and that's something we ought to take advantage of that oh God has brought us into a place where maybe the most important thing in his purpose which is prayer now has reached a complete perfect and full state where what to pray how to pray and how well how the degree to which we pray the staying power even in prayer is aided by this means of prayer and communication that we have in tongues. Yes, that's why tones then becomes the important outward manifestation that follows the baptism of the Holy Ghost. And it's for that reason that it should be desired when people have the empowerment of the spirit that they do speak with tongues. That means they having the completion, perfection and fullness of what God intends in our walk with him and our fellowship with him.
+
+## Tongues as the Primary Manifestation Today
 
 Now people can have all sort of debates about this. This one is a case of best inference from the available evidence about why then tongues all of a sudden these tongues that is God word that is nonhuman language. Why does God have to give it to us when we could already pray in understanding? This will be the best inference we can make. We can defend it across more text.
 

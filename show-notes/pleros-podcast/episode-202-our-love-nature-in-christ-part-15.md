@@ -8,6 +8,8 @@ type: solo
 
 # Our Love Nature in Christ (Part 15)
 
+## Our Love Nature in Christ (Part 15)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
 Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
@@ -54,9 +56,13 @@ It says to owe no one anything except to except to love one another. And he ment
 
 Then he adds that love does no hurt to his neighbor and that's both physical and emotional hurt to his neighbor. And then he mentions that love is the fulfillment of the law. So he's showing us already what love is about because when it says love does not hurt to the neighbor is to say love does not do death. Now we also saw in other texts like Matthew chapter 22 they asked the Lord what's the greatest commandment of the Lord.
 
+## The Greatest Commandment
+
 He told them, "Love the Lord your God with all your heart, love all your soul, your strength, and love your neighbor as yourself." Then it says, "Upon this hangs all the law and prophets." Matthew 7:12, "Do to others as you want done to you. This is the law and the prophet." So clearly the law which we know is about righteousness. Galatians 3 21. And we know that righteousness is essentially about life.
 
 It means love is about doing life towards people. You don't cause harm or degeneration to people. You rather look for the furtherance of life for them. You seek the furtherance of life for them.
+
+## Doing to Others as We Want
 
 You know, so very very important that we recognize when it says to do to others as you want done to you. We can't define it by the exceptions. We must define it by his intention which is people want good done to them. They want life done to them.
 
@@ -72,15 +78,19 @@ Now if the same person the Lord Jesus saying this told us that the very law and 
 
 So there's that distinction that is made between the old and new. Okay. This was given as a matter of agreement with the children of Israel with the Israelites in the covenant God made with them. But this is now a matter of the redemption done in Christ.
 
+## Covenant and Redemptive Faith
+
 Now the covenant they made eventually ought to at its best lead them to redemptive faith but is that we are speaking this in the light of what God originally intends not just that covenant he made with the Israelites in view of salvation. We said something about this in our righteous nature in Christ talking about the old covenant bringing about the law of Moses even though the law had been before them. So is in this sense they are saying old and new based on the arrangements from which the instruction comes. So it is the same thing.
 
 God's truth is unchanging but there's a sense in which it was a demand for some people to simply maintain or to the agreement they had to reflect God's truth purpose and plan and in another sense is what God is saying by my spirit you are supposed to walk in. All right. So he calls the new commandment even though it's the same thing. 1 John 2 reflects the same thoughts.
+
+## Love as God's Command
 
 So please we should note that love is what God has called us or commanded us to do. John 13:34 and 35. Let's see John 15 and verse 12. He says, "This is my commandment that you love one another as I've loved you.
 
 Greater love has no one than this than to lay down one's life for his friends." Okay? Greater love has no one than this than to lay down one's life for his friends. So, we learn the example of love from what he has done for us. We love as he has loved us.
 
-We as we see the love in the work of redemption he has done and reflect that same love towards others. That's also the same thing in 1 John 3 and verse 16 and 17 says by this by this we know the love of God that he laid down his life for us we also laid down life for the brethren and whoever has this world's goods sees his brother in need and shuts up his bowels of compassion or his heart against him how does the love of God abide in him so [snorts] that same love that is in God is the same love that is in us so this is so important and I would even say today in the expressions of love that it's what affects our assignment particularly our spiritual assignment is the same love that is in God that drives our spiritual assignment as well.
+We as we see the love in the work of redemption he has done and reflect that same love towards others. That's also the same thing in 1 John 3 and verse 16 and 17 says by this by this we know the love of God that he laid down his life for us we also laid down life for the brethren and whoever has this world's goods sees his brother in need and shuts up his bowels of compassion or his heart against him how does the love of God abide in him so that same love that is in God is the same love that is in us so this is so important and I would even say today in the expressions of love that it's what affects our assignment particularly our spiritual assignment is the same love that is in God that drives our spiritual assignment as well.
 
 ## Relational Righteousness and Personal Holiness
 
@@ -102,9 +112,11 @@ Anger is simply displeasure. There is nobody that won't be displeased about cert
 
 Nobody should be comfortable around you because you might see oppression going on and you feel nothing. That's not normal. All right? But usually when we say anger is evil in a blanket way, we are talking about rage which is unconscious, non-thoughtful very reactionary type of anger but anger can be predetermined can be preset it has been set beforehand and that's how the wrath of God is described as well as preset predetermined anger.
 
+## Handling Anger Wisely
+
 All right. Now we said we must know how to handle the emotions of anger. First it is predetermined and preset and then relationally it will first seek to persuade to explain something to someone persuasively. Like when you are displeased about something someone does that.
 
-Now you cannot assume the person already knows except you're sure. The first thing you want to do is to persuasively explain that oh this is wrong and it's not something that is okay and this is why I'm also displeased about it. Then you correctively remind so you are saying but I already pointed that out now you are saying it correctively. Then there's a point where you sharply rebuke you know at that point is not that you're just reminding that you have said you are probably when you're rebuking cutting someone now you're hitting the person you know this is not just talking about what has been done wrong you're cutting someone you are pointing out, why are you acting unrighteously? I [snorts] mean we should be measured with our words like Ephesians 4 says no corrupt communication but at that point you are cutting the person directly because you are trying to point out what has been done wrong.
+Now you cannot assume the person already knows except you're sure. The first thing you want to do is to persuasively explain that oh this is wrong and it's not something that is okay and this is why I'm also displeased about it. Then you correctively remind so you are saying but I already pointed that out now you are saying it correctively. Then there's a point where you sharply rebuke you know at that point is not that you're just reminding that you have said you are probably when you're rebuking cutting someone now you're hitting the person you know this is not just talking about what has been done wrong you're cutting someone you are pointing out, why are you acting unrighteously? I mean we should be measured with our words like Ephesians 4 says no corrupt communication but at that point you are cutting the person directly because you are trying to point out what has been done wrong.
 
 And there is there's room for that in scripture. You see James call some people sinners. You see I mean you see it in a number of places where some of those cutting words are said like Jesus calling people etc. Now I know people like to go there and they want to form a camp around it and justify why they want to speak very harsh towards people.
 

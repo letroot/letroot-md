@@ -8,6 +8,8 @@ type: solo
 
 # the hidden man (Part 4)
 
+## the hidden man (Part 4)
+
 Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. 
 
 Let's get right into it. &gt;&gt; Welcome back to the Blues podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
@@ -33,6 +35,8 @@ It's just to say that he's never aging. It's always the same you might want to s
 The outward man is perishing owing to mortality in our body which is one aspect of our humanity that redemption does not affect until the coming of the Lord. So mortality is still taking his toll. Now of course redemption affects sicknesses and diseases. We can receive God's power in our bodies to be healed. 
 
 We can walk in the reality of the divine nature in regards to natural physical things. But when it comes to mortality, that is still an ongoing reality for the sake of God's working out of his purpose. He doesn't want this age to end until the culmination of all that he intends, of all that he desires. So, we're going to have this age go on from generation to generation until the consumation of God's purpose. 
+
+## Who Is Acting Beyond the Spirit
 
 Now if there's an outward man that is perishing and there's the inward man that is being renewed day by day. You know it's easy to speak of ourel as the body and then speak of oursel as spirit and then when we look at believers whose spirits are now one with the lord as 1 Corinthians 6:17 says it says he that is joined to the lord is one spirit with him. When we think of ourselves that way that oh I'm one spirit with the lord I'm a believer. Yet we see the situation where there are times these people who have this life of God in them, nature of God in them are not walking in it. 
 
@@ -77,6 +81,8 @@ That is because the spirit is in our spirit. So they understand the inner man th
 I think the evidence the text gives can make us lean differently. And I think we ought to lean differently. Now some of these things they are fine lines of they can become fine lines of debates that are necessary and sometimes maybe certainty may not be as strongly evident in all cases but which one is most probable would be clear. Now interestingly whatever way we go in practical terms what we are saying is still true. 
 
 There's a part of us that has to be strengthened and is being strengthened by the reality of our spirit and the reality of our spirit being one with the spirit of God. But it does seem that Paul intended for his audience to understand as follows when he spoke to them and he says that he will grant you according to riches of his glory to be strengthened. And of course riches of his glory is just talking about the spirit in us because when I say the riches of someone's glory, glory is like the weight of one's nature like oh the riches of that person's glory the extent of someone's strength can be an example of weight of glory. So if someone is like weighs so so so pounds and another person weighs so so so pounds like that's the weight of their glory in terms of if strength is what is being spoken of then the glory the weight of that issue that is being discussed is the extent to which they have it usually whatever it is about a person or in nature so the weight of his glory or the riches of his glory rather in this case I'm saying weight because weight is very is used often with glory that sense of something that is measurable and it's usually heavy so he's saying that there is the person of God or the nature of God and there's the extent of what he of what he can do the riches of his glory the riches of what is possible by his person or his nature now of course that is his spirit which he has given to us so we have that in us it says by that we are strengthened through the spirit in the inner man the word in here is the word ace and there are times where we can just let it slide that it's just the spirit in something but more commonly indeed if you're talking about the spirit in a person then you're going to say the spirit in the inner man with the Greek word n. 
+
+## The Greek Preposition in Ephesians 3
 
 But here it says the spirit in the inner man with the Greek word is which is that word into or onto. I know there are times where ace can be used in another way. But of course there are very in critical times where the word is strictly must be used as into or onto. I don't want us to make this complicated since this is just podcast level explanation we are trying to do. 
 

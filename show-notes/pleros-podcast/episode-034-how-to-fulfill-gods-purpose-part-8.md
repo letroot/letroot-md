@@ -8,7 +8,7 @@ type: solo
 
 # how to fulfill gods purpose (Part 8)
 
-## Fulfilling Our Natural Assignment
+## how to fulfill gods purpose (Part 8)
 
 Welcome back to the Pleros podcast, your daily dose of God's word transforming you to fulfill God's purpose. We are looking at an important factor: how do we fulfill God's purpose? We have already seen that God's purpose for our lives is sunship, which is to be His child and His heir. For our natural assignment, we start where we are, take advantage of opportunities, use this world without misusing it, and remain open to the leading of the Spirit.
 

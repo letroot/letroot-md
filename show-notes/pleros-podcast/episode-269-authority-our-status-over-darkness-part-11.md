@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 11)
 
+## Authority: Our Status Over Darkness (Part 11)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
 
 ## Welcome Back and Recap
@@ -36,11 +38,15 @@ So this is the fourth effect of darkness and it's the major one. The first effec
 
 So this is where we see the work of the enemy or the work of darkness show up the most and it affects the subsequent effects we're going to see like the character works of darkness in Ephesians 5. After I talked about the works of darkness, now we are light, he goes on to say in verse 11 that we should not have fellowship with the unfruitful works of darkness. And that's both things that pertain to character as well as things that pertain to the supernatural as we have studied. One of the works of darkness of the flesh is sorcery, supernatural operations of darkness and things like that. There's character works of darkness, there's supernatural works of darkness, and the seventh thing we saw as one of the effects of darkness, which of course we are just putting in last, make a point you could put it earlier, maybe as the second thing, is the authority and the activities of the devil and demons.
 
+## Devils and Demons Known by Revelation
+
 And here we are about to say that the reality of devil demons as much as angels is primarily a matter of revelation. There's a way we can make a case from observation and reason. When we see the coordinated intelligence behind both good and evil, how we can see coordinated occurrences of good and coordinated occurrences of evil that in peculiar cases can be so striking, in some cases may not be. And there's an intelligence that seems to put these pieces together. And we often give glory to God for the orchestrated or coordinated intelligence of goodness, which is manned by angels as the scripture teaches.
 
-And as we saw when we studied favor in the newness of life. But there's also coordinated intelligence of evil, of death, of darkness, of sin, and things like that as well. And this one is manned by the devil and his angels. Even [clears throat] though you is we could make that note by observation and reason, it's not enough. So it's a matter of revelation for us to accept.
+And as we saw when we studied favor in the newness of life. But there's also coordinated intelligence of evil, of death, of darkness, of sin, and things like that as well. And this one is manned by the devil and his angels. Even though you is we could make that note by observation and reason, it's not enough. So it's a matter of revelation for us to accept.
 
 And then there's now another case of observation for the person that has had direct experiences, you might say. And we are not talking about visions, we are talking about experiences that have to do with the effect on people. So experiences with the works of darkness, particularly the supernatural works of darkness or the oppressive works of darkness, you might want to say. But, when it comes to the authority and the activities of these beings, these supernatural beings, there are three major things that we note about them. And, first one is their core role is deception.
+
+## Oppression Follows Deception
 
 And, their second work, which is based on deception, is oppression. And, then the final activity we see them do is orchestrations. Again, deception is primary and is the big one because deception is what creates the fourth effect of darkness we spoke about, which is the complete worldview or belief system that one holds. Or, let's just say the worldview or belief system that one holds. It might not be the entire thing that is wrong.
 

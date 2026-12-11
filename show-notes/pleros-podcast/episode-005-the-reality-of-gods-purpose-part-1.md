@@ -8,6 +8,8 @@ type: solo
 
 # The Reality of God's Purpose (Part 1)
 
+## The Reality of God's Purpose (Part 1)
+
 We have been exploring key aspects of the gospel's role in our lives. The gospel asserts itself as the foundational truth for every individual, not through imposition, but by demonstrating its veracity. We have seen this proven in several areas, including the reality of God through observation, the necessity of redemption, and the reality of the new creation.
 
 Previously, we identified five core claims of truth within the gospel that we must comprehend. We have covered three of these. Now, we delve into the fourth, which opens a new realm of study: the reality of God's purpose. Understanding this fundamental aspect is central to the gospel message.

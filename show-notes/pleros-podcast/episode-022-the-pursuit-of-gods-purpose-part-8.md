@@ -8,6 +8,8 @@ type: solo
 
 # The Pursuit of God's Purpose (Part 8)
 
+## The Pursuit of God's Purpose (Part 8)
+
 We are exploring the pursuit of God's purpose, which we have identified as sonship: being His child and His heir. As His child, we are called to walk in fellowship with Him, reflecting His nature and character. As His heir, we are meant to fulfill our assignments, encompassing both our natural and, critically, our spiritual responsibilities. With this foundation, we now focus on the practical steps for pursuing this purpose.
 
 ## Pursuing Our Natural Assignment

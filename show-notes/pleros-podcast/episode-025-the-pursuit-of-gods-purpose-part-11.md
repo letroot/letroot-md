@@ -8,6 +8,8 @@ type: solo
 
 # The Pursuit of God's Purpose (Part 11)
 
+## The Pursuit of God's Purpose (Part 11)
+
 Our current study explores the pursuit of God's purpose, specifically focusing on our spiritual assignment. As previously established, God's purpose for us is "sonship," meaning we are both children of God and heirs of God. As children of God, we fellowship with Him and embody His nature and character. As heirs of God, we have both a natural and a spiritual assignment.
 
 We have already explored our natural assignment. This involves starting from our current position, seizing opportunities as they arise, pursuing our desires in this world, remaining open to the Spirit's leading, and striving for maximal productivity. These are core tenets of our natural calling.

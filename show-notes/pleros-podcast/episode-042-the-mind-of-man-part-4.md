@@ -8,6 +8,8 @@ type: solo
 
 # The Mind of Man (Part 4)
 
+## The Mind of Man (Part 4)
+
 Presently, we're looking at the mind of man, which is such an important teaching. We have been able to introduce the subject matter to a very good degree, seeing what God's purpose is regarding sonship and our assignments as heirs.
 
 We have proceeded from that to see the roadmap for the pursuit of God's purpose. This unfolds through a daily life of devotion where our natural and spiritual assignments are revealed. However, having the knowledge of what God's purpose is and even seeing the roadmap will not cut it. We need to actually fulfill it and bear the burden, which is where we see the need for growth.

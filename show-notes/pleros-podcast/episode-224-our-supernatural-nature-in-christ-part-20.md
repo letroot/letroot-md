@@ -8,7 +8,7 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 20)
 
-## Introduction to the Pleros Podcast
+## Our Supernatural Nature in Christ (Part 20)
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
@@ -40,6 +40,8 @@ He pours out the Spirit.
 
 He sends the Spirit. But our question has now been when the Spirit is given, how do we receive the Spirit? Do we have more than one reception of the Spirit? Do we receive the Spirit by asking, praying, begging for the Spirit?
 
+## First Reception Comes by Faith
+
 How exactly do we receive the Spirit? One thing becomes clear when we run through the entire text of scripture. The first reception of the Spirit does not happen by asking directly for the Spirit. It happens by our faith in redemption.
 
 Our faith in the work of redemption that Christ has accomplished. Our faith in Christ Jesus. At the instance of faith in Christ, we automatically receive the Spirit. That is abundantly clear from scripture.
@@ -48,6 +50,8 @@ Even John 14 here was speaking to that effect when he says, "He that believes on
 
 He that believes on me. That is John 14 and verse 12 downward to 17. All right. We have several texts on that.
 
+## Epistle Texts on the Spirit and Faith
+
 We have seen Romans 8:9. If you don't have the Spirit, you are not Christ. 1 Corinthians 6:11. The Spirit washes, sanctifies, justifies us.
 
 So all the reality of redemption that happen at the instance of faith are done by the Spirit. 1 Corinthians 6:17, he that is joined to the Lord is one spirit with him. Our body is the temple of the Holy Ghost who is in us, which is 1 Corinthians 6:19.
@@ -55,6 +59,8 @@ So all the reality of redemption that happen at the instance of faith are done b
 Galatians 3:2 says, "We receive the Spirit by the hearing of faith." Galatians 3:14, God gives the promise of the Spirit to the Gentiles through faith. Galatians 3:26, we are all sons of God by faith in Jesus. And those who are sons of God have the Spirit of his son sent to their hearts. Galatians 4:6.
 
 Ephesians 1:13 says you know having believed you were sealed with the Holy Spirit of promise. Titus 3 4-7 the love and kindness of God of God our savior towards man appeared not of the works of righteousness which we have done but according to his own mercy he saved us which we know that salvation is by faith you know. So according to his own mercy, he saved us by the washing of regeneration and the renewing of the Holy Ghost whom he poured out abundantly on us. So that giving of the Spirit is to save us.
+
+## The Regenerative Reception of the Spirit
 
 The pouring out of the Spirit is to save us, regenerate us and renew us. All right? So the Spirit is received. There's an internal regenerative reception of the Spirit that washes, sanctifies, justifies, saves, renews, regenerates, baptizes into the body, joins us with Christ.
 
@@ -90,11 +96,15 @@ You could say in Acts 1 and in verse 4 commanded them not to depart from Jerusal
 
 So there is this empowerment that happens when you receive the Spirit in this way to show you the separation between the reception of the Spirit at salvation which we have established. It is clear that the Spirit is receive salvation. Acts 8 is one of the prime examples we should use here. In Acts 8 when Philip preached to them we are told that they believe the things he said.
 
+## Samaria and the Second Reception
+
 Acts 8:5 Philip went down to the city of Samaria and preached Christ to them and the multitude with one accord heeded the things spoken by Philip hearing and seeing the miracles which he did. Then by verse 12 we see again but when they believed Philip as he preached the things concerning the kingdom of God and the name of Jesus Christ both men and women were baptized. So they believed they were also baptized with water. They had the Spirit of God in them regeneratively.
 
 Yet there was another reception of the Spirit that was to happen. You'll see that in verse 14. When the apostles who were at Jerusalem heard that Samaria had received the word of God, they sent Peter and John to them who when they had come down prayed for them that they might receive the Holy Spirit. That's strange because at the instance of faith Ephesians 1:13, Galatians 3 14 you know Titus 3 4 to7 they have already received the Spirit but this is another reception of the Spirit an external empowering reception of the Spirit.
 
 All right it says that they might receive the Holy Spirit for as yet he had fallen upon none of them. So it was in them but there was this external reception they did not yet have. They had only been baptized in the name of the Lord Jesus. All right.
+
+## Two Distinct Works of the Spirit
 
 So clearly Luke is expressing a doctrinal understanding that there is salvation and the baptism thereof and there is the reception of the Spirit which we could call the baptism with the Holy Spirit. the baptism in the Holy Spirit different from the regenerative reception of the Spirit or the Spirit baptizing you into the body. Two separate things. There is Jesus baptizing with the Holy Spirit.
 

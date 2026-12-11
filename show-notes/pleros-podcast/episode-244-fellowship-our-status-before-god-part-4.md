@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 4)
 
+## Fellowship: Our Status Before God (Part 4)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome and Recap
@@ -48,9 +50,13 @@ We should always be aware of this standing that he has that is way beyond every 
 
 So by nature, we are not who we are supposed to be. We are death and darkness and evil and wrong and all these messed up things. But not only that, on a jeridical level, we are judged as unrighteous. So before God's own justice, we are marked as unrighteous. But then on a relational level as well, it's the case that we are estranged from God.
 
+## Enemies and Foreigners to God
+
 We are enemies. So this status on sin has this judgment of you are an enemy relationally estranged from God. You are you're an enemy. You're a foreigner. You can also say you're a foreigner.
 
 You're an enemy. You are unjust, you are unrighteous, and also you are not right. You're not in the right state or condition. Your very being is not the way you're supposed to be. God is light and you're darkness.
+
+## Romans 3 on All Under Sin
 
 You're not the way you're supposed to be. We see Paul talk about this in Romans chapter 3 and in verse 9 downwards. We already saw that. So I'm not going to be reading through the text as a whole. I'm just going to be reading around the text.
 
@@ -59,6 +65,8 @@ In Romans 3 and verse 9, it says, "What then? Are we better than they? Not at al
 Are we Jews corporately better than the Gentiles? No. For we have previously charged both Jews and Greeks that they are all under sin. And of course while whilst he's speaking corporately both the Jews and Greek are under sin. It very much applies individually because every individual mentioned in these categories are now then are going to be found personally affected by the reign of sin and death.
 
 They are personally affected by the reign of sin and death. So he's saying all of humanity have been charged to be all under sin and this is without any exception. That's why when we speak of salvation, salvation is deliverance from a bondage or a slavery. right under the bondage and the slavery of sin and death. If we see it more from the standpoint of guilt in a jeridical sense we might face some roadblocks.
+
+## Ontological and Judicial Dimensions of Sin
 
 If we see just in a relational sense we might face some roadblocks but in a more encompassing way everyone is found under this reign of sin and death and they need deliverance from this condition. So he goes on to realize how the law proves those who are under the law to be under sin. He does that from verse 10 to verse 18 of Romans 3. Then he goes back in verse 19 and again makes this cumulative judgment saying now we know that whatever the law says he says to those who are under the law that every mouth may be stopped and the whole world may become guilty before God. The whole world may become guilty before God.
 
@@ -70,6 +78,8 @@ We'll find text for the relational one later on like in Romans 5 and one which w
 
 For by the law is the knowledge of sin." So very clear the first status that humanity is found having before God is the status of being creatures of God. We are part of his creation. That's the first status that we have before God and is a status we would always have that will keep us in awe of him. We glorify him. We see how magnified he is you know in comparison to us.
 
+## The Second Status Under Sin
+
 Now the second status that we are going to have and when we see our limitation as I don't think this needs to be said it's so simple and clear. The limitations we have as human beings for which we even have different kinds of technology should make it clear to us that we shouldn't place ourselves in the c category of the creation but find ourselves in the category of the we shouldn't place ourselves in the category of the creator but find oursel in a category of the creation that is now privileged by the creator to be in fellowship with him which we are getting to shortly now right after Paul talks about you know every person is now found under the reign of sin and death requiring salvation. It goes on to tell us that that salvation, that redemption, that justification, that restoration or peace depending on which point of view you have, you have taken the salvation question from out of the three major views you can take it from. He then goes on to say that this salvation has been done right in Romans 3:21. Now the righteousness of God apart from the law is revealed, being witnessed by the law and the prophets, even the righteousness of God through faith in Jesus Christ on all who believe.
 
 For there is no difference. For all have sinned and fall short of the glory of God. Again, you can see again the putting everybody in this status under sin. For all have sinned and fall short of the glory of God. So yeah, you might want to debate because now he's using sin as an action and he had corporately been talking about all Jews and all Gentiles are under sin.
@@ -77,6 +87,8 @@ For there is no difference. For all have sinned and fall short of the glory of G
 All Jews and all Gentiles are guilty of sin. He had not said they had sinned as an action but it doesn't matter because he's simply moving through. I mean when I say it doesn't matter that is those the different terminologies will not make a difference in what is substantially true which is that we are under the reign of sin and death or we were under the reign of sin and death altogether because ontologically we were then jeridically we are and now he's saying it to be proven even indeed that we are the inevitability of sinful conducts when people reach rational consciousness and we could go on other texts for that even 2 etc. We don't want to do that. There are also Old Testament texts that point to that like Genesis 8 I think 21.
 
 Text that talk about man's evil from his youth which is referring to the point of rational consciousness. You could al also look at Romans 7 for that but all of those details are not our focus here. So again he's showing sweepingly this state of bondage that humanity is under. For all have seen fall short of the glory of God, being justified freely by his grace through the redemption that is in Christ Jesus whom God has set forth as a propitation by his blood through faith to demonstrate righteousness. On and on, redemption has happened and the emphasis of redemption happening goes on for a while showing that it's applicable to Jews and Gentiles.
+
+## The New Status in Romans 4 and 5
 
 How Abraham was called to this even before he was circumcised and therefore what God has done in Christ is for everybody. Now I want to just jump all the way to Romans 4 and verse 24 to show us the new status that we take from this point. Of course on one hand we can already see the status here where it says we are righteous, right? So that's a jeridical sense of the status but I want to us to see the status from the point of Romans 4 where both justification and peace are used to describe our status before God. Now in Romans 4 and verse 24 he says but also for us it shall be imputed to us.
 

@@ -8,7 +8,7 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 2)
 
-## The Spirit-Powered New Life
+## Our Supernatural Nature in Christ (Part 2)
 
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
@@ -41,7 +41,7 @@ Romans 6:4, but by the time you get to Romans 7:6, it speaks about serving in th
 
 And so that we should not we should serve in the newness of the spirit and not in the oldness of the letter. So there's the newness of the spirit that God would have us serving. There's the newness of the spirit. Everything in this new life is powered by the spirit.
 
-You could see it as well in Romans chapter 8 and verse 11 when [snorts] he talks about receiving immortality in our bodies. He says it by the spirit. He says the spirit of him that raised Jesus Christ from the dead dwells in you. He that raised Christ from the dead will also quicken or give life to your mortal bodies by his spirit that dwells in you.
+You could see it as well in Romans chapter 8 and verse 11 when he talks about receiving immortality in our bodies. He says it by the spirit. He says the spirit of him that raised Jesus Christ from the dead dwells in you. He that raised Christ from the dead will also quicken or give life to your mortal bodies by his spirit that dwells in you.
 
 The life there is talking about immortality. You know interestingly now we can find that the spirit does give life to our mortal bodies in a different way. We could now in this case I mean it gives life would be in quotes. So there's given life, immortal life at the end which is at the beest of the Lord Jesus himself at his coming.
 
@@ -80,7 +80,7 @@ So 1 John 4 and verse 12 and 13. No one has seen God at any time. If we love one
 
 So very clearly when you say healing is at work, preservation is at work, favor is at work, it is by the spirit. And some cases we say by the ministry of angels by the spirit. Then when we talk about righteousness as our nature or love as our nature, it is by the spirit. And now what else does the spirit do?
 
-You know what else is it that we have by the spirit that is now resident in us? John 14 makes it extremely clear that miraculous or supernatural works, the miraculous or supernatural works and power can be wrought by the spirit in us. in John chapter 14 and verse I started from 12 in the last episode for want of time this time around I'm going to read from John chapter 14 and in verse 8 the Lord Jesus had just told them in verse 6 that is the way the truth and the life and no one comes to the father except through him showing us how reconciliation back to God how we enter back into God's purpose and become his children is via the redemption he would accomplish and he said if you have known me you known my father also and from now on you know him and have seen him. And Philip said to him, Lord, show [snorts] us the father and it is sufficient for us.
+You know what else is it that we have by the spirit that is now resident in us? John 14 makes it extremely clear that miraculous or supernatural works, the miraculous or supernatural works and power can be wrought by the spirit in us. in John chapter 14 and verse I started from 12 in the last episode for want of time this time around I'm going to read from John chapter 14 and in verse 8 the Lord Jesus had just told them in verse 6 that is the way the truth and the life and no one comes to the father except through him showing us how reconciliation back to God how we enter back into God's purpose and become his children is via the redemption he would accomplish and he said if you have known me you known my father also and from now on you know him and have seen him. And Philip said to him, Lord, show us the father and it is sufficient for us.
 
 And Jesus said to him, have you been with me so long and yet you have not known me, Philillip, you who has seen me has seen the father. So how can you say, show us the father? Now in verse 10, he adds, do you not believe that I am in the father and the father in me? So in this sense he has been talking about seeing the father is about seeing the reality of his nature.
 

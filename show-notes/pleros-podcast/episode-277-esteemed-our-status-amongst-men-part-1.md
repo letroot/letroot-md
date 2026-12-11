@@ -8,6 +8,8 @@ type: solo
 
 # Esteemed: Our Status Amongst Men (Part 1)
 
+## Esteemed: Our Status Amongst Men (Part 1)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Pleros Podcast
@@ -36,9 +38,13 @@ Now, we spend a lot of time looking at the ability of the new creation, healing 
 
 Which is fellowship, right? That's our status before God. So fellowship, our status before God. Then our last study was on authority, our status over darkness. Authority, our status over darkness.
 
+## Introducing Status Amongst Men
+
 Presently we are looking at esteemed our status amongst men and I want us to pay close attention in this particular study because it's one of the most important things we need to learn about God's purpose that we are meant to as a people of his purpose show forth the way he values us the estimation that he puts on us as human beings and as part of the new humanity. So I'm going to read a text that talks about God's purpose within the book of Ephesians. Now Ephesians is especially in the material where Paul gets very direct about explaining what God's purpose is. Then in Ephesians chapter 3, Paul speaking there in verse 8, it says to me who I'm less than the least of all the saints. This grace was given that I should preach amongst the Gentiles the unsearchable riches of Christ and to make all see what is the fellowship of the mystery which from the beginning of the ages has been eating in God who created all things through Jesus Christ.
 
 So is Paul is telling us here that as a minister of the gospel he has been given the privilege to share the fellowship of the mystery which was Eden from the beginning of the ages. Right? So to share that to make everybody see the fellowship of the mystery which from the beginning of the ages has been hidden in God who created all things through Jesus Christ. Now verse 10 to the intent that now the manifold wisdom of God might be made known by the church. So because of what God has fulfilled in Christ, now people can see that which God desired, that mystery, that wisdom, that plan, that purpose that he had from the beginning to the intent that now the manifold wisdom of God might be made known by the church to the principalities and ps in heavenly places.
+
+## How the World Sees the Church
 
 We can think about this in two ways. That is when you know the spiritual world and the natural world looks at the church. when the spiritual world and natural world because principles and powers can be used for beings in the spiritual world but also for the rulership structure in the natural world like Titus 3 and1 it says to obey the principalities and powers talking about the governmental order we have in our world so he's saying that when the spiritual world and the natural world looks at the church they see the wisdom of God to the intent that now the wisdom of God might be made known by the church to the princip and powers in heavenly places according to the eternal purpose which was accomplished in Christ Jesus our Lord. The long and short of this is there is something about God's purpose that upon his fulfillment in the church causes the church to reflect something that the world witnesses and now understand what God was trying to do. They see something about the church and they're like, "Oh, so this is what God was trying to accomplish with humanity.
 
@@ -46,11 +52,15 @@ This is his intent. This is his purpose." So when we look into God's purpose, th
 
 The status we have amongst men is one of the realities that every person ought to see when they look at the church. All right? The status that we have amongst men. And I know we are not yet doing enough to explain yet the import of what we're saying, but we're going to see as we proceed. Now in Ephesians 1, don't forget Paul told us that God's purpose is sunship.
 
+## God's Purpose of Sons and Heirs
+
 The reason he made the world at the beginning is because he wants us to be his sons to be a part of his family and to be his heirs. Right? And one of the texts that explains sunship and then shows the implication of sunship is Galatians chapter 4. In Galatians 4, Paul explained this purpose of God like sunship. Galatians 4 and in verse one, Paul says, "Now I say that here, as long as he's a child, does not defer at all from a slave, though is master of all, for is under guardians and stewards until the times appointed by the father." So the here, as long as he's a child, does not defer from a slave, even though he's the master of all, he's under guardians and stewards until the time appointed by the father.
 
 Even so we when we were children were in bondage under elements of the world. But when the fullness of time had come, God sent forth his son born of a woman born under the law to redeem those who were under the law that we might receive sunship. The statement there adoption as sons is the same word sunship. So he's saying that there was a phase where God had already revealed his purpose but people were not living the reality of it until Christ came. They were living in the shadow of it.
 
-They were living in the similitude of it, but they were not yet living fully the reality of it until Christ came. They were aware to that degree. They were walking in it as much, but not living in the reality of it until Christ came that we might receive the adoption as sons. And we receive the adoption of sons by receiving his spirit. Galatians [snorts] 4:6.
+They were living in the similitude of it, but they were not yet living fully the reality of it until Christ came. They were aware to that degree. They were walking in it as much, but not living in the reality of it until Christ came that we might receive the adoption as sons. And we receive the adoption of sons by receiving his spirit. Galatians 4:6.
+
+## Receiving the Spirit of Sons
 
 For because we are sons, you are sons. God has sent forth the spirit of his son into your heart crying aba father. So we receive the spirit of sunship. Therefore, we are sons of God. It's just the same thing as Romans 8:15 where Paul said, "We have not received the spirit of bondage again to fear but the spirit of sunship whereby we cry ab father." So when we become sons of God, okay, good.
 

@@ -8,6 +8,8 @@ type: podcast
 
 # Developing the Inner Man (Part 5)
 
+## Developing the Inner Man (Part 5)
+
 Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 All right, welcome back to the Polaros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are still looking at developing the inner man and we have seen that the hidden man or the inner man is what determines whether we fulfill God's purpose or not. The state of your hidden man or inner man is the final actual determinant of your fulfillment of God's purpose.
@@ -83,6 +85,8 @@ So you are partaking of life. Then there's the tree of knowledge of good and evi
 So it's showing that death and life are trees. Whichever one you love whichever one you are agreed to you accept you believe you are going to eat his fruit. So when they are presented to you the knowledge of truth and then contrary beliefs as well are presented to you. The tree of life and the tree of knowledge of good and evil. Whichever one you agree to you love you eat it How do we eat his fruit?
 
 The earlier text they are in the control of the tongue. A man's stomach will be satisfied by the fruit of his mouth. It is by speaking by your words that you eat the fruits of either tree. Are you seeing this? It's by your is by the produce of your lips that you will be filled. You'll be satisfied. That means you can eat to the full. You can be filled with either one by your tongue, by your words. My are you following at all?
+
+## Words and Salvation
 
 So of course on the salvific level your words place you in salvation or keep you under the bondage of sin, death and darkness. But it's beyond just the salvific truth here. Why so? Because if you recall Proverbs 3:18, it says she is a tree of life to those who Proverbs 3 and 18. She's a tree of life to those who partake of her and happy are those who retain her. Yeah.
 

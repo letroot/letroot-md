@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 13)
 
+## Authority: Our Status Over Darkness (Part 13)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Pleros Podcast
@@ -30,9 +32,13 @@ Some might be involved in it oppressively and these are issues and there's a lot
 
 And that's part of it. But that's not all that there is to it. There are folks that are mistaken and in error and they are out of the lie doing things that are also supernatural. So I see supernatural operations from the point of darkness where Satan can be disguised as an angel of light and their people are forwarding propagating a falsehood under the guise of truth as they as they engage in those things. Then the final thing we saw about the effects of death and darkness is the authority and activity of the devil and his courts.
 
+## The Devil as a Matter of Revelation
+
 We saw that the reality of the devil and his courts a matter of revelation. Even though by observation and reason we might see the intelligence behind evil like we can see the intelligence behind good. And we had to then explain that the primary work of the enemy, the primary work of the devil is deception. That is agenda number one is nothing is not oppression. It is deception first.
 
 Now of course deception is to allow for oppression to happen. Right? So when people are deceived and you're going to see how that plays out when we start looking at worldview and beliefs that people hold they allow the oppression of the devil in their lives unnecessarily they are just suffering you know self you might say inflicted evil and odds because the programming that the devil has put on their mind is enough to put them in that oppression. Then the final thing we can see is orchestration. So there's deception of oppression and orchestrations by the enemy.
+
+## Deception as the Central Problem
 
 Now let's go back to the central issue of what the devil does which is deception. The central problem of darkness is deception. That's why light is about the knowledge of God's word. Primarily in fact when the Lord was speaking in Luke for he said is here to preach deliverance to the cap captives. He didn't say to minister deliverance says to preach deliverance.
 
@@ -42,17 +48,23 @@ And the core deception is deception of helplessness. Oh, I can't do anything abo
 
 And this is a big issue. So let's put that as an aside. The first thing I want to say about the world view of people, like we said, we can broadly divide the world view people hold with respect to darkness in three ways. A total denial of darkness, which usually brings people back into bondage. Because when we deny darkness, we're invariably denying evil.
 
+## Worldview and Morality
+
 And it plays into how we view morality. The moment you accept there's evil immorality, then there is the intelligence behind it, manned by these spiritual beings that also forwards moral evil. And when you go that direction of denying you know darkness then the devil is caused then evil then you are going to find there will be nothing people can hold themselves to account on about what is right about what is true and now all kinds of evil can be done and they have found themselves in bondage to sin. Even though they would say there is no such thing when they do whatever they like even if someone hurts someone else there will be no parameter to judge and to call to call people to all that there will be no objective parameter I should have had to call people to all that and that's a big concern that we should have so there's this worldview that has a total rejection it's eventually always one way or another leads to bondage either by people doing wrong and claiming there is no wrong. It can lead to bondage when people are in a particular state where they should exercise authority but they are just taking it as what they should accept.
 
 So they unable to respond because they hold the view that well it's just normal. So they don't respond to it in faith or in authority or in faith in the authority that they have. So that's the kind of worldview people can hold about darkness that can be damaging a total denial of darkness. Now there's an exaggerated acceptance of darkness. So this is not a righteous acceptance of darkness.
 
 There's a righteous acceptance of darkness that knows that darkness is it knows what it entails deception, oppression and orchestrations and also knows that it has authority over it. That would be a righteous acceptance. This is the third world view we can hold. But the second one is an exaggerated one. This one is extremely common unfortunately in the church you know extremely common among circles that are let me say extreme on exorcism.
 
+## Everything Spiritual and Superstition
+
 Even though there's exorcism as part of what ought to be done, you know, when we face situations like that where we ought to cast out demons, address the works of darkness, take authority over their workings and their activity. But you'll find this exaggeration one is very common among them is as though there's a general rule that everything is spiritual. And now this leads to superstitious beliefs. But more than superstitious belief is actually the oppression where even where the enemy is not active just because you have that belief you are inviting the activity of the enemy. So people would believe all kinds of strange things there will suffer the natural side of it the self- afflicted part of it but sometimes they would even invite the operation of the enemy.
 
 And this is a big one where we have even seen you can see situation where people would they are going through something and you're supposed to just give them a simple counsel. You know what this is what this is about. You know naturally you could give a counsel then even when you look at it by God's word you could give a counsel. Oh this is this you just do this by God's word and you're fine. But they insist and then when they try to go that route of these exaggerated works of darkness that's when they get a problem.
 
 They thought they had a problem before but then they go do that and then they are just starting. Then the problems are just starting and it's very unfortunate that people hold this mindset of the enemy can do what he likes and then we are we are going to be on the defensive and respond. That's not true. He can't do what he likes. He can't just do what he likes.
+
+## Darkness Needs Permission
 
 He has to be permitted. Now he's going to offer but you are supposed to resist but he can't simply do what he likes. You can't have that mindset that you can simply do work to likes. That's a totally wrong mindset. We ought to have that authority mindset.
 
@@ -70,13 +82,19 @@ There is nothing like evil. there's no objective basis for it. So he says if we 
 
 You're in a world where there's contradiction not just in beliefs but in morality in nature. But when we acknowledge that there is sin and we do have sins then we are able to accept the redemption that he has done for us. So people like this will preach a Christ that is not a redeeming Christ. A Christ that is just showing a way. A Christ that is just explaining, you know, just teaching, he's just guiding, he's just leading.
 
+## Non-Redemptive Christ as Spirit of Error
+
 And such a non-redemptive Christ is a spirit of error. So there was this there was a context with people that hel this kind of view that leans more pantheistic, you know, this kind of view that would usually not want to accept a contradiction. We say it's an illusion and things like that. I mean there's still a large number of people that have those kind of belief systems today and might even mention the name of Christ as well and take some of his teachings and the practice thereof and try to apply it to themselves as though it should be applied to them when they are refusing the fundamental truth of him as the redeemer. So this is a huge concern that that is pointing to.
 
-So we can find this camp of a total denial. Usually they will eventually be in bondage to sin. Peter will also talk about them. They deny the Lord Jesus you know and preaching [snorts] freedom. They put people in bondage.
+So we can find this camp of a total denial. Usually they will eventually be in bondage to sin. Peter will also talk about them. They deny the Lord Jesus you know and preaching freedom. They put people in bondage.
+
+## Seeing the Devil in Everything
 
 So this one world view that darkness propagates. And then there's the other one that is also sponsored by the devil which is people seeing the devil in everything. People exaggerating what he does. There are some things that when you say oh this happened that you should be very skeptical you know because if you understand the operations of the supernatural some of those things are extremes that you should be very skeptical when people say them and then when you start to talk like that it's like when people lie about miracles people stop believing in genuine miracles then when people lie about supernatural works of darkness people say there's nothing like the works of darkness as well you know all those kind of things and it's just not supposed to be so there are things that are just mere superstitions and just propounded by people putting people in fear then furthering the actual work of darkness and that shouldn't be we must have that reckoning that there we have the works of darkness even the supernatural works of darkness but they cannot happen without people's permission it's like miracles a lot of time require the participation of the recipient is the same way the works of darkness cannot just happen to people without their permission they might be too permissive their belief systems might system might make them permissive might make them have this learned helplessness and therefore they act that way but doesn't make it the truth is that they are in a deception that is allowing such things to happen. So these are the fundamental things we have to take out of our mind the strongholds that can be on people's mind that oh there is something that has happened generationally in my family and I'm just bound to it.
 
 No you are not bound to it except you are accepting it. We're going to come back to that one because there can indeed be belief system people have had that have allowed the work of works of darkness in their household and people pass on the same belief system. People are now having the same effect both naturally and supernaturally in their lives. But is because people are permitting it. It's not happen happening because it's just supposed to happen.
+
+## Authority Beyond Freedom
 
 It's because it's permitted. He can't simply do what he does. He has to be given the right to. Darkness cannot simply do what it does. The devil cannot simply do what he does.
 

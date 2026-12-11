@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 8)
 
+## Authority: Our Status Over Darkness (Part 8)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome Back and Recap
@@ -30,11 +32,15 @@ So, there are those two axes that we should be aware of that in the heavenly wor
 
 Hebrews chapter 2:14 and Colossians chapter 2:15. So he has taken away their authority but we are clear to say that the power of death still remains even though the authority of death has been brought to Neil has been brought to zero. I in this episode I want to talk a bit on the supernatural works of darkness. So I want to point to the a number of texts that should help our understanding in terms of the supernatural works of darkness. Now we have done some of this before a few episodes back where we saw Elim as Acts chapter 13 in Acts chapter 13 and in verse 6.
 
+## The Sorcerer Elymas in Acts 13
+
 Acts chapter 13 and verse 6 Paul speaking here is Luke recorded here that when they had gone through the island of Paffos they found a certain sorcerer a false prophet. So definitely this is someone that you know must have been involved in the supernatural works of darkness because if he's called a prophet then we are already saying he receives revelation and he gives utterances supernaturally but here is a false prophet. So it's taken that he's receiving revelation and utterances from a negative source. You remember that 2 Thessalonians rather yeah 2 Thessalonians 2 spoke about those who are of lawlessness, the mystery of lawlessness that is already at work. I'm going to take us back to that text shortly.
 
 And part of the mystery of lawlessness which is just to say the mystery of sin that part of the reality of sin working today includes not just deception but also supernatural works. All right? Lawlessness or sin at work today. Don't forget in Romans 6, he said, "We were once slaves of lawlessness." So when he talks about lawlessness, we know what the mystery of lawlessness about. It's about sin.
 
 It's about death. It's about darkness. We have participated in it as well before. And he's saying those who are of lawlessness, humanity in lawlessness is according to the working of Satan, the operation of Satan. And it includes power, signs and wonders of the lie and deception and all those type of things.
+
+## The Word Magos
 
 Okay. So what I want to point out to us here is when we look at that word a certain sorcerer the word is magos of course you can want to draw parallels to this and magicians but today the way we think of magicians is as though we know for sure that it's just illusion but that's not the way it was then in the way they understood someone being a magician is it also had a scientific implication like where you could say someone is an abalist knowing what to mix there's the science and the art. But then there was also the supernatural slant to it as well that was at work. So we should be aware of that when we speak of this word and that that supernatural side particularly when it's of darkness was one of the things that was recognized as what it means to be a sorcerer. You know particularly why scripture is so recording at the time.
 
@@ -42,11 +48,15 @@ All right. You know, we must be careful of thinking about it as all negative, wh
 
 That were of beliefs that if you look at it from today, you'll simply write off as idolatrous. Right? And we must be careful in how we appraise some of those issues. So some of these wise men that were people of faith and therefore had the revelation of the redeeming God, the Christ being born were also called Magos. Right?
 
+## Magi in a Positive Sense
+
 Matthew chapter 2 and verse 1 7 and 16. But yet we see the same word used to describe this man Elimus or by Jesus as being a sorcerer. That same word is used to describe him as being a sorcerer. And we also see the description of being a sorcerer in the book of acts and chapter 8 where a related word with that is used. Acts chapter 8 he spoke of the man Simon in verse 9.
 
 It says, "There was a certain man called Simon who previously practiced sorcery." who previously practiced sorcery. And that word practiced sorcery is the verb magu. He previously practiced sorcery. He previously used sorcery. And here they mean it in a negative sense.
 
 So there are some times where the word can be used and it can be seen in a positive sense. As we as we see in Matthew chapter 2:1 and there are times where the word can be used and is seen in a negative sense and we must be well aware of this okay now we might want to make a distinction even though there's a relation between the word sorceries sorcery as we have been seeing here and the word sorcery as is used in Galatians chapter 5 and 20 in Galatians 5:20 Galatians chapter 5:20 is that word sorcery Galatians Chapter 5 Enk rather uses the word sorcery. Galatians 5 and verse 19. Now the works of the flesh are evident which are adultery, fornication, uncleanness, lewidness, idolatry. And then he adds sorcery.
+
+## Pharmacia as a Work of the Flesh
 
 This is a different word but it was one of the practices within sorcery. One of the practice within magio or being a magos is pharmacia. Of course you can understand pharmacy today where you now say someone is an abal. So like we mentioned there's a scientific part to being that there was the artistic part that came with it and of course there was the underpinninging ideology worldview philosophy that the practitioners have which we are saying now for some of them can be of redemptive faith and some may not be. So here that word pharmacia that ordinarily should be medication pharmacy has this magical or supernatural implication to it.
 
@@ -56,11 +66,15 @@ Quickly, let's point that out as part of the works of darkness. Acts chapter 19 
 
 We've seen that its operation can be very similar to fellowship with God. There can be fellowship in darkness as 1 Corinthians 10 mentions which is fellowship with demons as it says they are fellowshipping with personalities that are like that. In some cases, people are deceived because in such fellowship with demons, it could be mistaken for fellowshipping with an angel of light. We quickly see some text on that. 2 Corinthians and in chapter 10, chapter 11.
 
+## Another Jesus in 2 Corinthians 11
+
 2 Corinthians chapter 11. So we want to settle this issue of the beings behind darkness and the activities there in this episode because we want to move on to what does freedom from darkness look like and then what then is left to do even after you have freedom from darkness right what does freedom from darkness look like and what is left to do because it's this mistake that sometimes leaves people in bondage despite being free so they assume that freedom from darkness means everything has been addressed but that's why you are called to walk in the newness of life because you need to identify exactly what it means when you say you are free from darkness and what has not yet been done when you say you are free from darkness. Now in 2 Corinthians and in chapter 11 Paul was given a warning here about staying faithful to the simplicity of Christ that is sticking with the truth not veering off into falsehood and error other philosophies and belief system and was quite concerned for them. He called it jealousy. I don't want you to get hurt or harmed.
 
 I don't want you to be joined with something else. I don't want you to get idolatrous. It says, "For I have beed you in verse two to one husband that I may present you as a chase virgin to Christ." In verse three, "But I fear lest somehow, as the serpent deceived Eve by his craftiness, so your mind should be corrupted from the simplicity that is in Christ." So he says, "This always begins with wrong knowledge. It will begin with wrong beliefs. you start to think other things to be true than what is already established as true in Christ than redemptive truth.
 
 It says for if anyone comes and preaches another Jesus whom we have not preached or if you receive another spirit which you have not received or a different gospel which you have not accepted, you might as well put up with it. And in talking about receiving another Jesus or another spirit, he then warns them in verse 13 about false prophets. It says, "For such are false prophets who are transforming themselves into apostles of Christ." Verse 13, "And no wonder for Satan himself transforms himself into an angel of light." So when it comes to the spiritual world, we got to be careful, right? When we comes to the spiritual world where we do fellowship with God, where we do engage and receive experiences, we got to be careful because there can be a disguise of entities or beings that could pretend to be of light, that could pretend to be something else and mislead into error. And we are told that we must always hold fast to our doctrinal foundation very strongly when we deal in the spiritual world.
+
+## Another Gospel in Galatians 1
 
 Galatians chapter 1. I'll probably wrap up here for now. So I think we might have gone at least a good scope on this here. In Galatians 1 and verse 6, Paul says, "I marvel that you are turning away so soon from him that called you in the grace of Christ to a different gospel which is not another, but there are some who trouble you and want to pervert the gospel of Christ." You can see that it's the same thought as in 2 Corinthians 11. Don't veer off from the truth you have received.
 

@@ -8,6 +8,8 @@ type: solo
 
 # The Reality of God's Purpose (Part 11)
 
+## The Reality of God's Purpose (Part 11)
+
 Welcome to Plaros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 All right, welcome to Pluros podcast. Let's have our daily dose of God's word transforming us to fulfill God's purpose. Now, we've been on a journey and we have seen a number of things. We have looked at the truth and it has led us all the way to the truth of God's purpose while we are here on earth.

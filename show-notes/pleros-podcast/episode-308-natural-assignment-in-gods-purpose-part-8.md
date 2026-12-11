@@ -8,6 +8,8 @@ type: solo
 
 # Natural Assignment in God's Purpose (Part 8)
 
+## Natural Assignment in God's Purpose (Part 8)
+
 Welcome to Pleros podcast.
 
 You are about to be blessed by the teaching ministry of Pastor Akim.
@@ -22,11 +24,15 @@ Welcome back to the Pleros podcast. This is your daily dose of God's word transf
 
 Now, we've already settled that every truth about who we are in Christ is meant to equip us, is meant to train us, to perfect us to the end that we fulfill God's purpose for our life. The very reason why we exist, why we have our life and our breath, is for God's purpose.
 
+## Recalling the Podcast's Foundations
+
 So, at the start of the podcast, you will see that we took quite some time examining all these different things. We started by first seeing what God's purpose for our life is and how we fulfill that purpose by spiritual growth. Then we went on to see that this spiritual growth that happens in the mind requires that we know the exact things we're meant to grow in. And that's when we concluded that what we are to grow in is the newness of life.
 
 Then we started to see all the different realities of the new life that we have in Christ. We saw things like healing in the newness of life, preservation in the newness of life, favor in the newness of life. We saw our love nature, righteous nature in Christ. We saw the supernatural abilities that we have in Christ, our supernatural nature in Christ as well. Before going on to examine our status in Christ, our status before God, status of our likeness, and status amongst men.
 
 Now, all these are important because every single piece affects the structure that we have, affects the strength that we have to walk in God's purpose for our life. So, you can imagine the implication it will have across different areas when one has a wrong sense of esteem. It could affect the person individually pursuing God's purpose. It could affect the person in terms of their relational interactions. It could affect even just their expectations, how far they could see or dream about what they ought to do from where they are placed in life, for the pursuit of God's purpose.
+
+## Status Over Darkness and Perseverance
 
 Now, the same goes with our status over darkness, the kind of mentality we have. People can easily give up if they don't know about their authority, rather than take their stand over the works of darkness where they are meeting resistance. On and on. Our character: if we are not developed in our character morally, it could even affect your natural assignment as much as it can affect your spiritual assignment, isn't it? Right? You see how people who have a very terrible sense of righteousness, of morality, self-sabotage in real terms the opportunities that they get, the standing that they have, the positions that they are privileged to hold, and that's down to the character that they have. Your love walk can affect you in that way.
 

@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 1)
 
+## Authority: Our Status Over Darkness (Part 1)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to Authority Over Darkness
@@ -42,11 +44,15 @@ You know, finding out that which is acceptable to the Lord. Now we've seen that 
 
 And an important text in this regard we need to go we need to go to. So when you say I'm in the newness of life, I have entered into God's purpose. I have a relationship with God as my father. What were you what did you come out from? What were you under that you have now been set free from to enter into this new life and into this reality of fellowship with the father.
 
+## Colossians 1:13 and Deliverance
+
 Now in Colossians 1 and verse 13, Paul says he has delivered us. This is very important because as we're going to be seeing authority, our status over darkness, it implies one thing before the other. You know when it says since you no longer have dominion is again that idea of freedom deliverance you are no longer bound by something and here we have to unpack the truth of deliverance freedom and our new found authority. So it's also going to lead us into what was the status we had relative to darkness before what we have presently now in redemption. So he says he has delivered us from the power or the authority of darkness and has translated us into the kingdom of the son of his love in whom we have redemption through his blood the forgiveness of sins.
 
 So the redemption Christ has accomplished he describes it this way. We have been delivered and the tense there is very important. He didn't say we can be delivered. He didn't say we should be delivered. He didn't say we are being delivered.
 
 He rather says we have been delivered from the from the authority. The word power there is the word exusia in the Greek. So he's not as concerned about ability as he is about authority as he is about dominion. All right. We have been delivered from the authority of darkness and have been conveyed or translated into the kingdom of the son of his love.
+
+## The Kingdom as a King's Dominion
 
 Already you know the word kingdom is about the dominion of a king, the reign of a king. So this entire text is about authority. It's about dominion. Is about reign. All right?
 

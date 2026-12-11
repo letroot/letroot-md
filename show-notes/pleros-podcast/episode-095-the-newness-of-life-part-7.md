@@ -8,7 +8,7 @@ type: solo
 
 # the newness of life (Part 7)
 
-## Welcome to the Plar Rose Podcast
+## the newness of life (Part 7)
 
 Kind: captions Language: en Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
 

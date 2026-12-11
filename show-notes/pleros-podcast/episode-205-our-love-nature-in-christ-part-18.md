@@ -8,6 +8,8 @@ type: solo
 
 # Our Love Nature in Christ (Part 18)
 
+## Our Love Nature in Christ (Part 18)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
 Let's get right into it. All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
@@ -44,6 +46,8 @@ We also see this in prayer of Paul in Ephesians. We started to see that in the l
 
 In Ephesians 1, Paul prayed for them to know, in Ephesians chapter 1 and verse 17, that the God of our Lord, Jesus Christ, Father of glory, may give unto you the spirit of wisdom and revelation in the knowledge of him. The eyes of your understanding may be enlightened that you may know what is the hope of his calling. So Ephesians 1 is essentially a prayer for knowledge. That means this affects our conviction.
 
+## Ephesians 3 and Being Strengthened
+
 But Ephesians 3 is different. Paul is praying for them to be strengthened, that he would grant you according to the riches of his glory to be strengthened with might. So one must never think knowledge is equal to growth. Knowledge is prerequisite to growth.
 
 Knowledge is necessary for growth, but knowledge is not equal to growth. Knowledge is not strength. You know, there's a technical way you can say wisdom is strength, which is that a wise man will save strength. So your wisdom makes you able to, like, if you have wisdom instead of doing one thing alone, you could use a tool, you could get an assistance from other people.
@@ -51,6 +55,8 @@ Knowledge is necessary for growth, but knowledge is not equal to growth. Knowled
 And your wisdom is making you stronger because you are not having to exert physical strength alone. It's like Ecclesiastes 10 says that you sharpen the edge of the axe. When you sharpen the edge of the axe, it makes you effective in cutting down the tree instead of using more strength. So there's that sense we can say knowledge is strength.
 
 But here, when we're talking about spiritual growth and our walk is different. Your knowledge is not equal to your growth. In Ephesians 3 and verse 16, again, that will grant you according to the riches of his glory to be strengthened with might. Riches of his glory is essentially about God's power, God's person, which again is still about his spirit.
+
+## Strengthened in the Inner Man
 
 So there's a bit of, like, an emphasis of tautology here when he says, according to the riches of glory to be strengthened by his spirit in the inner man. So he's showing it's still by that same spirit that this strengthening happens. So by the spirit of God, we are strengthened in the inner man. And we can argue the inner man here is about the mind, the hidden man, the consciousness part of the mind.
 
@@ -90,11 +96,15 @@ Romans 6:6 also says, knowing this, that our old man was crucified with him. So 
 
 It's not enough that we comprehend, that we are rooted and grounded, that we are established in the faith, that we are, you know, we comprehend the love of God, that we know the love of Christ, that passes knowledge. The prayer for knowledge is important. We need to know first. We need to have conviction first.
 
+## Reckoning Beyond Knowing
+
 But then, Romans 6:11, it says, likewise you also reckon. So beyond knowing, it's important that we reckon ourselves there to sin our life to God. Reckon there is to take into account. This is no longer knowledge.
 
 This is now affirmation of knowledge, inventory of knowledge. You are taking, the inventory is already the case, you know it, but now you are putting it into record. You are counting it somewhere. You are noting it somewhere.
 
 Romans 6:13 will say, do not present your members as an instrument of unrighteousness, but present yourself to God as being alive from the dead. KJ will use the word yield, but the word yield or present is the word parishteme. It means to stand beside. So again, this is about affirming.
+
+## Standing Beside What Is True
 
 This is about conversing. This is about standing beside what is true by serving God's word. This is what Paul taught. That's what the Bible teaches.
 
@@ -107,6 +117,8 @@ Now let's see Colossians 1, then Philippians 1. So how do we grow in love? It's 
 Then 2. We must reckon, present, affirm, abound with thanksgiving. We must allow Christ dwell in our heart by faith. We must stand on who we are.
 
 That's what we need to do to grow. There's no other way. Hearing God's word is so important, very helpful, but it will never replace the place of standing by faith on the reality of who you are, which should be primarily done in the place of devotion. You need to have a consistent devotion where you are consistently affirming, renewing your mind, presenting yourself to God as who he has made you wholly acceptable unto him.
+
+## Colossians 1:9 and Growing in Knowledge
 
 In Colossians 1 and in verse 9, Colossians 1 and verse 9, Paul here prays, for these reasons, since we heard it, do not cease to pray for you and to ask that you may be filled with knowledge of wisdom, spiritual understanding. So you are seeing the prayer for knowledge first, that you may walk worthy of the Lord, fully pleasing, being fruitful in every good walk, and growing in the knowledge of God. The word increasing there is growing in the knowledge of God. So you first pray that you are filled with that knowledge, but it's to the end that you walk because you are growing in the knowledge.
 
@@ -126,11 +138,15 @@ So this one is very direct to love, and that's because of the context of what Pa
 
 I'm going to send some money to you to get everybody on the same page. So love was a big deal here, and it's not like, I'm praying really about this love issue. So in some other places, like Colossae, where persecution maybe was the bigger deal, it's praying that they are walking in patience, long-suffering, joyfulness. But here it's saying that your love may abound still more and more in knowledge.
 
+## Discernment and Abounding Love
+
 You see, knowledge is first and all discernment. All right, this is recognition. So this is about knowledge, conviction, that you may approve the things that are excellent, that you may be sincere and without offense. This is what love would be in expression till the day of Christ, being filled with the fruits of righteousness, which are by Jesus Christ to the praise and the glory of God.
 
 So I'm praying that your love would abound. You see that what would abound? How do we abound, Colossians 2 and verse 7? In thanksgiving, that's when we are reckoning, affirming, presenting ourselves.
 
 So your love is going to be found abounding, you know, by faith. I'm praying that for you in knowledge and in all discernment, as you know, as you have recognition, your love would be abounding as you are strengthened. So people can pray that for you. And majorly, that prayer is to get used to it as well, to take your own stand of faith because it's your responsibility.
+
+## Standing in Faith for Others to Grow
 
 No one can accept your will to take responsibility. At best, when we pray, when we pray for believers particularly, we are praying with that sense that there's a joker we have, you know, when you are playing cards, there's a joker, that God's spirit is in them so that he can work in them, can work on their hearts to steer them in the direction of what we pray. Not that we can usurp their will, God's spirit is in them. Now, of course, when we pray for both believers and non-believers, we can pray for the external part where God orchestrates events.
 
@@ -146,9 +162,13 @@ You know, in James 1, when he says to be doers of the Word, not hearers only, hi
 
 Let him breed all his tongue and not deceive his own heart. But if it doesn't bridle his tongue, but deceive his own heart, this religion is useless. Pure and undefiled religion before God and the Father is this, to visit orphans, widows in their troubles, keep oneself unspotted from the world. Then the later chapters, chapter 2, keeps on talking about love.
 
+## Faith and Works in James
+
 All the way when he was talking about faith and works is about the expression of our faith in love. So James 1, 21 to 25 is how we do walk in love, even though we already have that nature of love. Because he had told us in verse 18 that we are the kind of the first fruit of his creature. We have his nature.
 
 So how do we walk in that nature? That we are not just hearers of the word but doers. He said the hearer is one that observes himself in the mirror and he truly observes himself, verse 24, but he goes away and immediately forgets, becomes unconscious of the man he was. But he that looks into the perfect law of liberty and continues.
+
+## Our Faith Stand
 
 That's our faith stand. We continue. We keep affirming. We stay there.
 

@@ -8,9 +8,11 @@ type: solo
 
 # Our Righteous Nature in Christ (Part 16)
 
-## Righteousness as a Matter of Truth
+## Our Righteous Nature in Christ (Part 16)
 
 We're continuing our study on our righteous nature in Christ. Now, today we'll try to be fast, so we're just going to mention things we have already seen and get on to the things that we need to see. So, we have said to do one thing, we have a righteous nature. Romans 6:4, when it talks about the newness of life, was focused on our nature.
+
+## Defining Righteousness by Truth
 
 Then we have asked the question, what exactly is righteousness? So, it's good that we know we have a righteous nature as part of the divine nature or the new creation that we have. But, what is righteousness exactly? And the text that helps us to explain what righteousness is, Ephesians 4:24, tells us to put on the new man, which is created after God in righteousness and holiness of truth.
 
@@ -19,6 +21,8 @@ So, the righteousness it said we are made of is a righteousness that is of truth
 Now, walk as children of light. The fruit of the light is in all goodness, righteousness, and truth." The other text I could have pointed out for this fact that righteousness is usually connected to truth, we see some instances where the adjective for righteous and for truth is used. I think particularly in the book of Revelation, you're righteous and you're true, and they're trying to make a connection between the fact that what it does as right is what it does in the light of truth. Okay, but let's leave that.
 
 So, the Bible's position on righteousness is that it can be known by the truth, and we have seen what truth is talking about. It's talking about existential truth with the gospel answers. So, the gospel is called the word of truth. He explains that truth in Romans 1, and when he explains that truth, we not only see the reality of God, but we also see the nature of God, which we have concluded God's nature is what is first or primary.
+
+## God's Nature as Light and Life
 
 Therefore, God's nature is light or life. So, upon that conclusion, we saw that what Paul was submitting and the scriptures submit about righteousness, God's righteousness, or righteousness from the standpoint of truth is that righteousness is life. One key text disregarded is Galatians 3 and in verse 21, where it says, "Is the law against the promises of God? Certainly not.
 
@@ -54,15 +58,21 @@ And I reference 2 Peter 3 where you know, where Peter says we seek a new heaven 
 
 The reality of humanity and the cosmos upon sin is that it became in a state of death. Humanity and the cosmos were rendered in a state of death, which is an unrighteous condition. And also in God's sight, being a just judge, a righteous judge, he sees both humanity and the cosmos as being in an unrighteous state. They are under the reign of sin, death, and darkness.
 
+## God's Foreknown Plan of Redemption
+
 Now, this is important because God already foreknew this and had predestined redemption or salvation in Christ as Ephesians 1 and some other texts will explain. So, he offered that redemption from that point. And we see several responses to the offer of redemption. We see in different people being of redemptive faith, Abel being of redemptive faith, Cain not being of redemptive faith.
 
 Something that Hebrews 11 is going to highlight. You know, and on and on, we see more people of redemptive faith, Abel, Abraham, Noah, sorry, I missed an important person. Several people that were said to be of redemptive faith. And we'll see others that were not of redemptive faith.
 
 Now, think about it. The entirety of humanity and the cosmos by man's rejection of God's purpose, truth, and nature are rendered in a state of unrighteousness. But those who believe, the work of redemption has not yet been done to them to change their nature, even though a lot is made available for them by God. God makes his spirit available to them to be available with them, not in the sense that we can now say the spirit is in us, which the Lord says is exclusive to his redemption in John 14, John 16, John 15 as well.
 
+## Conscience and Humanity's Fallen State
+
 But, God makes certain things available to them, available to their conscience to help them walk in his character and in his power. But, the substantial work the Lord wants to accomplish is not yet done. The change of their nature, the regeneration, is not yet done. Hebrews 11 and verse 39 40 will say, "They without us could not be made perfect." Yet, they are reckoned as righteous.
 
 Please pay attention. So, by nature, they are not righteous because humanity is now under a state of sin and death. But, by redemptive faith, they are reckoned as righteous because of what redemption would accomplish to their nature, of which a lot of things are made available to them in the interim until the accomplishment of redemption. They don't have righteousness by nature in the sense that God wants it fulfilled until redemption, but yet righteousness is being reckoned to them because of their faith in what will give them righteousness by nature.
+
+## Righteousness Shifts From Nature to Status
 
 This is how the conversation of righteousness changes a whole lot from being a matter of nature to being a matter of status because of this reckoning of righteousness to people who are of redemptive faith. So, all these people, in the light of their redemptive faith, will be reckoned as righteous. And yet, technically, we will say they don't yet have that nature of righteousness in the sense God wants it fulfilled and as it was that then done in Christ, but they do have God available to them, God's spirit available with them, working with them throughout that age. This is such important and vital detail that we must not lose sight of.
 
@@ -74,11 +84,15 @@ Now, there is a key thing that we must not lose sight of when we discuss the sta
 
 Therefore, let it be known to you brethren that through this man is preached to you the forgiveness of sins and that by him everyone who believes is justified from all things by which you could not be justified by the law of Moses. So, we see justification coming in alongside the law of Moses. I also wanted you to see Romans 4:25. The ending into chapter 5.
 
+## Justification in Light of the Law
+
 You see justification coming in light of law of Moses. Romans 4 doesn't mention the law of Moses here but it's something else I want you to just pay attention to. In Romans 4 we're about Abraham, he said, "Now, it was written not just for his sake alone." Of course, the law of Moses hadn't come in then, that it was imputed to him, talking about righteousness being imputed to Abraham. So, I'm using that to make the case I just explained earlier, how the status of righteousness was given to people even though the substance of what makes right, which is the nature, was not yet done until Christ.
 
 Though God still made certain privileges available to That detail is also important. Now, he says, "It was written not just for him that it was imputed to him, but also for us." "It shall be imputed to us who believe on him who raised him, Jesus, that he is from the dead, raised up Jesus our Lord from the dead, who was delivered up because of our offenses and was raised up because of our justification." And that second detail is also something I want us to pay attention to. He said it was delivered of our offenses. And of course, you can notice this in the plural there.
 
 This is talking about conduct. And it's to say as though the unrighteousness God was concerned about, for which the justification was done, is our individual conduct and sins. And we cannot get into detail on that because what makes these individual conducts an issue is a major issue and discussion in God's word is the role of the law of Moses in highlighting the problem with our nature via our conduct. And this one is clear from Romans chapter 5 and 12.
+
+## God's Role as Judge of Conduct
 
 So, God's role as judge involves not just judging our state or our nature and saying, "Oh, you're unrighteous from what I can see." But also judging conducts, right? And that's another important detail we don't want to lose sight of. Romans 5 shows how the law of Moses was particularly key in bringing conducts to the fore as proof of something wrong with our nature. So, Romans chapter 5 and 12 says, "Therefore, just as through one man sin entered into the world and death through sin, and thus death spread upon all men, upon which all because all sinned." Then verse 13 says, "For until the law sin was in the world, but sin was not imputed when there was no law.
 

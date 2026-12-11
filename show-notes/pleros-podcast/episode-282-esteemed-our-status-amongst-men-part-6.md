@@ -8,6 +8,8 @@ type: solo
 
 # Esteemed: Our Status Amongst Men (Part 6)
 
+## Esteemed: Our Status Amongst Men (Part 6)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor [name unclear]. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word  taught to be. Let's get right into it. Welcome back to Pleros podcast. These are the leaders of God's word transforming you to fulfill your God's purpose for your life. In this episode, continuing our study on and esteemed our status amongst men, we've taken sometimes or we've been taking a lot of time looking at the different realities of the new creation, of different realities of the newness of life because every reality of the new life affects our growth one way or the other. Now, this particular study affects our confidence personally and our attitude and interaction with other people. And it matters a lot the kind of estimation we have first of ourselves and others.
 
 ## Esteem and the New Creation

@@ -8,6 +8,8 @@ type: solo
 
 # Esteemed: Our Status Amongst Men (Part 18)
 
+## Esteemed: Our Status Amongst Men (Part 18)
+
 Welcome to Pleros podcast.
 
 You are about to be blessed by the teaching ministry of Pastor Akim.
@@ -38,15 +40,21 @@ We have seen some of the texts that people bring up as a contradiction like in G
 
 We see Genesis six, oppressive human governments affecting economic and social class. We see moving from there particularly when it comes to gender and class a lot of oppression a lot of devaluing dehumanizing of maybe a gender or maybe a class of people especially slaves and all these are human systems we see God's regulation moving people forward or away from that but we have this challenge where they don't match up to his established intention and we are left to wonder why we have such regulations you know as they are weak, and it's a matter of man's reception. Something that both the people involved in the regulation like Moses and the Lord Jesus recognized.
 
+## Weak Regulations and Hardness of Heart
+
 You know, the Lord Jesus himself recognized the weakness of these regulations that were yet divinely inspired, divinely given, but limited as a result of man's own reception.
 
 Resisting, that's the point of the hardness of the resisting God's own truth and ideal. when these people, the Israelites were called to reflect that truth, his purpose, his character.
 
 And so we must be mindful of that.
 
+## The Stiff-Necked Nature of the People
+
 This is something Moses was aware of the stiff neck stiff neck nature of the people he was dealing with.
 
 This is something the Lord also admitted and that we must be aware of as we read.
+
+## Receiving God's Word in Its Measure
 
 This is not to say when you go read it, that's not God's word. No, you should understand that it is God's word to the extent of man's heart, man's reception, man's state.
 
@@ -62,6 +70,8 @@ So with all of this said, we are presently confronting seemingly contradictory t
 
 And we have seen 1 Corinthians 11, we began to see that in 1 Corinthians 11, especially verse three, Paul says, I want you to know that the head of every man is Christ as and the head of the w of woman is man, and the head of Christ is God.
 
+## Hierarchy Strange to Paul's Theology
+
 We said this hierarchical ordering is strange to Paul's own theology.
 
 Paul sees a direct relationship between the woman and the Lord.
@@ -70,6 +80,8 @@ He mentions Ephesians 5 and 22, wives submit to your own husbands as to the Lord
 
 So they do have that direct interaction with the Lord.
 
+## Women Not Mediated by Husbands
+
 They are not mediating their interaction with the Lord or with God via their husbands at all. You could see his teaching in Galatians chapter 3.
 
 They were baptized into Christ whether male or female and they have put on Christ.
@@ -77,6 +89,8 @@ They were baptized into Christ whether male or female and they have put on Chris
 They are not representing the glory of the man.
 
 They have put on Christ himself directly.
+
+## Reading With Patience
 
 So by time we start to read some things that I said later in this text, we have to be patient.
 
@@ -90,11 +104,15 @@ We sometimes cannot arrive at an interpretation with 100% certainty as we can do
 
 So the conclusions would arrive at would be plausible conclusions and the most probable of the plausible conclusions that are available.
 
+## Hierarchy as Marital Union
+
 And we say for verse three the most probable plausible conclusion is that this hierarchical ordering has to do with marital union which is where Paul speaks of the headship of the man over the woman specifically of the husband over his own wife which is an important detail.
 
 We are going to see this idea of a woman having her own man her own man. the specific word that means to pertain to idiosum generally and that means what pertains to you that idea is resonant in Paul's teaching even in 1 Corinthians as well and that's what we can best understand 1 Corinthians 11:3 speaking to 1 Corinthians 7 and verse 2 he says nevertheless because of sexual immorality let each man have his own woman gren and so there is the woman that pertains to the man and let each woman again Jana have her own man.
 
 The same words that we are going to see here.
+
+## Not Applicable to the Unmarried
 
 So there is your man or your woman when we are speaking of the marital context which will not apply to someone that is not married because in 1 Corinthians 7 the bulk of Paul's argument is trying to encourage people to stay single.
 
@@ -108,17 +126,23 @@ Now I do know there are those who want to use text there's a text in numbers I'm
 
 The fact that you would need someone to protect you, your safety is not as guaranteed. Maybe maybe more today, but even places today where some of those kind of things can happen. So, you need a protective figure, a leading figure and all of that, but that would not that cannot be imported into this text. If at all there's anything this text is speaking to, it's to a marital union.
 
+## Own Man in 1 Corinthians 14:35
+
 And the idea of your own man or your home and can also be seen in 1 Corinthians 14:35, a text we are coming back to later.
 
 A very difficult regulation to grapple with the things that Paul already taught about the value of all people.
 
 In 1 Corinthians 14:35, he says, "If they want to learn anything, let them be their own husband, which is their own man." That's the word at home. We've already read this in Ephesians 5 in the last episode and 22. Ephesians 5:22. Wives submit to your own man. Wives submit to your own man.
 
+## Wives Submit to Their Own Men
+
 So wives in plural submit to your own man in plural but is to their own individual man as to the Lord. Then verse 24, therefore just as the church is subject to Christ, so let the wives the woman be subject to their own man in everything. Remember the word man and husband is the same word.
 
 And the word woman and wife is the same word. Gune.
 
 The context would help to resolve what is at play and for very good reasons. 1 Corinthians 11 cannot be blanket when we know what the woman is called to submit to is our own man which is her husband.
+
+## Colossians 3 and Titus 2:5
 
 All right. Not every man. There are other texts that will say the same thing. Colossians 3. All of them using that same word use. What pertains to you. Colossians 3 and in verse 18 Paul says wives submit to your own husband as feeding in the Lord. Titus 2 and verse 5 where he speaks to the older woman training the younger.
 
@@ -138,6 +162,8 @@ And yes, we can explain how what is true about marital union, about hierarchy, l
 
 But we must first settle that there is no such thing as universal male leadership in scripture. It's not true. Everything he's going to say after is going to make that clear.
 
+## Verse 7 and Genesis 1:26-27
+
 For example, when it says in verse 7, the man indeed ought not to cover his head, for is the image and glory of God, but the woman is the glory of the man.
 
 That is in direct contradiction to Genesis 1 26 27. Genesis 1:26 and 27.
@@ -145,6 +171,8 @@ That is in direct contradiction to Genesis 1 26 27. Genesis 1:26 and 27.
 And Paul is very much aware of the text. What he's doing is he's playing on Genesis 2 where that image of God is embodied in the man and then from the man comes the woman which is a marital context.
 
 But both the men and the women being in the image and likeness of God is settled. Genesis 1:26-27 also settled by Paul. As many as are baptized into Christ have put on Christ. Christ being understood as the image of God.
+
+## Glory Within the Marital Union
 
 So the woman is not the glory of the man.
 
@@ -160,11 +188,15 @@ So there's no need to show he's being under authority talking about the husband.
 
 And verse six says, "But if a woman is not covered, let her be shown.
 
+## Shame and Historical Context
+
 But if it's shameful for her to be shown or shaved, let her be covered." And this idea requires some historical context. difficult to establish all of them clearly, but there's reference to the fact that the hair was treated as a as a sexual thing in their time as a point of attraction like other sexual parts of maybe a female's body and no one will want to be without that.
 
 And it's the same idea of the shame that comes with that is likely pointed to. Again, usually these things are more contested than all accepted consensus, but it's reasonable to see why that will be said because today people see no shame in doing that.
 
 And yes, it's fine. It's within their own culture.
+
+## Culture in Congregational Worship
 
 It was taken that way. But in their cultures that have been shameful to lack that point of attraction as it were, which he says nature naturally confers to them later.
 

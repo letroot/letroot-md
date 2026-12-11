@@ -8,7 +8,7 @@ type: solo
 
 # Faith Stand (Part 9)
 
-## Introduction
+## Faith Stand (Part 9)
 
 Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
@@ -64,6 +64,8 @@ Faith is really important. We thank God for people like Kenneth E. Hagin that ha
 
 I think this issue of the persistence of faith is probably what faith stand is at the center. Faith stand is standing there and insisting on what is already true—true of God, true in His word—until we see the results of the same. We stand there insistently.
 
+## The Parable of the Persistent Friend
+
 I showed it the last time in Luke 11, if you recall what the Lord Jesus said there. In Luke 11, He talked about the man that had a friend come visit him in the midnight and didn't have anything to offer him. And so, he went to his other friend who was already asleep with his children on the bed. And I mean, he was persistent. NKJV uses the word persistence. KJV uses the word importunity, and we could simply say he was unashamed.
 
 So, of course, persistence is there. He was just not going to give up. He did not care. And there is that type of attitude to faith: "Well, no matter how it looks, I'm here. I'm going to get this thing. I'm so sure about it." There is that kind of confidence that we have.
@@ -71,6 +73,8 @@ So, of course, persistence is there. He was just not going to give up. He did no
 The Lord ended that by saying, "So I say to you, ask and it be given to you." Now I want you to remember that what led to that parable was the Lord's Prayer (or the "Our Father" prayer). So the Lord had just taught them how to pray. He then told a parable that speaks to the need for being unashamed, the need for having importunity or being persistent. Because that means He's saying prayer has this attitude of persistence, of insistence.
 
 I understand that there are certain texts of scripture people have read and by those texts they have become weary about being persistent in faith. For example, people can read the instruction of the Lord about not having "vain babblings" and they say, "Oh, that means don't repeat anything in prayer." This mindset would be incorrect because there were repetitions in scripture of prayer.
+
+## Repetition in Prayer
 
 There is no guarantee of lack of repetition. Language is limited. Even when you pray in tongues, there's a tendency to say, "Oh, maybe that person is repetitive." What really counts is that genuinely in your heart you are persisting in faith about the issue. Your expressions might differ or sometimes might be the same, but it's not the case that you are just going through a recitation. That is the challenge—recitation has become a habit for some. But genuinely, if you're persisting in faith, that is what it means. That's what the Lord is speaking to. He is against this mechanical repetition or recitation; what delivers the result is rather that insistence, that persistence until the job is done.
 
@@ -93,6 +97,8 @@ So the Lord said, "Hear what the unjust judge said. And shall God not avenge his
 There is the argument that this is about the eschatological fulfillment of redemption—the return of the Lord consummating His plans in this age. But He says He is going to avenge His elect, and I think the lesson on faith is present notwithstanding.
 
 Verse 8: "I tell you that he will avenge them speedily. Nevertheless, when the Son of Man comes, will he really find faith on the earth?"
+
+## Faith and the Consummation of Redemption
 
 The kind of faith we have eschatologically—that Christ has done redemption and that redemption will be consummated—is the kind of faith we should also have for our walk presently. That faith that does not give up. That faith that is persistent.
 

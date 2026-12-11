@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 26)
 
+## Our Supernatural Nature in Christ (Part 26)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Pleros Podcast
@@ -24,7 +26,7 @@ Whilst the empowerment of the spirit has other benefits to our life. The central
 
 All right, that's so important. We must recognize the primary reason the Lord wants us empowered by the spirit is to do the work of ministry and to do miraculous works as a sign as a witness to the message that he has sent us to preach. So the preaching of the gospel should be hed by the power of the spirit. The very preaching itself should be headed by sp of spirit.
 
-We should preach with utrance, supernatural utterance. And as we preach with supernatural utterance, there should be miraculous works, supernatural works that accompany testifying of the message we are preaching, the supernatural nature of the message we are preaching, how Christ has been raised from the dead, how there is a God that made the world, how he has raised the Lord Jesus from the dead and how he has now called us to live out the life of his purpose in view of immortality at the end. Now when you realize that the message itself is supernatural, we cannot afford to be indifferent about the supernatural. The supernatural must be something we zealously pursue to testify of the message that we are preaching. Again, the reason for the empowering work of the spirit is for the preaching of the message itself and then for the demonstration of supernatural works as a testimony [snorts] as an as a witness to the message that we are preaching.
+We should preach with utrance, supernatural utterance. And as we preach with supernatural utterance, there should be miraculous works, supernatural works that accompany testifying of the message we are preaching, the supernatural nature of the message we are preaching, how Christ has been raised from the dead, how there is a God that made the world, how he has raised the Lord Jesus from the dead and how he has now called us to live out the life of his purpose in view of immortality at the end. Now when you realize that the message itself is supernatural, we cannot afford to be indifferent about the supernatural. The supernatural must be something we zealously pursue to testify of the message that we are preaching. Again, the reason for the empowering work of the spirit is for the preaching of the message itself and then for the demonstration of supernatural works as a testimony as an as a witness to the message that we are preaching.
 
 Now I haven't settled that our concern is this. How do we receive the baptism of the spirit and what happens when we receive the baptism of the spirit? Again question is how do we receive the baptism of the spirit and what happens when we receive the baptism of the spirit. So we've seen already that we receive the indwelling of the spirit the internal regenerative work of the spirit by believing in the gospel. At that point we are not even thinking about the spirit.
 
@@ -50,11 +52,15 @@ It could be for the baptism of the holy ghost. We can ask in faith for the bapti
 
 So when it talks about asking of the Holy Ghost or asking for the Holy Ghost, it can be the baptism of the Holy Ghost and it will be well applicable to the supernatural as well. We can in faith persistently desire God for the gifts of the spirit to be at work amongst us. If you then being even know how to give good gifts to your children, how much more would your heavenly father give the holy spirit? And if you permit me to say and his gifts to those who ask him. Now the teaching at play here is what we today call the Lord's prayer or in some circles our father prayer.
 
+## Persistent Faith in Prayer
+
 And from verse one, they had asked him, Lord, teach us to pray. He told them, you know, our father who art in heaven, hallowed be your name, your kingdom come, your will be done on earth as it is in heaven. Then he says, give us this day our daily bread. Forgive us our sins. You can see that the context of what follows after is majorly on what God can give in prayer because it starts to use an example in Luke 11:5 of a friend who has gone to sleep but because of the persistence or opportunity of his of his friend you know he goes ahead and gives him what he requests.
 
 Of course, he's making a comparison and saying that if one can be in persistent faith, we might say the person is guaranteed to receive. And then making that analogy with respect to receiving from God. Now God is not resistant to giving us. It may be that the essence of the analogy is to show us how we receive takes persistent faith. On God's side is liberally and graciously giving.
 
 And so the lesson on persistent faith that comes up here also in Luke 18 is pertaining to our own reception. How we receive by faith. So it says to ask we receive. We know that how we ask is in faith. Another text that makes this clear of course is Mark 11:23 2223 24 says have faith in God.
+
+## Mark 11:24 and Receiving by Faith
 
 Whosoever shall see unto this mountain be thou removed be thou cast into the sea and shall not doubt in his heart but shall believe that the things which is here shall come to pass. He shall have whatsoever he seeth. Then verse 24 says, "What thingsoever you desire when you pray, some other translations, what thingsoever you ask when you pray, and that's good. What thingsoever you ask when you pray, believe, you receive and you shall have them." So we know the way we receive the baptism of the Holy Ghost is by faith. If we think the way the baptism of the Holy Ghost happens is just by God's discretion, we are not being honest with the details we have in scripture.
 
@@ -62,21 +68,29 @@ And that's because there was an intentionality to people receiving the baptism o
 
 He was asking as a matter of this should have been done. This should have happened. And the way he ministers afterwards shows us exactly that. All right. So important for us to see that it's on us to receive by faith the baptism of the Holy Ghost from the outpouring of the spirit that the Lord has already done the gifts he has already given.
 
+## Receiving What God Has Made Available
+
 Like we can say we ask for healing. We understand that he has given healing. He has made it available. We can say we ask for favor. We can use that framing.
 
 Yet it's about receiving by faith what is available to us. So God has poured out his spirit is on us to receive by faith. Another chapter will mention in regards to this is Galatians 3 and verse 5 where we can contrast with verse two that is saying there is the internal regenerative work of the spirit or receiving the spirit for regeneration. Galatians 3:2 where he says did you receive the spirit by the works of the law by the end of faith? And contrast that with Galatians 3:5 that seems more to be charismatic where he mentions that he that ministers the spirit unto you or works miracles amongst you do it by the works of the law by the earning of faith.
 
 So is not by earning it that we receive the spirit is by faith. The mechanism by which we receive the bapt of the holy ghost is faith. And one thing we can learn from Mark 11:24 is that this faith receives at the instance and then has. Isn't it? It says what thingsoever you ask when you pray believe you receive and you would have them.
 
+## Believing You Receive at Prayer
+
 So at the instance of praying you already believe you receive. So if you're desiring the baptism of the Holy Ghost now this is not salvific faith. You know this is like somewhat similar to faith stand something we have taught severally where you are affirming what is available to you. So you believe you receive. Lord thank you for the outpouring of the spirit right now.
 
 I receive what you have given to me and I know I have it. So in believing you receive you have in believing you have already received then you have. Now in this case because the baptism of the Holy Ghost is usually accompanied with outward manifestation. In believing you receive and having there will be the expectation that there will be outward manifestation. And that's what brings us to the question what happens when we receive the baptism of the Holy Ghost.
+
+## Faith and the Effects That Follow
 
 And this one we have to tread carefully. What happens when we receive the baptism of the Holy Ghost? Again, how do we receive the bapt of the Holy Ghost? By faith. All right?
 
 We're not saying salvific faith. We are saying general working of faith. You believe in your heart. You affirm with your mouth. You confess with your mouth.
 
 You speak with your mouth. It's mine. I've received what you have poured out. And then there will be an effect that follows. Let me say here that we mustn't be under the pressure either as ministers nor as recipients to force anything.
+
+## Staying in Faith Until Manifestation
 
 It's just like every other thing that happens by faith whether it's healing whether it's spiritual growth. Sometimes people need to grow into it. Sometimes the problem is what the knowledge on their mind the opposition to it. Sometimes it's not even the knowledge. It's just the builtup resistance over time.
 

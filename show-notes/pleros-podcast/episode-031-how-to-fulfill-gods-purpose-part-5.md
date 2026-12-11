@@ -8,6 +8,8 @@ type: solo
 
 # How to Fulfill God's Purpose (Part 5)
 
+## How to Fulfill God's Purpose (Part 5)
+
 We continue our studies on fulfilling God's purpose, now focusing on the transformative process required for that fulfillment. We have established what God's purpose is through His direct revelation.
 
 Purpose, by its very nature, must be revealed; it cannot be known through observation or human reason alone. While personal words from God are vital for our individual walk, the primary and foundational way to understand His purpose is through His direct and general revelation to humanity—the Bible. This sacred document is authorized by the resurrection of Jesus as the ultimate truth.

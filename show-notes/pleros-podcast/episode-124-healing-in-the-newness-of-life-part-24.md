@@ -8,7 +8,7 @@ type: solo
 
 # Healing in the Newness of Life (Part 24)
 
-## Introduction to the Pleros Podcast
+## Healing in the Newness of Life (Part 24)
 
 Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
@@ -41,6 +41,8 @@ The faith that effects healing is not merely your conviction. And that's why we 
 You have turned away from what is positive to what is negative. We can't say these people stopped having conviction. Otherwise, it would be strange that they were ministering, and even that they came to ask the Lord, "Why could we not cast this out?" So it seemed they were still convinced of God's willingness and even their own authority to heal, but something had changed.
 
 Maybe because of the kind of case they were facing, their mind had started to switch into doubt. Is this really that simple? Do we need more things? They were not as firm and as rooted maybe as they should have been, arguably. And the Lord said, "It's because of your unbelief, and this kind goeth not out but by prayer and fasting."
+
+## Peter Walking on Water
 
 We saw this issue of faith as reckoning that can change, that can waver, in Peter's case as well, walking on water. Peter was walking on water, he was in faith, then he saw the winds and he saw the waters, and he was afraid. Then he began to sink. Very important teaching that the Lord made there from that experience. And the Lord saved him first, very important, and he says, "O you of little faith, why did you doubt?"
 

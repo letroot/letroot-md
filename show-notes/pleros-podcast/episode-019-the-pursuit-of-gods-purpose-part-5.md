@@ -8,6 +8,8 @@ type: solo
 
 # The Pursuit of God's Purpose (Part 5)
 
+## The Pursuit of God's Purpose (Part 5)
+
 Welcome to Plaro’s podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God’s word, renewing your mind and transforming your life to fulfill God’s purpose. We pray for you that you are established in all the truths of God’s word taught today. Let’s get right into it.
 
 All right, welcome to another episode of the Plaro's podcast. This is your daily dose of God’s word transforming you to fulfill God’s purpose. We have been making some progress in our learnings and our studies, and we have seen some things already. Specifically, we have seen the place that we ought to give the gospel in our lives. 

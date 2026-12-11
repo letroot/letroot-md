@@ -8,6 +8,8 @@ type: solo
 
 # The Reality of God's Purpose (Part 9)
 
+## The Reality of God's Purpose (Part 9)
+
 The subject we have been focusing on is God's purpose. If you have been following, you have learned some things and now understand precisely what God's purpose is. One crucial point we've discussed is that you cannot truly know someone's purpose except through revelation.
 
 ## Understanding Purpose Through Revelation

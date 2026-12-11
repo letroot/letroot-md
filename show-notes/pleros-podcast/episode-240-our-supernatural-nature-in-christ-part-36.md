@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 36)
 
+## Our Supernatural Nature in Christ (Part 36)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome and Recap
@@ -56,9 +58,13 @@ It edifies the speaker. You are engaging with God. There's a way you can move fr
 
 So he conceives of prophecy primarily as towards men and conceive of tongues primarily as towards God benefiting the speaker. But he says there's a way to take your engagement with God in tongues and make it beneficial to others by choosing to interpret unless indeed he interprets that the church may receive edification. He furthers the same points in verse six when he says but now brethren if I come to you speaking with tongues what shall I profit you unless I speak to you either by revelation by knowledge by prophesying or teaching. So everything he mentions here are things that can happen in interpreting tongues. You can speak by revelation, by knowledge, by prophesying or by teaching.
 
+## The Flute Illustration and Interpretation
+
 He goes on to make an illustration of how if you make a sound with a flute, which was common practice, you know, in this before, the sound has to be distinguishable for them to know what action to take. So he's saying with tongues is not distinguishable to any man. And you keep noticing there's no qualification that this is happening in Corinth. Is simply spoken as though this is the nature of tongues, right? And it says you need to make a distinction.
 
 So what you need is you need to interpret. So verse 12 says, "Even so you since you are zealous for spirituals, let it be for the edification of the church that you seeks to exile. Therefore, let him speaks in a tongue. Pray that he may interpret." So he seems to have a primary framework for how the supernatural works upon the resurrection. that tongues is this way from whence you start and then can function with other gifts via interpretation via knowing what you're saying in tongues you know getting the interpretation the Holy Ghost giving you the interpretation and you discerning the interpretation so there is tongues there is the interpretation there's your discerning of that which can mean you then have a revelation you know a word of knowledge a word of wisdom which can mean you just have a word of prophecy a word of verification for someone and from what you have discerned of the interpretation then you can speak it forth for the benefit of others.
+
+## Praying With Spirit and Understanding
 
 You then go ahead and prophesy. You speak it forth. So he says if you pray in tongues your spirit prays 1 Corinthians 14:14 but your understanding is unfruitful. What is it then? I'll pray with the spirit and I'll pray with my understanding also.
 
@@ -70,15 +76,21 @@ So when we speak in tongues, we desire to have the re the interpretation which w
 
 And he's saying the process by which he gives you what to say and aids how you say it is tong's interpretation, revelation, and then prophecy. Again, in 1 Corinthians 14:26, the same order is seen, which is Paul's final counsel on how we go about the things of the spirit. He says, "How is it then, brethren, whenever you come together, each of you as a psalm, as a teaching, as a tongue, as a revelation, as an interpretation, let all things be done onto edification." Best way to see this is that he's talking about the impulses for the gift. So in verse 17, if anyone speaks in a tongue, so he has this impulse to speak with tongues in view of interpretation, let there be two at most three each in turn let one interpret. Now today the practice can change in many ways because many factors might be at play.
 
+## Edification as the Governing Principle
+
 The number of people in a place that Paul has in mind when he's speaking. So but the rule or the truth behind the practice, the practice of the things of the spirit does not change. Do things for edification. Don't do things that don't edify. So there are things that don't edify.
 
 Pressure does not edify. People being under pressure to just perform does not edify. People feeling weirded out by what is going on. Except they the audience the or spectators rather like in Acts chapter 2 does not edify. When people have come around to be participants, we must steward the gift in a way that edifies you know until it benefits all the people that are around.
 
 People should not live offended about God or know about the supernatural by being around. They should rather live edified worshiping God knowing that he's amongst us. And that was Paul's contention. That should be the effect of the supernatural. So we must watch out for practices that that hinder edification rather than help edification in how we determine what to do.
 
+## Order in the Gathering
+
 So he gives us a general direction. He says if any speaks in tong be two at most three each in tong let one interpret. That means if people have the impulse to speak with tongues onto interpretation just take two or three of them and then when you have taken two or three of them and they you know speaking with tong one after the other they should interpret. Now when it says but if there's no interpreter we must stay consistent with how he's speaking. He's speaking with adjectival verbal nouns and also just direct nouns.
 
 So if any speaks in tongues is sort of like a noun. the person who speaks with tongues. Then he says if there's no interpreter also using a noun for interpreter then by time you go further verse 29 he says let two or three prophets speak which is again the person prophesying now being used in the noun form prophets speak. So he's saying when you have the impulse to prophesy onto interpretation go ahead but let them to choose two or three people let them interpret. But if none of them are going to interpret, the reason why this is important is that earlier Paul's view of interpretation is not done by someone else.
+
+## Interpretation as Receiving Revelation
 
 Paul's view of interpretation is the speaker receiving what he has said to interpret. That is very consistent because tongues was seen as a bounded conversation is between the fellow and God and now he receives the interpretation to minister. So if they have the impulse to pray in tones onto interpretation and now none of them are interpreting then let them keep quiet and just speak to themselves and to God. It means their impulse is not for the benefit of anyone but themselves. So let them stick with that.
 

@@ -1,10 +1,12 @@
-## Introduction to Pleroma's Podcast
+# Healing in the Newness of Life (Part 15)
 
-Welcome to Pleroma's podcast. [music] You are about to be blessed by the teaching ministry of Pastor [music] Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill [music] God's purpose. We pray for you that you are established in all the truths of God's word [music] taught to be. Let's get right into it.
+## Healing in the Newness of Life (Part 15)
+
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
 
 ## Healing in the Newness of Life
 
-Welcome back to the Pleroma's podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at the subject matter healing in the newness of life and we've already come a long way and I'll try to get into the meat of what we are seeing today. So, we've established that in the newness of life there is what is available today as against what is generally the reality of that life.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at the subject matter healing in the newness of life and we've already come a long way and I'll try to get into the meat of what we are seeing today. So, we've established that in the newness of life there is what is available today as against what is generally the reality of that life.
 
 ## The Reality of Incorruption and Immortality
 
@@ -116,8 +118,8 @@ He told us the means by which people were receiving from him was by faith. He di
 
 ## Conclusion and Future Study
 
-I will show you the extra instances where there's a faith teaching in the other accounts in the next episode, and then we start to put it together and see how healing is affected by faith, what faith exactly is at play, and how does that faith work. Thank you for taking out the time. I'll encourage you to allow these words to fill your heart more and fulfill God's purpose. Be healed. We trust you were blessed by today's [music] episode. Don't stay in faith about what you've heard to walk in it.
+I will show you the extra instances where there's a faith teaching in the other accounts in the next episode, and then we start to put it together and see how healing is affected by faith, what faith exactly is at play, and how does that faith work. Thank you for taking out the time. I'll encourage you to allow these words to fill your heart more and fulfill God's purpose. Be healed. We trust you were blessed by today's episode. Don't stay in faith about what you've heard to walk in it.
 
 ## Outro and Contact Information
 
-&gt;&gt; [music] &gt;&gt; To learn more of God's word, visit pleroma.org. You will find answers to your questions [music] on the gospel, God, his purpose, and how to fulfill it. &gt;&gt; [music] &gt;&gt; Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at [music] pleroma_org. For now, stay blessed and keep [music] walking in his purpose.
+&gt;&gt; &gt;&gt; To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. &gt;&gt; &gt;&gt; Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.

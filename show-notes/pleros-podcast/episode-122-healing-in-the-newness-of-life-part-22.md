@@ -8,7 +8,7 @@ type: solo
 
 # Healing in the Newness of Life (Part 22)
 
-## Introduction to the Pleros Podcast
+## Healing in the Newness of Life (Part 22)
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
@@ -35,6 +35,8 @@ Don't forget that the value of this teaching is still the context of our walk in
 And that's why we must be taught. We must be aware of what is available to us as touching healing in the newness of life. For example, in your spiritual assignment, you find yourself having to minister to others, but sometimes for yourself you might have situations where you respond to certain sickness or disease by faith in the healing power of God.
 
 And there might be times where even some conditions or situations can only be resolved by the healing power of God. That makes it all the more important that we pay attention to this. So healing is effected by men on earth today, and it is effected by faith.
+
+## Minister and Recipient Faith
 
 We saw any person can minister or effect healing. The recipient can receive the healing by their faith. The minister can effect the healing by their faith. A third party's faith can be at play or can be the receiving faith for another person's healing.
 
@@ -93,6 +95,8 @@ Faith grows, and there are several texts of scripture to the effect. Faith can b
 Someone can become afraid who was initially full of faith, and Jesus will say, "Why did you doubt? You have little faith." It can be in degrees. So one can be weak in faith. We see an example of that with Abraham, that he was not weak in faith by not considering the natural state of things but by giving glory to God.
 
 But he put his attention on God's power and then he was full of faith and he received. So faith can grow. The other text we can look at for that as well is 2 Thessalonians 1:3. Paul says he hears that their faith grows exceedingly.
+
+## Paul Desiring to Perfect Faith
 
 Interestingly, in 1 Thessalonians 3:8, he said he wanted to see their faith so that he can perfect what is lacking in their faith. He wanted to see their faith so he can perfect what is lacking in their faith. You can read that yourself, 1 Thessalonians 3, all the way from verse 6 to verse 10.
 

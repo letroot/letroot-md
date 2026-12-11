@@ -8,7 +8,7 @@ type: solo
 
 # Healing in the Newness of Life (Part 23)
 
-## Introduction to the Pleros Podcast
+## Healing in the Newness of Life (Part 23)
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
@@ -85,6 +85,8 @@ Now why was Paul teaching this? Interestingly, he was teaching it for two reason
 Faith would not just be convinced. Faith will be strengthened by reckoning. Faith will not just be convinced of a truth. It's going to be strengthened by reckoning until it is full of it and walks in it. Which is precisely what Paul then shows us in Romans 6.
 
 He told them in verse 3, "Do you not know?" So you are convinced about what Christ has done, that you are dead to sin, that you are alive to God. You are convinced. It says in verse 6 that your old man has been crucified with Christ. You are convinced that Christ, having died and been raised from the dead, you have been set free from death and have been brought into life. You have been brought into the newness of life.
+
+## Romans 6:11 and Reckoning
 
 But having said all of that, verse 11 says, "Likewise, reckon yourselves to be dead indeed to sin and alive to God in Christ Jesus our Lord," showing us the exact same thing Abraham did. So in this case, Abraham was said to give glory to God, which is reckoning and affirming God's promise. But in this case, talking about who we are, we are to reckon ourselves dead to sin and alive to God. So this is character in the newness of life, the new nature and character that we have in Christ. We are not just knowing it; we are reckoning it.
 

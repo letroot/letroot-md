@@ -8,6 +8,8 @@ type: solo
 
 # The Reality of God's Purpose (Part 10)
 
+## The Reality of God's Purpose (Part 10)
+
 Our ongoing study explores the reality of God's purpose. Our aim is to clarify why each of us is on earth. For the believer, few truths are more crucial to firmly grasp than the purpose of their existence.
 
 The fundamental answer to the question of existence is the existence of God—a self-existent being who created the world. However, we must then ask: why did He create me? This leads to a further question: why does the world contain contradiction and a need for redemption, which forms the core message of the gospel?

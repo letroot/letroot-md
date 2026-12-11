@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 15)
 
+## Authority: Our Status Over Darkness (Part 15)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Pleros Podcast
@@ -20,11 +22,15 @@ I think that is not a matter of revelation. That there is the reality of darknes
 
 That one is pretty standard. It's quite obvious that we live in a world with evident contradiction that can be seen in beliefs in character in nature. And with that settled, we've done much of that in other teachings, so we don't want to do that here. With that settled, our concern should be what are the effects or the realities within the reality of darkness? What are the things that we see within darkness?
 
+## Effects of Darkness Reviewed
+
 And we've seen that one of the first effects of darkness is the contrary fundamental beliefs that we hold or the fundamental scientific beliefs that we hold being wrong, being in error. And this is the most fundamental effect of darkness that people hold a contrary salvific belief. And the second effect we see is the spiritual nature of humanity and of angels or other beings. Then we see the physical nature, mortality and corruption as one of the effects of darkness. That's the third thing.
 
 The fourth thing we saw which we said is the major one is the world view or belief system that people hold. So we can hold the world view or belief system. This is the biggest deal. This is the major thing like when we hold a worldview or belief system that is of darkness, it's going to produce character works of darkness or and or supernatural works of darkness. It's where we have put a lot of focus in our recent conversations.
 
 So there's the worldview belief system that people hold. That's number four as the effect of darkness. Number five, we saw character works of darkness. Number six, we saw supernatural works of darkness. And lastly, we saw the authority and activity of the devil and demons.
+
+## The Devil's Court Known by Revelation
 
 And this one is a matter of revelation, which is biblical revelation showing us that there's the intelligence behind this contradiction of darkness that is manned, that is led, that is people by these spiritual beings, supernatural beings, the devil and his court. So we can see intelligence to good as much as we can see intelligence to evil. But that we then recognize them as being peopleled or man by certain spiritual beings is a matter of revelation. And we would accept that because we accept that is as Christians we accept that because we accept the authority of scripture and therefore the revelation that it gives. Accepting the authority of scripture because we accept the reality of the resurrection of the Lord Jesus then is validation of the scriptures.
 
@@ -34,6 +40,8 @@ There's the devil and his court that operate in darkness and even play the leade
 
 Well, it depends. When you see some people deny the reality of darkness or the entities in darkness, usually leads to the denial of the reality of darkness. Not always but usually lead denial of reality of darkness would lead to the denial of objective morality and you usually see such societies going to all kinds of things that you might have to confess yourself devilish or demonial that is when the rails are taking off when you start to deny these things then you won't be able to eventually speak to what is evil or what is wrong if you go all the way. So denial of darkness itself is a problem. But there is an exaggeration of darkness that needs to also be spoken of.
 
+## Skepticism Toward Exaggerated Claims
+
 There are things when people say like I've said in some earlier episodes, you should be skeptical of. They are sometimes blowing the weight of what the enemy can do out of proportion. They're exaggerating. You should be extremely skeptical because even within scripture, you find some of these things on the scantier side. So you should be extremely skeptical.
 
 And generally some of them are fictional. Some of them are not just true. And yet there are supernatural works of darkness. Yes, there are supernatural darkness. But some things are overboard and you should hold them skeptically.
@@ -41,6 +49,8 @@ And generally some of them are fictional. Some of them are not just true. And ye
 Now the problem with believing in supernatural is it means all things are possible. So on one hand you know on one side that yeah if there's supernatural then all these kind of things can happen. If you have seen the supernatural even in its most common mild form which is revelation like someone function with revelation without any question or you have you have minister that way because if you see someone function maybe you can get skeptical and say oh maybe there's something up there the person is playing trees but if you have personally ministered with revelation and you like how could I have known that how could that have come to me this is a mild form of seeing the supernatural then you know there's a supernatural you know all kinds of things can happen by supernatural Yet remember God made a natural world and then also a supernatural world to overlap. It means the natural order of things ought to flow and then the supernatural is not meant to just uphend entirely the natural like how our world is lived. It's usually an intervention.
 
 So there are some things when people say them you should view them with a bit of skepticism. Even though believing in supernatural means all kinds of things are possible but then it doesn't mean you should immediately accept certain things without evidence and particularly having an exaggerated view of the power of darkness is damaging. Having an exaggerated view of power of darkness is damaging. One of the things very common when people hold an exaggerated view of the power of darkness is the idea that darkness can simply impose itself without the permission of man. Not true.
+
+## Sin Cannot Impose Itself
 
 Not true. Sin cannot impose itself without your permission. And that's how it operates with every other thing. If character works of darkness cannot impose themselves, supernatural works of darkness cannot impose themselves without your permission. If you buy into that idea that they can impose themselves, then you are giving them the permission to impose themselves on you.
 
@@ -50,11 +60,15 @@ where orchestrations really is them orchestrating deception and orchestrating op
 
 You have held them that s beliefs that are wrong. You have had the nature of darkness. You were once darkness now you are light in the Lord. You have a body that is mortal. So you are in a world that is corrupt.
 
+## Experiencing Darkness's Effects
+
 So you can see all these effects of darkness that you have experienced and are in some cases experiencing like mortality or corruption in the world. Then you have walked in character works of darkness. Very likely not very likely very definitely you have walked in character works of darkness. It says you're once darkness now your light in the Lord. Walk as children of light for the fruit of the light is not goodness, righteousness and truth.
 
 Finding out what is accepted the Lord. And do not fellowship with the unfruitful works of darkness but expose them. So you have once walked in the flesh, you might have walked in supernatural works of darkness. Yes, that's very possible. So you might have walked in supernatural works of darkness.
 
 You might have experienced the activity on one hand on deception grounds, you have experienced the activity of the devil and his court in terms of deception. But in terms of oppression, that's a separate issue is debatable. I haven't said this much. We are going to the third issue. We have established the reality of darkness, the effects of darkness.
+
+## What Freedom From Darkness Looks Like
 
 The third concern is freedom from darkness. What exactly does freedom from darkness look like? So freedom from darkness is a change in ourself. If it believes that takes us out of the authority of darkness. So that's the first thing.
 
@@ -72,9 +86,13 @@ So the things of darkness have passed away. Our spiritual nature is changed. Tha
 
 So freedom from darkness is these two or three things. Your fundamental beliefs change you leave the reign of darkness. Your spiritual nature changes. The change in our spiritual nature includes the fact that we now have authority and is that authority that we are meant to exercise with respect to our works. So whether it's character works of darkness, natural works of darkness or with respect to the activity of the devil and his court.
 
+## Freedom Calls for Action
+
 If you assume that freedom from darkness means you don't do anything, that's not going to help because you are not going to exercise your authority where you're meant to. You're not going to take your stand of faith where you're meant to in the light of what the enemy does in terms of deception. But when you understand, oh, freedom means this. I still need to renew my mind. I need to pull down the strongholds on my mind.
 
 That's the first thing I got to change my right. I have to change what I believe right on my heart. The worldview I the belief system I have on my heart. I have to change that. Then I have to address my character.
+
+## Addressing Works of Darkness in Others
 
 Address my walk in the supernatural. Deal with the works of darkness mostly in the lives of other people. Because when you change your world view many times for you, you'll be good. Except where the devil makes an offer. Remember, don't have an exaggerated view of darkness where it can simply impose itself on you.
 

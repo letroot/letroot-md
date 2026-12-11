@@ -8,6 +8,8 @@ type: solo
 
 # Authority: Our Status Over Darkness (Part 16)
 
+## Authority: Our Status Over Darkness (Part 16)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Pleros Podcast
@@ -22,11 +24,15 @@ The third is the is darkness in physical nature. And here we speak about mortali
 
 So the effect of the world view, the belief system that we hold is about the worst effect of darkness and where we ought to pay the most attention as we are going to see within scripture. Then the fifth effect of darkness is the character works of darkness. Then we have the supernatural works of darkness as the sixth. And then lastly, we saw the authority and activities of the devil and demons. So this especially is a matter of revelation.
 
+## Denying the Reality of Darkness
+
 The even though I would say there's good reason to accept that but it's a matter of revelation first then for others it might then be a matter of experiences and here we will talk about independently verifiable experiences and not just not just personal experiences. So there's that there's a reality of darkness in these ways that we have seen. We spoke about the devil and his court and understanding how to see them from scripture rather than taking a position of denial or a position of an exaggerated worldview. We don't need to fall in the ditch on either side. Denial of the devil and his squad may does not definitely need to but may lead onward to the denial of darkness itself.
 
 denial of character works of darkness, a denial of objective morality. And you can see how that furthers the work of the enemy, how it leads people into all kind of strange conduct, strange behaviors and things like that. Also, the problem with the denial with works of darkness is in instances where you now ought to take authority on it, you may not see at all the working of the enemy there. You may not be able to take authority on those matters. Again, this is where both revelation and experience come into play.
 
 If you have seen situations where authority had to be taken over the power of darkness to address those issues, then imagine a case where someone does denies that such a situation happens, they will be unable to do anything about it and they will have to accept it. There are cases that will be right off from the natural standpoint and where the authority in the name of Jesus is the last and has been the last stop in such situations. Then imagine what happens when there's a denial of that. then people are left helpless and that's one of the problems with the denial of darkness. So the denial of darkness can lead to degeneration in character immorality right reprobate beliefs reprobate actions usually can follow from there or it will lead to inability to act when situations like that show up because it's first inability to see that situations like that are going on and also inability to take authority in those situations as well.
+
+## Exaggerated Views of Darkness
 
 So that's the problem with denial. The problem with the exaggerated view of the power of darkness maybe worse. So here you see people exalts the devil. They are working as praise singers for him you know talking about all kinds of things. All kinds of characters in darkness mostly fictional.
 
@@ -34,9 +40,13 @@ And you oh they go on and on give a very bloated image of the enemy and his work
 
 Must be wary of an exaggerated view of darkness. All right? We are expected to hold a righteous view, a righteous estimation of darkness. And that's to recognize that the way the devil works is primarily in deception, then oppression and orchestrations. And deception is the primary thing because it's deception that allows him to then be able to act.
 
+## Accepting Deception Grants Permission
+
 You know when there's an exaggerated view of darkness and you simply accept it then he can now impose himself because you have allowed it. Devil cannot impose it can only offer sin cannot impose. It can only offer you have to accept or reject. So you have the right to accept or reject the works of darkness the activities of darkness the oppressions of darkness. It can't be imposed.
 
 Don't accept that view otherwise you have already granted permission because you have accepted that deception. All right. So that's very important for us to note. The oppression of darkness can happen to the body to the mind and both believers and believers in the gospel and unbelievers in the gospel must be weary of that. All right.
+
+## Freedom From Darkness Recapped
 
 Now I haven't said that much. We've seen the reality of darkness of darkness. Our concern now is with freedom from darkness because we want to focus on authority over darkness. Freedom from darkness we said is two or three things. One is changing our fundamental self if it believes now we believe redemption.
 
@@ -46,9 +56,11 @@ And when we do two we are out of the reign of darkness. Colossians 1:13 and thre
 
 We can see that from Ephesians chapter 1 when Paul was describing redemption. It shows that the end point of redemption is authority. So not just the freedom from dead darkness but even authority over it.
 
-In Ephesians [snorts] 1 and verse 19, he says, "What is the exacting greatness of his power? is praying for the folks in Ephesus to know what is the exuding greatness of his power towards us who believe according to the working of his mighty power which he worked in Christ when he raised him from the dead and seated him at his own right hand in heavenly places far above all so he raised him from the dead you can already see that but he seated him right he raised him from the dead and seated him at his right hand in heavenly places far above all principalities not some all principalities powers might dominion so he simply showing the government of darkness. The description principalities power my dominion was used in their own day and time for natural governments kind of the way we use federal government, state government and local governments today. Right? So it's the way we use the structure of authority in a place.
+In Ephesians 1 and verse 19, he says, "What is the exacting greatness of his power? is praying for the folks in Ephesus to know what is the exuding greatness of his power towards us who believe according to the working of his mighty power which he worked in Christ when he raised him from the dead and seated him at his own right hand in heavenly places far above all so he raised him from the dead you can already see that but he seated him right he raised him from the dead and seated him at his right hand in heavenly places far above all principalities not some all principalities powers might dominion so he simply showing the government of darkness. The description principalities power my dominion was used in their own day and time for natural governments kind of the way we use federal government, state government and local governments today. Right? So it's the way we use the structure of authority in a place.
 
 They are the they are the principalities powers and you can see how they'll be ordered. is like when Pilate was sent to rule over Judea and you can still see error there was supposed to kind of be submitted to him but they were they were not on good terms at the time. So and yet Pilate was there at the beest of Caesar right you could see in our instance with Paul with Paul had this issue with Felix then Festos I believe and then there was Agria as well so he's an authority over a given region there was Felix Festos yet there was the appeal that Paul made to Caesar Right. So kind of like today you can have the local government, state government, federal government and that kind of description is used principalities power. So it's simply showing the same government we having in the natural being replicated on the other side.
+
+## Orderly Intelligence Behind Darkness
 
 It's just saying there's an orderly intelligence and working of darkness as there is of light behind the scenes. Let me show you one instance of the natural use of principalities and power. Titus chapter 3 and in verse one uses principalities and powers in the natural sense. some other text will change it like I think the NKD changed it but I don't know which one KJ or NK so I'm reading now from the NKD it says remind them to be subject to rulers and authorities but if you're using the KJV should say remind them to be subject to principalities and powers yeah so remind them to be subject to oh KBL is rulers and authorities but they no wrong his principal and powers in remind them to be subject to princes and powers to obey magistrates and to be ready to be ready for every good work or to every good work. So you can see the use of principles and powers for natural rulers.
 

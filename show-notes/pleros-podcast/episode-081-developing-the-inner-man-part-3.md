@@ -8,6 +8,8 @@ type: podcast
 
 # Developing the Inner Man (Part 3)
 
+## Developing the Inner Man (Part 3)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at the subject matter developing the inner man or developing the Eden man. And it's because we have seen that what determines our work, pursuit, and fulfillment of God's purpose is our inner man or our Eden man.
@@ -69,6 +71,8 @@ Matthew 15 will use the same idea that what defiles a person is not their what d
 Now I want us to see that this seed concept is rooted all the way in the earliest part of scripture. So we could see it two ways. We could look at it from Genesis 1 where the idea of a seed is also seen. But I really want us to see Genesis 2. So I'll rush up Genesis 1. In Genesis 1:11, this the entire structure or the entire yeah the entire framework of how the seed concept is made clear to us that a seeds are planted on the earth. They bring forth their trees and those trees yield fruit.
 
 So in Genesis 1:11 it says, "Let the earth bring forth grass." And it's actually saying seeds are on the earth and that's why they bring forth grass and the herbs that yield seeds. So the earth brings forth grass which are the herbs that yield seed and fruit trees that yield fruit. So the earth is bringing forth grass/ herbs that yield seed or is bringing forth trees fruit trees that yield fruit. But it's not the earth itself just doing that. It is actually the seeds bringing forth the grass or the fruit trees and those things now yield fruit. And the reason why that is established in Genesis 1 is because we are going to encounter this issue of trees, fruits, seed in Genesis 2 on a very important subject matter.
+
+## The Garden and Its Trees
 
 Now in Genesis 2, we are told in verse 8 that the Lord planted a garden eastward in Eden. And that garden had all kinds of trees that are pleasant to the sight and are good for food. But he then adds an information that is very strange which is that the tree of life was also in the midst of the garden and the tree of knowledge of good and evil. Now we know trees are things that we consume naturally and physically. That is they are physical things you take a hold of. They are material things. You take a hold of them you consume them and you know I mean we know the fruits rather but of course the trees as well. They are physical things. You take of their fruit, you consume them and I mean you're satisfied.
 

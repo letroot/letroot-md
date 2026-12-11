@@ -8,6 +8,8 @@ type: solo
 
 # the newness of life (Part 8)
 
+## the newness of life (Part 8)
+
 Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 Welcome back to the Plus podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're presently looking at the subject matter the newness of life and I believe it's been blessing you. We're taking it a notch further and well reaching the conclusive phase but we have some important details to look at on this subject matter.
@@ -40,15 +42,21 @@ So it doesn't matter where people are coming from. When we come to church, the w
 
 So I understand that there's this misunderstanding of the word where it is wrongly assumed to mean the unity of different groups or different denominations or different bodies within the church within the body of Christ. Now there's a word to describe that because indeed the Bible is ecumenical. The Bible expects us to work for our unity as a as the church.
 
+## The Unity of the Spirit
+
 But that one is seen that that understanding is seen in Ephesians 4:3 where he says we should endeavor to keep the unity of the spirit. Now this is an assumed unity that we already have. We all have the same spirit. We have one Lord, one faith, one baptism. There is no difference between us, male, female etc.
 
 So with that understanding in mind that hey we share this equality of the spirit no matter where we're from no matter even the nuances we have in our practices and in our secondary beliefs. Now in our primary beliefs of course you are not even in the faith if that's not there right so no matter the nuances differences etc we have in our secondary beliefs like Romans 14 would say and then I'll say in our tertiary practices we are still found bound in this primary truth you know this primary things that hold us together and that's why it means that we keep the unity of the spirit amongst ourselves.
+
+## The Unity of the Faith as Wholeness
 
 So contending for the unity of the spirit is all good and fine but when Ephesians 4:13 speaks of the unity of the faith he's talking about the knowledge that we are meant to receive, the wholesome knowledge that we're meant to receive in church. So faith there is the message we have believed.
 
 By the time he qualifies that faith with the word unity, the idea unity there is more of wholesomeness where parts are made whole. Unity also is that idea where we are all different parts but we are now bound together as one. We are we are one. But the idea when we say we are one is not as much oneness as it is a singular point of meeting. But unity of the faith is that same message now in its wholesomeness. All the parts brought together.
 
 So there's the awesome message that we are to be taught in the local church. You know whenever we come to church by the leaders of the church. He gave the leaders of the church to bring us to this point X where we are well taught God's word. We are properly discipled. And he calls that unity of the faith knowledge of the son of God.
+
+## The Perfect Man and Knowledge Before Growth
 
 He goes on to describe it as the perfect man, the measure of the stature of the fullness of Christ. So you could see that there is one end of his description that is about knowledge. There's another that is about a person and this the state of growth of that person. So one seems as though he's just talking about knowledge information on the mind and another you could almost think is like almost a physical person even though he's still in the mind. He's talking about the inner man.
 
@@ -65,6 +73,8 @@ So you could see that from Ephesians 4:17 where he starts to talk about we are n
 So he says futility of their mind. Their mind is empty. Something is lacking. Now their mind is not a vacuum. Their mind has things in it. But he's saying something is lacking. So he calls it futile. The futility of their mind having their understanding darkened. Darkness means light is lacking on their mind in their understanding.
 
 He says they are alienated from the life of God. Now in this case he's saying something is lacking in their spirit life of God. The next statement says because of the ignorance that is in them. Again if someone is ignorant of something it means something is lacking. Then he goes on further and it says because of the blindness of the heart. Now when we say blindness is that the person is shut out of reality or truth. So there's a reality that is lacking. The person should be seeing but unfortunately the person is not.
+
+## Learning Christ and Putting Off the Old Man
 
 So by the time you get to verse 20 it tells us you have not so learned Christ even indeed you have heard him and have been taught by him as the truth is in Jesus. So what is lacking on their mind is this truth that we learn in Christ and you will tell us specifically what that truth is.
 

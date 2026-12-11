@@ -8,11 +8,13 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 32)
 
+## Our Supernatural Nature in Christ (Part 32)
+
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on our supernatural nature in Christ. Our supernatural nature in Christ. We've established that the supernatural nature is one of the realities we have in the new life in Christ.
 
 ## The Works of Jesus and the Spirit
 
-And we have seen how the Lord told us that we can do the works he does and greater. Because of that we studied how we are supposed to do these works which he told us is by the spirit because when he goes to the father he will send the spirit [snorts] and if that's the case we needed to see if we are to do the works he does how did he function by the spirit to do these works. So we saw his interaction with the spirit starting with his conception, his baptism, his ministry and then his delegation to his disciples showing that power of the spirit or the or the authority of the spirit can be delegated and then we saw his teaching on the spirit particularly with regards to the supernatural. We saw that we can do supernatural ultrance revelation power and he's also going to send the spirit upon his resurrection which brings us into this new reality of the spirit where the spirit is not just with us but regeneratively in us and also brings us to a possibility of doing greater works by the spirit. So now I want us to think about it the internal work of the spirit prior to the resurrection of the lord Jesus was not regenerative.
+And we have seen how the Lord told us that we can do the works he does and greater. Because of that we studied how we are supposed to do these works which he told us is by the spirit because when he goes to the father he will send the spirit and if that's the case we needed to see if we are to do the works he does how did he function by the spirit to do these works. So we saw his interaction with the spirit starting with his conception, his baptism, his ministry and then his delegation to his disciples showing that power of the spirit or the or the authority of the spirit can be delegated and then we saw his teaching on the spirit particularly with regards to the supernatural. We saw that we can do supernatural ultrance revelation power and he's also going to send the spirit upon his resurrection which brings us into this new reality of the spirit where the spirit is not just with us but regeneratively in us and also brings us to a possibility of doing greater works by the spirit. So now I want us to think about it the internal work of the spirit prior to the resurrection of the lord Jesus was not regenerative.
 
 It was more like the spirit is with people more than it is to say the spirit is in them regeneratively. And in that light they could work good works even in character. It was expected that there will be works from their faith as James speaks about and other authors particularly Paul in Romans chapter 2 the things that are expected from people of faith even pre-redemptive faith or pre-resurrection faith if you want to say it. So pre the accomplishment of redemption, people who were of faith were expected to do good works in the light of their faith and the spirit of God being with them. The spirit of God hiding their hearts in their work, but we're not told of a regeneration. There was something said to be missing. All right.
 
@@ -28,11 +30,15 @@ In Matthew 11 and 11, the Lord said, "Assuredly I say to you, among those born o
 
 Now you start to see words like that greater better with regards to what happens from the resurrection of Christ. Of course another text we could look at would be John 14 where the Lord says that the works I do you do also and greater. That is there are some things that would be available that are about that era that are about the post-resurrection time that are about the fullness the perfect the perfection or the completion that comes with that error. So having the spirit with you is not the complete intention of God at origin for humanity. He wanted us to be regenerated after him.
 
+## Fullness in Christ and Divine Nature
+
 To have his nature, to be partakers of divine nature, to be one spirit with him, to have the spirit of God and our spirit be one. We could say to have him in us and us in him. We are in God and God is in us, etc., etc. There's something more. There is something that is not complete, that is not perfect, that is not full about what happened all the way before Christ came.
 
 And that's why with Christ we see the description of fullness with Christ when Colossians 2:9 says in him dwells the fullness of divinity bodily and you are complete in him. So for the very for the very first time we see the complete expression of divinity in a person in a man right and because we're talking about one whose conception birth is entirely by the spirit now is God but we're saying in his humanity this is entirely by the spirit. This is not just human. This is you know a divinely rendered divinely generated person in his humanity. So this is that's an important understanding that we need to have.
 
 There's something that was not complete, something that was not perfect and something that was not full about what obtained prior to the Lord himself and then to the accomplishment of his work of redemption. And so when he tells us John 14:12 and greater there is something to be completed upon his resurrection. Another text this time around after redemption has been accomplished. Hebrews and chapter 11 that that gives us that understanding Hebrews 11. Now I believe we see that there is very little difference between what was available to them prior to Christ and what was available to us.
+
+## Hebrews 11 and the Better Promise
 
 But that little difference matters. They could walk in the realities of the spirit, but they were not regenerated by the spirit. And that little difference mattered and matters a lot. And we're going to see it here in Hebrews 11:39. It says, "All these haven't obtained a good testimony through faith.
 
@@ -50,13 +56,19 @@ We must not think the distance is that large but yet the distance is significant
 
 And from the resurrection of the Lord, we still see very daring and outstanding things happen as well. But what then is the difference? the completion, perfection and fullness of what God originally intended and that was available prior to the resurrection, prior to the fulfillment or accomplishment of redemption. So the what God wants for us has entered into completion, perfection and fullness today. Now we know that there is still another sense in which we can speak of perfection, completion or fullness which would be at our glorification.
 
+## Regeneration of the Spirit, Not the Body
+
 But in terms of what God intended to do to our spirits and that is now possible for us to do by the spirit not in terms of what God will do to our bodies or to the cosmos itself. We have entered into a state of completion, perfection and fullness in that regard. And that's why we now have regeneration today. So the spirits of just men themselves were also made perfect. We can speak of this as regeneration but they were already regarded as just their status.
 
 you know being recorded as aligned with something that will be done to their very being their ontology. There will be a regeneration for them. So they are called just men but now made perfect regeneration happens to them. Not just having the spirit with them but now being regenerated by the spirit or the spirit we might say in them regeneratively. Now it's in that same breath that we must understand what happens to horse with respect to the empowering work of the spirit the arrival of a new phenomenon.
 
+## New Tongues in Redemptive History
+
 They shall speak with new tongues Mark 16 with at least historical weight. You know they shall speak with new tongues. And seeing this new phenomenon going on which we had not seen in redemptive history which may have may have had similitudes amongst other people but not seen in redemptive history is something for us to know. There must be something about it that carries that same quality of completion, perfection and fullness for which God decides to give tongues to us. So why does he give tongs to us?
 
 Number one is the sovereign will but number two is if he's given it to us is within the hack of redemption the of redemptive history then it's something that aligns with the better greater that has to do with the completion perfection and fullness of what he wants to be available to us by the spirit when we then know that the role of tongues is god word as we see in Paul's conception of tongues 1 Corinthians chapter 14 is primarily god word even though he's also to serve a purpose that it ends up being manword in blessing other people or blessing us right but tongues itself is directed towards God 1 Corinthians 14:2 he speaks in a tongue now imagine tongues here was human languages and you were speaking to people but they don't understand it won't be towards God right it will be an absodity for Paul to say he who speaks in a tongue does not speak to men but to God if you if you ain't speaking to God if you are speaking a human language supernaturally and it's directed towards men but nobody understand it's still not towards God. But it is definitive of tongues. It is Paul's own conception of what tones is that it is towards God. Is God word all right? For he who speaks in a tongue does not speak to men but to God.
+
+## Tongues Directed Toward God
 
 For no one understands. How be it in the spirit he speaks mystery. So this is something that no one understands. It's not their language. It is directed towards God as well.
 

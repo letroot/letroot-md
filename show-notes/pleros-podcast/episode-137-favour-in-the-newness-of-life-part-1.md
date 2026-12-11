@@ -7,6 +7,8 @@ url: https://www.youtube.com/watch?v=o-uFSxxt1oA
 
 # Favour in the Newness of Life (Part 1)
 
+## Favour in the Newness of Life (Part 1)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. Today, we're starting a new subject matter and I think it's probably the most controversial subject matter we can examine. And that is favour in the newness of life, favour in the newness of life. The reason why this subject matter is prone to controversy, prone to errors, prone to extremes is because of certain things that are natural to natural men. Let me put it that way. Certain things that are common to natural men.

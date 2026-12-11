@@ -8,6 +8,8 @@ type: solo
 
 # The Mind of Man (Part 10)
 
+## The Mind of Man (Part 10)
+
 Welcome back to the Plerose podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. Remember, we're looking at the mind of man, but also recall what God's purpose is. God's purpose is sonship; He wants you to walk as His child and heir on a daily basis.
 
 Our study has been on how to fulfill this purpose. We have seen the roadmap of God's purpose and how the journey unfolds. We have seen that fulfillment comes through growth, which led us to the conclusion that our mind determines if we fulfill God's purpose. It is the mind that determines it, and I hope this truth truly gets to you.

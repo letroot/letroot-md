@@ -8,6 +8,8 @@ type: solo
 
 # The Place of the Gospel in Your Life (Part 3)
 
+## The Place of the Gospel in Your Life (Part 3)
+
 This episode continues our discussion on the vital subject: the place of the gospel in your life. We have established that the gospel's true position is not determined by our preferences, but by its own claim to be truth. If the gospel asserts itself as truth, it implies it is always correct; nothing can ultimately stand against it. Even actions taken in opposition to it ultimately serve its purpose, albeit with negative consequences. Therefore, accepting the gospel as truth requires serious consideration in two ways: first, discerning its claims to be truth, and second, verifying those claims.
 
 Truth is discerned through observation and reason. This is how we identify everyday realities, such as the type of phone someone uses or the color of their shirt. The gospel states that its truth can be known in precisely the same manner. This approach was taught by Paul, guided by the Holy Spirit. Ephesians 1:13 highlights this: "you trusted in Jesus after you heard the word of truth, the gospel of salvation." Your faith in the gospel, then, is fundamentally rooted in its claim to be truth.

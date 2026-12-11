@@ -8,6 +8,8 @@ type: solo
 
 # How to Fulfill God's Purpose (Part 3)
 
+## How to Fulfill God's Purpose (Part 3)
+
 We have been exploring how to fulfill God's purpose. We began by understanding the reality of God's purpose: sunship, which means being both His child and His heir. As His children, we pursue His purpose through regular, daily devotional fellowship with Him. As His heirs, we have two assignments: a natural assignment and a spiritual assignment, each with a distinct journey.
 
 Having outlined this journey, we now turn to the crucial question: How do we actually fulfill God's purpose? Consider the example of someone tasked with carrying two bags of cement, one in each hand, for 500 meters without dropping either. Upon assessing their current capacity, they might realize, "I can't do this now, but I can train and prepare myself to accomplish it." This individual would then go to the gym, undergo training, and build the necessary strength and endurance to bear the weight for the required distance and duration.

@@ -8,6 +8,8 @@ type: solo
 
 # The Mind of Man (Part 11)
 
+## The Mind of Man (Part 11)
+
 Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
 
 Welcome to the Blose podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We'll be looking at the subject matter, the mind of man, and I believe it's been a very important and impactful teaching. We started our study on the premise of things we had seen earlier, including the reality of God's purpose as sonship. God has called us to be his child and his heir.

@@ -8,6 +8,8 @@ type: solo
 
 # the pursuit of gods purpose (Part 4)
 
+## the pursuit of gods purpose (Part 4)
+
 Brothers and sisters, today we are continuing our study on the pursuit of God's purpose. Now that we have found out about God's purpose for our lives, we must ask: what do I do now? We have already made major progress by recognizing God's word as the truth that reveals this purpose to us.
 
 ## The Reality of Sonship and Fellowship

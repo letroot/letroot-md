@@ -8,7 +8,7 @@ type: solo
 
 # Our Love Nature in Christ (Part 2)
 
-## The Internal Realities of the Newness of Life
+## Our Love Nature in Christ (Part 2)
 
 We are continuing our new study on our love nature in Christ. And as we've said, the reason why we are looking at this subject matter is because of our continuation on the newness of life. One of the internal realities of newness of life is the love nature. Recall that the reason we are looking at the newness of life itself is because we saw that that's how we grow spiritually to fulfill God's purpose.
 
@@ -40,9 +40,13 @@ Remember we saw that when we were looking at righteousness, we said, what is rig
 
 That's the challenge with some words. They are already banking on your intuitive understanding of what it is. But we're going to see why that word is used and what the word means, love, and what love really is, so that we can have a good appreciation of when we say we have the love nature of God in us.
 
+## Hatred and Laying Down Our Lives
+
 In 1 John 3 and in verse 13, John says, "Do not marvel, my brethren, if the world hates you. For we know that we have passed from death to life... because we love the brethren." It says he that does not love his brother abides in death. So there's this reign and domain of death, it's like being in a place of death. Then verse 15 says, "Whoever hates his brother is a murderer, and you know that no murderer has eternal life abiding in him."
 
 By this we know love, because he laid down his life for us. We also ought to lay down our lives for the brethren. But whoever has this world's goods and sees his brother in need and shuts up his heart of compassion from him, how does the love of God abide in him? So that's a rhetorical question. One who is born of God, the love of God abides in him, making it impossible for him to hate or to murder someone. When you are born of God, eternal life abides in you. The love of God abides in you.
+
+## 1 John 4:7 and Love Being of God
 
 We saw that as well in 1 John 4:7. "Beloved, let us love one another for love is of God... and everyone who loves is born of God and knows God." Once you believed in him, you are born of him, you have his nature, then you love. He that does not love does not know God. For God is love.
 
@@ -65,6 +69,8 @@ Above all things, put on love, which is the bond of perfection. Love puts togeth
 One of the texts that expresses the central nature of love is Romans chapter 13, where Paul was speaking about the law and showing love as the fulfillment of the law. Romans 13:8 says, "Owe no one anything except to love one another, for he who loves another has fulfilled the law." The commandments, "You shall not commit adultery, you shall not murder, you shall not steal, you shall not bear false witness, you shall not covet," and if there is any other commandment, are all summed up in this saying, namely, "You shall love your neighbor as yourself."
 
 Love does no harm to a neighbor. Therefore love is the fulfillment of the law. So he sums up the law as love. And interestingly in Romans 8, he has summed up the Spirit of God in us as righteousness in us, the righteous requirement of the law fulfilled in us. But here he is summing up the law as love.
+
+## Romans 8:2 and the Righteous Requirement
 
 Romans 8 and verse 2 says, "The law of the Spirit of life in Christ Jesus has made me free from the law of sin and death. For what the law could not do in that it was weak through the flesh, God did by sending his own Son in the likeness of sinful flesh on account of sin. He condemned sin in the flesh that the righteous requirement of the law might be fulfilled in us who do not walk after the flesh but according to the Spirit."
 

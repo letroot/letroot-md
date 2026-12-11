@@ -8,6 +8,8 @@ type: solo
 
 # Our Love Nature in Christ (Part 11)
 
+## Our Love Nature in Christ (Part 11)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose.
 
 We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. Welcome back to the Pleros podcast.
@@ -40,6 +42,8 @@ There are certain things that a human being can do that is not the nature of a h
 
 They would probably not stand uprightly as humans should, and they will do a lot of things contrary to the way humans should. But, that's a conformation of their nature to something that is not their nature. But, then it's not everything that they can still do, no matter how much they are raised in the world, they cannot fly.
 
+## Nature Versus Conformity
+
 So, your nature remains your nature, but you can be conformed to the world in certain regards, and yet you cannot be so conformed that you could do something. So, it's important that we know that it's possible that a believer can walk in the flesh if he leaves his mind unrenewed, but there's a degree of walking in the flesh he cannot do, which is he cannot live unrepentantly in sin. Like, you can't be that bad.
 
 It's not just of us to function that way. So, there are things we can do, you know, that are not of us because we are conformed as Romans chapter 12 will say, but there are things we cannot do, no matter how much of conformed. So, you as a human being you can walk bark and act like a dog for whatever reason.
@@ -56,11 +60,15 @@ You know, he says love your neighbor as yourself when he talks about love being 
 
 This is the law and prophets. So this relational righteousness where we know we ought to do good or do life towards others is exactly what love is all about. We saw the Lord explain relational righteousness in Luke chapter 10 in the account of what is it called?
 
+## The Good Samaritan and Priority of Responsibility
+
 The in the account of the good Samaritan when he mentions that whoever we can show mercy to, you know, we can do good to, we can do life towards is our neighbor. So love is simply relational righteousness. Seeking life for others whoever they may be.
 
 Doesn't change the fact that we do have like a category we do have a priority of responsibility. You are responsible to yourselves, your family and all of that but we must have that understanding that by virtue of our nature and the truth that we uphold, we owe righteousness to do life towards every person as much as is within us. So it says whoever has these world's goods that means he has the means and he sees his brother in need and yet shuts up his heart of compassion towards him.
 
 The love of God is not in the person. So for us who have the life of God in us and the love of God in us, we know we are going to act according to that. We cannot unrepent and believe in AIDS, in selfishness, nor in nor in sin.
+
+## Personal Holiness Without Love
 
 All right. Now, we have already examined that love is relational righteousness. It is the primary way we also define righteousness and holiness.
 
@@ -92,6 +100,8 @@ So, we ought to have a displeasure anger towards what is not right, what is evil
 
 So, there's the place for anger, but we must have anger in its righteous way. And the first thing about righteous anger is that it is preset. I just want to point that out.
 
+## Orge and Thumos in Preset Anger
+
 It is preset anger. There are two words majorly used for anger. We have the word orge and the word thumos.
 
 The other one is more reactionary, thumos, or when anger is an expression, which is like either the blazing effect of it when it is active, you know, and sometimes they are used interchangeably as with many words, but in a in a more defined way then orge is more preset. Even though it's to be found active when it is it is occasioned by a situation. So, there are things you should already be displeased about, preset anger.
@@ -107,6 +117,8 @@ That was wrong." You know, you can't be rebuking someone in with the expectation
 He's trying to understand what's going on. But, if you're mean, I mean, you treat everything the same way and that's not right. All right?
 
 So, there's a place for knowing, "Oh, this is displeasing to you." And then, the first thing you need to do is to explain persuasively. To explain, "This is not right." Of course, there's another place where you remind correctively. So, you explain persuasively first, then you have to remind correctively, "Hey, I told you that's not right.
+
+## The Place for Rebuke
 
 That's something that is wrong." But, there's also the place for rebuke. So, there is the way you ensure that your anger finds its expression righteously. First, to persuasively explain, or, you know, then you correctively remind.
 
@@ -124,9 +136,13 @@ Wanting justice for against terrorists is not that you're not working in love. Y
 
 Not doing the other one is like you don't know what you're talking about. I mean, like I mean different. I just love them so much.
 
+## Seeking Justice Without Hatred
+
 I don't want anything to happen to them. No, you want justice to be brought against them for the sake of other people's life. But, then if their life is spared in the midst of all of that, you want the best for them, for them to be saved, maybe to get their acts together later, but your first impulse at that when people are against the life of other people is justice.
 
 That's righteousness. Even though notwithstanding towards them personally is their good. All right?
+
+## Functioning in the Nature We Have
 
 So, we must know how to function properly in the nature that we have. Now, time has run on us, but I don't I wanted to get out the issue of the expression of love in terms of anger out of the way. So, we are not people given to rage, we're not people given to you know, just constantly being on the edge and being on dealing mean.
 

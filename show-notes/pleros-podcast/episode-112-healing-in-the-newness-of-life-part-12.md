@@ -8,6 +8,8 @@ type: solo
 
 # Healing in the Newness of Life (Part 12)
 
+## Healing in the Newness of Life (Part 12)
+
 In this episode of the [[Pleros Podcast]], [[Pastor Akim]] continues the series on [[Healing]] in the [[Newness of Life]]. The core message focuses on the distinction between [[Redemption]] making healing available and [[Faith]] being the mechanism that effects it. The teaching explores various dimensions of faith—including the faith of the recipient, third parties, and the often-overlooked responsibility of the [[Minister's Faith]]. Using the examples of the epileptic boy in [[Mark 9]] and the lame man at the Gate Beautiful in [[Acts 3]], the episode emphasizes that healing is a settled reality in the [[Gospel]] to be received by the design of faith.
 
 # Key Insights
@@ -91,6 +93,8 @@ So Jesus rebuked the minister's faith there we have seen several instance of the
 
 And this is something we'll come back to when we are looking at the last phase which is actually walking in it. We have seen how affected faith and look at how to actually walk in it. We're going to come back again and again that healing is always presented as set. So Jesus gave them [[Power and Authority]] to cast out demon to heal the sick freely and receive freely gift. Right? So that's the attitude we are giving about healing, supernatural healing. 
 
+## The Account in Mark 9
+
 Mark chapter 9, this time around I read from verse 15. So immediately when they saw him talking about the Lord, the people were greatly amazed and ran to him and greeted him. And he asked the scribes, "What are you discussing with them?" Then one of the crowd answered and said, "Teacher, I brought you my son who has a mute spirit. And wherever he wherever he sees him, he throws him down. He foams at the mouth, gashes his teeth, and becomes rigid. So I spoke to your disciples that they should cast it out but they could not." 
 
 And he answered him and said, "Oh faithless generation, how long shall I be with you? How long shall I bear with you? Bring him to me." He rebukes the disciples. And just to show you how it goes, he's going to rebuke the recipient as well. In this case, you can argue it's the third party because it's the father. And then they brought him to him. And when he saw him, immediately the spirit convulsed him and he fell to the ground and wallowed foaming at the mouth. 
@@ -107,9 +111,13 @@ Okay. So with this said we are seeing that there's the minister's faith there's 
 
 The first is [[Acts 3]] and the second is [[Acts 14]] which we have already seen. So I'm going to focus on [[Acts 3]]. This is one instance yet again that seems to just be the minister's faith at play. So in Acts chapter 3, we look at this instance and he said, let's just read from verse one. Peter and John went up together to the temple at the hour of prayer at the night hour. 
 
+## The Lame Man at the Beautiful Gate
+
 And a certain man lame from his mother's womb was carried whom they laid daily at the gate of the temple that was called beautiful to ask arms from those who entered the temple who seen Peter and John about to go into the temple asked for arms and fixing his eyes on him with John Peter said look at us and he gave them his attention expecting to receive something from them but there's no big deal to that. Is expecting to receive something natural. All right. 
 
 And Peter says, "Silver and gold I do not have, but what I have, I give to you. In the [[Name of the Lord Jesus Christ]], rise up and walk." And he took him by the right hand and lifted him up and immediately his feet and ankle bones receive strength. When they asked Peter what was going on, you could read it later in verse 16. And he said, "And his name." So he said, "This happened by the name of the Lord through faith in his name." 
+
+## Faith Beyond the Recipient
 
 And the faith here could not have been the person at the beautiful gate. He didn't even care about the Lord Jesus. Probably I'm not sure he knew him even though the Lord must have been at that temple. So there's all kinds of argument around it. But through faith in his name has made this man strong. So he's talking about the minister's faith here. It says whom you see and know. Yes, the faith which comes through him talking about the faith that comes through what Christ has done. 
 

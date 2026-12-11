@@ -8,6 +8,8 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 22)
 
+## Our Supernatural Nature in Christ (Part 22)
+
 Welcome to Pleros podcast. You are about to be blessed  by the teaching ministry of Pastor Akin. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction
@@ -42,7 +44,7 @@ In that sense we could say that the father is the indirect giver or sender of th
 
 Titus 3 for example 5 to 6 will say God has poured out the spirit abundantly on us through Jesus Christ. All right? Acts 2:33 will talk about the Lord Jesus has received from the father the promise of the Holy Ghost, he has now poured out that which you see and hear.
 
-Luke 24:49 will say, "I will send the promise of my Father upon you." So, there's that interchangeable use we can see, even though more expressly the Lord Jesus is the direct giver of the Spirit. Now,  [snorts]  having said that, we began to ask the question, when he sends the Spirit, what You know, what happens? How do we receive the Spirit? And when we speak of how do we receive the Spirit, do we notice there's more than one reception of the Spirit?
+Luke 24:49 will say, "I will send the promise of my Father upon you." So, there's that interchangeable use we can see, even though more expressly the Lord Jesus is the direct giver of the Spirit. Now,   having said that, we began to ask the question, when he sends the Spirit, what You know, what happens? How do we receive the Spirit? And when we speak of how do we receive the Spirit, do we notice there's more than one reception of the Spirit?
 
 ## Receiving the Spirit by Faith
 

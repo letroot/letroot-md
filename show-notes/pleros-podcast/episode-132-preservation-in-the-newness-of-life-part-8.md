@@ -7,6 +7,8 @@ url: https://www.youtube.com/watch?v=uf_jgpwSSU8
 
 # Preservation in the Newness of Life (Part 8)
 
+## Preservation in the Newness of Life (Part 8)
+
 Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
 Let's get right into it. &gt;&gt; Welcome back to the Pluros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
@@ -18,6 +20,8 @@ Now, we're looking at preservation in the newness of life.
 We've already established from all the earlier episodes that there is such a thing as preservation available in the newness of life. And it is something that we ought to walk in. We should know about it. We should be in faith about it as we also see.
 
 We should walk in it. Now the reason this is important is every reality available to us in the newness of life is important for our growth and our walk in God's purpose. If we are not given to intentionally walking in all these things we may miss out on how effectively or what should be has what is available to us in God's purpose for our lives. So God has called us to his purpose.
+
+## Growth Requires Knowing What Is Ours
 
 Walking in the same requires growth. It requires growth in the no life that we have and we can only grow when we know and we stand on what belongs to us. So we are showing all the things that are as in the new life that we have in Christ. There is healing available in the newness of life.
 
@@ -37,6 +41,8 @@ We can deal with them by God's power. Another instance is Matthew 14. He was wal
 
 So we are seeing that the change is not necessarily a change in conviction is a change in their emotion is a change we can say in their reckoning or is a change in their consciousness and is calling us to stay in faith amidst changing circumstances. We should remain in faith and exercise his authority. We're going to get to how do we effect it. We are just repeating some things we have seen.
 
+## The Fig Tree, Acts 27, and Temptation
+
 We saw Matthew 21 the Lord speaking to the fig tree is another instance of exercising authority over the cosmos. Acts 27, Paul being delivered as well as the other people in the boat, you know, from the storm that happened as they were journeying. Then we could mention other instances like the Lord saying he could have been delivered from his crucifixion by praying to the father and him sending angels. The devil telling the Lord that God has promised to preserve and deliver so he could jump down and he will not be hot.
 
 Telling him to prove a point or to walk in the flesh. And he did not deny that power. He responded against the temptation itself. He's not to tempt the Lord his God.
@@ -55,11 +61,15 @@ He expected them to exercise authority by faith. But we're going to be looking a
 
 And I think it's something we'll be able to see better as we look at preservation in the newness of life. The role of prayer and the command of faith or should I let it another way. The role of faith in prayer and then the role of the command of faith are different instances. These two things are not supposed to be separated.
 
+## Calming the Storm by a Single Command
+
 We are supposed to see them work hand in hand. Now in this instance when there was the great tempest, the Lord when he was awoken by them was said to have rebuked he rebuked he rebuked the winds and the sea and there was a great calm. That's what he did. He rebuked the winds and the sea.
 
 So this is not an instance of him praying. There was no extended prayer of any kind. There was just one command of faith. He spoke is a classic example of Mark 11:23-24.
 
 Whosoever shall say to this mountain, "Be thou removed, be thou cast into the sea, shall not doubt things, but believes the things he say shall come to pass. He will have what he says. " And that was very simple. He was exercising the authority over the cosmos by faith.
+
+## Matthew 14 and the Rested State of Faith
 
 The authority that we have over the cosmos by faith, he simply spoke. It was a command of faith and that was it. Now, another instance where the Lord was simply walking by faith is Matthew chapter 14. This time, he didn't even speak to it.
 
@@ -77,15 +87,21 @@ The wind ceased. He didn't say anything. He was just in faith and the wind cease
 
 So you could also say it's an instance of command of faith. The Lord was in faith. He was in a rested state of faith and then that was it. Could have happened in Matthew 8 like that.
 
+## Faith in the Context of God's Life
+
 He was in a rested state of faith. That was it. We could mention faith exercises authority over the cosmos by looking at Mark 11 or Matthew 21 when he spoke to the fig tree and it was like it's not just because I'm God who became man whosoever shall say to this mountain it shall be done. Now the context we know already of God's power working is redemption.
 
 So it's not the case of whosoever shall say just anything like I choose to create another world or I choose to become God. You know that's ridiculous. So there's a context when he says have faith in God or have faith in Yahweh that you understand is about God and what he has made available in his life by his power by redemption and anything possible by that is what we can believe for. Faith is in the context of the newness of life.
 
 You could also say faith is in the context of redemption. But maybe more accurately faith is in the context of the newness of life. God offered his life to man, told man to receive it by faith. We have seen that before when we saw Proverbs 3.
 
+## The Tree of Life
+
 The tree of life is God's truth which we are supposed to partake of by speaking. Proverbs 18. So faith was meant to be exercised in the light of God's life. Not just at one instance to receive it but also to walk in it.
 
 You remember Proverbs 3:18 says wisdom is a tree of life to those who receive and happy are those who retain. We're supposed to receive that life and continue to walk in it as well. Faith is not for just anything. It has its context and it is the life of God because that life is available to us by redemption today.
+
+## Guarded Faith Within God's Life
 
 We can say is in the context of redemption. Let us be guarded by that. So we won't believe for something that is of death or evil. That's walking in the flesh.
 
@@ -116,6 +132,8 @@ For there stood by me this night an angel of the Lord of the God whom I belong t
 Whilst we see that by the exercise of faith and in this sense I mean the command of faith I'm not even talking about faith standards we have spoken of severally that preservation was affected there is an heavy teaching on the role of prayer not just the command of faith inffecting preservation it is so heavy that it cannot just be easily ignored you may remember Acts 12 Peter's deliverance when he was in prison we're told in Acts 12 and 5 that constant prayer was made for Peter by the church. Also, you may remember in an earlier episode when we're looking at Paul's deliverance here, we made reference to second Corinthians chapter 1. And I'll wrap up there for this episode. I'll pick it up in the next one.
 
 The role of prayer in preservation and deliverance and is still faith. And it's going to show us the role of prayer in faith generally even when we exercise the command of faith. how it is usually heavily backed by the role of faith itself in prayer. And we're going to get to that later.
+
+## Second Corinthians 1 and Ongoing Trust
 
 But let's wrap up with 2 Corinthians 1 and in verse 8. For I don't want you to be ignorant, brethren, of our trouble which came to us in Asia that we were burdened beyond measure above strength. So that we despared even of life. So it was so tough.
 

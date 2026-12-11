@@ -8,7 +8,7 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 11)
 
-## Introduction to the Pleros Podcast
+## Our Supernatural Nature in Christ (Part 11)
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
@@ -83,6 +83,8 @@ whether we are speaking about the Lord Jesus there or those who believe in him. 
 
 And this is not the only time he was asked a question like this. They said, "What can we do to work the works of God?" And he answered that the works of God is to believe. Which is to say they will be in a state where they can now do the works of God. Something he explained in John 14 as well. And Jesus' answer here seems quite similar to that.
 
+## Nicodemus and the New Birth
+
 He says, "Most assuredly I say to you, unless one is born again, he cannot see the kingdom of God. This reality of God being with the person cannot happen. And he said, "How can a man be born again?" So you can see Nicodemus is interested in being like him, in functioning like him. How can a man be born when he's old, can he enter a second time into his mother's womb and be born? And Jesus answered, most assuredly I say to you, unless one is born of water and the Spirit, he cannot enter the kingdom of God.
 
 That which is born of the flesh is flesh. That which is born of the Spirit is spirit. So he's telling him, I'm talking about something spiritual here. I'm not talking about something natural, you know, because he is responding with something natural. I'm talking about something spiritual.
@@ -90,6 +92,8 @@ That which is born of the flesh is flesh. That which is born of the Spirit is sp
 Do not marvel that I said to you, you must be born again. The wind blows where he wishes. You hear the sound of it. You can't tell where it's coming from, where it's going. So is everyone that is born of the Spirit.
 
 So there's a spiritual birth is speaking about here. And this is one of the things we must note about the work of the Spirit in our lives. Just like we saw the work of the Spirit or the engagement or interaction with the Spirit in the life of the Lord Jesus. So there's such a thing as spiritual birth. Now let's take it further.
+
+## John 7 and the Great Day of the Feast
 
 In John chapter 7 is the next place we are going to see the mention of the Spirit. But it will bring us to John 4. But let's go to John 7 first. John 7 and verse 37. Here the Lord Jesus is speaking.
 

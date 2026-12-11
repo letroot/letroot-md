@@ -8,6 +8,8 @@ type: solo
 
 # Fellowship: Our Status Before God (Part 3)
 
+## Fellowship: Our Status Before God (Part 3)
+
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Welcome and Recap
@@ -48,15 +50,21 @@ You're counting maybe there are five cards on the table. So he's saying when we 
 
 So yeah there's the part of contingency that makes it clear that oh this world must have come from a source is the stronger point. You can also speak of it from the point of finitude. So yeah this world must have come from a non-finite source that is God. And we can then tell not only that there's a causative power that brought forth this world but we can also tell the attribute the godhead the divine attribute of that cause of that source and we can tell that that source must be intelligent. We can tell that that source must have you know a character to the source because we can witness morality character to our world as well.
 
+## Rejecting the Glory of God
+
 So it says for this reason they are without excuse because although they knew God I mean Romans 1:21 they did not glorify him as God. So they rejected what was the natural conclusion that they came to nor were thankful but became futile in their faults and their foolish hearts were darkened. So they rejected what came to them. So he's saying the light must have hit them but they are rejecting it. So therefore their hearts are darkened.
 
 The truth must have come to them but they emptying themselves of it. they are becoming futile or empty or vain in their thoughts. It says professing to be wise, they became fools and changed the glory of the incorruptible God into an image made like corruptible man and birds or forooted animals and creeping things. So there are many world views that are like this. When you don't give the highest authority to the creator, you are given the glory of the highest authority that belongs to the creator.
 
 You are now giving that glory to the creation. whether it's man is birds forooted animals creepy things there are many metaphysical systems world views beliefs that can fit into what Paul is trying to submit here but again that's a discussion for another time but one thing is clear as creation or as creatures that we are as creatures that we are there is the status we have before our creator and is one of there's a glory that he has completely different from the glory that we have as his creation that we look at in all majesty. So there's this status that we have before God as his creatures. But then that's the part that even boggles us more like that's like we even privileged to be creatures. The experience is beautiful.
 
+## Offered Fellowship Beyond Creature Status
+
 But he says no, he wants us to have another standing before him. So much so that he offers us in his purpose, his life at the very get go. He wants us to have that status as ones that share his life. He's calling us to fellowship common ground. It's already beautiful that we are creatures.
 
 But he says, I want you to relate with me not just in the recognition of being your creator and in the awe of that, but also in the boldness of fellowship. That's outstanding. And that's precisely what he offered at the beginning that was rejected. So before we get to seeing our fellowship is now our standing or status before God. We want to look at what happened.
+
+## Status Under Sin and Death
 
 We rejected God's life and then we became unjust. We are not in the right state. We are not worthy. We are not rightly placed before him anymore. And we needed salvation, redemption.
 
@@ -68,9 +76,13 @@ as a result of the reign of sin and death. We understandably as creatures, we lo
 
 We mustn't call ourselves by names that we do not bear anymore. Under sin and death, I mean, we are supposed to entirely be damned. We are condemned unworthy people. But something has changed. There is a description of our status under sin.
 
+## Romans 3 on Being Under Sin
+
 And we're going to see Romans as well address this. What happened under sin? I'm going to read Romans 3 and verse 9. He said, "What then are we better than they?" was talking about the Jews and the privilege they had over the Gentiles because it was through them that redemption will be fulfilled and therefore certain revelation were especially made clear to them or most evident with them even though available to all people. He says what then are we better than they?
 
 Not at all for we previously charged both Jews and Greeks that they are all under sin. So you are seeing the status we had under sin and we have seen our status as creatures or as his creation. Now we are seeing the one under sin. It says as it is written there is none righteous know not one. There is none who understands.
+
+## The Condition of Those Under Sin
 
 This is under sin. This is not the ordinary standing we had just as being creatures of God. This is what has happened because of the reign of sin and death. None who understands. There is none who seeks after God.
 

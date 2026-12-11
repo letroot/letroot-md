@@ -8,7 +8,7 @@ type: solo
 
 # Our Supernatural Nature in Christ (Part 6)
 
-## Introduction to the Pleros Podcast
+## Our Supernatural Nature in Christ (Part 6)
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
@@ -83,6 +83,8 @@ Also in John chapter 9, we see the same issue with works come up. So here John 1
 In John chapter 9 and in verse one downwards, the Lord saw a man that was blind from birth, and his disciples said, "Rabbi, who sinned, this man or his parents, that he was born blind?" And Jesus answered, "Neither this man nor his parents sinned, but that the works of God should be revealed in him."
 
 And he has really not answered any question here. I know there can be arguments about the punctuation and kind of, it's allowed, it's arguable, but the Lord, even if we leave it this way, the Lord has not put any blame on God here. He has simply said that the reason why, he has simply said it's not this man or his parents that are responsible for this, but this is an instance for the works of God to be revealed in him.
+
+## Working the Works While It Is Day
 
 He said, "I must work the works of him who sent me while it is day, for the night cometh when no man can work. As long as I'm in the world, I am the light of the world."
 
