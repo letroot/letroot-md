@@ -10,7 +10,7 @@ type: solo
 
 ## Our Love Nature in Christ (Part 4)
 
-Welcome back to the Plural Grace Podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We're still looking at our love nature in Christ. We've already seen that this is part of what we have in the newness of life, not the life that God offered to man at the beginning and that was then fulfilled onto us at redemption.
+Welcome back to the Pleros Podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We're still looking at our love nature in Christ. We've already seen that this is part of what we have in the newness of life, not the life that God offered to man at the beginning and that was then fulfilled onto us at redemption.
 
 ## Recapping Life and Its Growth
 

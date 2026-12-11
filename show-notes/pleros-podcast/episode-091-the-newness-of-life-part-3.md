@@ -10,9 +10,9 @@ type: solo
 
 ## the newness of life (Part 3)
 
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-All right, welcome back to the Blose podcast. This is still your daily dose of God's word transforming you to fulfill God's purpose for your life. Now we have looking at subject matter the knownness of life and it's such an important one and I think the foundation we have laid in the I'm sorry episodes we have had of the podcast would really help you understand why is that important. It's so important that in Ephesians 4 when Paul is talking about the entity of the doctrine, he simply zooms into this as what accounts for our growth and our work. That's how central the truth of the knownness of life or the new creation is.
+All right, welcome back to the Pleros podcast. This is still your daily dose of God's word transforming you to fulfill God's purpose for your life. Now we have looking at subject matter the knownness of life and it's such an important one and I think the foundation we have laid in the I'm sorry episodes we have had of the podcast would really help you understand why is that important. It's so important that in Ephesians 4 when Paul is talking about the entity of the doctrine, he simply zooms into this as what accounts for our growth and our work. That's how central the truth of the knownness of life or the new creation is.
 
 ## The Foundation of Our Purpose in Christ
 

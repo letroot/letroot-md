@@ -10,7 +10,7 @@ type: solo
 
 ## Faith Stand (Part 12)
 
-Welcome back to the Plleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And in this particular episode, we'll be wrapping up our study on faith stand. I believe after this, we want to look at another important subject matter, the inner man. And from there, this will lead us to like a wide variety of things that we want to see about who we are in Christ.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And in this particular episode, we'll be wrapping up our study on faith stand. I believe after this, we want to look at another important subject matter, the inner man. And from there, this will lead us to like a wide variety of things that we want to see about who we are in Christ.
 
 So yeah, that's the way we want to go because what we are doing is going back to this issue of that consciousness part of our mind and now zooming in on it. You know the last time we only saw the mind of man but with this we can look at just that part. Now that we know how that part is affected by faith and the reason is so that when we talk about who we are in Christ, you can relate with your nature and the state of the inner man and how these things are playing out with your conduct, your work etc. For now we talk about faith stand.
 

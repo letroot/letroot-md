@@ -10,7 +10,7 @@ type: solo
 
 ## How to Fulfill God's Purpose (Part 12)
 
-Welcome to the Plearos podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to the Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 All right, welcome to another episode of the Plearos podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. We are looking at how to fulfill God's purpose, and this will be the last episode in this specific series. We will move from here to the mind of man, which is still part of how you fulfill God's purpose, so that we can explore that subject matter better and tie it back later.
 

@@ -10,7 +10,7 @@ type: solo
 
 ## The Mind of Man (Part 1)
 
-Welcome back to the podcast. We are here to give you your daily dose of God's word that transforms you to fulfill God's purpose. Today we are taking on another subject matter that is in the same line of our study. I will try to do a recap and introduction to what we will be looking at today, which is the mind of man.
+Welcome back to Pleros podcast. We are here to give you your daily dose of God's word that transforms you to fulfill God's purpose. Today we are taking on another subject matter that is in the same line of our study. I will try to do a recap and introduction to what we will be looking at today, which is the mind of man.
 
 ## Recapping God's Purpose: Sonship and Fellowship
 

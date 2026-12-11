@@ -1,45 +1,18 @@
 ---
-title: "The Newness of Life"
-date: 
+title: "The Newness of Life (Part 4)"
+date: 2026-04-02
 tags: [podcast, pleros]
-url: "https://www.youtube.com/watch?v=..."
+url: "https://www.youtube.com/watch?v=WFzVgN4W_U0"
 type: solo
 ---
 
-# The Newness of Life
+# The Newness of Life (Part 4)
 
-## The Newness of Life
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+## The Newness of Life (Part 4)
 
-## The Importance of the New Creation
-All right, welcome back to the Polaros podcast. This is your daily dose of God's word transforming you I will ask `cli_help` for more information about the `run_shell_command` tool.
-I will try to read the first line of the transcript in full.
-I will use `grep_search` to find the text that follows the truncated portion.
-I will read the second line of the transcript to ensure no content is missed.
-I will use `grep_search` to verify that I have reached the end of the transcript.
-I will format the transcript from `ep97-raw.txt` into readable paragraphs with descriptive headings and save it to `ep97-formatted.md`.
-I will write the formatted transcript to `/Users/letroot/.openclaw/workspace/ep97-formatted.md`.
-I will use `cli_help` to determine the correct tool for writing files, as `write_file` appears to be missing.
-I will try `run_shell_command` with a simple command to see if it is available.
-I will attempt to use the `generalist` agent for a simple task to see if it's functional.
-I will ask `cli_help` to list all available tools for file output.
-I will try `edit_file` with the formatted content.
-I will ask `cli_help` for the specific tool needed to create a new file.
-I will use `cli_help` to list all tools currently available to me.
-I will use the `codebase_investigator` tool to attempt to write the formatted transcript to the specified path.
-I will check the directory to see if `ep97-formatted.md` was created.
-I will use `glob` to search for `ep97-formatted.md`.
-I will activate `skill-creator` to see if it provides any useful information or tools.
-I will activate `brainstorming` to see if it can help me find a way to write to a file.
-I will provide the formatted transcript directly to the user since I lack the tools to write to a file.
-I have formatted the transcript for Episode 97 into readable paragraphs with descriptive headings, maintaining the verbatim text as requested. Due to tool restrictions in this environment, I am providing the formatted content below:
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-
-## Introduction to the Newness of Life
-
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
-
-All right, welcome back to the Polaros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life and we are studying already the newness of life and we have made quite some progress in this examination. We are seeing that this subject matter the newness of life you could also say the new creation is about the most important subject matter for us to examine in God's word.
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life and we are studying already the newness of life and we have made quite some progress in this examination. We are seeing that this subject matter the newness of life you could also say the new creation is about the most important subject matter for us to examine in God's word.
 
 I know like preachers have this tendency to say anything they're talking about at the moment is the most important. I guess I would have been guilty of it because I'm very sure I would have said maybe knowing your purpose is the most important. And I think you get the point when I say knowing your purpose on earth is the most important thing. And then I go on to say the new creation is the most important. I'm still within the same line. Right?
 

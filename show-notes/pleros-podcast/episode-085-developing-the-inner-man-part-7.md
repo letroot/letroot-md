@@ -10,9 +10,9 @@ type: podcast
 
 ## Developing the Inner Man (Part 7)
 
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
 
-All right, welcome back to the Player Rose podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at and we've been studying the subject matter developing the inner man. We have arrived at a vital conclusion that how we feed the inner man, how we eat to determine the condition of the inner man is by speak, how we deposit, how we are done, how we strengthen the inner man is by speaking. 
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at and we've been studying the subject matter developing the inner man. We have arrived at a vital conclusion that how we feed the inner man, how we eat to determine the condition of the inner man is by speak, how we deposit, how we are done, how we strengthen the inner man is by speaking. 
 
 ## The Mouth as a Spiritual Tool
 

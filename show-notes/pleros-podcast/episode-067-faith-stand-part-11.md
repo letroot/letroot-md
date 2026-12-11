@@ -10,11 +10,11 @@ type: solo
 
 ## Faith Stand (Part 11)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Faith Stand Transforms
 
-Welcome back to the Pleos podcast. This is still your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at the subject matter faith stand. I hope you'll be learning from this particular subject or series that we've been having on faith. And a lot has been said already.
+Welcome back to the Pleros podcast. This is still your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at the subject matter faith stand. I hope you'll be learning from this particular subject or series that we've been having on faith. And a lot has been said already.
 
 I said we could present it this way that faith stand is what transforms you to fulfill God's purpose. Yes. And that will be absolutely right because the response to all the knowledge that we receive in God's word is faith stand. I could teach on anything across the entire spectrum of Bible doctrine. I could teach on eschatology. I could teach theology proper. That means I could teach on the last days. I could be teaching on God as the subject matter. We're understanding the person, nature, etc. of God. I could teach sin and its implications, just about anything whatsoever.
 

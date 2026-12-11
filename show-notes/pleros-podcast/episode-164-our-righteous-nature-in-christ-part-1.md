@@ -9,9 +9,9 @@ url: https://www.youtube.com/watch?v=IdMuFEWPZVI
 
 ## Our Righteous Nature in Christ (Part 1)
 
-Welcome to Plural Rose Podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
+Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
 
-Let's get right into it. &gt;&gt; Welcome back to the Plural Rose Podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. In this particular episode, we're going to be starting a new subject matter, which is our righteous nature in Christ.
+Let's get right into it. Welcome back to the Pleros Podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. In this particular episode, we're going to be starting a new subject matter, which is our righteous nature in Christ.
 
 ## Connecting Righteousness to Earlier Studies
 
@@ -123,8 +123,8 @@ That old man is dead, and now the new man is what is in us. What is going to hol
 
 Therefore, we are looking at our righteous nature in Christ. You see that this new man involves the righteous nature we have from verse 13, where he says we also present our bodies going forward as instruments of righteousness. Time has run on us here. We are going to pick it up from here, continuing to study our righteous nature in Christ.
 
-See you on the next one. God bless you for few God's purpose. &gt;&gt; We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
+See you on the next one. God bless you for few God's purpose. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
-To learn more of God's word, visit plerose. org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, &gt;&gt; &gt;&gt; don't forget to join the plerose community channel on WhatsApp and follow us on all our social media handles &gt;&gt; &gt;&gt; at plerose_org.
+To learn more of God's word, visit plerose. org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the plerose community channel on WhatsApp and follow us on all our social media handles at plerose_org.
 
 For now, stay blessed and keep walking in his purpose.

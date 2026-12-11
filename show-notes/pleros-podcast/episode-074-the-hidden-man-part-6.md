@@ -9,9 +9,9 @@ type: solo
 # The Hidden Man (Part 6)
 
 ## The Hidden Man (Part 6)
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
-Let's get right into it. All right, welcome back to the Pluros podcast. This is still your daily dose of God's word committed to transforming you to fulfill God's purpose for your life. We're looking at the subject matter, the hidden man.
+Let's get right into it. All right, welcome back to the Pleros podcast. This is still your daily dose of God's word committed to transforming you to fulfill God's purpose for your life. We're looking at the subject matter, the hidden man.
 
 And it's an important one because as we have said in final analysis, it is the state of your hidden man or inner man that determines if you are fulfilling and would fulfill God's purpose. If you are walking in God's purpose right now, it's because of the state of your man. If you are strong or weak in terms of your prayer life, strong or weak in terms of your walk in your character and nature, if you are strong or weak in terms of how you carry out your natural assignment as well as your spiritual assignments, is all a matter of the state of the strength or the state of the weakness of your Eden man. So it's very important that we understand this.
 

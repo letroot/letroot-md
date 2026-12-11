@@ -10,9 +10,9 @@ type: solo
 
 ## the newness of life (Part 2)
 
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
 
-All right, welcome back to the Plleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this particular episode, we're continuing a subject matter we just begun in the last one, which is the newness of life. And it's such an important subject matter. I want you to pay attention. 
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this particular episode, we're continuing a subject matter we just begun in the last one, which is the newness of life. And it's such an important subject matter. I want you to pay attention. 
 
 is literally going to be opening us to a new world of study, growth, and you know, effectiveness in all of God's will for our life. So, you do have to follow through with every detail that we'll be examining. Now, we just began to open up that subject matter. We saw why it's important that we look at this truth. 
 

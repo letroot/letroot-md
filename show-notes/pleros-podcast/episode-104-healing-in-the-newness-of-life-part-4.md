@@ -10,9 +10,9 @@ type: solo
 
 ## healing in the newness of life (Part 4)
 
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-&gt;&gt; Welcome back to the PlaySt. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at healing the newness of life. And what we have been striving to do is to establish the reality of healing as present in the newness of life.
+Welcome back to the PlaySt. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at healing the newness of life. And what we have been striving to do is to establish the reality of healing as present in the newness of life.
 
 You know, in some cases, people might say it as healing is in redemption and that would be an absolutely accurate way of also saying it. When people do say it that way, there might be ways they present it that might leave people confused, that might distort the accurate understanding of how it works. And that's the reason why we are trying to patiently arrive at the way we ought to think of healing as available in newness of life based on what the word of God says on the matter.
 
@@ -92,4 +92,4 @@ Luke 9 and verse one he called the 12 disciples together give them power which w
 
 ## Conclusion
 
-&gt;&gt; We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp. And follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.
+We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp. And follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

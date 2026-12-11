@@ -10,11 +10,11 @@ type: podcast
 
 ## Developing the Inner Man (Part 10)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction and Recap of God's Purpose
 
-Welcome back to the Claros podcast. This is daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we'll be concluding on our teaching developing the Hinaman. We'll be retrating the number of things that we have said and making some emphasis on some other things that we've said.
+Welcome back to the Pleros podcast. This is daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we'll be concluding on our teaching developing the Hinaman. We'll be retrating the number of things that we have said and making some emphasis on some other things that we've said.
 
 You recall that what led us to this juncture in our study is the understanding of God's purpose. That is we have seen what God's purpose is. We have seen the road map of God's purpose. We've seen the need for growth to be able to fulfill God's purpose. So is not enough. We know his purpose and how to go about it. But we need to be capable of carrying out that will that he has for us.
 

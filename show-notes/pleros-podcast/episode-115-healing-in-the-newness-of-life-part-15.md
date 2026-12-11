@@ -122,4 +122,4 @@ I will show you the extra instances where there's a faith teaching in the other 
 
 ## Outro and Contact Information
 
-&gt;&gt; &gt;&gt; To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. &gt;&gt; &gt;&gt; Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.
+To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.

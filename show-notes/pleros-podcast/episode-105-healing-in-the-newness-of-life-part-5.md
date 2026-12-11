@@ -12,7 +12,7 @@ type: solo
 
 Welcome to Ple Rhodes by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be. Let's get right into it.
 
-All right, welcome back to the Ple Rhodes Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the newness of life, healing in the newness of life. And what we've seen from our study is the real- the realities we are meant to grow in to fulfill God's purpose are the realities of the newness of life.
+All right, welcome back to the Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the newness of life, healing in the newness of life. And what we've seen from our study is the real- the realities we are meant to grow in to fulfill God's purpose are the realities of the newness of life.
 
 And we have to highlight them one after the other to explain them, justify them, as well as to help us be strong in them, to grow in them so that we can walk effectively in all that we ought to fulfill God's purpose for our life. Your growth, which happens on your mind, has to be in certain things. You are not growing vaguely and undefined sense. There must be certain realities we are growing in.
 
@@ -109,10 +109,10 @@ It's not a matter of our nature, but is a walk we can consistently have. And yes
 
 And we're going to see that in the next episode. For now, God bless you. Be healed. See you in the next episode.
 
-We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. &gt;&gt; &gt;&gt; To learn more of God's word, visit pleroma. org.
+We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma. org.
 
 
 ## Closing Remarks and Community Invitation
 
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp. And follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in &gt;&gt; his purpose.
+You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp. And follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.
 

@@ -10,7 +10,7 @@ type: solo
 
 ## The Reality of God's Purpose (Part 2)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 Brothers and sisters, we are still looking at the subject matter of God's purpose. We have started out by seeing the gospel's place as truth in our life—not just the claim of it being truth, but the proof that it is truth. On those grounds, we accept his testimony of the revelation of God's will. In the last episode, we began to see what is called God's will or God's purpose, and our central text in this regard was Ephesians 1:9.
 

@@ -10,9 +10,9 @@ type: solo
 
 ## healing in the newness of life (Part 1)
 
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
 
->> All right, welcome back to the Pluros podcast. This is still your daily dose of God's word transforming you to fulfill God's purpose for your life. We just finished the series the newness of life on the podcast and now we are moving on into different realities in the newness of life and we'll be starting with healing in the newness of life. Healing in the newness of life. Okay. 
+>> All right, welcome back to the Pleros podcast. This is still your daily dose of God's word transforming you to fulfill God's purpose for your life. We just finished the series the newness of life on the podcast and now we are moving on into different realities in the newness of life and we'll be starting with healing in the newness of life. Healing in the newness of life. Okay. 
 
 ## The Importance of Addressing Healing
 

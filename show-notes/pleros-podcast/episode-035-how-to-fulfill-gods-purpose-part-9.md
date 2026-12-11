@@ -1,22 +1,14 @@
 ---
 title: "How to Fulfill God's Purpose (Part 9)"
-date: 
+date: 2026-02-25
 tags: [podcast, pleros]
-url: "https://www.youtube.com/watch?v=..."
+url: "https://www.youtube.com/watch?v=TS7t_HVtM4w"
 type: solo
 ---
 
 # How to Fulfill God's Purpose (Part 9)
 
 ## How to Fulfill God's Purpose (Part 9)
-
-```markdown
----
-tags: [podcast, pleros-podcast]
-date: 2026-02-25
-episode: "How to Fulfill God's Purpose (Part 9)"
-url: https://www.youtube.com/watch?v=TS7t_HVtM4w
----
 
 Our current focus is on fulfilling God's purpose, which inherently involves spiritual growth. We recognize that growth is essential to realize the divine purpose God has for our lives.
 
@@ -55,4 +47,3 @@ Our mind shapes our personality, character, worldview, and overall outlook. Esse
 In Romans 6, Paul uses rhetorical questions to remind his audience of established truths. He recalls their baptism into Christ's death, emphasizing that the "old self" was crucified so we would no longer be enslaved to sin. He explains that because Christ died, death no longer holds dominion over Him, having exhausted all its demands.
 
 Since we died with Christ, we are instructed to "reckon" ourselves dead to sin but alive to God. The word "reckon" is an accounting term, meaning to take stock of a reality. It's not just intellectual understanding; it's an active affirmation and recognition of what is already true in the spiritual realm. Our spiritual stature is fundamentally linked to the state of this reckoning, a concept we will explore further in future episodes.
-```

@@ -9,10 +9,10 @@ type: podcast
 # Developing the Inner Man (Part 9)
 
 ## Developing the Inner Man (Part 9)
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
 
 ## Developing the Inner Man
-Welcome back to the Peruse podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are reaching the end of our teaching on developing the inner man. We have seen the reality of the Eden man already. And we have seen that it ought to be adorned, ought to be strengthened, ought to be renewed. 
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are reaching the end of our teaching on developing the inner man. We have seen the reality of the Eden man already. And we have seen that it ought to be adorned, ought to be strengthened, ought to be renewed. 
 
 We ought to put on and put off. We have seen that it's like sewing seeds on our hearts that makes a tree that brings forth fruits. We have seen that it's like depositing on our heart and bringing out of those deposits. We saw that from the Lord Jesus in Matthew 12:33 downwards. 
 

@@ -10,11 +10,11 @@ type: solo
 
 ## Faith Stand (Part 8)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Faith Stand vs. Salvific Faith
 
-Welcome back to Pleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're presently looking at the subject matter faith stand. Faith as a whole is so important to the Christian faith; it is how you become part of the faith of Christ. You can look at the tautology already: Christian faith, faith of Christ. You are part of Christianity by faith. You are part of the way that Jesus has brought by faith. You are part of the family of God by faith. And so we cannot overstate the importance of faith to the Christian life.
+Welcome back to Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're presently looking at the subject matter faith stand. Faith as a whole is so important to the Christian faith; it is how you become part of the faith of Christ. You can look at the tautology already: Christian faith, faith of Christ. You are part of Christianity by faith. You are part of the way that Jesus has brought by faith. You are part of the family of God by faith. And so we cannot overstate the importance of faith to the Christian life.
 
 But we're looking at faith stand that's beyond just the examination of faith. It is a specific kind of faith. I often say that there are two kinds of faith, but it depends on how you want to skin it. Essentially, the point is to say there's the use of the word faith for one simple act of agreeing with a truth. That guy believes that this and that; all you mean is this person agrees with a certain truth. Based on the evidence that he has seen, he believes such and such.
 

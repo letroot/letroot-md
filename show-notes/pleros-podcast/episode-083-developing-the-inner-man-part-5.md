@@ -10,9 +10,9 @@ type: podcast
 
 ## Developing the Inner Man (Part 5)
 
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-All right, welcome back to the Polaros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are still looking at developing the inner man and we have seen that the hidden man or the inner man is what determines whether we fulfill God's purpose or not. The state of your hidden man or inner man is the final actual determinant of your fulfillment of God's purpose.
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are still looking at developing the inner man and we have seen that the hidden man or the inner man is what determines whether we fulfill God's purpose or not. The state of your hidden man or inner man is the final actual determinant of your fulfillment of God's purpose.
 
 So you only enter into God's purpose by believing the gospel and then you are changed to a new creation. You have the life of God in you. But beyond that is that you need to grow and develop in the light of what has happened to you via redemption in the light of the fact that you're a new creation. That ontological change where you have moved out of darkness into light where you have moved out of death you know into life you need to develop in it so that you are able to fulfill all of God's purpose for you.
 

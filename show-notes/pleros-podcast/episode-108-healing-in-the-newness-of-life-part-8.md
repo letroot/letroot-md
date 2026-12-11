@@ -10,9 +10,9 @@ type: solo
 
 ## Healing in the Newness of Life (Part 8)
 
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
-Let's get right into it. &gt;&gt; Welcome back to the Pluros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at healing in the newness of life in this particular episode.
+Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at healing in the newness of life in this particular episode.
 
 Now, we've seen that what Christ has done, the work of redemption has brought us into a new life. And if we're going to fulfill God's purpose, we need to grow. And what we are to grow in is in that newness of life. The new life that we have, we have to grow in it.
 
@@ -122,7 +122,7 @@ So there needs to be a proper thinking on the matter. There needs to be the unde
 
 There's nothing wrong with natural healing at all. It's of God. It's righteous. It's of life.
 
-Is good is expected in scripture that we can embrace it you know but we mustn't in doing so also have an aversion for supernatural healing and we're going to talk about how we ultimately should approach it faith for healing or healing in the newness of life actually has it primary role as a defense that's why when you walk in healing in newness of life it's more like you're walking in divine health so it has it primary role as a defense you trust the Lord as your healer Exodus 15 and 26 which that text was more for a defense and we're going to see that in the next episode because time has run on me. So we are going to examine it better then for now fulfill God's purpose and be healed in the name of Jesus. Amen. &gt;&gt; We trust you are blessed by today's episode.
+Is good is expected in scripture that we can embrace it you know but we mustn't in doing so also have an aversion for supernatural healing and we're going to talk about how we ultimately should approach it faith for healing or healing in the newness of life actually has it primary role as a defense that's why when you walk in healing in newness of life it's more like you're walking in divine health so it has it primary role as a defense you trust the Lord as your healer Exodus 15 and 26 which that text was more for a defense and we're going to see that in the next episode because time has run on me. So we are going to examine it better then for now fulfill God's purpose and be healed in the name of Jesus. Amen. We trust you are blessed by today's episode.
 
 Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.h. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
 

@@ -10,9 +10,9 @@ type: podcast
 
 ## Developing the Inner Man (Part 8)
 
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. All right, 
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. All right, 
 
-welcome back to the Pleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at the subject matter developing the inner man and we have studied about the reality of the inner man or the hidden man where Peter in 1 Peter chapter 3 and verse 4 told us that we need to adorn 
+welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at the subject matter developing the inner man and we have studied about the reality of the inner man or the hidden man where Peter in 1 Peter chapter 3 and verse 4 told us that we need to adorn 
 
 this hidden man where Paul in Ephesians 3:16 says we need to strengthen the inner man where Paul in Ephesians 4:20-24 says we need to be renewed in the spirit of our mind that means we need to renew or refresh this inner man it's quite similar to that word to adon because that word done is to ify what you do daily 
 
@@ -118,7 +118,7 @@ the unjust judge. And the unjust judge said, I'm going to avenge this woman less
 
 ## Discussion Point 9
 
-and faith happens in the place of prayer and prayer is taught as persistent and being persistent with my faith. Then I must be persistent in the place of prayer. There's more to see and we're going to talk about praying in the spirit, praying in tongues in the next episode as well. For now, fulfill God's purpose. See you on the next one. &gt;&gt; 
+and faith happens in the place of prayer and prayer is taught as persistent and being persistent with my faith. Then I must be persistent in the place of prayer. There's more to see and we're going to talk about praying in the spirit, praying in tongues in the next episode as well. For now, fulfill God's purpose. See you on the next one. 
 
 We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp, and follow 
 

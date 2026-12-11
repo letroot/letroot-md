@@ -10,9 +10,9 @@ type: solo
 
 ## the hidden man (Part 4)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. 
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. 
 
-Let's get right into it. &gt;&gt; Welcome back to the Blues podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
+Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## Growth and the Hidden Man
 
@@ -94,7 +94,7 @@ We are going to see it again in the next episode where Paul will talk about the 
 
 There's this aspect of us that is so important that the Lord does not want us to ignore or neglect. And that part of us is the hidden man. What is the state of your hidden man? Really, that's what we all get to interact with. 
 
-And if it's not the way it's supposed to be for you to fulfill God's purpose, then it's definitely something that needs to be addressed. See you on the next one. &gt;&gt; We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. 
+And if it's not the way it's supposed to be for you to fulfill God's purpose, then it's definitely something that needs to be addressed. See you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. 
 
 To learn more of God's word, visit pleose. org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. 
 

@@ -23,9 +23,9 @@ In this episode, Pastor Akim continues the series on [[Healing]] within the fram
 ## Content-Based Headings
 
 ## Introduction to the Newness of Life
-Welcome to Play Rose Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word taught to be. Let's get right into it.
+Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word taught to be. Let's get right into it.
 
-Alright, welcome back to the Play Rose Podcast. This is your daily dose of God's Word to transform you to fulfill God's purpose for your life. Now, we're still looking at healing in the Nunez of Life and we have come a long way so we would be getting to the more practical side soon. We are examining this subject matter because we can only fulfill God's purpose by greening all the realities God expects us to, which are the realities of the [[Newness of Life]].
+Alright, welcome back to the Pleros Podcast. This is your daily dose of God's Word to transform you to fulfill God's purpose for your life. Now, we're still looking at healing in the Nunez of Life and we have come a long way so we would be getting to the more practical side soon. We are examining this subject matter because we can only fulfill God's purpose by greening all the realities God expects us to, which are the realities of the [[Newness of Life]].
 
 ## The Spectrum of Redemptive Realities
 And we are trying to look at it from the external realities as it were into the internal one, even though they sort of overlap. So we are looking at what is available in the [[Newness of Life]] to our body, what is available in the [[Newness of Life]] to the cosmos, what is available in the [[Newness of Life]] to our world, our conduct, etc. So we're trying to look at it across the spectrum.

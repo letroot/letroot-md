@@ -9,10 +9,10 @@ type: solo
 # the newness of life (Part 5)
 
 ## the newness of life (Part 5)
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## The Subject of Newness of Life
-All right, welcome back to the Blush podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at the subject matter the newness of life and I believe it's something that will bless you tremendously. I believe it has been blessing you already.
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at the subject matter the newness of life and I believe it's something that will bless you tremendously. I believe it has been blessing you already.
 
 ## Growth and the Hidden Man
 We have seen that when it comes to walking in God's purpose for our life, it takes growth to be able to do that. And this growth in question happens on our mind. And there's a particular aspect of our mind it happens to which is the hidden man, the hina man. And that is the part of us that is expected to be brought to the perfect man so that we can do all the Lord would have us do.

@@ -10,7 +10,7 @@ type: solo
 
 ## How to Fulfill God's Purpose (Part 11)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
 
 Welcome to another episode of the Player Rose podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose and, I may add, for your life. By now, I'm sure you know what God's purpose is. In this particular session, we are continuing our examination of how to fulfill God's purpose. 
 

@@ -9,9 +9,9 @@ type: solo
 # Faith Stand (Part 7)
 
 ## Faith Stand (Part 7)
-Welcome to Pleroma Podcasts. You are about to be blessed by the teaching ministry of Pastor Akin. It is going to be an enlightened time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word, taught to be. Let's get right into it.
+Welcome to Pleros Podcast. You are about to be blessed by the teaching ministry of Pastor Akin. It is going to be an enlightened time in God's Word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's Word, taught to be. Let's get right into it.
 
-Welcome back to the Pleroma Podcasts. This is your Daily Dose of God's Word. It tries for me to fulfill God's purpose for your life. Every time we are trying to remind you what God's purpose is and equip you with what you need in the knowledge of God's Word, to be able to fulfill all that the Lord wants you to do.
+Welcome back to the Pleros Podcast. This is your Daily Dose of God's Word. It tries for me to fulfill God's purpose for your life. Every time we are trying to remind you what God's purpose is and equip you with what you need in the knowledge of God's Word, to be able to fulfill all that the Lord wants you to do.
 
 ## Recap: Spiritual Growth and the Mind
 We have come a long way. We are presently looking at the subject matter, "Faith Stand," and we are doing that on the back of studying things that we have already said to the Lord God's purpose. We have seen that it takes our mind to grow, to be able to fulfill God's purpose and we are then seeing what particularly makes our mind grow and what particular area of our mind grows to fulfill God's purpose.

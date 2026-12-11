@@ -9,9 +9,9 @@ url: https://www.youtube.com/watch?v=fujZakdSLPM
 
 ## Preservation in the Newness of Life (Part 4)
 
-Welcome to Plural's podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
 
-Let's get right into it. All right, welcome back to the Plural's podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at the subject matter, preservation in the newness of life.
+Let's get right into it. All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. And we're looking at the subject matter, preservation in the newness of life.
 
 ## Recap of the Newness of Life
 

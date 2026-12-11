@@ -10,9 +10,9 @@ type: solo
 
 ## The Hidden Man (Part 7)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-Welcome back to the Plleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are studying the subject matter the Eden man and I hope it has been blessing you and I trust is going to bless you even more because once you understand the Eden man you have understood what is responsible for the way you live, act, walk, talk and what you do and now you know what to do to that part of you to align it with God's purpose.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are studying the subject matter the Eden man and I hope it has been blessing you and I trust is going to bless you even more because once you understand the Eden man you have understood what is responsible for the way you live, act, walk, talk and what you do and now you know what to do to that part of you to align it with God's purpose.
 
 ## The Hidden Man and God's Purpose
 

@@ -10,11 +10,11 @@ type: podcast
 
 ## Developing the Inner Man (Part 6)
 
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Introduction to the Inner Man
 
-All right, welcome back to the Plurals podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. Now, presently, we are studying developing the Henaman or developing the Eden man. And I trust that if you've been following, you saw us arrive at a very vital conclusion in the last episode, which is that we are designed by our speaking to partake of the fruits of the seeds on our hearts. 
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. Now, presently, we are studying developing the Henaman or developing the Eden man. And I trust that if you've been following, you saw us arrive at a very vital conclusion in the last episode, which is that we are designed by our speaking to partake of the fruits of the seeds on our hearts. 
 
 And there's so much to unpack there. I just wanted us to go through the rigors of seeing that that biblical submission. So I wanted us to see thoroughly. Scripture does present the workings of these things and so that by that we can then build upon it to what it implies for our walk you know our walk our growth as we walk in God's purpose and fulfill the same. 
 

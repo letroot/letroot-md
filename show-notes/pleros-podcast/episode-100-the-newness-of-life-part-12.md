@@ -10,9 +10,9 @@ type: solo
 
 ## the newness of life (Part 12)
 
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-&gt;&gt; Welcome back to Plus Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. All right. And in this particular episode, we'll probably be concluding in this episode the teaching the newness of life. Okay. So I'm just going to give a brief recap and lead us to the conclusion.
+Welcome back to Pleros Podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. All right. And in this particular episode, we'll probably be concluding in this episode the teaching the newness of life. Okay. So I'm just going to give a brief recap and lead us to the conclusion.
 
 ## The Necessity of Growth in God's Life
 
@@ -70,4 +70,4 @@ All right? Those are things that are external conditions of the world. But there
 
 So from the very next episode, we begin to explore the individual realities available to us in the newness of life and strengthen our faith in that regard so that we can grow our hidden man and inner man can become strong in every area of the newness of life to the end that we fulfill God's purpose for our life. Thank you for taking out the time. Fulfill God's purpose. See you on the next one.
 
-&gt;&gt; We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_hog. For now, stay blessed and keep walking in his purpose.
+We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plurose community channel on WhatsApp and follow us on all our social media handles at Plurose_hog. For now, stay blessed and keep walking in his purpose.

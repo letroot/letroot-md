@@ -10,12 +10,12 @@ type: solo
 
 ## Healing in the Newness of Life (Part 20)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
 
 ## Healing Is Effected by Faith
 
-Let's get right into it. Welcome back to the Plleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're still looking at healing in the newness of life.
+Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're still looking at healing in the newness of life.
 
 And we have established a number of things already. We have settled the fact that healing is available in the newness of life. That no life we're talking about is the life that God intended for man at the beginning and that will be fully affected at the end. The reason why we call it no now is because man's rejection of that life made the default setting of our world sin. and death and therefore what is no in this life is that life.
 

@@ -10,12 +10,12 @@ type: solo
 
 ## Healing in the Newness of Life (Part 17)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
 
 ## The Place of Healing in the Newness of Life
 
-Let's get right into it. Welcome back to the Plle podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the newness of life.
+Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the newness of life.
 
 And you may recall that is in the light of God's purpose that we are examining this subject matter. That is we have seen that for us to fulfill God's purpose, we need to grow. And this growth happens on our minds and is what enables us to be able to fulfill the purpose that God has for us. But what we are meant to grow in is the newness of life.
 

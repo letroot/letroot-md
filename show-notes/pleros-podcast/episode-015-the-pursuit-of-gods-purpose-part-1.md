@@ -10,7 +10,7 @@ type: solo
 
 ## The Pursuit of God's Purpose (Part 1)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 Brothers and sisters, welcome to another episode of Plarus podcast. This is your daily dose of God's word transforming you to fulfill God's purpose. Now, we're moving on to some further studies within God's purpose. We have seen from our studies the place of the gospel in our life where we saw that the gospel holds the place of truth in our lives. 
 

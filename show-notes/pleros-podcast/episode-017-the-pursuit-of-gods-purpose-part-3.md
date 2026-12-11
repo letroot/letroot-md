@@ -1,22 +1,14 @@
 ---
-title: "The Reality of Sonship and Purpose"
-date: 
+title: "The Pursuit of God's Purpose (Part 3)"
+date: 2026-02-25
 tags: [podcast, pleros]
-url: "https://www.youtube.com/watch?v=..."
+url: "https://www.youtube.com/watch?v=qkaxjfAXqvU"
 type: solo
 ---
 
-# The Reality of Sonship and Purpose
+# The Pursuit of God's Purpose (Part 3)
 
-## The Reality of Sonship and Purpose
-
-```markdown
----
-tags: [podcast, pleros-podcast]
-date: 2026-02-25
-episode: "The Pursuit of God's Purpose (Part 3)"
-url: https://www.youtube.com/watch?v=qkaxjfAXqvU
----
+## The Pursuit of God's Purpose (Part 3)
 
 We have discussed the essential role of the gospel as truth in our lives. This truth reveals God's ultimate purpose for humanity: sonship. As we've explored, sonship encompasses two key realities: being children of God and being heirs of God. This episode continues our study on the pursuit of this divine purpose.
 
@@ -47,4 +39,3 @@ This principle extends directly to our natural, everyday assignments. Were you c
 The foundational rule for our natural assignments is to begin exactly where we are. Whether you are an employee, an employer, a freelancer, or a student, your current condition at the point of salvation and enlightenment is your starting point. Embrace that calling and faithfully pursue God's purpose within it.
 
 If you are currently unemployed, you must still remain diligent and productive. This means actively seeking employment, interning, or developing new skills. Idleness is not an option for those called by God. His Word encourages us to view our natural endeavors as integral to His broader assignment. Be actively engaged, working, and proactively taking advantage of every opportunity to grow and improve, demonstrating excellence in all you do.
-```

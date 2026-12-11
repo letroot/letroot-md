@@ -14,7 +14,7 @@ Welcome to Pleros podcast. You are about to be blessed by the teaching ministry 
 
 ## Introduction to the Pleros Podcast
 
-Welcome back to the Pleros podcast. This is your daily dose of God's word transforming it to fulfill God's purpose for your life. In this episode, we begin a new study titled esteemed esteemed our status amongst men. Esteemed our status amongst men. And to make sense of this particular study would give a quick overview of the things we have seen on the Polaros podcast.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming it to fulfill God's purpose for your life. In this episode, we begin a new study titled esteemed esteemed our status amongst men. Esteemed our status amongst men. And to make sense of this particular study would give a quick overview of the things we have seen on the Pleros podcast.
 
 We've we started out with the theme the leaders of God's word helping you fulfill God's purpose and the overarching direction of the Pleros podcast is to help you fulfill God's purpose. So we took some time to see the gospel as the truth. Then to explain what God's purpose is within the gospel and having done that we were concerned with how do we fulfill God's purpose. It requires spiritual growth, transformation, renewing our mind. So we did a lot of study on the hidden man and inner man to help us understand where exactly spiritual growth happens in the human life.
 

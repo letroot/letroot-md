@@ -10,7 +10,7 @@ type: solo
 
 ## The Mind of Man (Part 15)
 
-Welcome to the Plerose podcast, your daily dose of God's word transforming you to fulfill God's purpose. We have been looking at the mind of man, specifically focusing on how God’s purpose is sonship. This means He wants us to be His children and His heirs, called to a daily walk in fellowship with His nature and character. Essentially, our entire life is to be lived for the Lord, encompassing everything from family and academics to our spiritual assignments.
+Welcome to the Pleros podcast, your daily dose of God's word transforming you to fulfill God's purpose. We have been looking at the mind of man, specifically focusing on how God’s purpose is sonship. This means He wants us to be His children and His heirs, called to a daily walk in fellowship with His nature and character. Essentially, our entire life is to be lived for the Lord, encompassing everything from family and academics to our spiritual assignments.
 
 ## Bearing the Weight of God’s Purpose
 

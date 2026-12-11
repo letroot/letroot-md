@@ -9,9 +9,9 @@ url: https://www.youtube.com/watch?v=wKjRui6S6yM
 
 ## Our Righteous Nature in Christ (Part 3)
 
-Welcome to Plural's podcast. You are about to be blessed &gt;&gt; &gt;&gt; by the teaching ministry of Pastor Akin. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akin. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today.
 
-Let's get right into it. &gt;&gt; All right, welcome back to Plural's podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are continuing our study on our righteous nature in Christ.
+Let's get right into it. All right, welcome back to Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are continuing our study on our righteous nature in Christ.
 
 ## Recap of the Righteous Nature Study
 
@@ -127,6 +127,6 @@ So, it's a biblical truth that when we say we are partakers of divine nature, we
 
 We're going to have to clarify this righteousness as a nature from other uses of righteousness, particularly righteousness in the sense of justification, but we need to examine what is righteousness. Is it simply whatever God says or is there substantial a way that we can recognize what it means to be righteous and in that light walk in the same. So, for now, God bless you. Thank you fulfill God's purpose and see you on the next one.
 
-&gt;&gt; We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. &gt;&gt; &gt;&gt; To learn more of God's word, visit pleroma. org.
+We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma. org.
 
-You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. Whilst on our website, &gt;&gt; &gt;&gt; don't forget to join the Pleroma community channel on WhatsApp. And follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in His purpose.
+You will find answers to your questions on the gospel, God, His purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleroma community channel on WhatsApp. And follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in His purpose.

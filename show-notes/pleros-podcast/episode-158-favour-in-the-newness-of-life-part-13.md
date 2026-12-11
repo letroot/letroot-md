@@ -9,9 +9,9 @@ url: https://www.youtube.com/watch?v=56wftvHP3vI
 
 ## Favour in the Newness of Life (Part 13)
 
-Welcome to Plural's podcasts. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
 
-Let's get right into it. &gt;&gt; Welcome back to the Plural's podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are still looking at favor in the newness of life, and hopefully we conclude this study soon.
+Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are still looking at favor in the newness of life, and hopefully we conclude this study soon.
 
 What we are seeing now is how favor relates with wealth, provision, etc. I want to be clear on that, but before we get to that, let's see some things we have already studied earlier. First, we have seen there is such a thing as favor that is available in the new life that we have in Christ. And we established that from Luke chapter 2 and verse 52, where it was said about the Lord that he grew in wisdom and stature, and in favor with God and men.
 
@@ -125,8 +125,8 @@ You decide if you want to. All right? You can use this world without misusing it
 
 But, God's word does not mandate that. God's word mandates your natural well-being, and it gives you its favor to accomplish that. If you're ambitious, his favor will also work with you in that regard, but that is up to you to decide. All right, we'll wrap it up here for now.
 
-We'll continue in the next episode. God bless you for fulfilling God's purpose, and see you on the next one. one. &gt;&gt; We trust you were blessed by today's episode.
+We'll continue in the next episode. God bless you for fulfilling God's purpose, and see you on the next one. one. We trust you were blessed by today's episode.
 
-Do stay in faith about all you've heard to walk in it. &gt;&gt; &gt;&gt; To learn more of God's work, visit pleroma. org. You will find answers to your questions on the gospel, God's his purpose, and how to fulfill it.
+Do stay in faith about all you've heard to walk in it. To learn more of God's work, visit pleroma. org. You will find answers to your questions on the gospel, God's his purpose, and how to fulfill it.
 
-Whilst on our website, don't forget to join the pleroma community channel on WhatsApp, and follow us on all our social media handles &gt;&gt; &gt;&gt; at pleroma_org. For now, stay blessed and keep walking in his purpose.
+Whilst on our website, don't forget to join the pleroma community channel on WhatsApp, and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.

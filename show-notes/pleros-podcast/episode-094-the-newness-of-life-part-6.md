@@ -10,11 +10,11 @@ type: solo
 
 ## the newness of life (Part 6)
 
-Kind: captions Language: en Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. &gt;&gt; 
+Kind: captions Language: en Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
 
 ## Fulfilling God's Purpose Through Growth
 
-All right, welcome back to the Peruse podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. On this particular episode, we are continuing on the newness of life and we hope to do more to understand the concept of life and to bring it home to ourselves. 
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. On this particular episode, we are continuing on the newness of life and we hope to do more to understand the concept of life and to bring it home to ourselves. 
 
 But looking at this subject matter our understanding has been that from God's purpose we need to understand from knowing what God's purpose is rather we need to understand how to fulfill it and in studying that we find that it takes growth to fulfill God's purpose that growth happens on our mind there's a particular aspect of our mind where the growth happens which is hidden man or inner man and we have seen how that growth or development of the hidden man happens which is by faith stand on the knowledge of God's word. 
 
@@ -80,4 +80,4 @@ But particularly from like John 5:24, John 6, etc. We start to see life used as 
 
 John chapter 6 and we're going to wrap up there. Time I'm going to stop today. So John 5:24, he has passed from death to life. But John 5:26, for as the father has life in himself, so has he granted the son to have life in himself. That means this life is not just about external conditions entering from one realm to the other. It's also about eternal realities, nature, condition that pertain to people as well. And we'll start to look at life in this way from the next episode as we study the newness of life. See you there. 
 
-&gt;&gt; We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.
+We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pllearose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

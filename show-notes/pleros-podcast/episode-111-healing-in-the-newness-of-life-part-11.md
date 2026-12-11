@@ -36,9 +36,9 @@ In this episode of the [[Pleros Podcast]], Pastor Akim explores the practical ap
 
 ## Introduction and the Newness of Life
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. 
 
-Welcome back to the Plleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're present looking at [[Healing]] in the [[Newness of Life]]. And remember that why this is important is because we only fulfill God's purpose by [[Growth]]. And that [[Growth]] is in the reality of the [[New Creation]] or the reality of the [[Newness of Life]]. 
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're present looking at [[Healing]] in the [[Newness of Life]]. And remember that why this is important is because we only fulfill God's purpose by [[Growth]]. And that [[Growth]] is in the reality of the [[New Creation]] or the reality of the [[Newness of Life]]. 
 
 So, it's very important that you do pay attention. We have examined the [[Newness of Life]]. It's the life God wanted us to have from the start. That life is only going to be fully affected at the end. But there's the reality of that life available to us today to walk in [[Romans 6:4]]. So the real question is what is available in that life today? 
 

@@ -10,9 +10,9 @@ type: solo
 
 ## Healing in the Newness of Life (Part 7)
 
-Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-All right, welcome back to the Pleos podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose. And today we're looking at healing in the newness of life. We're continuing on that subject matter. Now, you recall that what has led us up to this study is our understanding that fulfilling God's purpose depends on our growth. 
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose. And today we're looking at healing in the newness of life. We're continuing on that subject matter. Now, you recall that what has led us up to this study is our understanding that fulfilling God's purpose depends on our growth. 
 
 And from our study we found out that what we need to grow in order to fulfill God's purpose is the newness of life or all the realities of the newness of life. So it has become our focus to study this reality of the newness of life or we can say to study the different realities in the newness of life. You recall that the life we are speaking of is not just the life in us is the life we are in as well. And I use the example of like a fish in water. 
 

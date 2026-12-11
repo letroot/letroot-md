@@ -62,7 +62,7 @@ For now, we can do the supernatural because the spirit is in us. We have a super
 
 Then we see that the baptism he had of John. At that baptism, it says the spirit descended upon him and it's quite similar to arguably make a case for that. So the baptism of the Holy Ghost because of it's it being the inauguration of his ministry. Because the interaction between the spirit and the Lord at birth seemed to have an effect upon his growth as it was recorded.
 
-The child grew. Luke 2:40 and verse 52. So, but then there was the interaction between him and the spirit at baptism that was immediately followed by what happened in his ministry. &gt;&gt; &gt;&gt; Then following from the baptism, we see the spirit at work in his ministry.
+The child grew. Luke 2:40 and verse 52. So, but then there was the interaction between him and the spirit at baptism that was immediately followed by what happened in his ministry. Then following from the baptism, we see the spirit at work in his ministry.
 
 Luke 4 and verse 14. He returned in the power of the spirit and the fame of him went about. Then we see the spirit in his delegation to his disciples. Luke 9:1 and 2.
 
@@ -112,6 +112,6 @@ So, when we run through the four gospels for now, Matthew, Mark, and Luke, we ca
 
 We'll pick it up subsequently where we'll start to see the book of John, take us to the beginning to Acts, and then we can come back and start laying down a clear frame work from what the Lord has taught on the supernatural. All right. Thank you. God bless you.
 
-Fulfill God's purpose, and see you on the next one. &gt;&gt; We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. &gt;&gt; &gt;&gt; To learn more of God's word, visit pleroma.org.
+Fulfill God's purpose, and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleroma.org.
 
-You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. &gt;&gt; &gt;&gt; Whilst on our website, don't forget to join the pleroma community channel on WhatsApp, and follow us on all our social media handles &gt;&gt; &gt;&gt; at pleroma_org. For now, stay blessed and keep walking in his purpose.
+You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp, and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.

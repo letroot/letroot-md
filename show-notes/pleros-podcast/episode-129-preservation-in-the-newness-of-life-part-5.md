@@ -9,9 +9,9 @@ url: https://www.youtube.com/watch?v=g8OMJ2hOrd0
 
 ## Preservation in the Newness of Life (Part 5)
 
-Welcome to Plural's podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Aking. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught to be.
 
-Let's get right into it. Welcome back to the Plural's podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life.
+Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life.
 
 ## Recap of Preservation in the Newness of Life
 
@@ -29,7 +29,7 @@ And that life is often spoken of as a world that we have to enter into. It's why
 
 You'll notice that from text like Romans 6 and verse 4, it said Jesus died rose to the end that we should walk in the newness of life. So, we have to walk in all that he has brought us into the new life he has brought us into the new life that is also inside us. And we began examining the realities of that life one after the other. We have seen healing in the newness of life.
 
-Now, we're looking at preservation in the newness of life. The way we have gone about this study is to see it that in this new life that the Lord has given us, everything that will be available at the end is available now except immortality to our bodies and incorruption of matter or incorruption of the cosmos. You could also say incorruption of creation. &gt;&gt; &gt;&gt; Every other thing is available except those two things.
+Now, we're looking at preservation in the newness of life. The way we have gone about this study is to see it that in this new life that the Lord has given us, everything that will be available at the end is available now except immortality to our bodies and incorruption of matter or incorruption of the cosmos. You could also say incorruption of creation. Every other thing is available except those two things.
 
 ## What Is Available Relative to the Cosmos
 
@@ -93,7 +93,7 @@ In 2 Corinthians 1 and in chapter 1, Paul shows his faith. Let's use that word e
 
 I don't want to get into other texts that talk about preservation as well, but it's something that seemed to be normative in the faith of the apostles about what God does. Now, in 2 Corinthians 1 and 8, he was talking about all the experiences he has he has had, the discomforts, the sufferings, the persecution. For we do not want you to be ignorant, brethren, of our trouble when we came to Asia, that we were burdened beyond measure, above strength, so that we despaired even of life. Yet, so I mean, it is so terrible what they were going through that they were like, "Oh boy, I'm like, you know, sometimes maybe it's better off not to be alive.
 
-" Imagine that's so serious because it sounds like he's talking about depression. &gt;&gt; &gt;&gt; And it's good to know that they had the emotions through the experience, yet they were still in faith. Now, verse 9 says, "Yes, we had the sentence of death in ourselves, that we should not trust in ourselves, but in God who raises the dead. " So, it's the situation was so bad that there was nothing they could do but trust in God.
+" Imagine that's so serious because it sounds like he's talking about depression. And it's good to know that they had the emotions through the experience, yet they were still in faith. Now, verse 9 says, "Yes, we had the sentence of death in ourselves, that we should not trust in ourselves, but in God who raises the dead. " So, it's the situation was so bad that there was nothing they could do but trust in God.
 
 Then verse 10 says, "We should trust in God who raises the dead. " Look at that. Is that not very important? He's making a connection between redemption, the resurrection, and preservation and deliverance.
 
@@ -133,6 +133,6 @@ And for now, it is very clear in God's word that there is such a thing as preser
 
 All right, thank you. God bless you. Fulfill God's purpose. We trust you were blessed by today's episode.
 
-Do stay in faith about all you've heard to walk in it. &gt;&gt; &gt;&gt; To learn more of God's word, visit plurals. org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
+Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit plurals. org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it.
 
 Whilst on our website, don't forget to join the Plurals community channel on WhatsApp. And follow us on all our social media handles at plurals_org. For now, stay blessed and keep walking in his purpose.

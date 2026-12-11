@@ -10,9 +10,9 @@ type: solo
 
 ## Healing in the Newness of Life (Part 13)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-War, welcome back to the Pluros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at a very important subject matter, healing in the newness of life. And I trust that you've been following and receiving.
+War, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at a very important subject matter, healing in the newness of life. And I trust that you've been following and receiving.
 
 ## The Context of Our Growth
 

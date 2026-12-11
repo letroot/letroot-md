@@ -34,7 +34,7 @@ The episode notes that healing could happen via the minister's faith or third-pa
 
 ## Introduction to Healing in the Newness of Life
 
-All right, welcome back to the Plus podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at healing and illness of life. We're getting to the more practical side of the teaching and we have established a number of things that we exist to fulfill God's purpose. We have to grow to be able to fulfill that purpose. What we grow in is the newness of life. 
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Now, we're looking at healing and illness of life. We're getting to the more practical side of the teaching and we have established a number of things that we exist to fulfill God's purpose. We have to grow to be able to fulfill that purpose. What we grow in is the newness of life. 
 
 We have established boundaries of the newness of life in this age, which is everything available in the new life. everything available in the age to come except for immortality and incorruption which is immortality of our body and incorruption of matter. Now with the exception of those two our question was how would immortality be affected in our body so that we can know what is available to our body today. 
 

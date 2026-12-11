@@ -11,7 +11,7 @@ url: https://www.youtube.com/watch?v=_mw-DjbPOlg
 
 You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-&gt;&gt; All right, welcome back to the Plleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
+All right, welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life.
 
 ## Final Review of Preservation in the Newness of Life
 
@@ -119,6 +119,6 @@ But in the light of every part of this text is also can be seen as natural long 
 
 All right. From here forward, we'll be asking the question, how do we walk in preservation? How do we effect it? And we'll see that from the very next episode.
 
-Thank you. &gt;&gt; We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.
+Thank you. We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.
 
 org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Plleose community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog. For now, stay blessed and keep walking in his purpose.

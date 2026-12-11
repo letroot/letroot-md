@@ -116,7 +116,7 @@ Fulfill God's purpose and be healed. Amen. We trust you are blessed by today's e
 
 To learn more of God's word, visit pleroma.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the pleroma community channel on WhatsApp and follow us on all our social media handles at pleroma_org. For now, stay blessed and keep walking in his purpose.
 
-Welcome back to the pleroma podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the knownness of life because we recognize that every reality in the knownness of life is important to our walk in God's purpose. We are going to need it in this world, in this age more so.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at healing in the knownness of life because we recognize that every reality in the knownness of life is important to our walk in God's purpose. We are going to need it in this world, in this age more so.
 
 All right. We've already made some things clear that there are there is the full effect of the knownness of life and yet there is what is available to us today. So, in full effect, the knownness of life would include immortality and incorruption, but that's only going to be effected at the end by the Lord. So, what is available today to our bodies as well as to matter in this known life.
 

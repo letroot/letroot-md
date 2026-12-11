@@ -10,7 +10,7 @@ type: solo
 
 ## the newness of life (Part 11)
 
-Welcome back to the Plleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Presently, we're looking at the newness of life and I trust that the teaching has been blessing you. We're seeing that this reality of the new creation or the new life that we have is an emphasis that ought to be made in the church is an emphasis that ought to be made towards every believer.
+Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. Presently, we're looking at the newness of life and I trust that the teaching has been blessing you. We're seeing that this reality of the new creation or the new life that we have is an emphasis that ought to be made in the church is an emphasis that ought to be made towards every believer.
 
 Because when we know what God's purpose for our life is and we realize the need for growth to fulfill that purpose, we then need to answer the question, what are we meant to grow in? What knowledge exactly are we meant to receive and grow in? And we've said on one hand, the answer is the entire truth of God's word.
 

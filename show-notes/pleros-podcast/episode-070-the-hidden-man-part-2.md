@@ -10,11 +10,11 @@ type: solo
 
 ## the hidden man (Part 2)
 
-Welcome to Plaro's podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
+Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
 ## Recap on the Mind of Man
 
-Welcome back to the Plaro's podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. So, as you all know, our focus and our drive is all channeled towards seeing you fulfill all that God has called you to do. And what we have done to ensure this is to give you the knowledge of God's word as clearly as we possibly can, helping you to know God's purpose and then to know how to fulfill it.
+Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. So, as you all know, our focus and our drive is all channeled towards seeing you fulfill all that God has called you to do. And what we have done to ensure this is to give you the knowledge of God's word as clearly as we possibly can, helping you to know God's purpose and then to know how to fulfill it.
 
 So, we have since studied what God's purpose is. And in the last podcast episode, we took some time out to reiterate that. But presently, we are looking at how we fulfill God's purpose for our life and we zoomed back to the focus on our mind as the place that determines our fulfillment of God's purpose.
 
