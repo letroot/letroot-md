@@ -42,7 +42,7 @@ Any aspect of the reality or the realities of this new life in Christ are powere
 
 Then we could also go on to speak of you know favor in the newness of life. It's also something powered by the spirit and the ministry of angels. Now if we talk about our righteous nature, this is the nature we have because of God's spirit within us. Same thing with the love nature that we have.
 
-We have already referenced 1 John chapter 3 and verse 15 that says he that hates his brother is a murderer. We know that no murderer has eternal life abiding in him. When you're walking in love, the God kind of love, we might say it means you have eternal life in you. 1 John 3 and:1 17 would also had that when one shuts up the bowels of compassion against another person that is in need, then that person doesn't have the love of God in him.
+We have already referenced 1 John chapter 3 and verse 15 that says he that hates his brother is a murderer. We know that no murderer has eternal life abiding in him. When you're walking in love, the God kind of love, we might say it means you have eternal life in you. 1 John 3:17 would also had that when one shuts up the bowels of compassion against another person that is in need, then that person doesn't have the love of God in him.
 
 So there is such a thing as having the love of God in you. There is such a thing as having eternal life in you. 1 John 3 and verse 9 will talk about having the seed of God in us that makes us walk as children of God. Now 1 John 3:24 would explain that we have God in us and we in God.
 
@@ -56,7 +56,7 @@ Is why we can say love of God is in us. Why we can say the righteousness of God 
 
 We are talking about the spirit of God in us. 1 Corinthians 6:17 says he that is joined to the Lord is one spirit with him. So it's talking about that instance of salvation when you agree to marry the Lord to be joined to him. When you agree to be under his leadership, headship, lordship, then you are one spirit with him.
 
-Very important. We have the very same life and nature. Second Peter 1 and4 tell us that we are partakers of the divine nature. So all of these are important.
+Very important. We have the very same life and nature. Second Peter 1:4 tell us that we are partakers of the divine nature. So all of these are important.
 
 We have this new nature in Christ and it's a matter of having the spirit of God in us.
 
@@ -80,7 +80,7 @@ All right? This is not that we are ontologically in the same place. That's not t
 
 On the contrary, God dwells in the church. That's the description we are giving consistently. Ephesians 2. We're going to come to that later.
 
-Ephesians 2 18:19-22, Hebrews 12, etc. But let's just focus on what we're looking at here.
+Ephesians 2:18-22, Hebrews 12, etc. But let's just focus on what we're looking at here.
 
 ## Works as Evidence of Faith
 

@@ -18,7 +18,7 @@ We had to see a couple of things before we got here. We saw the reality of God's
 
 Knowing how purpose unfolds is one thing, but having the capacity to get it done is another. We saw the words of the Lord Jesus in Luke 12 where he spoke of the one who knows the will of the Lord but does not prepare. Before doing, he showed us there is the need to prepare, or else we are beaten with many stripes. We must prepare to do the will of God.
 
-What is that preparation we are meant to have? When God accomplished the work of redemption, He told His apostles to disciple all nations. Discipleship is that required preparation to be able to do the will of God. As Mark 28 says, we are to go therefore and make disciples of all nations.
+What is that preparation we are meant to have? When God accomplished the work of redemption, He told His apostles to disciple all nations. Discipleship is that required preparation to be able to do the will of God. As Matthew 28 says, we are to go therefore and make disciples of all nations.
 
 ## Discipleship as the Required Training
 

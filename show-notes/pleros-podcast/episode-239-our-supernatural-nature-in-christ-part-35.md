@@ -10,11 +10,11 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome and Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our study on our supernatural nature in Christ. Even as we approach the conclusion of this study, we've seen that we do have a supernatural nature in Christ. The Lord Jesus told us that the supernatural or miraculous works that he did, we will do also and greater because he gives to us the spirit when it goes to the father.
 
-## Now, with that in mind, we studied his own relationship or interaction...
+## Two Receptions of the Spirit
 
 Now, with that in mind, we studied his own relationship or interaction with the spirit since he said we will do the works that he does. And we notice his interaction with the spirit at his conception, his baptism, his ministry, his delegation to his disciples, and lastly in his teachings. From his teachings, we saw that he had already taught in other places that we can do the supernatural, including supernatural utterance, revelation, and power. Having seen that, we saw other things he taught about the spirit, including the fact that he will send the spirit, and we are to drink as well as be baptized by the spirit. So we see two receptions of the spirit when he sends the spirit.
 
@@ -26,7 +26,7 @@ That's the order in which we should think of what the supernatural does in our l
 
 Now I do know that there are those who might want to separate the phenomenon of supernaturally speaking human languages away from tongues. It be difficult to do that with the way act 2 was framed. So it's better if we just want to keep the data simple to stick with a primary and a secondary conception of tongues as such being the wholesome explanation we have from scripture.
 
-## Now with that in mind we also stated why did why do...
+## Why Tongues Exist
 
 Now with that in mind we also stated why did why do we even have this very strange phenomenon called tongues in the first place. I mean people had already been functioning in the supernatural of all kinds had been prophesying had been given words of knowledge, words of wisdom. had been found doing I mean outstanding miracles without ever praying in tongues. So what exactly is that role that tongues is meant to play? The question was what exactly does the resurrection of the lord Jesus bring us into?
 
@@ -38,7 +38,7 @@ But the supernatural is something God will just give to us at the time to functi
 
 If at all we see anything, it will just make an assertion without being able to give explanation. But what the Lord Jesus was saying that led up to John 14:12 was about the father being in him and him being in the father in John chapter 14. I know we might want to argue this as part of his divinity. But if you follow the thought that doesn't seem to be his intention without any denial of his divinity. There's abundance of text on that.
 
-## John 17 is affirming that
+## Natural and Discretionary Workings of the Spirit
 
 John 17 is affirming that. But he seems to be talking about the reality of his incarnation, the reality of his humanity being in this state where he's not without the father being with him in him and he being in the father. And so he's not seeing himself separate and supernatural being made available to him. And he's then saying he's bringing us into that same world where the disciples had had the things of his spirit and the authority of his name delegated to them, but now he's now with them part of who they are. So John 14 is essentially establishing a nature conception to how we think of the supernatural not something apart from us.
 
@@ -48,7 +48,7 @@ Both thoughts are important if we're going to function effectively in the gifts 
 
 So some of these miracles were in the realm of the discretionary. They were not in the realm of just being naturally done. Otherwise, there will be no reason why they shouldn't continually have been naturally done since they were done anyways in some instances. Is he saying this will be true of us as well? This reality of the father being in us, we being in the father or he being in us, we being in him. And the answer is an emphatic yes because when he speaks of is going to the father and sending the spirit unto us.
 
-## Verse 19 explains it this way
+## Abiding in Christ and the Spirit in Us
 
 Verse 19 explains it this way. He says, "A little while longer and the world will see me no more, but you will see me because I live, you will live also. Because I live, you would live also." At that day, you would know that I am in the father and you in me and I in you. So you start to share in this reality you have witnessed in my incarnation. You start to share in this reality you have witnessed in my incarnation.
 
@@ -60,13 +60,11 @@ Now the major rebuttal to this summation that we see in John 14:12, you do the w
 
 There's a third report out that can be made from the ending of 1 Corinthians 12 as well that not all apostles, not all prophets, etc. which already is a way to distinguish ministry from gifts. But again, that will take us some other time.
 
-## We will not be able to go into that here
-
 We will not be able to go into that here. So on that conclusion, the believer can conceive of himself as having all of the supernatural as part of his nature and yet be aware that there is such a thing as the supernatural being available naturally or discretionarily. That is there's such a thing as being able to function in some gifts naturally as opposed to being able to function in some gifts discretionarily. There's such a thing as natural impulse for some gifts and such a thing as discretionary impulse for some gifts. To establish this point, we're going to go to 1 Corinthians chapter 14 when Paul starts to talk about the practice of the gifts in verse 26.
 
 So he had been making his case for don't do the gifts of the spirit in a way that doesn't edify people. And there's a lot to learn there rather do it in a way that edifies people. So we might not follow the exact practice that Paul is given whilst still achieving the exact intention that he has because practice has to change per place, time, situation in different cases which is exactly why we have Ephesians 5:8-10 that says we need to find out what's acceptable to the Lord. But we cannot afford to disobey the reasoning, the intention behind what he's saying.
 
-## We must not do things that don't edify
+## Edification in Using Spiritual Gifts
 
 We must not do things that don't edify. And one clear thing that doesn't edify people is them being forced or pressured to do anything supernatural. That certainly doesn't edify. People live with a salt taste in their mouth with a wetness about what they have just been through, what they are going through. That's not necessarily edifying and that's something we must be careful of in our practice of the things of the spirit.
 
@@ -80,10 +78,8 @@ People are left not blessed as a result of being there. You have to be conscious
 
 Then if something is revealed, you could minister that. That one is discretionary. So we need to note that. And as we're going to be concluding on our supernatural nature, we'll see how from tongues, which we can argue is a naturally available impulse once a man is baptized with the spirit, we are then to make ourselves effective in all the other gifts, including those that are discretionarily available. So for now, thank you.
 
-## God bless you
+## Closing Charge
 
 God bless you. Fulfill God's purpose and see you on the next one.  We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp, and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

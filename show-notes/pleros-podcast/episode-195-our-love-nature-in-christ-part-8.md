@@ -36,7 +36,7 @@ And in that sense can be non relational righteousness. But the fundamental part 
 
 love is the fulfillment of the law so that we can see there again the relationship between love and righteousness you know that the law is expressing or instructing righteousness but does not give us the nature to express it.
 
-A nature that we now have in Christ. Galatians 3:1 says, "Is the law against the promises of God?" He say, "Certainly not. But there been a law that could have given life, righteousness would have been by the law." If it could have given us that nature, that life of God, then righteousness would have been by the law. So he's saying righteousness is life.
+A nature that we now have in Christ. Galatians 3:21 says, "Is the law against the promises of God?" He say, "Certainly not. But there been a law that could have given life, righteousness would have been by the law." If it could have given us that nature, that life of God, then righteousness would have been by the law. So he's saying righteousness is life.
 
 I've seen other things to explain that and I want us to go into that again. But love is the fulfillment of the law. Romans 13:8-10, love is the commandment of the law. Every command is fulfilled in this that we should love our neighbor as ourselves.
 

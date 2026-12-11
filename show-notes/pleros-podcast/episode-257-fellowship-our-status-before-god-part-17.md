@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Recap of Our Status Before God
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. In this episode, we continue our study on fellowship, our status before God. Fellowship, our status before God. We've seen that in God's purpose or in the newness of life, one of the first realities that ought to dawn on us is the fact that we are children of God, our status as children of God, recognizing God as our father.
 
@@ -24,7 +24,7 @@ We are right. We are good. We are fine and we can just go our way. But then in R
 
 So it's not just God is judge. God is someone that wants to relate with us or that we related negatively with before and now we have peace with him. So Romans 5:1 says, "Therefore being justified by faith, we have peace with God through our Lord Jesus Christ." But then beyond having peace with him, we also have access. We are supposed to interact with him. So verse two says, "Through whom we have access by faith into this grace wherein we stand in hope of the glory of God." And to show you that the access is about interaction with God, not just access into realities in Christ.
 
-## Ephesians 2:18 says, "Through him we have access by one spirit to...
+## Access in Ephesians 2:18
 
 Ephesians 2:18 says, "Through him we have access by one spirit to the father." So the access we have to God is an access by the spirit. It's not a card with which we enter every time. I know we can say via redemption I have access. So on the account of the blood of Jesus I come to God. I mean and there are texts for that like Hebrews 10 and 19 even Hebrews 4:16.
 
@@ -32,7 +32,7 @@ But those texts tell one side of the story. The full picture is what Christ has 
 
 So we can say there's an ontological fellowship that is a fellowship we have by nature having the same nature with God as father. Interestingly we also have that fellowship amongst ourselves believers in Christ Jesus where we share the same life share the same nature. We have ontological fellowship but our ontological fellowship as believers leads to a relational fellowship like Acts 2 42. And we ought to be aware that the same way with God, our ontological fellowship with God ought to lead to a relational fellowship with him. That's why we have access to him supposed to interact with him.
 
-## Having said that, we asked the question who do we have access...
+## Meanings of Heaven
 
 Having said that, we asked the question who do we have access to and we answered we have access to God. But we also asked another question where do we have access to? And the answer to that is we have access to his dwelling place. And that led us to a whole new study. Where does God dwell?
 
@@ -52,15 +52,13 @@ So the activities are spanning these two worlds. And of course it's because he's
 
 But number three, we can speak of the church as heaven because the church is the father's house. And this is something the Lord Jesus explained John chapter 2. We have seen all of that already. So I'm only pressing further to some point in this particular episode which would take us to how we fellowship with God.
 
-## In John 2, the Lord Jesus said, "Destroy this temple and in...
+## The Church as God's House
 
 In John 2, the Lord Jesus said, "Destroy this temple and in 3 days I'll raise it up." He had earlier called the temple the father's house. In John 14, he says, "In my father's house there are many spaces. I go to prepare a place for you. So I'm going to prepare one of the spaces or places for you because in my father's house there are many blocks stones that are supposed to make up this house as Peter will explain in 1 Peter chapter 2 from verse 4 into 5. The father's house the desired house where the father wants to dwell where the self-existent wants to dwell. So where is heaven is thrown himself will dwell is the church amongst his family. That's been his desire which he typified in the tabernacle of Moses in the temple of Solomon in the second temple as well and now in the true and actual final or third temple which is the church his people his family the people of faith.
 
-## Hebrews 12 will call that Mount Zion heavenly Jerusalem
-
 Hebrews 12 will call that Mount Zion heavenly Jerusalem. So that's the true city that he wants to abide in the city of the living God. you know the general assembly and the church of the firstborn registered in heaven to God the judge of all to the spirit of just men made perfect. So we are seeing all of these things going on in that house in that family. There are questions that can be raised and want to quickly address those ones before we come back and focus on we make up God's house and God makes his own with us. Or let's quickly say that we make up God's house and God makes his own with us.
 
-## John 14
+## God Making His Home With Us
 
 John 14. So we collectively make up God's house. John 2, John 14, 1st Peter 2:4 and 5, Hebrews 12:22-24. Every person that has believed the gospel makes up the house of God. We are individual stones that make up that building called the house of God.
 
@@ -72,34 +70,30 @@ And Jesus answered and said to him, if anyone loves me, he will keep my word and
 
 And so you might not be able to describe it in any definite way, but you ought to hold that truth to heart that the father and the son are making their home with you. Just like you with other saints, you with your siblings in the faith make up the home of the father and the son. The desired home of God. We make up desired home of God and then he makes his home with us. We make up desired house of God and then he makes his home with us.
 
-## So when we say we have access to the father and we...
+## Where We Have Access
 
 So when we say we have access to the father and we now say we have access to where the where is the house of god that we make up and his home that is with us. When we pray interact with him we are not thinking of him as far off or we journeying to go meet him somewhere but rather we are thinking of him as being present in the house that we are and he making his home with us on an individual level and that's important. Now there might be questions about oh if we are describing heaven in this way we might have missed out on talking about heaven as what happens after people die and we have mentioned that within this heavenly world the spiritual world our lives material there are different places and the lord Jesus especially pointed out to us in Luke 16 when he showed that when people go to ad or what used to be called shield in the old testament text or in their language they were still conscious there was still activity going on there was still interaction going on then when they go to sh prior to his resurrection. There were two compartments. A side of mercy which we could call Abraham's bosom and then there was the other side that was a side of torment.
 
 And we see that there was that going on. Now today we understand that believers in Christ, saints, people of faith are not going to anymore because the resurrection has been done. They are now with Christ making up the father's house. The question can be where is that? Since this is a spiritual world of overlapping the natural pervades the whole earth pervades anywhere there are natural things so as well we could say pvates the whole universe the answer is we don't know but for sure they are with the lord and the experience is described as different from this experience and as a better experience Paul will talk about this Philippians 1 he says having the desire to depart and to be with Christ which is far better also we see that idea in 2 Corinthians chapter 5 that we don't want to be unclothed. We want to be further clothed. But we know, we understand that because we are redeemed, we are confident that when we are here, we are absent from the Lord.
 
-## Now, don't forget the father and the son make their own with...
+## Being Present With the Lord
 
 Now, don't forget the father and the son make their own with us. But there's a way we are absent from the Lord, an experience where there is no longer sin, death, and darkness, but we would desire to be present with the Lord, absent from the body, even though our utmost desire is to be further clothed, which is the new heavens and new earth where we have a glorified body. So there's an experience of being with the Lord today, making up the house of God, the father and the son with us today. There's an experience of being with the Lord without our bodies, which is a temporary stop gap until the new creation, the new heavens and new earth is completely done. And there's then the eternal experience of being with the Lord, the new heavens and new earth across all time, all ages.
 
 With that settled, we can have a better picture. Oh, when they go there with the Lord, which is far better is a desirable experience. In 2 Corinthians 5 from verse 6 to about 8 thereabouts is a desirable experience. Also Philippians 1 I think about 21 is a desirable experience. It is far better that experience but it is not even as good as the new heavens and new earth because we had rather have our body in that glorified state and walking in this experience where there is no sin, death and darkness but we are just in the pursuit of God's purpose as we worship him.
 
-## I think the picture is clear of what the scripture teaches about...
+## A Clear Picture of Heaven
 
 I think the picture is clear of what the scripture teaches about heaven. In that heavenly world, there is good and there's evil. There is also we can speak of boundaries between the living and the dead, boundaries between the righteous and the unrighteous that are impassible boundaries. And so we must be well aware of what the scripture says in this regard. the boundaries that we should see from scripture and the things we don't know we can acknowledge even though the things we know are sufficient and that's what should matter.
 
 So I think it's clear God has made his own with you to fellowship with him with this sense of utmost proximity. He is with you. You make up his house.
 
-## Now we can fellowship with God relationally from the understanding that we...
-
 Now we can fellowship with God relationally from the understanding that we have his nature and he has now made his home with us. in a more practical way. We see how we do that fellowship in prayer and devotion in the last episode of this study.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.  We trust you are blessed by today's episode. Do stay in faith about how you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Pllearose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

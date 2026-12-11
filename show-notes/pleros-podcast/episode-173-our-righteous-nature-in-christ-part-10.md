@@ -36,7 +36,7 @@ Now, we've already said there is the use of righteousness as a status. We partic
 
 ## The New Man Created After God in Righteousness
 
-So Corinthians 5 points out we have a righteous nature. Another text that does point it out clearly is Ephesians 4:24. Says to put on the new man that is created after God. So the new man is divine in his nature. It's created after God in righteousness and holiness or sacredness of truth. So we have this righteous nature.
+So 2 Corinthians 5 points out we have a righteous nature. Another text that does point it out clearly is Ephesians 4:24. Says to put on the new man that is created after God. So the new man is divine in his nature. It's created after God in righteousness and holiness or sacredness of truth. So we have this righteous nature.
 
 And we could also argue Ephesians 5:8-10 which is also a very major text for our study where Paul says that you were once darkness, now you are light in the Lord. Walk as children of light for the fruit of the light is in all goodness, righteousness and truth. Find out what is acceptable to the Lord. So if the fruit of our spirit or the fruit of the light is righteousness, it means the nature must be a nature of righteousness to bring forth the fruits of righteousness. The nature must be a nature of goodness to bring forth the fruits of goodness. The nature must be aligned with truth to bring forth fruits of truth.
 

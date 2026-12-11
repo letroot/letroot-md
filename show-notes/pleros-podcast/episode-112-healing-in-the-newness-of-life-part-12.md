@@ -65,7 +65,7 @@ How do we effect healing? And we said overwhelmingly by reading God's word, we a
 
 ## Scriptural Examples of Recipient and Third-Party Faith
 
-But how is healing affected today? How is healing affected today? I want you to notice, we've seen already, we started looking at it from Paul, [[Acts 14:9]]. He was preaching the gospel and he saw someone that the person had faith to be healed and then he ministered to the person or he spoke a word and the person was healed. Then we saw an example of that with the Lord Jesus where he saw the faith of some people in [[Mark 9:2]]. 
+But how is healing affected today? How is healing affected today? I want you to notice, we've seen already, we started looking at it from Paul, [[Acts 14:9]]. He was preaching the gospel and he saw someone that the person had faith to be healed and then he ministered to the person or he spoke a word and the person was healed. Then we saw an example of that with the Lord Jesus where he saw the faith of some people in [[Matthew 9:2]]. 
 
 Then we took it a step backward. We saw the [[Centurion]]. He said, "I have not seen such great faith in Israel." [[Matthew 8:10]] and verse 13 says as you have believed so be it unto you. Then we came back to [[Matthew 9:22]] again the woman who had the [[Issue of Blood]] he told her that your faith has made you whole. [[Matthew 9:29]], according to your faith, talking to the I think blind Batmus or two blind people. He said, according to your faith, be it unto you. 
 
@@ -75,7 +75,7 @@ The sirenian woman, he said, woman, great is your faith as you have believed, as
 
 But in [[Matthew 17:20]], the Lord addressed the [[Minister's Faith]]. So this was a this is a very interesting case. And so that's where we're going to start where it seemed like the recipient was admitting that let me be honest with you. I don't think I'm all there. I'm not even sure I like really believe but like you know I'm just here whatever is going to happen. 
 
-So I'm going to read the account [[Mark 17]] and from verse 14. And when they had come to the multitude, a man came to him, kneeling down to him and saying, Lord, have mercy on my son, for he is an epileptic and suffers severely. For he often falls into the fire and often into the water. So I brought him to your disciples, but they could not cure him. 
+So I'm going to read the account [[Matthew 17]] and from verse 14. And when they had come to the multitude, a man came to him, kneeling down to him and saying, Lord, have mercy on my son, for he is an epileptic and suffers severely. For he often falls into the fire and often into the water. So I brought him to your disciples, but they could not cure him. 
 
 And then Jesus answered and said, "Oh faithless and perverse generation, how long shall I be with you? How long shall I bear with you? Bring him here to me." And I hope you know when he says, "Oh faithless and perverse generation," he was speaking to his disciples. He was telling them that you couldn't get it done. You are faithless and perverse. That's an indictment on the minister's faith. 
 
@@ -103,7 +103,7 @@ And when he had come to the house, his disciples asked him privately, why could 
 
 ## The Authority of the Name in Acts 3
 
-Okay. So with this said we are seeing that there's the minister's faith there's the recipient's faith also there's a place for the third party people that are around faith like in [[Mark 9:2]] the friends of that man. Now we can move from the Lord Jesus and then look at the book of [[Acts]]. And there are really just two major accounts that would help us understand how healing is affected here. 
+Okay. So with this said we are seeing that there's the minister's faith there's the recipient's faith also there's a place for the third party people that are around faith like in [[Matthew 9:2]] the friends of that man. Now we can move from the Lord Jesus and then look at the book of [[Acts]]. And there are really just two major accounts that would help us understand how healing is affected here. 
 
 The first is [[Acts 3]] and the second is [[Acts 14]] which we have already seen. So I'm going to focus on [[Acts 3]]. This is one instance yet again that seems to just be the minister's faith at play. So in Acts chapter 3, we look at this instance and he said, let's just read from verse one. Peter and John went up together to the temple at the hour of prayer at the night hour. 
 

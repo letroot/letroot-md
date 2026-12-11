@@ -10,11 +10,11 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Recap of Our Status Before God
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our study on fellowship, our status before God. We've seen that in the newness of life and in God's purpose, the first reality that we have is the reality of sharing God's life or being God's child. The fact that we have his life, the fact that we are his children is the first truth of his purpose is the first reality of the new life.
 
-And the implication it had to have on us is with respect to our status. Status before God, status over darkness etc. And we see this from Romans 8 and verse 5 where Paul said, "We have not received the spirit of bondage again to fear but the spirit of sunship whereby we cry aba father." Then verse 16 says, "The spirit himself bears witness with our spirit that we are the children of God." So when we receive the spirit of sunship, we cry aba father. And the first testimony of sunship itself is that we are children of God. We cry abba father.
+And the implication it had to have on us is with respect to our status. Status before God, status over darkness etc. And we see this from Romans 8 and verse 15 where Paul said, "We have not received the spirit of bondage again to fear but the spirit of sunship whereby we cry aba father." Then verse 16 says, "The spirit himself bears witness with our spirit that we are the children of God." So when we receive the spirit of sunship, we cry aba father. And the first testimony of sunship itself is that we are children of God. We cry abba father.
 
 When we receive the spirit of sunship, something has changed about the way we then interact or relate with God. And to establish our understanding of our status before God, we had to go all the way back to see what is the status we have before God as his creatures and then what's the status we had before God under sin before what we presently have as children of God. We read a portion of Romans 1 where we saw that every human being ought to arrive at this point where they are in awe of the glory of God where they glorify God as creator. They see the reality of his place, his majesty, his vastness, his greatness as the creator and they are in awe. They glorify him as such.
 
@@ -26,7 +26,7 @@ That is from an ontological standpoint we had this nature of death, darkness and
 
 We were in eneity of God. In fact, the very essence of darkness is to say the light is absent. We were in a state or with a nature that was rejecting of God. So we were all God rejects both ways. We were the ones rejecting God and therefore we're in a state where God had rejected us judicially but was seeking to save us. That's so important for us to know that there's the status we have as creation or as creatures and then there's the status we had on that sin for which we needed redemption and thankfully Christ just has done that redemption.
 
-## Romans 3 talked about it from a judicial standpoint before Romans 5...
+## Ontological and Relational Fellowship
 
 Romans 3 talked about it from a judicial standpoint before Romans 5 introduced a relational standpoint of view to our status before God. They told us therefore being justified by faith Romans 5:1 we have peace with God through our Lord Jesus Christ through whom we have access by faith into this grace. So we see something there that when we are justified it's not just oh God as judge now says you know what I'm fine with you are okay your nature has been changed before my sight you are fine but something has also changed relationally we have peace with God and not just that that the issues are resolved but we have access so there's a call for a relationship and all of these led us to study this word fellowship which is what we're looking at that when the Bible speaks of fellowship the very first concern he has with fellowship ship is what we can term an ontological fellowship. Sharing the same reality, the same reality by nature very often. For example, if two entities are humans, then there is this ontological fellowship they have.
 
@@ -40,7 +40,7 @@ So ontological fellowship has brought us into relational fellowship we have acce
 
 We know the is very important and scripture says so that we know the where. Is it a where that is quite a way apart or distance from us or is he aware that is nearer to us? Where is God that we fellowship with him? You know ordinarily we say God is in heaven and that's a big issue because we then have to explain what do you even mean by heaven. I know there are those who say well we just take it for granted that God is in heaven. What do you mean what do you mean by heaven?
 
-## We should simply take it for granted when we say God is...
+## The Meaning of Heaven
 
 We should simply take it for granted when we say God is in heaven. Like how can people be discussing what about heaven? But that way of talking is actually not expected of us as human beings. We are a people born with zero knowledge and started to understand our world, you know, and to find God in our world and to walk with him. So even when you bring up the word heaven, you need to explain what do you mean by heaven.
 
@@ -62,7 +62,7 @@ What we know naturally. So he's used to describe him that way and it's also why 
 
 And the Lord Jesus in John spoke about the father's house. He's going to build the father's house. We saw in John 2, he had already explained that the temple, the physical temple was the father's house. But he said he would destroy that temple and in 3 days he will build it. He will rebuild the father's house. It means that the real father's house, the true father's house was not yet built but was being represented by a physical temple at that period. The true temple was not yet built.
 
-## So when he says in my father's house there are many mansions...
+## Many Spaces in the Father's House
 
 So when he says in my father's house there are many mansions or spaces. I go to prepare a place for you is like in the intended design of God's house, there are spaces for many people. In fact, we could argue this that in God's design of his house, there's a space for every human being because he didn't make anyone with the intention of them not being part of his family. So now imagine the many spaces in his architectural design, the father's house, where he desires to dwell, not where he originally dwells. Because his original dwelling, you might say, is in himself.
 
@@ -72,7 +72,7 @@ No one comes to the father except through me. Where's the father in his desired 
 
 His desired house, God's desired house. This is his good pleasure. He wants to dwell amongst his family. So he describes his desired house as a temple. He describes us, the collective, the believer, as his temple where he dwells, not the individual. And I want to look at a couple of texts.
 
-## Ephesians 2
+## God's Desired Dwelling in Ephesians 2
 
 Ephesians 2. Then we come back to John 14 and see the way it works with the collective and the individual when it comes to where we fellowship with God. So where is God's dwelling now? Where is his eternal dwelling in my heart? His self-existent dwelling.
 
@@ -94,12 +94,10 @@ In reality in spirit and in truth. That's why he says here we have become a dwel
 
 In 1 Peter chapter 2 and in verse 4 it says coming to Jesus as to a living stone rejected indeed by men but chosen of God and precious. You also as living stone. So he's saying the Lord is the foundational stone. You also as living stones are being built up a spiritual house a holy priesthood to offer up spiritual sacrifices acceptable to God through Jesus Christ. We are now the temple where we come to offer sacrifices. We the church collective individually we will now say the father and the son make their own with us but collectively we make up the house of god. So much to unpack but we have to wrap up this episode for now.
 
-## Thank you
+## Closing Charge
 
 Thank you. God bless you. Fulfill God's purpose and I'll see you on the next one.  We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

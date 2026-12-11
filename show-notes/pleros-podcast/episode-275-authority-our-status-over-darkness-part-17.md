@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Introduction to the Pleros Podcast
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, our status over darkness. We are bringing this to a close. We're almost on the last episode and we've already seen some very important truths.
 
@@ -28,7 +28,7 @@ And a major text in this regard will be Romans 6. So we began to see that so fre
 
 The reign we are under has changed. And thirdly, the nature that we have is different. But that doesn't mean our work or our works are automatically different. Now that one is a matter of our initiative, that's a matter of our exercise of authority. So in Romans 6, after Paul told them that you are dead to sin, now you are alive to God. He told them to reckon who they are.
 
-## Romans 6 and 11
+## Romans 6 and Reckoning
 
 Romans 6 and 11. Likewise, you yourself reckon yourselves to be dead indeed to sin, but alive to God in Christ Jesus our Lord. Reckon yourselves. Then verse 12 goes on to say, "Therefore, do not let sin reign in your mortal body." Okay, you already told us we are free. Now you're saying, do not let sin reign.
 
@@ -60,7 +60,7 @@ And when people get into that state, then they find such experiences then follow
 
 So more than the strongholds that you might say is in your ancestry or your father's house, the deception of the enemy is the stronghold. And if is a deception about that, even if people have experienced it because they allow that deception and therefore the experience that follows deception, the oppression that follows deception. If you keep holding on to it like he has a right, then there's a problem. You have to renew your mind. In 2 Corinthians 10, we see the role of ministers in this regard.
 
-They are meant to preach God's word. Like Ephesians 6 says the whole armor of God is both for defense and then for offense for attack where you are preaching the word. The sword of the spirit is the word of God praying always with all prayer supplication in spirit. Here in 2 Corinthians 10:93 it says though we walk in the flesh we do not walk after the flesh. Though we in the natural yet we have a warfare that is spiritual that is not in the natural for the weapons of our warfare are not cannal.
+They are meant to preach God's word. Like Ephesians 6 says the whole armor of God is both for defense and then for offense for attack where you are preaching the word. The sword of the spirit is the word of God praying always with all prayer supplication in spirit. Here in 2 Corinthians 10:3 it says though we walk in the flesh we do not walk after the flesh. Though we in the natural yet we have a warfare that is spiritual that is not in the natural for the weapons of our warfare are not cannal.
 
 They are mighty in God to the pulling down of strongholds casting down arguments and everything that exhaust itself against knowledge of God. So notice that the stronghold here is argument or imagination. The word logismos, the logic, the belief systems that people hold. The every eye thing here is not I things in high places is about knowledge. I things that exalt themselves against the knowledge of God.
 
@@ -78,7 +78,7 @@ Now you know. Now you have to stand. Knowing is one thing. Now you have to stand
 
 You take your stand. And so is on that premise. It says sin shall not have dominion over you because you are not under the law but under grace. That means you already had delivered. You are not striving in yourself to do this and you have to stand in it. That is sin not having dominion over you. You don't allow it to rain because you know what you have and you are standing on it.
 
-## Verse 14 is not necessarily an automatic statement because it's tied with...
+## Romans 6:14 and Exercising Authority
 
 Verse 14 is not necessarily an automatic statement because it's tied with verse 12 and the means by which is done is verse 13. You're presenting your reckoning. So it does not have dominion over you. You're taking your stand first. You know, remember freedom from darkness is upon redemptive faith.
 
@@ -86,12 +86,10 @@ Authority over darkness is exercised by receiving the knowledge of God's word fi
 
 Authority over darkness rest on the freedom we already have from darkness. Knowing that freedom, standing in that freedom and then exercising the authority we have over our lives and over the lives of others. This will be by command of faith. This will be by declaration of faith. this way and ministering to others where there is a situation we exercise that authority in those situations. So our knowledge and our face is what embodens us emboldens us to be able to take initiative whether over our lives over the lives of others where such situations arise for now.
 
-## Thank you
+## Closing Charge
 
 Thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about how you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp, and follow us on all our social media handles at Plurose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

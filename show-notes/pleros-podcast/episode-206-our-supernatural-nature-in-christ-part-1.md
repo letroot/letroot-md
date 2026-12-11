@@ -115,11 +115,11 @@ It happens by the spirit. It's because we have received the spirit that we now h
 ## Growing in Supernatural Consciousness
 
 
-1 John 2:9 says the seed of God abides in us. And again, that's pointing to the spirit as we're going to shortly see because later on it's going to say God abides in us. 1 John 3:23 and 24. This is his commandment that we should believe on the name of his son Jesus Christ and love one another as he gave us commandments.
+1 John 3:9 says the seed of God abides in us. And again, that's pointing to the spirit as we're going to shortly see because later on it's going to say God abides in us. 1 John 3:23 and 24. This is his commandment that we should believe on the name of his son Jesus Christ and love one another as he gave us commandments.
 
 Now, he who keeps his commandments abides in him. And that's saying that when you have faith you abide in him. If you include love here, then you can't tell how long you must walk in love for a spirit to abide in you. So, how long am I to keep the commandment for a spirit to abide in me?
 
-Is a presupposition here if you understand the framework of doctrine given by the apostles that a man of faith would walk in love because we have a faith that works through love. Galatians 5 and verse 4. I hope I mentioned it when we're looking at love. Now, he who keeps his commandment abides in him and he in him.
+Is a presupposition here if you understand the framework of doctrine given by the apostles that a man of faith would walk in love because we have a faith that works through love. Galatians 5 and verse 6. I hope I mentioned it when we're looking at love. Now, he who keeps his commandment abides in him and he in him.
 
 So, he's saying the person abides in God and God in the person. And by this we know that he abides in us, God abides in us by his spirit that he has given us. So, at the instance of faith, God abides in us, his spirit is in us. So, when we say eternal life abides in us, the love of God abides in us, the seed of God abides in us, we can say God abides in us, but he is now explaining that when we say God abides in us, it does so by his spirit that he has given to us.
 

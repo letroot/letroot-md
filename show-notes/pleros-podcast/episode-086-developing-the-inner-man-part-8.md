@@ -12,13 +12,13 @@ type: podcast
 
 Welcome to Plar Rose podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it. All right, 
 
-welcome back to the Pleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at the subject matter developing the inner man and we have studied about the reality of the inner man or the hidden man where Peter in 1 Peter chapter 3 and 4 told us that we need to adorn 
+welcome back to the Pleos podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at the subject matter developing the inner man and we have studied about the reality of the inner man or the hidden man where Peter in 1 Peter chapter 3 and verse 4 told us that we need to adorn 
 
 this hidden man where Paul in Ephesians 3:16 says we need to strengthen the inner man where Paul in Ephesians 4:20-24 says we need to be renewed in the spirit of our mind that means we need to renew or refresh this inner man it's quite similar to that word to adon because that word done is to ify what you do daily 
 
 to your physical body. So he says don't adorn your outward man only adorn your inward man. You need to refresh your hidden man. All right. So you need to put off and put on to renew the spirit of your mind. So that's like adoning and where the Lord Jesus said we need to deposit on our heart you know out of the abundance 
 
-of the heart of the mouth speaks. We need to deposit on our heart. Matthew chapter 123 all the way to 37. You could also reference Matthew chapter 15:10 and then 18-20. So when we saw the seed concept or the tree and fruit concept in describing this Eden man from the teaching of the Lord Jesus, we went all the way to Genesis 
+of the heart of the mouth speaks. We need to deposit on our heart. Matthew chapter 12:33 all the way to 37. You could also reference Matthew chapter 15:10 and then 18-20. So when we saw the seed concept or the tree and fruit concept in describing this Eden man from the teaching of the Lord Jesus, we went all the way to Genesis 
 
 ## Discussion Point 1
 
@@ -26,9 +26,9 @@ of the heart of the mouth speaks. We need to deposit on our heart. Matthew chapt
 
 Otherwise having no free will there but robots puppets in his own scheme which is not what he wants. Now if this is God's design then we must understand how to interact with it. God planted the seed of truth on man's heart. Man could believe otherwise. So there's the tree of knowledge of good and evil. And therefore we find that the tree of life was called 
 
-wisdom in Proverbs 3:18 which we are supposed to partake of by speaking according to Proverbs 18 20 and 21. We are satisfied with the fruit of our mouth from the produce of our lips we are filled. And verse 21 death and life are in the control of the tongue. Those who love it will eat the fruit thereof. So faith 
+wisdom in Proverbs 3:18 which we are supposed to partake of by speaking according to Proverbs 18:20 and 21. We are satisfied with the fruit of our mouth from the produce of our lips we are filled. And verse 21 death and life are in the control of the tongue. Those who love it will eat the fruit thereof. So faith 
 
-is so important for our for the Christian faith, for our lives, for our walk in God's purpose is so important. We saw a couple of texts on that as well in the Old Testament text. We saw Joshua 18. We saw Deuteronomy 6:4 to9. We saw Deuteronomy 30 11-14. Our heart and mouth is how we do the word. You know, 
+is so important for our for the Christian faith, for our lives, for our walk in God's purpose is so important. We saw a couple of texts on that as well in the Old Testament text. We saw Joshua 1:8. We saw Deuteronomy 6:4 to9. We saw Deuteronomy 30:11-14. Our heart and mouth is how we do the word. You know, 
 
 our heart and mouth is how we do the word. We saw Psalm 1 all the way to verse 5. But our heart and mouth we do the word. Then we came back to Ephesians chapter 3 where Paul said Christ will dwell in our hearts by faith. And this is not salvific. It's not a salvific prayer. He was talking 
 

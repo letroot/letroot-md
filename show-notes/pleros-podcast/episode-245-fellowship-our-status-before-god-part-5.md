@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome and Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our study on fellowship, our status before God. Fellowship, our status before God. And we've already seen that when we speak of the newness of life, which is the reality that we enter into upon salvation, upon our entrance into God's purpose, the primary reality in the new life is that we are children of God.
 
@@ -30,15 +30,13 @@ You would rather simply just go naturalistic and say there's no God than to try 
 
 And this one waps the human mind so badly that even after faith in Christ, some people do not fully recover from the effect that sin and death has had on their esteem, has had on their person, on their identity, the way they see themselves before God. They see themselves as wretched, unworthy. Now you understand that there's a sense in which because God is creator and we are merely creation.
 
-## We can see ourselves as oh incomparable unworthy for of the privileges...
+## Unworthy Yet Privileged in Christ
 
 We can see ourselves as oh incomparable unworthy for of the privileges that he gives to us to come to him and to fellowship with him. There might be that sense the sense of so there's a way say I'm unworthy in the sense of or there's a way who say I'm unworthy in the sense of condemnation and that's completely different they see themselves in the several flaws that they have the effects that sin has taken on them and then they continue to regard themselves before God that way despite the fact that he has given them his life his nature called them to be his child they unable able to relate with him in the familiar friendly tone of abba father that he intends us to walk with him and that's a problem if we are unable to change the sense of status we have on our mind is going to affect our lives significantly the kind of way we relate with God and then the kind of way we see ourselves to do the things that we do as his hairs so we are told that on that sin And all of us are found guilty. All of us are found under its bondage and slavery.
 
-## Romans 3:9
+## All Under Sin in Romans 3
 
 Romans 3:9. What then? Are we better than they? Not at all. For we have previously charged both Jews and Greeks that they are all under sin.
-
-## Romans 3:19
 
 Romans 3:19. Now we know that whatever the Lord says, it says to those who are under the law that every mouth may be stopped and the whole world may become guilty before God. So from whichever angle or point of view you want to see it, humanity is found under the bondage of sin, dead and darkness is on that premise. You will go on to say Romans 3:23, for all have sinned and fall short of the glory of God. We are seeing this inevitable reality of humanity entering into this state that is contrary to God.
 
@@ -46,11 +44,11 @@ this state of self worship, self-dependence that man has plunging himself into b
 
 But when we say we are righteous as our status, we are speaking from the juridical standpoint. And if that's the only status we keep on our mind, we may not relate with God in the fullness of what is possible. We are not going to maybe relate with him as our father.
 
-## We'll just know that before this judge now based on what Christ...
+## Righteous Before the Judge
 
 We'll just know that before this judge now based on what Christ has done, fine, we are righteous. So let's be grateful that we are righteous. We are not in his bad books because of what Christ has done. But that's not the status he wants us to have before him. Something happens fundamentally to our very nature and being for which we are now called just in God's sight. Those who were called just prior were so-called in view of the fact that that which is to happen to their nature will be completed and perfected at redemption.
 
-## We must find out what happens to us as new creation, as...
+## Made Right in Nature and Access by Faith
 
 We must find out what happens to us as new creation, as new creatures. What happens to us that now makes us just in God's sight and makes us have peace with him? You see that in Romans chapter 4 and verse 24:25. He said, "Righteousness shall be imputed to us who believe in him who raised Jesus our Lord from the dead, who was delivered of our offenses and was raised because of our justification. Therefore, having been justified by faith, we have been made right by faith.
 
@@ -60,13 +58,13 @@ Then it goes on through whom we have access by faith into this grace. So there's
 
 There's an implication. But all of this starts with what happened to us in our nature ontologically. Something happened to us in our nature in our being that then affects what we are seeing judicially or judically and then what we are seeing relationally. And we have to find out what that is. But to start, let's see this issue of access he speaks about here in Romans 5.
 
-Let's check it out in Ephesians and chapter 2 where he discusses access by redemption. Again, in Romans chapter 2, we see a lot of relational speak here. But we must notice two kinds of relationship that play in Ephesians 2. There is the relationship between Jews and Gentiles. And then there is the relationship between humanity and God.
+Let's check it out in Ephesians and chapter 2 where he discusses access by redemption. Again, in Ephesians chapter 2, we see a lot of relational speak here. But we must notice two kinds of relationship that play in Ephesians 2. There is the relationship between Jews and Gentiles. And then there is the relationship between humanity and God.
 
-So from Romans 2:11 he talked about how the Gentiles were strange and alienated and separated from God's promise from the covenant of promise. Now on one hand all of humanity had the message available to them. But a certain people based on the covenant they had were to regard themselves exclusively and so they will consider you even if you were of redemptive faith as outside of the people of God if you were not of that covenant. They were by that covenant meant to see you that way. Even if you were still of redemptive faith which there were people like that and that were not of that covenant.
+So from Ephesians 2:11 he talked about how the Gentiles were strange and alienated and separated from God's promise from the covenant of promise. Now on one hand all of humanity had the message available to them. But a certain people based on the covenant they had were to regard themselves exclusively and so they will consider you even if you were of redemptive faith as outside of the people of God if you were not of that covenant. They were by that covenant meant to see you that way. Even if you were still of redemptive faith which there were people like that and that were not of that covenant.
 
 You might think of the example of the folks in Nineve, they were not of the covenant of the Jews. And yet you can tell that there was salvific or redemptive faith being preached to them and being received by them. Now just to have a view of that how that covenant because it's serving the purpose of pointing towards redemptive truth that is fulfilled in Christ would make them see people as estranged from God's people and how now that the fulfillment has happened we can see that it was all about all humanity from the get-go. So he says but now in Christ you were far off have been brought near by the blood. So with what has been accomplished in Christ it becomes clear that oh it was all about every person. You can see from the teachings of the law, but based on how the operation of the covenant, the covenant of the law was to be, they would regard anyone outside of that covenant as estranged.
 
-## Verse 14 says, for he himself is our peace
+## Christ Our Peace in Ephesians 2
 
 Verse 14 says, for he himself is our peace. Thus, Christ is our peace. Who has made both one. So this peace here is peace between Jews and Gentiles. He has made both one and has broken down the middle wall of separation.
 
@@ -84,12 +82,10 @@ We have in common with the father and the son. We have something in common with 
 
 Thereby we have in common with the father and the son. And this affects how we view ourselves before God. Not just as creatures but by privilege as one in fellowship with him that has in common with him. So that relationally we can fellowship with him. That way there's much to unpack there and we have to take it patiently but we're going to get to it in the subsequent episodes.
 
-## For now thank you
+## Closing Charge
 
 For now thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_HOG.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

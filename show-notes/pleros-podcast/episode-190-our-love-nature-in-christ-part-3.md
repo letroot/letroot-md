@@ -62,7 +62,7 @@ See this by reading 1 John 3 9 downwards. In 1 John 3 and verse 9, John says, "W
 
 " So, he's saying the nature of God's nature in us is so that it is contrary to sin. Now, doesn't take away from the fact that believers can sin. But having the seed of God in them, they cannot sin. That is that nature they have cannot sin, but you know, the way humanity works is by their mind, their will acting on well, the dominant impression that they have at the time or whatever is dominant in their consciousness, whatever they have put on is what they are going to act on.
 
-This is why 1 John chapter 120 verse 1 is going to say, "Little children, I write these things to you that you sin not. If any man sins, he has an advocate with the Father, Jesus Christ righteous. " So, you on one hand is writing to them with the goal that they do not sin. So, he's going to teach them how to grow spiritually, how to walk in the spirit so that they do not sin.
+This is why 1 John chapter 2 verse 1 is going to say, "Little children, I write these things to you that you sin not. If any man sins, he has an advocate with the Father, Jesus Christ righteous. " So, you on one hand is writing to them with the goal that they do not sin. So, he's going to teach them how to grow spiritually, how to walk in the spirit so that they do not sin.
 
 But, he does mention that if they do sin, that they have an advocate with the Father, Jesus Christ righteous. So, he's showing the preserving work of Christ towards those who are saved. Now, in 1 John 3 and verse 9 says, "Whoever has been born of God does not sin. " So, the idea here is because of that nature that cannot sin, the person in practice and in work does not sin, which means does not live unrepentantly in sin.
 

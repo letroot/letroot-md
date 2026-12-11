@@ -32,7 +32,7 @@ And this part is malleable, can be morphed, can be changed. There are many descr
 
 Definitely showing growth there by the choice of word stature. But in Ephesians 4:20, he uses another description again. Ephesians 4:20-24, he said we need to put off and put on which looks like that word adorn that Peter was using. But the part of us that has this putting off and putting on where this putting off and putting on is happening is what he calls the spirit of the mind. He uses another description for the inner man which is spirit of the mind.
 
-I could reference Romans 13 and:14. Paul says we should put on the Lord Jesus Christ and make no provision for the flesh to fulfill its lust. And where are we to put on the Lord Jesus Christ? Where are we to put on Christ? Because there's one sense of scripture that says we have already put on Christ talking about our spirit. So Romans 13:14 is talking about in our mind particularly in the spirit of our mind or the soul of our mind or the hidden man or hammer man.
+I could reference Romans 13:14. Paul says we should put on the Lord Jesus Christ and make no provision for the flesh to fulfill its lust. And where are we to put on the Lord Jesus Christ? Where are we to put on Christ? Because there's one sense of scripture that says we have already put on Christ talking about our spirit. So Romans 13:14 is talking about in our mind particularly in the spirit of our mind or the soul of our mind or the hidden man or hammer man.
 
 ## The Heart as a Deposit: The Tree and Its Fruit
 
@@ -62,7 +62,7 @@ It could be about health. So you could say, "The healing power of God always wor
 
 Or another way I could actually say it is speaking is how we deposit on our heart. Because this act of depositing no making ourselves who we are from which we are going to draw out our actions you know whether we are partaking of life or we partaking of death what this act of depositing or sowing or strengthening the inner man which Ephesians 3:17 says by faith Christ will dwell in your heart by faith it's your speaking you are speaking God's word.
 
-We looked at several texts like Joshua 1:8 book of law will not depart from your mouth shall meditate therein day and night then you shall observe to do all that is written therein when it doesn't depart from your mouth. That's when you are able to do. It's the same thing Deuteronomy 13:14 says also Deuteronomy 6:49. So when you're speaking God's word, you are strengthened to do it.
+We looked at several texts like Joshua 1:8 book of law will not depart from your mouth shall meditate therein day and night then you shall observe to do all that is written therein when it doesn't depart from your mouth. That's when you are able to do. It's the same thing Deuteronomy 30:14 says also Deuteronomy 6:4-9. So when you're speaking God's word, you are strengthened to do it.
 
 People like to talk about the knowing and the doing gap like bridging the knowing and doing gap. I mean is a matter of secular discussion as well. In the faith of Christ that which bridges the knowing and the doing gap is faith stand. That stand of faith eliminates every liturgy, every indifference, every coldness, every prevailing worldview, mindset that stands in the way of doing what you have known.
 
@@ -78,7 +78,7 @@ There's Colossians 2:6 that says we walk just the same way we got saved. The onl
 
 And the temple being the dwelling place of God where we are supposed to interact with him in prayer and fellowship and worship is to show us that this act of presenting oursel is part of what happens in prayer. So I said prayer is the primary habitat of faith stand. That means where we make consistent this life of faith for the sake of our walk our experiences and our action is in the place of prayer. Prayer is the primary habitat of faith stand.
 
-When we saw this, we looked at what the Lord Jesus said like Luke 11 and Luke 18 about the persistence of faith in the place of prayer. So in the two instances was teaching prayer in Luke 11 they asked them to pray. But when he did, he gave a parable about being persistent about opportunity, consistency. And he now says, "So I say to you, ask and you receive. Seek and you find. Knock." Stay persistent in faith when you pray and result show forth. Whether it's prayer for God's kingdom, your needs, or prayer pertaining to your character, such as walking in love or forgiveness, or walking in righteousness. And that's the same through the scripture as 2 Corinthians 1:4. By faith you stand.
+When we saw this, we looked at what the Lord Jesus said like Luke 11 and Luke 18 about the persistence of faith in the place of prayer. So in the two instances was teaching prayer in Luke 11 they asked them to pray. But when he did, he gave a parable about being persistent about opportunity, consistency. And he now says, "So I say to you, ask and you receive. Seek and you find. Knock." Stay persistent in faith when you pray and result show forth. Whether it's prayer for God's kingdom, your needs, or prayer pertaining to your character, such as walking in love or forgiveness, or walking in righteousness. And that's the same through the scripture as 2 Corinthians 1:24. By faith you stand.
 
 ## Developing the Inner Man Through Persistence and Praying in the Spirit
 

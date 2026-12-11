@@ -22,7 +22,7 @@ But to know what we are growing in, we need to understand the reality of the new
 
 ## The Purpose of Church Leadership (Ephesians 4)
 
-Now a text we have used to show the importance of the emphasis of the new creation or the newness of life is Ephesians 4. You recall that Ephesians 4 from 111 is Paul talking about the work that the Lord gave the leaders of the church to do. So he told us that he gave the leaders of the church to perfect the saints. Right?
+Now a text we have used to show the importance of the emphasis of the new creation or the newness of life is Ephesians 4. You recall that Ephesians 4 from verse 11 is Paul talking about the work that the Lord gave the leaders of the church to do. So he told us that he gave the leaders of the church to perfect the saints. Right?
 
 Ephesians 4:11: He gave the apostles, prophet, evangelists, pastors and teachers for the perfecting of the saints, for the work of the ministry, for the edifying of the body of Christ. So that means they are meant to perfect the saints onto the work of ministry and onto the edifying of the body of Christ. What you notice is that word perfecting means they are to bring the saints to a particular end.
 
@@ -40,7 +40,7 @@ So it doesn't matter where people are coming from. When we come to church, the w
 
 So I understand that there's this misunderstanding of the word where it is wrongly assumed to mean the unity of different groups or different denominations or different bodies within the church within the body of Christ. Now there's a word to describe that because indeed the Bible is ecumenical. The Bible expects us to work for our unity as a as the church.
 
-But that one is seen that that understanding is seen in Ephesians 4:13 where he says we should endeavor to keep the unity of the spirit. Now this is an assumed unity that we already have. We all have the same spirit. We have one Lord, one faith, one baptism. There is no difference between us, male, female etc.
+But that one is seen that that understanding is seen in Ephesians 4:3 where he says we should endeavor to keep the unity of the spirit. Now this is an assumed unity that we already have. We all have the same spirit. We have one Lord, one faith, one baptism. There is no difference between us, male, female etc.
 
 So with that understanding in mind that hey we share this equality of the spirit no matter where we're from no matter even the nuances we have in our practices and in our secondary beliefs. Now in our primary beliefs of course you are not even in the faith if that's not there right so no matter the nuances differences etc we have in our secondary beliefs like Romans 14 would say and then I'll say in our tertiary practices we are still found bound in this primary truth you know this primary things that hold us together and that's why it means that we keep the unity of the spirit amongst ourselves.
 

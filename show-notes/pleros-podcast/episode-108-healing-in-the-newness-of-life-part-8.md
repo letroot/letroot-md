@@ -24,7 +24,7 @@ So we need to know what is available to our bodies as well as to us relative to 
 
 That's why we have been looking at healing in the in the newness of life. So we said immortality is part of that life. All right. Is part of this life but it's not available to us today because it's going to be affected at the end by the Lord Jesus.
 
-When God's plan of redemption has been consumated okay so that's when God's plan of redemption has been consumated then immortality of our bodies and incorruption of matter would be affected. Now with that in mind, I want us to have an idea of what then is available to our body by looking at how immortality will be affected at the end. We saw that from Philippians chapter 3 and verse 2021. We are told that immortality will be affected by the working that the Lord will do to subdue our lowly bodies to be conformed to his glorious body.
+When God's plan of redemption has been consumated okay so that's when God's plan of redemption has been consumated then immortality of our bodies and incorruption of matter would be affected. Now with that in mind, I want us to have an idea of what then is available to our body by looking at how immortality will be affected at the end. We saw that from Philippians chapter 3 and verse 20 and 21. We are told that immortality will be affected by the working that the Lord will do to subdue our lowly bodies to be conformed to his glorious body.
 
 All right. So what is the working is going to do? Romans 8 and verse 11 tells us that it is by the same spirit by which he was raised from the dead that we also are going to have our mortal bodies quickened. That means we're going to receive immortal life.
 

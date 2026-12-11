@@ -10,11 +10,11 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome Back and Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our teaching on authority as status over darkness. Authority status over darkness. We have established that there's the reality of darkness and we did so by contrasting it with the newness of life.
 
-Because when Paul spoke about the newness of life, Romans 6 and4 which we have been studying for quite a while, we saw that he did that on the heels of his discussion on the oldness of death where he was talking about the reign of sin and death. And then we saw that we could compare death with darkness. So that's essentially what we noticed from that. So if you go to Romans 5:12, it says to Romans sin entered the world and death by sin and thus death spread upon all men because all had sinned. So we see this reign of death said unto the law sin was in the world was not imputed where there was no law.
+Because when Paul spoke about the newness of life, Romans 6:4 which we have been studying for quite a while, we saw that he did that on the heels of his discussion on the oldness of death where he was talking about the reign of sin and death. And then we saw that we could compare death with darkness. So that's essentially what we noticed from that. So if you go to Romans 5:12, it says to Romans sin entered the world and death by sin and thus death spread upon all men because all had sinned. So we see this reign of death said unto the law sin was in the world was not imputed where there was no law.
 
 It says nevertheless death reign from Adam to Moses over those who had not sinned after the similitude of Adam's transgression. So we are seeing death and one of the things you'll notice is that death and darkness are used as synonyms essentially describing the same thing which is a contradiction from the original state which is the self-existent state. You'll see that synonymous use of death and darkness in Matthew 4:16 and Luke 1 and verse 79. So he says those who dwell in the regions of darkness he referenced them as dwelling in the shadow of death. So he's showing that what is operational in what is calling darkness is death.
 
@@ -22,7 +22,7 @@ That's was operational there. Now I haven't said that much. We took our time to 
 
 And that's right from the beginning. Man's rejection of God's truth, God's purpose, God's nature is darkness itself. So to believe contrary to that which is true is to darken one's heart. We saw that Romans 1:21 also you could see it in Ephesians chapter 4, I believe verse 18. So darkness, the reign of darkness is for seen in beliefs. Then and this is so important.
 
-## We'll see why later
+## Darkness Primarily in Beliefs
 
 We'll see why later. Because even when we talk about the activities of the personalities and entities in darkness, the devil and the squad, people are quick to talk about their on maybe natural things, their effects in terms of supernatural works of darkness than they are to talk about beliefs. But the very core description of the devil and what he does has to do with beliefs is called a deceiver. All right? is called an accuser.
 
@@ -32,11 +32,11 @@ So it's very important that we have that right view and picture of what darkness
 
 The second effect of darkness we say is that spiritual nature to have the flesh. The third effect of darkness will be seen in our conduct. and by conduct or the works of darkness here as we saw in Ephesians 5 and verse 11 it says have no fellowship with the unfruitful works of darkness or Romans 13 and verse 12 says to cast off the works of darkness when we talk about the works of darkness we could speak about it as character works of darkness and the supernatural works of darkness so we should separate those two things and that's another effect of darkness in our world so darkness can be seen in character so when I'm talking about authority as the status that we have over darkness is going to involve authority when it comes to a character. There are many people that simply resign themselves to whatever condition they find themselves under. You know, maybe they find themselves bound to an habit, an addiction, a contradiction in their character that they are very displeased about, yet they, you know, they are entrapped and ens snared in it. they just seem to resign rather than find out what they're supposed to do about these terrible works of darkness, you know, that has beset our world.
 
-## So, we find that character is one of the domains where the...
+## Character as a Domain of Darkness
 
 So, we find that character is one of the domains where the works of darkness take effect or where darkness reigns, where darkness takes it effect. So, in beliefs, in our nature, spiritually, conduct, character, right? Character works of darkness, then supernatural works of darkness. We've made a case about that. We've seen when we talk about supernatural works of darkness that we have to then recognize that they are entities, personalities that are involved in darkness and that's those who take their reign, their rulership, their leadership in darkness. Particularly here we're speaking about the devil and his court. Let me quickly refresh our memory on that a bit.
 
-## In Hebrews and in chapter 2 we find that you know Paul...
+## Hebrews 2 and Personalities Managing Darkness
 
 In Hebrews and in chapter 2 we find that you know Paul talks about this in Hebrews 2 and verse sorry the writer of Hebrews talks about this Hebrews 2 and verse14 it says in as much as the children have partaken of flesh and blood him he himself likewise shared in the same that through death he might destroy him that had the power of death that is the devil. So because man has brought in death into the world and darkness and man is primarily a victim under death and darkness. We find these entities, these angels who are said to have sinned, the angels who sinned, who are now standing in contradiction to God. They are standing aside God's truth, purpose and nature. That they take the rulership, the leadership, the control in darkness.
 
@@ -44,11 +44,9 @@ So they are staring, they are managing, they are directing activities in darknes
 
 orchestrations that look so improbable like what are the odds this person this that and it turned out for evil for the person in this case it was just quote and unquote at the right place at the right time but in the wrong way that is that is at the wrong place at the wrong time it just exactly as though his steps were ordered for such unfortunately and there are cases like that and we could also have examples of that for good so there's a spiritual int there is spiritual intelligence behind darkness And we are saying is man by spiritual entities, spiritual personalities, forces individuals that are working behind the scenes in this way. Even when we see character works of darkness, you know, the influence that powers it is also still manned by these people. Now there's that influence on its own accord because seeing death and darkness has entered into the world. But then there is the intelligence in the distribution management propulsion of it as well that is spiritual influencing what goes on in the world. So we have seen this text it talks about you destroy him who had the dominion strength or authority of death that is the devil.
 
-## I think the word power here should be like caus if I'm...
-
 I think the word power here should be like caus if I'm correct and you know the interesting thing about that word crats if I'm right is from where we have the word democracy or you know all these forms of rulership rulership by the people the strength of the people so he's showing like a mode of rulership that that the devil has the kind of reign the kind of dominion the kind of strength that he has is that of death so he destroys he destroys him that had the power of death the authority of death that is the devil. So we see that they are such individuals. We've seen that already. Hebrews Ephesians chapter 6 and verse 12 as well you know you not wrestle against flesh and blood but against principalities powers the rulers of the darkness of this age and spiritual wickedness in heavenly places.
 
-## So when we speak about these personalities their role is majorly behind...
+## Powers Behind the Scenes and Their Defeat
 
 So when we speak about these personalities their role is majorly behind the scenes but there are also times that they are on the scene in the sense that they can be there can be direct influence. So if they are simply controlling the influence that makes people act contrary to God's truth, to God's purpose, to God's nature, yeah, they are behind the scenes. But sometimes they are directly affecting people. One of such instances will be where they can be found affecting people in sickness and disease. You know, there are times we can speak of them affecting in sickness and disease in a very general sense.
 
@@ -76,9 +74,9 @@ Okay. And that's so important for us to note. The defeat of darkness is that the
 
 So the we have seen the effects of darkness in all these ways. And this is how we were in bondage under darkness. We're in bondage under darkness in our beliefs, in our nature, in our conduct, character as well as supernatural conduct depending on how far you went. And then also in nature, we're talking about mortality, corruption. And don't forget, particularly when we talk about supernatural works of darkness, even though it affects everything, including character works of darkness, we must especially mention the spiritual beings, spiritual persons, personalities, entities that are behind the scene.
 
-## Let's look at Hebrews Ephesians chapter 2 and verse one again...
+## Ephesians 2:1 and Darkness in Conduct
 
-Let's look at Hebrews Ephesians chapter 2 and verse one again as well where he talks about this. and we'll make a quick point on what the freedom we have today is and what needs to then be addressed. So in Ephesians 20 vers1 it says you have you he made alive who were dead in trespasses and sins in which you once walked according to the course of this world according to the prince of the power of the earth. So you were dead in trespass and sins is spiritual nature. But then you once work that's conduct and here is keen on you can argue character we can also say supernatural.
+Let's look at Hebrews Ephesians chapter 2 and verse one again as well where he talks about this. and we'll make a quick point on what the freedom we have today is and what needs to then be addressed. So in Ephesians 2 verse 1 it says you have you he made alive who were dead in trespasses and sins in which you once walked according to the course of this world according to the prince of the power of the earth. So you were dead in trespass and sins is spiritual nature. But then you once work that's conduct and here is keen on you can argue character we can also say supernatural.
 
 I'm going to make a point about the supernatural more later when we look at the sorcery and how sorcery is part of the works of darkness. So how sorcery is included as part of the works of the flesh the works of that nature of darkness. But he said he once walked according to the course of this world, according to the prince of the power of the year, the ruler of the heavenly world, the power of the year. And but he's talking about the heavenly world in darkness, the spirit that now works in the sons of disobedience. Amongst whom we once had our conversation amongst whom we all once conducted oursel in the lust of the flesh, fulfilling desires of flesh and of the mind and were by nature children of wroth just as other.
 
@@ -88,12 +86,10 @@ So their hearts are still dark. Even though their conviction as touching the mos
 
 Righteousness need to walk in the light in our conduct. We have freedom thirdly in terms of the right of the enemy to do anything to us. And this is important. We have freedom in terms of the right of the enemy to do anything to us. That doesn't stop him from still choosing to act but he doesn't have the right to. And that's the more reason why we must then understand not just our freedom but our authority. If all you know is that you are free and you are free in the sense that now you have righteous belief, you now have a righteous nature and you have the devil has no right over you, then there's a big problem because the fact that he doesn't have a right doesn't change the fact that he does have the power and that you're meant to exercise that authority you have over his power which we're going to see Luke 10:19 amongst other text.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God, God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

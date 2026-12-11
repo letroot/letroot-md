@@ -73,7 +73,7 @@ Now, how is preservation effected? We have seen by the command of faith. The Lor
 
 But also we see the role of prayer in preservation and deliverance, even by the Lord himself. You remember Matthew chapter 26, he says, "Could I not pray the Father?" And this was not an instance of saying, "I need to give a command." He's saying by my prayer, I could already have demanded this to have happened. "Do you not think that I cannot now pray to my Father and he would provide me more than 12 legions of angels?"
 
-Matthew 27, clearly they fasted and prayed when Paul now told them that their life has been granted and preserved by God. The lives of fellow travelers were granted to him. They were preserved by God.
+Acts 27, clearly they fasted and prayed when Paul now told them that their life has been granted and preserved by God. The lives of fellow travelers were granted to him. They were preserved by God.
 
 ## Prayer Plays the Key Role
 

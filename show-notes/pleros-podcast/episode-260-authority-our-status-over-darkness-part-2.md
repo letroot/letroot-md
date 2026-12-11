@@ -10,19 +10,15 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome Back and Study Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, our status over darkness.
 
-## So, we just began this study from the last episode
-
 So, we just began this study from the last episode. And it's such an important one. You know, we've seen that when we enter into the new life in Christ and when we enter into God's purpose, there is the need for us to understand our status. Many times the things that get to us are our character, our nature, the different realities that we externally enjoy like healing, preservation, favor, the supernatural abilities that we have. Favor looks so, you know, light, flaky, doesn't look like something to pay so much attention to. Yet, it's so important. It determines our disposition, our attitude towards many of life issues.
-
-## So when we saw fellowship, our status before God, right
 
 So when we saw fellowship, our status before God, right? We saw how that affects how we fellowship with God, the confidence with which we walk in fellowship with God, where we have fellowship with God, how that leads to other supernatural experiences as well. But here we're looking at authority, our status over darkness. And even if we know the supernatural abilities we have in Christ and we don't understand the authority we have, we might be weak in certain situations to, you know, be resolute to exercise that authority we have over contradictions in this world. And that's why we need to see this.
 
-## One thing we established from the last episode is that the work...
+## Delivered from the Authority of Darkness
 
 One thing we established from the last episode is that the work of redemption that Christ has done to bring us into the new life, to bring us into God's kingdom, to bring us into God's purpose, that work of redemption he did is a salvation, a deliverance out of the authority and the realm of darkness. Right? He saved us brothers out of the realm of darkness or out of death. So in Romans 6 when Paul was talking about the newness of life he was using it with respect to the oldness of death in Romans 6 and in verse three he says do you know as many of us as were baptized into Christ were baptized into his death that's this experience he had under the authority of sin the suffering of the second death we can say so was baptized into his death therefore we were buried with him through baptism into death that just as Christ was raised from the dead by the glory of the father even so we should walk in the newness of life. So he goes on to experience the reign of death and the sufferings of the consequences of the of death for us.
 
@@ -36,7 +32,7 @@ He will deliver us. He is delivering us. Rather he says he has delivered us. He 
 
 We are no longer under the lordship or the dominion of sin, death and darkness. So that's the idea when you say I've come into the newness of life. You have left the reign of sin and death. All right. We could trace back this reign of sin, death, and darkness to Romans chapter 5. So Romans chapter 5 when he says we're in the newness of life is because in Romans 5 and 12, he had mentioned that death had his reign over the whole world and over all persons.
 
-## Romans 5:12 Therefore, just as through one man sin entered into the...
+## Death's Reign from Adam
 
 Romans 5:12 Therefore, just as through one man sin entered into the world, and death through sin, and thus spread to all men upon which all sinned. So sin entered the world, death via sin. It says death spread to all men because all sinned or there's an argument to say upon which all sinned, which also makes sense. Now in verse 13 he goes on to say for until the law sin was in the world but sin was not imputed where there was no law. Until the law sin was in the world but sin was not imputed where there was no law.
 
@@ -44,15 +40,13 @@ Nevertheless death reigned from Adam to Moses. So all the way we see death reign
 
 So he delivered us from that reign of death and brought us into the newness of life. When you are in the newness of life, not only has your relationship with God changed, your relationship with darkness has changed. You were once under the dominion of darkness. You are no longer under the dominion of darkness. You are no longer under the dominion of sin or death.
 
-## In Romans 6:14, it says, "For sin shall not have dominion over...
-
 In Romans 6:14, it says, "For sin shall not have dominion over you, for you're not under the law or under grace." And don't forget, the reign of sin is via death. So death will not have dominion over you. You could also say, "Darkness will not have dominion over you." So something has changed. We are delivered. Our relationship with darkness has changed.
 
 So the first thing about our status with darkness is we were once under the bondage of darkness. The second thing about status with darkness is we have freedom from darkness. But the third thing and the most important one as we are going to see is we have authority over darkness. And that is important again. We were once under the bondage of sin and then death reigned from Adam to Moses.
 
 Death reigned over every man all the way through man. Sin entered into the world dead by sin. Darkness was spread across the board. All right. So much so that the reality of darkness is spoken of right from the early stages of scripture.
 
-## Genesis 1 and verse two, the earth was without form and void
+## Genesis 1:2 and the Reign of Darkness
 
 Genesis 1 and verse two, the earth was without form and void. Chaotic darkness was upon the face of the deep showing us that in God's created world something was going to go wrong which eventually happened when man sinned. Something was going to go wrong. And when it does, God already planned redemption. Let there be light from that darkness.
 
@@ -74,13 +68,13 @@ The light shines in darkness. And the darkness comprehends it not. The darkness 
 
 So the life we have by nature is to dispel Is to dispel darkness. All right? So very clearly we see the work of the Lord Jesus to deal with this state of death that humanity is found under okay to set us free from the bondage of sin, death and darkness. So the first thing we need to know when it comes to our status relative to darkness is we have been set free from the old bondage we had to darkness. We have been set completely free. We have been set completely free. That's what Christ came to do.
 
-## In John 8 and verse 12, it says, "I am the light...
+## Jesus the Light of the World
 
 In John 8 and verse 12, it says, "I am the light of the world. He that follows me." So that will be faith. And of course, disciplehip that should follow from faith shall not walk in darkness. So faith will be the person's nature is changed from darkness to light. And as the person follows me, they walking in my word, they would not walk in darkness, but shall have the light of life.
 
 He that follows me shall not walk in darkness but shall have the light of life. That's what Christ came to do. In the last episode, we also mentioned 1 John chapter 1. But before we do that, let's see Ephesians chapter 5 talks about light and darkness from the standpoint of character.
 
-## Ephesians 1, Ephesians 5 and verse Ephesians 5 and verse 8
+## Children of Light in Ephesians 5:8
 
 Ephesians 1, Ephesians 5 and verse Ephesians 5 and verse 8. You were once darkness but now you are light in the Lord. So our state as being under sin or being dead under sin is described as darkness. You were once light darkness sorry but now you are light in the Lord. Walk as children of light.
 
@@ -98,12 +92,10 @@ So again describes this life this nature of God as light and in him is no darkne
 
 So he has brought us out of darkness into light by fully paying the demands of death and darkness and legitimately bringing us into God's life and light. We have freedom from darkness. But that's not all we have. We're going to see as we proceed. We have authority over darkness.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

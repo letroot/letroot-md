@@ -44,7 +44,7 @@ Now, with these three realities solid, we switched our focus from looking at the
 
 ## Walking in the Newness of Life
 
-Even though we can also see by studying the entirety of what Paul taught that there was a concern for the external realities in his teaching as well. You remember we saw 2 Timothy 2 and verse 1 showing us that this life that Paul speaks of includes immortality and incorruption. 1 Corinthians 15 well showing us that all things Christ has won for us even though some are not going to be affected until his coming.
+Even though we can also see by studying the entirety of what Paul taught that there was a concern for the external realities in his teaching as well. You remember we saw 2 Timothy 1 and verse 10 showing us that this life that Paul speaks of includes immortality and incorruption. 1 Corinthians 15 well showing us that all things Christ has won for us even though some are not going to be affected until his coming.
 
 But the focus in Romans chapter 6 was on the internal realities of the new life. I want us to see Romans 6 and I'm going to read from verse 1 downwards again. And I would show us how this leads to what we are looking at now, our love nature in Christ.
 

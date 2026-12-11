@@ -32,7 +32,7 @@ Having seen all those details, we arrived at certain conclusions. One of which i
 
 So he's the source and origin of the Spirit. You can therefore call him the giver of the Spirit in that sense of attribution. So but it is expressed that by virtue of the work of redemption accomplished it is the Lord Jesus who directly gives the Spirit at the instance of his accomplishment of that work and there are so many text we could see in that regard John 7 where he says that the Spirit will flow out of him because the Spirit is given when he's glorified. John 4, where he says that if you know who speaks you would have if you know the gift of god and he who says to you give me to drink you would have asked of him and he would have given you living water.
 
-So John 4:10, as well as John 14:13 and 14, there clearly there is no doubt he's the giver of the Spirit. We could also in some from some text say the Father is the giver from Titus 3:6 Titus 3:5 and 6 describes God giving the Spirit through Jesus Christ. John 14:1617 as well as John 14:26 describes the Father giving the Spirit on account of the Lord Jesus. So God gives the Spirit.
+So John 4:10, as well as John 14:13 and 14, there clearly there is no doubt he's the giver of the Spirit. We could also in some from some text say the Father is the giver from Titus 3:6 Titus 3:5 and 6 describes God giving the Spirit through Jesus Christ. John 14:16-17 as well as John 14:26 describes the Father giving the Spirit on account of the Lord Jesus. So God gives the Spirit.
 
 He pours out the Spirit.
 
@@ -132,7 +132,7 @@ Whilst Peter was still speaking these words the Holy Spirit fell upon those who 
 
 And I remember the words of the word of the Lord how he said John indeed baptized with water but you shall be baptized with the Holy Spirit. If therefore God gave them the same gift as he gave us when we believed on the Lord Jesus Christ who was that could withstand God. So for those people who have believed on Jesus there is a gift that God gives. Now when they believe on Jesus they already have the Spirit.
 
-That one is clear like Acts 8 independent of receiving that gift. But there is a gift that God then gives when one has been regenerated. This external empowering reception of the Spirit. So the apostles themselves believed on Jesus which we can see happened John 20, Luke 24 you know even Mark 16 and Matthew 20 when they initially doubted them they believed.
+That one is clear like Acts 8 independent of receiving that gift. But there is a gift that God then gives when one has been regenerated. This external empowering reception of the Spirit. So the apostles themselves believed on Jesus which we can see happened John 20, Luke 24 you know even Mark 16 and Matthew 28 when they initially doubted them they believed.
 
 Then God gave them a gift of the empowering reception of the Spirit. The same thing happened here. It means these people believed on Jesus. He said he gave us when we first believed they believed on Jesus and then they had this external reception of the Spirit also happened to them.
 

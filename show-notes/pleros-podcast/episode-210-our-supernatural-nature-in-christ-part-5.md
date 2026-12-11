@@ -62,7 +62,7 @@ We can do these things. So, that said, we already began to see the works that th
 
 And you may recall, what happens when he goes to the Father is that he gives us the Spirit. John 14:16–17, John 14:26, and John 15:26 as well. And particularly, John 16:7 downwards, where he said that, it is to your advantage I go away. If I do not go, I will not send the comforter or the helper to you.
 
-So, he said, you will be able to do this because when I go to the Father, I will send the comforter or the helper to you. We'll be able to do these things because we have the Spirit. John 16, 17, nevertheless, I tell you the truth is to your advantage that I go away. For if I do not go away, the helper will not come to you.
+So, he said, you will be able to do this because when I go to the Father, I will send the comforter or the helper to you. We'll be able to do these things because we have the Spirit. John 16:7, nevertheless, I tell you the truth is to your advantage that I go away. For if I do not go away, the helper will not come to you.
 
 But if I depart, I will send him to you. Now, we must realize he's talking to the twelve who had healed the sick. They had done several miraculous works of all kinds, you know, whilst the Lord was around. And he's telling them, it is to your advantage that I go.
 

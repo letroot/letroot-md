@@ -27,7 +27,7 @@ There's a point where we call the spirit of man the inward man, and then there's
 
 We studied on faith stand. When we are growing, strengthening ourselves, adorning ourselves, depositing on our hearts by faith, then we are going to be able to fulfill God's purpose for our lives. Fulfilling God's purpose is dependent on our growth. In fact, the very example of our Lord Jesus, God become man, who came to redeem us, but also showed us the example of the life we are supposed to live, reflects the same thing.
 
-Already being God that came man, he [snorts] bears the fullness of divinity in himself. But in the Colossians 1:9, yet we saw he had to grow because he's functioning as a man in this case, laying aside his divine privileges. By setting aside his divine privileges and functioning as a man in his incarnation earthly walk, then we can see he had to grow. Luke 2:40 and Luke 2:52, he had to grow.
+Already being God that came man, he [snorts] bears the fullness of divinity in himself. But in the Colossians 2:9, yet we saw he had to grow because he's functioning as a man in this case, laying aside his divine privileges. By setting aside his divine privileges and functioning as a man in his incarnation earthly walk, then we can see he had to grow. Luke 2:40 and Luke 2:52, he had to grow.
 
 And this growth again pertains to the mind because we are told that it was filled with wisdom, he increased in wisdom and stature, etc. So, growth becomes necessary to fulfill God's purpose. But we now to answer a very important question. What are we meant to grow in?
 
@@ -83,7 +83,7 @@ That's God's prerogative. On our sides, we have things we are to walk in, no dou
 
 We have a role to play in faith, in prayer, in our walk in the spirit, in things like on relative to things like that. But, there are things that are not just external to this life we have in Christ. In fact, Romans 6, talking about the newness of life, was referring to internal realities more than external ones. Now, thankfully, we have used that sermon as Paul presented it because he says, "When Christ was raised from dead by the glory of the Father, even so we should walk in newness of life.
 
-" We have extended it within biblical boundaries for things that are beyond the immediate context of what he was talking about, and we gave righteous explanations for that. That is, we took us to 2 Samuel chapter 1 to show us that that life includes immortality. Even 1 Corinthians 15 will make that clear. So, the life that Christ has won extends beyond just the immediate context of what Paul was talking about in Romans 6:4.
+" We have extended it within biblical boundaries for things that are beyond the immediate context of what he was talking about, and we gave righteous explanations for that. That is, we took us to 2 Timothy chapter 1 to show us that that life includes immortality. Even 1 Corinthians 15 will make that clear. So, the life that Christ has won extends beyond just the immediate context of what Paul was talking about in Romans 6:4.
 
 And so, we can say the newness of life includes healing, includes preservation, includes favor. But, in Romans 6:4, his concern here was primarily something internal based on what the roots were in him. So, he used the general terminology known as newness of life, but as you read further, you see he's zooming into something within them. I'm going to read Romans chapter 6 again.
 

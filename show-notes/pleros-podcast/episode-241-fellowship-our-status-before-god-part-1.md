@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome to Pleros podcast
+## Welcome and Recap
 
 Welcome to Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we are beginning a new study on the podcast and that is fellowship. Fellowship, our status before God. That's what we're calling it, fellowship, our status before God.
 
@@ -26,13 +26,13 @@ We could see that from Ephesians and chapter one that before the foundation of t
 
 I like to use an example whenever we're looking at good pleasure, will purpose and that's the example of like your favorite food, whatever it may be. You know, typically your favorite food is a matter of good pleasure. It's what you just like. It's very emotional is usually not logical that something is your favorite food. You just you just like it sort of like you just vibe with it. That's just what you like. So that's your good pleasure things that you just like.
 
-## So when we talk about God's purpose, it begins as what he...
+## God's Purpose as Good Pleasure
 
 So when we talk about God's purpose, it begins as what he just likes. And there's a reason why that's the case because this mode of explanation we're using is to make sense to the human mind is he just is self-existent. I am and being that we can only try to order it in our minds and the ordering can look like timeline but it's not really timeline. It's just this is what is good is his good pleasure. At the same time it is what his will is.
 
 At the same time it is what his purpose is. We can think towards God as men to see that oh there is God. But trying to understand the inner workings of him is a harder thing because trying to understand that all of time or what we experiencing now is something that exists to him in a singular is can be complex. So we would use the same tone of ordering that Paul used when he says things like oh he proposed it in himself as though there was first the good pleasure and the will in a sense of order but not in a sense of time because that would be throwing us off balance in our appreciation of who God is and I hope this is not complicated. So again when we use that analogy of your favorite food what you just like whatever your favorite food is there are days you crave that favorite food there are just days like you know you wake up and you're like you know what I want to just eat this thing it's not every day it's still your favorite food but there are days you crave it right so it moves from what you like your good pleasure and then it's now your will what you want what you're craving at the time but you could crave it and then for whatever reason maybe you're on a budget you're trying to save you're trying to be careful maybe there are other more important needs You might wave off that you know craving that you have but if you decide to go ahead it means your good pleasure what you like has become your will what you want and finally because you have decided to go ahead with it that craving it has now become your purpose your determination you are determined to have it to eat that food so this I want us to appreciate God's purpose but when did this happen this good pleasure will and purpose of God Ephesians 1 and verse 3 tells us. God has blessed us with all spiritual blessings in heavenly places in Christ.
 
-## Verse four says, just that just as he chose us in him...
+## Ephesians 1:4 and Sonship
 
 Verse four says, just that just as he chose us in him before the foundation of the world that we should be holy and without blame before him in love, having predestined us to adoption as sons by Jesus Christ unto himself according to the good pleasure of his will. So if you notice verse four, he said he chose us before the foundation of the world that we should be holy without blame before him in love, having predestined us to adoption as sons by Jesus Christ himself according to the good pleasure of his will. So if the act of choosing us which required him to predestin us back into adoption as sons happened before the foundation of the world. If he's choosing us, he's electing us and he's predestining us was something he had already decided before the foundation of the world. It means what he was choosing us to which is his good pleasure and his will was also before the foundation of the world.
 
@@ -50,7 +50,7 @@ So because sunship often speaks more to the here part of the equation, you are b
 
 God intended that we are first his children and then his hairs. I want you to see that in Romans chapter 8. So we are not his children by adoption in the modern sense where we are taken to be his children rather than actually being his children that are now made or taken to be his hairs at the same time. I hope this is clear that the adoption part like the taking someone to be something was more for the here part but it was ordinary the case that you're supposed to be the child first before the year.
 
-## Let's see Romans 8:15
+## Romans 8:15 and the Spirit of Adoption
 
 Let's see Romans 8:15. He said, "For you do not receive the spirit of bondage again to fear, but the spirit of adoption whereby we cry aba father." So we have received the spirit of sunship which they see whereby we cry aba father. And he goes on to explain in verse 16 the spirit bears witness with our spirits. They have the same evidence that they are given that we are the children of God. So we are of God or from God.
 
@@ -58,7 +58,7 @@ And that's the evidence we see about spirit given as a result of the regeneratio
 
 That is he wants us to be his child and he wants us to be his hair. All right. So glory to God. You have believed the gospel. You are now a child of God. But also, you are an air of God. And the here part is the responsibility part.
 
-## We'll come to that some other time
+## Our Status Before God
 
 We'll come to that some other time. But we've been focused a lot on the child part. When we are children of God, we have the life and the nature of God. We enter into the newness of life. And there are realities of that new life as a matter of nature, as a matter of character, as a matter of abilities, as a matter of status.
 
@@ -76,14 +76,10 @@ Is it near? How do we interact with him? Where is his home with respect to us? W
 
 Is he with us? What emotions do we have in that regard? These are the questions we have to get into as we look at our status before God as new creation. And we are calling that fellowship, our status before God. And we're going to unbox fellowship in his different regards. Fellowship as the shared nature we have, fellowship as the interaction we have with God and more. But for now, we are going to bring this episode to a close.
 
-## We'll see you on the next one
+## Closing Charge
 
 We'll see you on the next one. Thank you. God bless you.
 
-## Fulfill God's purpose and see you there
-
 Fulfill God's purpose and see you there.  We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

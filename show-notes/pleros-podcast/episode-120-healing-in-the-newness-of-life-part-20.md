@@ -90,7 +90,7 @@ That same word unbelief when he says he could do no mighty because of their unbe
 
 So when Jesus says because of your unbelief, we can have an understanding of what must have been at play from seeing how unbelief works generally both for conviction and for reckoning or consciousness. In Hebrews chapter 3 and verse 12, we see this word unbelief used. And I want you to pay attention. He says, "Beware, brethren, lest there be in any of you an evil heart of unbelief." So he's saying that one can have a mind that is evil and that is the mind of unbelief.
 
-You remember the Lord talking about depositing on your heart, right? In Mark 12, he says, "A good man out of the good treasures of his heart brings forth good thing. An evil man out of the evil treasures of his heart brings forth evil things." So it's the same idea we could probably see here. He said you don't want to have an evil out of unbelief.
+You remember the Lord talking about depositing on your heart, right? In Matthew 12, he says, "A good man out of the good treasures of his heart brings forth good thing. An evil man out of the evil treasures of his heart brings forth evil things." So it's the same idea we could probably see here. He said you don't want to have an evil out of unbelief.
 
 Your heart is already set in a state of unbelief in departing from the living God. Trust me, people can say, well, it's talking about believers departing from God. But really, I don't want to go into that because this is not the platform for that. This is likely talking about people who have heard the message and were still considering and primarily Jews because this is the book of Hebrews and were considering the know they were debating and he's saying you can go into a state of unbelief.
 
@@ -98,7 +98,7 @@ This is unbelief as rejection. But that unbelief, the fact that you can go into 
 
 I'll quickly read that. So we see that they could not enter in because of unbelief. This one was salvation. But we can also apply to our work where even though it's a different kind of faith at work there, people might not experience things or enter into things because of unbelief.
 
-But how did that unbelief happen? Hebrews 3 and:7. Therefore, as the Holy Spirit says today, if you will hear his voice, do not harden your heart. That was the word.
+But how did that unbelief happen? Hebrews 3:7. Therefore, as the Holy Spirit says today, if you will hear his voice, do not harden your heart. That was the word.
 
 Do not harden your heart as in the rebellion. in the day of trial in the wilderness when your fathers tested me and tried me and saw my works 40 years. Therefore I was angry with that generation and said they always go astray in their hearts and have not known my ways. So I swore in my wrath that they shall not enter my rest. Beware brethren lest there be in any of you an evil out of unbelief.
 

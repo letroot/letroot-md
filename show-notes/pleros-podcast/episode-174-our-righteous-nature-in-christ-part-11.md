@@ -74,7 +74,7 @@ How then did we have death at all? Well, that's Romans 5 talking about man's rej
 
 ## Galatians 3:21 — Righteousness is Life
 
-Another text that makes it very clear that righteousness is a matter of life, one that is even very, very clear is Galatians 3:21 which we have seen where Paul says, "Is the law against the promises of God? Certainly not. But if there had been a law that could have given life, righteousness would have been by the law." So, the law is describing life, is prescribing life, but is not giving life. It's prescribing we should do the things of life, but it's not giving life. Romans 4 would then say that the law was weak because of our nature in being any good to us, but by what has been done in Christ in giving us life, then the law is fulfilled in us. The things the law was prescribing are now the things that are our nature via the work of redemption. This is very important.
+Another text that makes it very clear that righteousness is a matter of life, one that is even very, very clear is Galatians 3:21 which we have seen where Paul says, "Is the law against the promises of God? Certainly not. But if there had been a law that could have given life, righteousness would have been by the law." So, the law is describing life, is prescribing life, but is not giving life. It's prescribing we should do the things of life, but it's not giving life. Romans 8 would then say that the law was weak because of our nature in being any good to us, but by what has been done in Christ in giving us life, then the law is fulfilled in us. The things the law was prescribing are now the things that are our nature via the work of redemption. This is very important.
 
 ## Life as Right: Baked into the Cosmos
 

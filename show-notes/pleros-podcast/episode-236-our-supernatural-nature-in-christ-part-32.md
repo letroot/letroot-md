@@ -10,19 +10,19 @@ type: solo
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on our supernatural nature in Christ. Our supernatural nature in Christ. We've established that the supernatural nature is one of the realities we have in the new life in Christ.
 
-## And we have seen how the Lord told us that we can...
+## The Works of Jesus and the Spirit
 
 And we have seen how the Lord told us that we can do the works he does and greater. Because of that we studied how we are supposed to do these works which he told us is by the spirit because when he goes to the father he will send the spirit [snorts] and if that's the case we needed to see if we are to do the works he does how did he function by the spirit to do these works. So we saw his interaction with the spirit starting with his conception, his baptism, his ministry and then his delegation to his disciples showing that power of the spirit or the or the authority of the spirit can be delegated and then we saw his teaching on the spirit particularly with regards to the supernatural. We saw that we can do supernatural ultrance revelation power and he's also going to send the spirit upon his resurrection which brings us into this new reality of the spirit where the spirit is not just with us but regeneratively in us and also brings us to a possibility of doing greater works by the spirit. So now I want us to think about it the internal work of the spirit prior to the resurrection of the lord Jesus was not regenerative.
 
 It was more like the spirit is with people more than it is to say the spirit is in them regeneratively. And in that light they could work good works even in character. It was expected that there will be works from their faith as James speaks about and other authors particularly Paul in Romans chapter 2 the things that are expected from people of faith even pre-redemptive faith or pre-resurrection faith if you want to say it. So pre the accomplishment of redemption, people who were of faith were expected to do good works in the light of their faith and the spirit of God being with them. The spirit of God hiding their hearts in their work, but we're not told of a regeneration. There was something said to be missing. All right.
 
-## Now, it's the same way something arguably is lacking in the empowering...
+## What Was Lacking Before Redemption
 
 Now, it's the same way something arguably is lacking in the empowering work of the spirit prior to redemption. All right. So something was lacking in the internal work of the spirit prior to the resurrection of Christ and that's regeneration. Same way something is lacking in the empowering work of the spirit prior to the resurrection of the lord Jesus. And we need to see what that is.
 
 I don't want simply want to say that is tongues. We need to see what it is why it is what uniqueness tongues has why it is specifically post-resurrection what that is all about. And to do that, I want to show us a couple of things. This idea that there are things reserved to the post-resurrection era is very common in New Testament theology. You see several texts of scripture. I'll start with the words of the Lord Jesus himself. It's a very common idea.
 
-## In Matthew 11 and 11, the Lord said, "Assuredly I say to...
+## Matthew 11:11 and the Greater Things
 
 In Matthew 11 and 11, the Lord said, "Assuredly I say to you, among those born of women, there has not reason one greater than John the Baptist, but he who is least in the kingdom of heaven is greater than E." And all right, so he's saying amongst those born of women, there has not reason one greater than John, but he that is least in the kingdom of heaven is greater than he. Do you see that? He that is least in the kingdom of heaven. So the person that partakes of what is going to happen postresurrection which is what it means here because there's a sense in which you say John is part of the kingdom. So he that is least in the kingdom of heaven is greater.
 
@@ -38,13 +38,13 @@ But that little difference matters. They could walk in the realities of the spir
 
 Did not receive the promise." And the promise here is not just in heaven and new earth. As you will see, God haven't provided something better for us. So there were things they were walking in that were of God because God provided right. So God having provided something better for us. You can say here regeneration.
 
-So the complete work of the spirit in us which is regeneration and you can also say the complete work of the spirit on us right which would approach carefully subsequently. So God haven't provided something better for us that they should not be made perfect apart from us. So until the resurrection was accomplished, they couldn't arrive at this state where they are perfect. Now if this is about the new heavens and new earth, then it will mean they are not yet perfect. But we will see that they are now spoken of as perfect in Hebrews 12 and:e 22.
+So the complete work of the spirit in us which is regeneration and you can also say the complete work of the spirit on us right which would approach carefully subsequently. So God haven't provided something better for us that they should not be made perfect apart from us. So until the resurrection was accomplished, they couldn't arrive at this state where they are perfect. Now if this is about the new heavens and new earth, then it will mean they are not yet perfect. But we will see that they are now spoken of as perfect in Hebrews 12:22.
 
 It says to the general assembly and church of the firstborn who are registered in heaven to God the judge of judge of all and to the spirit of just men. So those who have been justified by faith which is Hebrews 11 coming from Hebrews 10 where he said the just shall live by faith. And then he told us about the people who are justified by faith. So he said the spirit of just men made perfect. So redemption has now brought them into this place where they are regenerated.
 
 Right? They have what God intended completely fully or perfectly. So with the resurrection of the Lord Jesus Christ comes completion, perfection or fullness. Prior the same realities we have now we're available to them. So that's why the words used are words like better, greater because they were already operative things that are today but they have simply we have simply arrived at a point of perfection, completion and fullness.
 
-## We must not think the distance is that large but yet the...
+## The Distance Before and After the Resurrection
 
 We must not think the distance is that large but yet the distance is significant between us and them between the pre-resurrection era and then the post-resurrection era. So we shouldn't say oh they couldn't have done some things so now we are the only ones that can do it. That's really not true. They did a lot of very very outstanding things, right? Whether it's in terms of their walk in character or their walk in the supernatural, a lot of very daring and outstanding things.
 
@@ -56,13 +56,13 @@ you know being recorded as aligned with something that will be done to their ver
 
 They shall speak with new tongues Mark 16 with at least historical weight. You know they shall speak with new tongues. And seeing this new phenomenon going on which we had not seen in redemptive history which may have may have had similitudes amongst other people but not seen in redemptive history is something for us to know. There must be something about it that carries that same quality of completion, perfection and fullness for which God decides to give tongues to us. So why does he give tongs to us?
 
-Number one is the sovereign will but number two is if he's given it to us is within the hack of redemption the of redemptive history then it's something that aligns with the better greater that has to do with the completion perfection and fullness of what he wants to be available to us by the spirit when we then know that the role of tongues is god word as we see in Paul's conception of tongues 1 Corinthians chapter 14 is primarily god word even though he's also to serve a purpose that it ends up being manword in blessing other people or blessing us right but tongues itself is directed towards God 1 Corinthians 49:2 he speaks in a tongue now imagine tongues here was human languages and you were speaking to people but they don't understand it won't be towards God right it will be an absodity for Paul to say he who speaks in a tongue does not speak to men but to God if you if you ain't speaking to God if you are speaking a human language supernaturally and it's directed towards men but nobody understand it's still not towards God. But it is definitive of tongues. It is Paul's own conception of what tones is that it is towards God. Is God word all right? For he who speaks in a tongue does not speak to men but to God.
+Number one is the sovereign will but number two is if he's given it to us is within the hack of redemption the of redemptive history then it's something that aligns with the better greater that has to do with the completion perfection and fullness of what he wants to be available to us by the spirit when we then know that the role of tongues is god word as we see in Paul's conception of tongues 1 Corinthians chapter 14 is primarily god word even though he's also to serve a purpose that it ends up being manword in blessing other people or blessing us right but tongues itself is directed towards God 1 Corinthians 14:2 he speaks in a tongue now imagine tongues here was human languages and you were speaking to people but they don't understand it won't be towards God right it will be an absodity for Paul to say he who speaks in a tongue does not speak to men but to God if you if you ain't speaking to God if you are speaking a human language supernaturally and it's directed towards men but nobody understand it's still not towards God. But it is definitive of tongues. It is Paul's own conception of what tones is that it is towards God. Is God word all right? For he who speaks in a tongue does not speak to men but to God.
 
 For no one understands. How be it in the spirit he speaks mystery. So this is something that no one understands. It's not their language. It is directed towards God as well.
 
 Those are two separate things. You can say no one understands because no one in the place knows the human language is speaking. But also it is directed towards God. That's not prophecy. Prophecy is typically directed towards men right to edify men. Now we do understand that the instances where prophecy is like in praise like you know the psalms kind of singing singing in psalms is like that.
 
-## I think even when Mary spoke by the spirit he was directed...
+## Tongues Directed to God
 
 I think even when Mary spoke by the spirit he was directed towards God not towards men. Maybe even zakaria speaking starts that way though he spoke to the men subsequently but here we are seeing very clearly that tongues is directed towards God. That's the primary conception of tongues. Yeah. So even Zechariah speaking starts with blessed is the Lord God of Israel.
 
@@ -76,10 +76,10 @@ The idea of my spirit praying you know also should be should call our attention 
 
 This is so important for us to recognize. There are so many things we could say about tong but you know the limited time on this space. So I haven't settled this.
 
-## We'll probably just say a little more here
+## Looking Ahead
 
 We'll probably just say a little more here. Then we're going to add one more detail which is how then does if tones is about completion, fullness and perfection in what way is it about that? We need to know what tones itself does is to speak to God which is prayer. So in what way was prayer not completed, perfected or full that tongues makes it so. And we look at the dynamics of prayer to see in what way is it's like that the role of our knowledge and then how tones completes that or perfects that or makes it full and other and two other details. I believe that will help us to have an appreciation of why God in his sovereign will gives us tongues and why we should then appreciate its role in completion, perfection and fullness to function in all the benefits thereof today.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.

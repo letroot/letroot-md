@@ -48,7 +48,7 @@ So the spirit is going to subsume the mortality that we presently have today at 
 
 ## The Kingdom of God and Present Healing
 
-Well, in the last episode I took us to Matthew chapter 28. The same spirit that is going toffect immortality in our body is said to be affecting certain physical realities as well today. And we saw it in the ministry of the Lord Jesus. The same kingdom of God where we are going to witness incorruption is available to us to witness healing today as well. You could see it in Matthew chapter 28.
+Well, in the last episode I took us to Matthew chapter 12 and verse 28. The same spirit that is going toffect immortality in our body is said to be affecting certain physical realities as well today. And we saw it in the ministry of the Lord Jesus. The same kingdom of God where we are going to witness incorruption is available to us to witness healing today as well. You could see it in Matthew chapter 12 and verse 28.
 
 The Lord had actually healed someone who was blind and mute in Matthew 8. I mean Matthew 12:28 in verse 22 he said the party said they brought to him one was demonp possessed blind and mute and he healed him so that the blind and the mute man both spoke and saw. So something was affected in his physical body. And in verse 28, it goes on to say, "But if I cast out demons by the spirit of God, surely the kingdom of God has come upon you."
 
@@ -72,7 +72,7 @@ The news of him went throughout all the surrounding regions and he taught in the
 
 The spirit of the lord is upon me. It is this spirit that defines the new life we have. Right? Okay. So when we say we're in the newness of life, we are simply saying we have received the spirit. We are now to walk in newness of life. We are to walk in the spirit. And we see that with this spirit, the Lord did not just teach.
 
-The Lord healed and he cast out demons. In Luke 4 and you could read from 31 downwards, he cast out a demon from someone. In the later part of that material, we see in Luke 4 and:e 38, he arose from the synagogue, entered into Simon's house. But Simon's mother was sick with high fever, and he made request of him concerning her. He stood over, rebuked the fever, and he left her. Immediately she arose and served them.
+The Lord healed and he cast out demons. In Luke 4 and you could read from 31 downwards, he cast out a demon from someone. In the later part of that material, we see in Luke 4:38, he arose from the synagogue, entered into Simon's house. But Simon's mother was sick with high fever, and he made request of him concerning her. He stood over, rebuked the fever, and he left her. Immediately she arose and served them.
 
 Verse 40, many other people were sick came to him. The sun was setting. All those who had any were sick with various diseases, brought them to him, and he laid his hands on every one of them, and healed them, and demons came out of many. So we see the Lord healing the sick and casting out demons by the spirit. by the same spirit.
 

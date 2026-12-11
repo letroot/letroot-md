@@ -46,7 +46,7 @@ He says, "In this the children of God and children of devil are manifest. Whoeve
 
 You cannot live unrepentantly in sin when you have the righteous nature in you. Same way, if someone has no regard for walking in love whatsoever, that is unrepentant and does not walk in love, we have to ask very serious questions about the person's salvation. So, it's very much true that we have a love nature.
 
-The love of God abides in us, John 3:17. And that's a matter of the seed of God being in us for John 3:9 and a matter of eternal life being in us for John 3:15. The love of God abides in us, we also have to see that love is the fulfillment of the law, which we know that the law is about the righteousness of God.
+The love of God abides in us, 1 John 3:17. And that's a matter of the seed of God being in us for 1 John 3:9 and a matter of eternal life being in us for 1 John 3:15. The love of God abides in us, we also have to see that love is the fulfillment of the law, which we know that the law is about the righteousness of God.
 
 ## Righteousness and Love at the Center
 
@@ -100,7 +100,7 @@ Truth is first, is fundamental. Be a person of truth, but he speaks about it rel
 
 Let every man speak truth with his neighbor, for we are members one of another. Be angry and do not sin." So, he's saying you have the right to express displeasure, but not in a sinful manner. If someone gets into rage, that's kind of sinful anger.
 
-Now, anger itself is not called a sin in scripture because there's reason to express displeasure. The Lord Jesus was recorded as being displeased with hypocritical Pharisees in Matthew chapter 3 and verse 5. You can And that was something they must have seen visibly is displeasure.
+Now, anger itself is not called a sin in scripture because there's reason to express displeasure. The Lord Jesus was recorded as being displeased with hypocritical Pharisees in Mark chapter 3 and verse 5. You can And that was something they must have seen visibly is displeasure.
 
 But there's a way people are constantly in a state of anger, that's no longer just a matter of displeasure. I don't know where I'm going to because maybe some other episode we're going to look at anger properly. Anger should be pre-planned.
 

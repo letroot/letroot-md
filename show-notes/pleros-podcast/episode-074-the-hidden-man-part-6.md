@@ -25,7 +25,7 @@ The way we can wholesomely think of the inward man and outward man is to think o
 
 We must pay keen and close attention to our mind because it determines the extent to which what we can do will be done. What is possible in our spirit will be seen in our work or in our expression. But even in paying attention to our mind, there is a reality of the mind that is critically important to our work. And that is the hidden man.
 
-And it's an aspect of the mind. We can call it the mind man that is so important. Peter referenced that second Peter chapter 3 particularly verse 4. He had been talking to the wives and he told them to ensure that their conducts are righteous so that they can attract rather than repel their spouses particularly unbelieving ones towards the message.
+And it's an aspect of the mind. We can call it the mind man that is so important. Peter referenced that first Peter chapter 3 particularly verse 4. He had been talking to the wives and he told them to ensure that their conducts are righteous so that they can attract rather than repel their spouses particularly unbelieving ones towards the message.
 
 Right? And so he tells them that and he says so ensure that you are not only adoning yourself outwardly but you also adoning the hidden man of the heart. So there's a person or a man of the heart or of the mind that needs to be addressed. Now clearly we said that when he says don't just adorn your outward man he's saying don't just adorn your body that one is very obvious because he mentioned wearing of cloth he mentions wearing gold or placing of the hair or arranging of the hair.
 

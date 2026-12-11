@@ -37,13 +37,13 @@ We can deal with them by God's power. Another instance is Matthew 14. He was wal
 
 So we are seeing that the change is not necessarily a change in conviction is a change in their emotion is a change we can say in their reckoning or is a change in their consciousness and is calling us to stay in faith amidst changing circumstances. We should remain in faith and exercise his authority. We're going to get to how do we effect it. We are just repeating some things we have seen.
 
-We saw Matthew 21 the Lord speaking to the fig tree is another instance of exercising authority over the cosmos. Matthew 27, Paul being delivered as well as the other people in the boat, you know, from the storm that happened as they were journeying. Then we could mention other instances like the Lord saying he could have been delivered from his crucifixion by praying to the father and him sending angels. The devil telling the Lord that God has promised to preserve and deliver so he could jump down and he will not be hot.
+We saw Matthew 21 the Lord speaking to the fig tree is another instance of exercising authority over the cosmos. Acts 27, Paul being delivered as well as the other people in the boat, you know, from the storm that happened as they were journeying. Then we could mention other instances like the Lord saying he could have been delivered from his crucifixion by praying to the father and him sending angels. The devil telling the Lord that God has promised to preserve and deliver so he could jump down and he will not be hot.
 
 Telling him to prove a point or to walk in the flesh. And he did not deny that power. He responded against the temptation itself. He's not to tempt the Lord his God.
 
 He's not to live his life to prove a point. Is not to walk in the flesh. There are other instances we saw. We went back and saw Psalm 91.
 
-We saw Psalm 34 and:7, Psalm 35:5 and 6, the role of angels in preservation and deliverance. We mentioned Genesis 19, Lot being delivered also by the ministry of angels. Genesis 48:15, Jacob pointing to the role of angels in his preservation. The angel who has redeemed me from all evil.
+We saw Psalm 34:7, Psalm 35:5 and 6, the role of angels in preservation and deliverance. We mentioned Genesis 19, Lot being delivered also by the ministry of angels. Genesis 48:15, Jacob pointing to the role of angels in his preservation. The angel who has redeemed me from all evil.
 
 ## How We Walk in Preservation
 
@@ -57,7 +57,7 @@ And I think it's something we'll be able to see better as we look at preservatio
 
 We are supposed to see them work hand in hand. Now in this instance when there was the great tempest, the Lord when he was awoken by them was said to have rebuked he rebuked he rebuked the winds and the sea and there was a great calm. That's what he did. He rebuked the winds and the sea.
 
-So this is not an instance of him praying. There was no extended prayer of any kind. There was just one command of faith. He spoke is a classic example of Mark 11:23:24.
+So this is not an instance of him praying. There was no extended prayer of any kind. There was just one command of faith. He spoke is a classic example of Mark 11:23-24.
 
 Whosoever shall say to this mountain, "Be thou removed, be thou cast into the sea, shall not doubt things, but believes the things he say shall come to pass. He will have what he says. " And that was very simple. He was exercising the authority over the cosmos by faith.
 
@@ -85,7 +85,7 @@ You could also say faith is in the context of redemption. But maybe more accurat
 
 The tree of life is God's truth which we are supposed to partake of by speaking. Proverbs 18. So faith was meant to be exercised in the light of God's life. Not just at one instance to receive it but also to walk in it.
 
-You remember Proverbs 3 and:1 18 says wisdom is a tree of life to those who receive and happy are those who retain. We're supposed to receive that life and continue to walk in it as well. Faith is not for just anything. It has its context and it is the life of God because that life is available to us by redemption today.
+You remember Proverbs 3:18 says wisdom is a tree of life to those who receive and happy are those who retain. We're supposed to receive that life and continue to walk in it as well. Faith is not for just anything. It has its context and it is the life of God because that life is available to us by redemption today.
 
 We can say is in the context of redemption. Let us be guarded by that. So we won't believe for something that is of death or evil. That's walking in the flesh.
 

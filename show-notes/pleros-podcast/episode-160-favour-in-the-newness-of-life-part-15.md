@@ -23,7 +23,7 @@ You know, breaking of bread, giving. They were very gracious to one another. But
 
 This is favor with the people. All right? And it seems to be relative to their spiritual assignment as well, but maybe other things because they mentioned immediately after that the Lord added to the church daily those who were being saved. And this is something we don't just see with the Lord and church.
 
-We also see it with Israel which, would depict the reality of God's people or a people of God's purpose, you know, in the Old Testament text. You see in Exodus 11:3 Exodus 13:26 that what's it called? That favor they had favor in the sight of the Egyptians. The Lord granted them favor in the sight of the Egyptians.
+We also see it with Israel which, would depict the reality of God's people or a people of God's purpose, you know, in the Old Testament text. You see in Exodus 11:3 Exodus 12:36 that what's it called? That favor they had favor in the sight of the Egyptians. The Lord granted them favor in the sight of the Egyptians.
 
 So, favor works in these two ways. It works by the spirit and it works by the ministry of angels. So, by the spirit when we are growing and walking in the spirits, there's an attractiveness to our person. There's an attractiveness to our person.
 
@@ -35,7 +35,7 @@ So, it's something that is visible, evident, observable, you might say. All righ
 
 We see the working of the ministry of angels resulting in favor. I forgot to mention leading of the spirits. When we are growing spiritually, is also one of the workings of God's favor. You know, when we are led by spirit, we have initiative and received by the spirit.
 
-It helps us to It helps us to have certain results, favorable results, and successful outcomes that help our walk in God's purpose. Then, the ministry of angels, Exodus 23:20-23:43, are some of the texts that shows God's working with us. And that's what is replicated when the Lord tells us at the end that, "Lo, I am with you till the end of the age. " So, he's going before us and he's keeping us to bring us to what he has prepared for us.
+It helps us to It helps us to have certain results, favorable results, and successful outcomes that help our walk in God's purpose. Then, the ministry of angels, Exodus 23:20-23, are some of the texts that shows God's working with us. And that's what is replicated when the Lord tells us at the end that, "Lo, I am with you till the end of the age. " So, he's going before us and he's keeping us to bring us to what he has prepared for us.
 
 Now, that's I'm going to see favor in so many areas of our life. One example we saw at the very early part of this study on the podcast is relative to even relationships in Genesis 24. Abraham and that faith that, "You know, the angel of the Lord will go before you. You'll be fine.
 

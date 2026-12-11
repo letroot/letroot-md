@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Introduction to the Pleros Podcast
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, our status over darkness. Authority, our status over darkness. We have seen the reality of darkness, which we explained is the same as the reality of death.
 
@@ -20,11 +20,9 @@ mortality of the human body, corruption of the material world. Then the fourth e
 
 We're going to come back to that. We saw character works of darkness. We also saw supernatural works of darkness, you know, confirming if there are things like that and there are.
 
-## I think they're exaggerated and we're going to talk about that as...
-
 I think they're exaggerated and we're going to talk about that as part of the worldview or belief systems that people hold that can be that can be that can be very troubling. So a total denial also would not be correct. But disavow to genuinely question some of the claims that people make, you know, some of the submissions that people make. Yes, that has to be done. The errors that have been propagated that have put people in fear, in doubt, in uncertainty, that has to be examined.
 
-## So, but there are supernatural works of darkness
+## Works of Darkness and Deception
 
 So, but there are supernatural works of darkness. We saw examples of that. Now, character works of darkness, we may simply stick with works of the flesh, but supernatural works of darkness are part of the works of the flesh as well. And we saw that it's possible that people are involved in it in a non in a in a non-repentant way like a limer. Some are might be involved in it in a way that they can still repent like Simon Margos.
 
@@ -62,7 +60,7 @@ We are the ones that can give him permission to and this is first on a human lev
 
 That's not truth. That's just the spirit of error. So we can see the spirit of error in a total denial of darkness. The first John seems to be on the side of this a total denial of darkness kind of thing. The kind of antichrist beliefs that they were holding, you know, had to do with a complete rejection of evil, darkness in the world. Let me quickly get to that.
 
-## So, in 1 John 4 when it says, "Do not believe every...
+## Denial of Darkness and 1 John 4
 
 So, in 1 John 4 when it says, "Do not believe every spirit, but test the spirits whether they have God." For many false prophets have gone into the world. By this, we know the spirit of God. Every spirit that confesses that Jesus Christ has come in the flesh is of God. Every spirit that does not confess that Jesus Christ has come in the flesh is not of God. You could go all the way back and see where that whole argument lies.
 
@@ -84,12 +82,10 @@ It's because it's permitted. He can't simply do what he does. He has to be given
 
 He has to be given the right to. And that's why we must not only know our freedom from darkness and the devil, but have authority over the enemy. And we're going to come back to that. Why is it is that without redemption people often allow the works of darkness in one of these two ways we have already seen. And why with redemption it is not enough to simply say you are free but to learn to exercise your authority in this world. That's the only way we walking victory over death, darkness, evil in this age.
 
-## For now, once again, thank you
+## Closing Charge
 
 For now, once again, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

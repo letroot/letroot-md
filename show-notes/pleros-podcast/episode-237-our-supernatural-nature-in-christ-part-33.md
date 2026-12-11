@@ -10,13 +10,13 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Introduction to the Pleros Podcast
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on a supernatural nature in Christ. We've established that one of the realities of the new life we have in Christ is a supernatural nature. And we did that from several texts, but especially John chapter 14 where the Lord told us that the supernatural or miraculous works that he did, we would do and greater.
 
 And he was saying that in reference to individual believers. The works I do, he that believes on me shall do also. And greater works than the shall he do because I go to my father. So there's this sense that we will do the works that the Lord did and greater works than he did. And we need to find out how exactly are we supposed to do those works. But we don't need to go too far because it tells us because I go to the father. And we know what happens when he goes to the father is he gives us the spirit.
 
-## So when he goes to the father and gives to us the...
+## Doing the Works by the Spirit
 
 So when he goes to the father and gives to us the spirit then we'll do the works that he did and greater works as well. Of course there are things to unpack here. Why exactly did he do those works when he had the spirit? How was his interaction with the spirit? How does that relate to us?
 
@@ -24,7 +24,7 @@ How does that affect our carrying out of these works as well or our ministering 
 
 And there are two different experiences. One is an internal regenerative work of the spirit that happens at the instance of faith in Christ and another is the empowering work of the spirit that causes us to then carry out and fulfill God's purpose. So there's an end of power that empowering work of the spirit that we need specifically for our spiritual assignments and to do miraculous works and entirely to fulfill God's purpose.
 
-## So when he spoke about the empowerment of the spirit, he was...
+## Empowerment for Preaching the Gospel
 
 So when he spoke about the empowerment of the spirit, he was saying it directly in reference to the preaching of the gospel and carrying out supernatural works as we preach the gospel. The ending with power or the empowerment of the spirit would aid our preaching and teaching of the message as witnesses but also help us do supernatural works, miraculous works that will attest to the message that we preach. Then also this empowerment of the spirit will then have other benefits which we can place as secondary to the primary things he directly attached to the empowerment of the spirit. So the empowerment of the spirit will have benefits that could show up in our lives in personal ways to even preserve in some cases direct in other cases and things like that. The primary reason for the empowerment of the spirit is the work of ministry and doing the miraculous in the work of ministry.
 
@@ -32,13 +32,13 @@ That is primary. Then there are the secondary benefits that could also be seen f
 
 Usually it was prophecy, but from the resurrection of the Lord Jesus, we begin to see that it is tongues, speaking with tongues, which we understand that the word tongues in itself is just languages. But there's something unique or different about this phenomenon now seen from the resurrection. speaking with new tongues or speaking with other tongues or diversities of kinds of tongues. There's something then unique and different about it from the resurrection of the Lord Jesus.
 
-## Now, ordinarily our first encounter with tongues was in Acts two and...
+## Tongues in Acts 2
 
 Now, ordinarily our first encounter with tongues was in Acts two and the simple and direct reading of the text will leave us with the impression that tongues is supernaturally speaking human languages unknown to the speaker and that's what we think tongues is. the supernatural spoken man languages and the people led them. We have said that the miracle is not in the hearing that will be an imputation into the text because the miracle was the speaking itself consistently the apostles themselves affirmed it.
 
-## Acts 4 says they were filled with the holy ghost and began...
+## Acts 2 and Other Instances of Tongues
 
-Acts 4 says they were filled with the holy ghost and began to speak. It was the speaking that was the issue with other tongues as the spirit gave them all. They noticed that they were galians expected to know Hebrew Aramite. Now we are seeing them speak languages that are the nations that we are from by residence. So they were Jews of course by genealogy but at this period captivity had happened.
+Acts 2:4 says they were filled with the holy ghost and began to speak. It was the speaking that was the issue with other tongues as the spirit gave them all. They noticed that they were galians expected to know Hebrew Aramite. Now we are seeing them speak languages that are the nations that we are from by residence. So they were Jews of course by genealogy but at this period captivity had happened.
 
 They were scattered abroad. So they were native to certain places in terms of residence and they notice them speaking languages from there. They also they were procelites. So those who were not Jews also noticed them speaking languages from there. And it's something we cannot take out of that text that there was this phenomenon of supernaturally speaking human languages.
 
@@ -58,7 +58,7 @@ He wasn't walking on water every time. We have good reason to believe that some 
 
 We have reason to believe that tongues is in the category of the gifts that are a matter of naturally available impulse because of its role devotionally that it is directed towards God. Then we ask the question why tongues anyways why is it unique to the resurrection of the lord Jesus and we are looking at the things that are unique to the resurrection of the lord are things that complete perfect or make full what god intended from the start we've submitted that and I don't want us to go all the way there we want to see how this applies to tongues so we said the lord Jesus told us that he that is least in the kingdom is greater than he who was the greatest of all that was born of woman before the inauguration of the kingdom which is John the baptist so there's something greater Now you can say it's just dispensationally something greater that we are now going to be regenerated. And you'll be right because there was something that they could not have without us.
 
-## Hebrews 11 will also affirm that
+## Tongues in the Era of Redemption
 
 Hebrews 11 will also affirm that. And if tongues is uniquely seen in such an error that is this era that we're in where now we are regenerated then tongues is also playing this role. This is an inference but it is based on wellfounded premises of scripture that tongues being entirely unique like regeneration is entirely unique is also going to be serving the role of completing perfecting or making full what God intended at the beginning that was available before the resurrection but has now been perfected at the resurrection. And so in what way is tongues completing perfecting and making full God's intention? If tong's role is for us to speak towards God, then he's doing something to prayer that is taking this act of our communication with God and bringing it to a complete perfect and full state that God intends for us to enjoy.
 
@@ -78,10 +78,8 @@ But that's the basic reason why it becomes the primary outward manifestation tha
 
 So we're going to have to conclude our supernatural entry in Christ very soon. We might find some other time on the supernatural later. But we'll see how tongues being this unique reality from the resurrection plays a very vital and fundamental role in how we function in the supernatural from the resurrection of the Lord Jesus today. On that note, thank you.
 
-## God bless you
+## Closing Charge
 
 God bless you. Fulfill God's purpose and see you on the next one.  We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

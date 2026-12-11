@@ -10,11 +10,11 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Introduction to the Pleros Podcast
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, our status over darkness. And we are getting to the tail end of this study. We've seen already that there is the reality of darkness.
 
-## I think that is not a matter of revelation
+## The Reality of Darkness
 
 I think that is not a matter of revelation. That there is the reality of darkness. Now some entities or some activities within darkness might first be accepted as revelation before they might be known by experience. But the reality of darkness is simply the reality of contradiction in our world. The reality of death and darkness in our world.
 
@@ -62,7 +62,7 @@ When we believe the truth of the gospel, we are no longer under the authority of
 
 That's first. Then our spiritual nature changes. And our spiritual nature changing is meant to have an effect on our world view, our complete belief system is meant to have an effect on our character, on our walk in the supernatural, and on the authority we exercise over the devil and his court. So freedom from darkness is really two things. You might say three. Change in your salvific beliefs that effects a change in you being under the reign of darkness. You are no longer under the reign of darkness.
 
-## Colossians 1:13
+## Colossians 1:13 and Freedom from Darkness
 
 Colossians 1:13. It says he has delivered us from the power of darkness and has translated us into the kingdom of the son of his love. He has moved us entirely into the kingdom of his love. So upon that change in our beliefs, we are we leave the reign of sin, death, and darkness. We are now under a new reign.
 
@@ -80,7 +80,7 @@ Address my walk in the supernatural. Deal with the works of darkness mostly in t
 
 Don't have an exaggerated view of darkness where you are always enemy conscious. Darkness can offer itself which will now be a matter of the response of your will to that offer. But darkness cannot impose itself. We don't be quick to accept the offer of darkness thinking the offer equals its imposition. No darkness can offer itself but cannot impose itself. You have authority, the right to choose, the right to reject, the right to allow or disallow, bind and lose, to allow or to disallow. All right?
 
-## So, you have that right
+## Exercising Authority over Darkness
 
 So, you have that right. Don't take that mindset off that, oh yeah, darkness can just impose itself. It's going to that's ruined people. And you don't want to have that mindset. You want to know that you have authority in this world where sin and instantation can offer itself where the activities of the enemy even in oppression can offer themselves.
 
@@ -94,12 +94,10 @@ You need to hear God's word. You need to renew your mind. You need to learn the 
 
 You need your mind to be enlightened. And so, we're going to switch and put much focus on the authority part. Now that we have freedom, we have authority. What does it mean I have authority? How do I exercise the authority? from renewing my mind to affecting my works both in character and supernatural to dealing with the activities of the enemy especially in oppression and so on and so forth.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you are blessed by today's episode. Do stay in faith about how you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel. God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

@@ -10,9 +10,9 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Recap of Our Status Before God
 
-Welcome back to the Pleros podcast. This is your leaders of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on fellowship, our status before God. We've already established that the primary reality that was done on us in God's purpose and in the newness of life is our status as children of God and of God as father to us relating with tones of familiarity and warmth with God as father. You know in Romans 8 and:15 it says we have received the spirit of sunship whereby we cry up a father to appreciate our present status we have to see our status as creatures then our status under sin our status as creatures is pretty straightforward we are creatures god is creator and there's such a vast gap as a result where we are left in awe of him but then we see that as his creatures he desired to bring us into ontological fellowship with him sharing with us his life and nature and he has done this I but does have hell under sin you know so he we were under we had a contrary nature under sin you know there was there was fear condemn there was condemnation and effect of fear shame guilt all of those things so attached to our status under sin and by redemption glory to God we have been justified made right and justification here which we can see in two sense the first is the Lord bearing the consequence of sin and death and also the Lord making us right as well.
+Welcome back to the Pleros podcast. This is your leaders of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on fellowship, our status before God. We've already established that the primary reality that was done on us in God's purpose and in the newness of life is our status as children of God and of God as father to us relating with tones of familiarity and warmth with God as father. You know in Romans 8:15 it says we have received the spirit of sunship whereby we cry up a father to appreciate our present status we have to see our status as creatures then our status under sin our status as creatures is pretty straightforward we are creatures god is creator and there's such a vast gap as a result where we are left in awe of him but then we see that as his creatures he desired to bring us into ontological fellowship with him sharing with us his life and nature and he has done this I but does have hell under sin you know so he we were under we had a contrary nature under sin you know there was there was fear condemn there was condemnation and effect of fear shame guilt all of those things so attached to our status under sin and by redemption glory to God we have been justified made right and justification here which we can see in two sense the first is the Lord bearing the consequence of sin and death and also the Lord making us right as well.
 
 So the legitimately before the face of justice existentially the consequences of sin and death have been fully born and dealt with but also who we are by nature is now what is called right as well. We have his life we have his spirit so we have been justified but that's just the judicial part. So before God as jud we are good. But before God as a person to relate with you know are we good? Because our state under sin put us in enmity towards him.
 
@@ -20,7 +20,7 @@ And then we have to be fixed so that we can come to him in a reconciled manner. 
 
 So now we are reconciled to him. We are no longer in a state where we our posture towards him isn't right. Okay. So fine that means we are saying what Christ has done has fixed us ontologically that is by our nature in our nature. What Christ has done has fixed us before God as judge.
 
-And now he has fixed us relationally. We have peace with God. We are reconciled to God. But even more relationally he gives us access to him. We've seen that Romans 5 and2 it says through him we have access by faith into this grace wherein we stand in the public glory of God.
+And now he has fixed us relationally. We have peace with God. We are reconciled to God. But even more relationally he gives us access to him. We've seen that Romans 5:2 it says through him we have access by faith into this grace wherein we stand in the public glory of God.
 
 Then Ephesians chapter 2 and verse 18 it says for by for through him we have access by one spirit to the father to the father. Yeah. So recall that or remember that we've said that if we have access by one spirit it means our access is not by a card. Our access is not a legal thing. Access is again ontological that is is by birth.
 
@@ -40,23 +40,19 @@ And that same thought is affirmed by the Lord Jesus. So Isaiah says Isaiah 66:1 
 
 But I say to you do not swear at all neither by heaven for it is God's throne. Are you seeing that? So there's that understanding of heaven as God's throne. Then Acts chapter 7. So it's not just an expression of Isaiah. is an expression you can even find with Jacob in Genesis 28 when he says above he saw the a ladder to heaven angels active there but he said above all of them was God so he's saying like the highest heaven the highest place that is beyond is God's so we see in acts chapter 7 Steven while preaching quotes the same thing talking about how the temple cannot be where god dwell the physical temple cannot be where god dwells he says however the most high and you can see that word high is a concept with heaven if you have oranos you have Ross for mountain oros for heaven or ros for mountain.
 
-## I think rooted in a word that means to be lifted up...
+## The Root of the Word Heaven
 
 I think rooted in a word that means to be lifted up or to be high. Yeah. Yeah.
 
-## I think probably rooted in the word a ro which is to...
-
 I think probably rooted in the word a ro which is to lift up. But you could check all of that if I'm wrong. It's fine. So however the most high does not dwell in temples made with ends. As the prophet said heaven is your throne.
-
-## So when they use heaven they were talking about his dwelling place...
 
 So when they use heaven they were talking about his dwelling place and we're talking about his original or you might say eternal dwelling place. heaven, which is a selfex existent state, an unapproachable reality. No one would ever experience what it means to be self-existent.
 
-## Now, with all of that said, we still saw another use of...
+## Heaven as God's Throne and Created World
 
 Now, with all of that said, we still saw another use of heaven as heaven as God's throne, his authority, his self-existence state. And this is the use of heaven as where the angels are the host of heaven worship you. Worship him all you heavens.
 
-## I think Psalm 148
+## Psalm 148 and the Spiritual World
 
 I think Psalm 148. Let's quickly see that. So there's this use of heaven as the created world over the natural. And I explained already in the last episode that Genesis 1 is a good place to make that explanation from. In Psalm 148 and verse 1, it says, "Praise the Lord from the heavens.
 
@@ -64,7 +60,7 @@ Praise him in the heights. Praise him all his angels. Praise him all his host." 
 
 It says, "Praise him son and moon. Praise him you stars of light. All this pointing to angels. Praise him you heavens of heavens and you waters above the heavens. So they can also be described as waters above the heavens.
 
-All right. So there's that sphere that we are spoken of and from just from Jacob's vision we see that that sphere is extremely connected to the earth interacts with the earth a lot. He says there's a ladder connecting it you know there's an interaction angels ascending descending etc. But now these are angels of God, angels of light and with Jacob they are interacting with that world. The Lord Jesus made a reference to this John 152 which is to say that of course is the is the first person completely exemplifying what God intended being God himself become man to exemplify what the new creation would look like in his humanity that is and he says after this you see the angels ascending and descending upon the son of man.
+All right. So there's that sphere that we are spoken of and from just from Jacob's vision we see that that sphere is extremely connected to the earth interacts with the earth a lot. He says there's a ladder connecting it you know there's an interaction angels ascending descending etc. But now these are angels of God, angels of light and with Jacob they are interacting with that world. The Lord Jesus made a reference to this John 1:51 which is to say that of course is the is the first person completely exemplifying what God intended being God himself become man to exemplify what the new creation would look like in his humanity that is and he says after this you see the angels ascending and descending upon the son of man.
 
 So the way they are supposed to have the activities on the earth is via you know the vessel of man. [snorts] and also we can see the way what's it called angels in darkness if you want to put it that way the devil and his courts have their activities also via man. One of text that makes this clear Ephesians 6:12 it says we do not wrestle against flesh and blood because when they were seeing what was happening via people they were assuming it was just those people but he was telling them there was something behind the scenes. So via the vessel of man we are seeing the activities of even the angels of darkness. We don't wrestle against flesh and blood but against principalities, powers, the rulers of the darkness of this world and spiritual wickedness in the heavenly.
 
@@ -80,7 +76,7 @@ I mean that one is absolutely right because they are clear text on that Paul him
 
 We don't know. That's the honest and true answer. There is no place in scripture to tell us that oh this is the exact place but we know that there's a bounded space with a kind of experience that they can go to and that must be the honest answer that we maintain and not beyond what the scriptures has revealed.
 
-## Now with that said, let's come back to our study
+## Where We Have Access
 
 Now with that said, let's come back to our study. So where do we have access to? Within this heaven on earth, this spiritual world overlapping the natural that God created where angels function, where man also functions because man is both spirit and body. Within this world, God intends to now build his desired house. So his eternal or original house is his self-existence state.
 
@@ -88,16 +84,12 @@ But within this world, he builds his desired house. Right? That's the house the 
 
 So again there's God's heaven there's the created heaven that overlaps the natural world the spiritual place overlapping the natural today has both good and evil in it. God builds his house within that world and as a result he dwells with us. He makes his own with us.
 
-## John 14:23 which we'll come to in the final episodes that we'll...
-
 John 14:23 which we'll come to in the final episodes that we'll be looking at and we are interacting with him from there. So we are not interacting with God far away and because if you think of God far away talking about God in his self existence you would never be able to contact that but we are interacting with God present with us imminent now dwelling in his church his desired dwelling place he always planned. And in that dwelling in his church to each of us individually that's that to each of us that have believed on the Lord Jesus he makes his home with us. So for now we're going to wrap up there.
 
-## We'll pick it up from the concluding episodes to see haven't seen...
+## Closing Charge
 
 We'll pick it up from the concluding episodes to see haven't seen where we fellowship how we fellowship with God in a very practical way based on the ontological fellowship that we have with him. For now thank you God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

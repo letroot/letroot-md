@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome Back and Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, our status over darkness. Authority, our status over darkness. We have established the reality of darkness as the reality that beset the world upon man's rejection of God's truth, purpose, and nature.
 
@@ -20,11 +20,11 @@ But the fact that you can walk in light means you also have authority over it si
 
 Then we have also examined the reality of darkness or the different we can now say in this case realities in darkness or the different effects of darkness. Darkness is seen first in beliefs then in spiritual nature of humanity. You can also see of angels then you see darkness in conduct which will be character works of darkness and supernatural works of darkness. Right? their character works of darkness and their supernatural works of darkness. Then we see darkness also in nature, the mortality of the human body, the corruption of matter, a part of the reign of darkness that man did not address at origin at his origin.
 
-## Now with that said, we also have pointed out the need to...
+## Beings Behind the Scenes of Darkness
 
 Now with that said, we also have pointed out the need to be aware of the beings, the entities that walk behind the scene in this reign of darkness in the heavenly world, the prince of the power of the here. So when we talk about the heavenly world, the heaven overlapping the earth, the spiritual world overlapping the natural world, which we did when we studied fellowship, our status before God, we are not just to be aware of the good side of the heavenly world, the light and life part of the heavenly world, but also to be aware of the dark and death part of the heavenly world. In fact, there are two axes that we should be aware of when we speak about the heavenly world. There's the axis of light and darkness and there's the axis of the living and the dead, you might say, or this life and the afterlife if you want to use that description.
 
-## So, there are those two axes that we should be aware of...
+## Sorcery and Magic in Scripture
 
 So, there are those two axes that we should be aware of that in the heavenly world there is light and darkness and there is the domain of the living and the domain that is on the other side and all of these are compartmentalized. We can tell this from especially from the account the Lord gave us in Luke chapter 16. A great God fixed across these different domains. Now with this said we have find out these personalities from several texts. Ephesians chapter 6:12, Ephesians chapter 2, we have seen what the Lord has done to them in giving us freedom from darkness.
 
@@ -68,12 +68,10 @@ It's from the truth you have received you enter into experiences, not getting in
 
 They have been made whole by God's power. But we have to be careful to recognize that there is a dark world with dark beings and dark things that actually happen for real for real, right? And is safer to stay with the truth of God's word. Walk in it, grow in it, exercise authority there. So for now, this is a full picture of what darkness is like, particularly with regards to supernatural works of darkness, like a fear picture of what is like. We're going to look at what freedom means and what we are meant to do in that freedom as we proceed.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

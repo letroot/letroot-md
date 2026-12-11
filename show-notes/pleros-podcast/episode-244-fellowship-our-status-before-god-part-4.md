@@ -10,15 +10,15 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome and Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our study on fellowship our status before God. Fellowship our status before God.
 
-## What we have seen in our study is that whether we're looking...
+## Recap of Purpose and Status
 
 What we have seen in our study is that whether we're looking at the truth of God's purpose or we're looking at the truth of the newness of life, the primary reality in both truths is the fact that we are children of God. So the reason we say we have a new life or we are in the newness of life is because we have become children of God. We are born of God. He has given us his life and nature. He has brought us into that reality entirely. Then when we speak about God's purpose sunship, the first truth about sunship is you are someone's child who is then chosen or taken to be person's hair. And we shouldn't just be concerned about the nature and the abilities the character that we have because we are children of God.
 
-## We should first be concerned about the status that that gives to...
+## Our Status as Creatures
 
 We should first be concerned about the status that that gives to us. When you become a child of God, when you enter into this reality that God always intended about you, what's your status? What's your status? What does it mean for how you now relate with and interact with God? Now to appreciate our status now as new creations, we first have to see what our status and interaction with God as being prior or hot being prior all the way leading up to being new creations.
 
@@ -26,7 +26,7 @@ And the very first place we saw from scripture what our interaction with God oug
 
 So the first status we have with God is the status of creator creation or creator and creatures. So we are create we are creatures of God. We are made by God. We are his creation. This is not new creation. This is first creation. This is just creation.
 
-## In Romans 1 and verse 20, Paul speaking about Jesus said that...
+## Rejecting the Light in Romans 1:20
 
 In Romans 1 and verse 20, Paul speaking about Jesus said that from the creation of the world, the invisible attributes of God are clearly seen being understood by the things that are made even his eternal power or his causitive power and godhead. So we can see the attributes that he has like his intelligence, character, abilities. We can see it from creation so that they are without excuse. So every person witnesses this but some reject it. Now verse 21 goes on to say that because although they knew God, they did not glorify him as God or were thankful but became futile in their thoughts and their foolish hearts were darkened.
 
@@ -36,15 +36,13 @@ We glorify him as God. But these persons, he says, professing to be wise, they b
 
 If you want to go further into those levels of study, you could check pluros.org. But the best way to do so will be to join the school of God's purpose. On the school of God's purpose, you can ask some of the questions that will take you further. We can give you further teachings beyond even the schools on curriculum that are exclusive to that to some of these questions. So I encourage you to join the school of gospels. You go to pleos.org/ sgp. All right.
 
-## Now, but that said, we have this reckoning that our...
-
 Now, but that said, we have this reckoning that our status before God as creatures with him as creator should cause us to be in awe of him. And this is something we would never lose because it's always true that we are his creatures. Even in the new creation, we are still creatures, right?
 
-## So, this of him as creator is something we would never lose
+## God's Standing as Creator
 
 So, this of him as creator is something we would never lose. We should never lose in our worship, in our recognition of him, in our knowledge of him. We should never lose this at all.
 
-## We should always be aware of this standing that he has that...
+## Our Status Under Sin
 
 We should always be aware of this standing that he has that is way beyond every other entity is selfexistence and there's that marked distinction with every other thing that is created existence. Now that said, we see that that's not the only thing that we experience as God's creatures. Because of the reign of sin and death, we have this status before God where we are now found unrighteous. And it affects us on three levels. There's the ontological level where sin and death is at play.
 
@@ -56,8 +54,6 @@ You're an enemy. You are unjust, you are unrighteous, and also you are not right
 
 You're not the way you're supposed to be. We see Paul talk about this in Romans chapter 3 and in verse 9 downwards. We already saw that. So I'm not going to be reading through the text as a whole. I'm just going to be reading around the text.
 
-## In Romans 3 and verse 9, it says, "What then
-
 In Romans 3 and verse 9, it says, "What then? Are we better than they? Not at all. For we have previously charged. So he was talking to the Jews.
 
 Are we Jews corporately better than the Gentiles? No. For we have previously charged both Jews and Greeks that they are all under sin. And of course while whilst he's speaking corporately both the Jews and Greek are under sin. It very much applies individually because every individual mentioned in these categories are now then are going to be found personally affected by the reign of sin and death.
@@ -68,7 +64,7 @@ If we see just in a relational sense we might face some roadblocks but in a more
 
 Did you see the first one? They are all under sin. You could say that's ontological. The whole world may become guilty before God. You could say that's jeridical, right?
 
-## We'll find text for the relational one later on like in Romans...
+## Status Under Sin and Righteousness
 
 We'll find text for the relational one later on like in Romans 5 and one which we are going for where it says we are now at peace with God. That's relational. So we are now at peace with God. We are no longer in enmity upon the justification you can say that is done or upon the redemption the freedom that has been accomplished for us. So verse 20 says, "Therefore by the deeds of the law, no flesh will be justified in his sight.
 
@@ -92,6 +88,6 @@ We have access by faith into this grace in which we stand and rejoice in the hop
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_HOG.
 
-## For now, stay blessed and keep walking in his purpose
+## Closing Charge
 
 For now, stay blessed and keep walking in his purpose.

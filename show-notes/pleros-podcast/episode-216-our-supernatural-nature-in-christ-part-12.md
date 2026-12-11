@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Introduction
 
 All right, Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're looking at our supernatural nature in Christ. We've already made some things clear. This study is part of our examination of the newness of life for us to grow to fulfill God's purpose.
 
@@ -22,17 +22,13 @@ So miraculous or supernatural works being an additional ground of faith or belie
 
 So because he goes to the father which means he will give us the spirit upon doing that then we will be able to do the works he does and greater works we'll be able to do the miraculous and supernatural works we saw him do and even greater and that's so important for us to pay attention to all right and what I want us to note here is that is he's stating a new basis of doing miraculous works because his disciples to whom he's speaking had already done miraculous works by this time. But he's saying you'll be able to do it in a way in the same way that I do because the spirit would be in you not just with you know not just with you in a delegated form or with you in a temporary form prior to the fulfillment of redemption. The spirit will rather be in you. You'll be one spirit with the Lord. you would have the very life and nature of God as yours.
 
-So it's in this sense that we he's saying we can do the we can do supernatural and miraculous works. Now if that's the case where he says the works I do you will do also. We need to check his relationship with the spirit so we can understand why he did those works and see whether there's any symmetry with us. Whether there's anything similar with us in that same interaction or relationship with the spirit. The first interaction we see him have with the spirit is at his birth. Matthew 1:18:20 as well as Luke 1:35.
+So it's in this sense that we he's saying we can do the we can do supernatural and miraculous works. Now if that's the case where he says the works I do you will do also. We need to check his relationship with the spirit so we can understand why he did those works and see whether there's any symmetry with us. Whether there's anything similar with us in that same interaction or relationship with the spirit. The first interaction we see him have with the spirit is at his birth. Matthew 1:18-20 as well as Luke 1:35.
 
-## We see that his generation into humanity was by the spirit
+## The Spirit in Jesus's Life and Ministry
 
 We see that his generation into humanity was by the spirit. So even though it's humility or humiliation for him and for us his exaltation, it happened by the spirit just like our own regeneration as well is by the spirit. Titus 3:5 and six. The second engagement we see him have with the spirit is at the baptism of John. And that one seems to inaugurate his ministry. Well, we might want to mention that after his birth, there's the record of spiritual growth with him in a way that is descriptive of the working of the spirit as well.
 
-## In Luke 24:40 and Luke 2 and verse 52, the child grew...
-
-In Luke 24:40 and Luke 2 and verse 52, the child grew in wisdom, stature of favor with God and men. He grew and became strong in spirit. So that's definitely growth became strong. Then we can move on from there. So the interaction or engagement with the spirit at birth at the baptism of John then in his ministry after the baptism of John, we start to see him return in the power of the spirit. His fame went abroad. He said the spirit of the lord is upon me.
-
-## We see that people desire to receive that power from him to...
+In Luke 2:40 and Luke 2 and verse 52, the child grew in wisdom, stature of favor with God and men. He grew and became strong in spirit. So that's definitely growth became strong. Then we can move on from there. So the interaction or engagement with the spirit at birth at the baptism of John then in his ministry after the baptism of John, we start to see him return in the power of the spirit. His fame went abroad. He said the spirit of the lord is upon me.
 
 We see that people desire to receive that power from him to be healed. We then later as him delegates that power to his disciples to minister that way in Luke chapter 9. Then we begin we finally see the spirit in his teachings. And what we notice in the teaching of the Lord about the spirit is first that he tells us the spirit will cause us to have revelation and utterances. Right?
 
@@ -40,25 +36,19 @@ Matthew chapter 10 and 20. Don't think about what or how you will speak. But the
 
 And then when we are speaking what we are saying it will be the spirit speaking in us which means the spirit will speak and that's how you know it typically works with the supernatural. You receive revelation and even when you're speaking the utterances are hated by the spirit. So there's supernatural revelation and supernatural utterance by the spirit being taught by the lord.
 
-## In Matthew 12:28 it talks about the spirit is at work in...
+## The Spirit in Jesus's Teaching
 
 In Matthew 12:28 it talks about the spirit is at work in the casting out of demons showing that there is also supernatural power in the ministry of the spirit. In Mark 13:11 again utrans and revelation. In Luke 11:13 it says the father will give the holy spirit to those who ask him.
 
-## We must be careful about how we see that text and what...
-
 We must be careful about how we see that text and what we understand that text is talking about. And we'll be back to it later on. Then Luke 12:11-12, the spirit will give us supernatural revelation and utterance.
-
-## Luke 21:12-15, the spirit will give us again supernatural revelation and utrance
 
 Luke 21:12-15, the spirit will give us again supernatural revelation and utrance. What to say and how to say it. With that said, it brings us to it brings us to what the Lord taught about the spirit in the book of John. Now the first two references I've made from the book of John was not any teaching by the Lord Jesus himself. For example, John chapter 1 and 12 into 13.
 
 I was mentioning the reference of birth there applicable both to the Lord and to those of us who believe on him. And I'm saying that birth is by the spirit as we will later see him teach in John chapter 3. Then in John 1:32:33, John says he was told that upon whom he sees the spirit descending, he is the one who baptized with the Holy Ghost. And this detail of Jesus being the one that baptizes with the Holy Ghost is so important. It has been emphatically repeated by John over and again that is it was taught by John and then repeated across the several records Matthew 3:11, Mark 1:8 and Luke 3:16. In fact, let me just see quickly.
 
-## I think in John chapter 3 there might be a reference, but...
-
 I think in John chapter 3 there might be a reference, but I'm not too sure. in John chapter 3. Yes, there sort of a reference, but it's not as direct.
 
-## In John 3, when John was confronted by his disciples that, oh,...
+## The Spirit in John 3
 
 In John 3, when John was confronted by his disciples that, oh, he's going on to have his own disciples, he responded to them that he who believes on the son has eternal life, and he who does not believe the son shall not see life, but the wrath of God abides on him. You could read all of that. is again affirming him as the one who gives life or gives the spirit. Now let's focus on what the Lord taught on the spirit. John chapter 3 and verse 5 6 and 8 he mentions the spirit but you could read backwards from John 3 and verse one.
 
@@ -78,19 +68,17 @@ Now there's no specific scripture that says this but is an understanding put tog
 
 But whoever drinks of the water spiritual and he's using it metaphorically this is not similar. This is direct comparison. Whoever drinks of the water that I would that I shall give him will never thirst. But the water which is the spirit that I shall give him will become in him a fountain of water. So has ongoing effect springing up into everlasting life. All right. the water will become in him a fountain of water springing up into everlasting life.
 
-## So when we read John 7, we can track back to John...
+## Jesus as Giver of the Spirit
 
 So when we read John 7, we can track back to John 4 and have the understanding about the giving of the spirit by the lord. And we said this conclusion is important. The lord Jesus is responsible for the giving of the spirit we can say from the father. Now in John 14 that will be our next major reference to the spirit in his teaching.
 
-## John 14 which we have already seen and verse 16 I will...
+## John 14 and the Promise of the Helper
 
 John 14 which we have already seen and verse 16 I will pray the father and he will give you another comfort. So why does he have to be the one to pray the father because it needs to be legitimately obtained the right for us to have the spirit needs to be legitimately done by redemption. So it's on him to do the work that allows us to be able to have the spirit legitimately and it will give you another comforter that he may abide with you forever. the spirit of truth whom the world cannot receive because neither sees him nor know him but you know him for he dwells with you and shall be in you. So it's kind of weird why is the spirit already with them when it needs to be prayed to be given to them to be in them is because in the light of the very same work that he would do that the lord Jesus would do in the light of that work that he would do there the spirit was made available to people prior to be with them. All right.
 
-## So, and now the fulfillment of what is intended would not happen...
-
 So, and now the fulfillment of what is intended would not happen and the spirit will be in them. Gives you the same sense as Hebrews 11:39:40 where it says, "The day they without us could not be made perfect yet we're, you know, we're participating in what would now be perfected via redemption." So, in John 14:17, he would cause us to have the spirit. John 14:26, for the helper, the Holy Ghost, whom the father will send in my name is on account of what I will do. He will teach you all things and bring to your remembrance all things that I have said to you. This is important that the giving of the spirit is on the promise of the work of the Lord Jesus.
 
-## John 15:26, when the helper comes or comforter whom I shall send...
+## John 15:26 and the Spirit of Truth
 
 John 15:26, when the helper comes or comforter whom I shall send to you from the father, I shall send to you from the father. The spirit of truth who proceeds from the father he will testify of me. Then John 16 and verse 13 is the next mention of the spirit. But we could see John 16:7. Nevertheless, I tell you the truth is to your advantage that I go away.
 
@@ -102,12 +90,10 @@ Very last mention of spirit in the book of John is John chapter 20 and we wrap i
 
 No longer just promising the Holy Spirit. I will send. I will send. Now he says, "Receive the Holy Spirit." And this is important. It will take us to the ending of Luke in the next episode as well as the start of the book of Acts. and we start to see Jesus's role as the giver of the spirit which includes the baptizer with the spirit and what all that means for our walk in our supernatural nature.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.  We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.h. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

@@ -42,7 +42,7 @@ There is a reason why we have taken the route of describing this as the newness 
 
 When we say newness it means there's a reality that used to be and the reality is the nature of the old man. As verse 6 is going to point out the reality for some people is theess of the letter which is the system of the law. That means they used to function in a reality where there were demands on them to meet up with without any supply for those demands. So they were supposed to strive in themselves to do instructed things which is the system of the law.
 
-This is no by no means condemning the content of the law which is a message of faith and love but it was functioning in a system that left people unable to you know unable to do the demands or the instructions or the realities it was showing. All right. That is what Romans 7 and:e 6 says. It says we should serve in the newness of the spirit.
+This is no by no means condemning the content of the law which is a message of faith and love but it was functioning in a system that left people unable to you know unable to do the demands or the instructions or the realities it was showing. All right. That is what Romans 7:6 says. It says we should serve in the newness of the spirit.
 
 So we have seen the new man. We have seen the newness of life. We have seen the newness of the spirit. Okay.
 
@@ -78,11 +78,11 @@ But it has not yet been realized fully. yet has not yet been it has not yet been
 
 ## Life as Internal and External Reality
 
-Okay. Now I want us to pay attention. You remember we ran through several texts and I'm going to do that and then we'll start to get to a particular point. Now we ran through several text on showing life not just as internal conditions but also external conditions like Mark 7:4 is the way that leads to life.
+Okay. Now I want us to pay attention. You remember we ran through several texts and I'm going to do that and then we'll start to get to a particular point. Now we ran through several text on showing life not just as internal conditions but also external conditions like Matthew 7:14 is the way that leads to life.
 
-Not talking about what's in you but a world you enter into. Mark 16, what shall I do to inherit eternal life? Those who do this, I will tell them enter into eternal life. Blessed are you enter into eternal life.
+Not talking about what's in you but a world you enter into. Matthew 19:16, what shall I do to inherit eternal life? Those who do this, I will tell them enter into eternal life. Blessed are you enter into eternal life.
 
-Mark 25 I think 34. When we get to John, John starts to use life in these two ways as well. On the first hand, he told us in him is life. So this reality of life we are speaking of at all is something that is possible only in Christ by God because it is his reality is God's nature that is now that was offered to man from the beginning rejected bringing in death but to be restored by redemption.
+Matthew 25 I think 34. When we get to John, John starts to use life in these two ways as well. On the first hand, he told us in him is life. So this reality of life we are speaking of at all is something that is possible only in Christ by God because it is his reality is God's nature that is now that was offered to man from the beginning rejected bringing in death but to be restored by redemption.
 
 Okay. So in him is life. This reality of life both internal and external condition is only possible in him only by him. That is how he is.
 
@@ -100,7 +100,7 @@ Now even as that life is also in us where we have the internal conditions of tha
 
 Okay. So he wanted man to have life because life that life is descriptive of having the spirit which is the spirit of sunship that then explains our work would see we are called to reign in life. So we are to function in that life. Romans 5:17 you still see that life spoken of as a future reality.
 
-Let me show us some text on that one. Titus 3 and 7. So after the resurrection of the Lord Jesus this life is still spoken of as a future reality. Titus chapter 1 and verse 7.
+Let me show us some text on that one. Titus 3 and 7. So after the resurrection of the Lord Jesus this life is still spoken of as a future reality. Titus chapter 3 and verse 7.
 
 ## The Scope of the Newness of Life Today
 

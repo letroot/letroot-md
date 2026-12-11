@@ -86,7 +86,7 @@ So, they came to hear and to be healed. To be healed by him of their infirmities
 
 ## Section 7
 
-So, Luke chapter 6 and verse 9, it says, "And the multitude sought to touch him, for power" Some texts use virtue, but it is the very same word dunamis, "went out of him and healed all. " And healed all. So, the power of the spirit, the same power that raised Christ from mortality into immortality, that same power has in it healing. Healing is the work available for our body in this present stage of the kingdom of God before we reach the full stage or state of that kingdom, the full effect of that kingdom.
+So, Luke chapter 6 and verse 19, it says, "And the multitude sought to touch him, for power" Some texts use virtue, but it is the very same word dunamis, "went out of him and healed all. " And healed all. So, the power of the spirit, the same power that raised Christ from mortality into immortality, that same power has in it healing. Healing is the work available for our body in this present stage of the kingdom of God before we reach the full stage or state of that kingdom, the full effect of that kingdom.
 
 Healing is available. Let's see another text, Acts chapter 10 and verse 38, the same power of the spirit. Acts chapter 10:38 heals the sick. Acts 10 and verse 38.
 

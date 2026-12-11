@@ -26,7 +26,7 @@ What righteousness and holiness exactly? Not righteousness and holiness as defin
 
 ## Righteousness as a Matter of Rational Truth
 
-In Romans 1:21, the visible things of God are clearly seen being understood by the things that are made even his eternal power and Godhead. So, if we can understand those two things, the power that's caused the cosmos, that is the person of God, and also his nature, Godhead divinity, we can understand from the cosmos. We can understand by observing and reasoning on the cosmos. Now, we already made a conclusion that when we reason and observe the cosmos, we can tell that God's nature must necessarily be light or life, something the scriptures affirm regularly.
+In Romans 1:20, the visible things of God are clearly seen being understood by the things that are made even his eternal power and Godhead. So, if we can understand those two things, the power that's caused the cosmos, that is the person of God, and also his nature, Godhead divinity, we can understand from the cosmos. We can understand by observing and reasoning on the cosmos. Now, we already made a conclusion that when we reason and observe the cosmos, we can tell that God's nature must necessarily be light or life, something the scriptures affirm regularly.
 
 What Paul just does in Romans 1 is to show that this conclusion of the scripture is not merely a matter of revelation, it's also a matter of reason. It's something that we can know by rational truth. So, many believers can accept it as a matter of revelatory truth, and that's absolutely fine. Of course, Bible is God's authorized document for truth and revelation, but in that particular text, Paul was making the case from the standpoint of rational truth.
 

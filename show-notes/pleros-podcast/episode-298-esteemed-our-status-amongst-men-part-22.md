@@ -70,7 +70,7 @@ When the Lord grieved about that, he didn't say it's not still of God that it wa
 
 ## 1 Corinthians 11 Revisited
 
-So, you want to look at what is said to be the case about who we are. Is it said that males and females are both in the image and likeness of God. That is yes. So when you see 1 Corinthians 1 7 say the man is the one in the image and the glory of God the woman is in the glory of the man, you should ask why what's going on here and then you would have to reread verse three where the ordering of male female the headship or superiority has to be understood as being in a marital context.
+So, you want to look at what is said to be the case about who we are. Is it said that males and females are both in the image and likeness of God. That is yes. So when you see 1 Corinthians 11:7 say the man is the one in the image and the glory of God the woman is in the glory of the man, you should ask why what's going on here and then you would have to reread verse three where the ordering of male female the headship or superiority has to be understood as being in a marital context.
 
 All right. So because it is already clearly submitted by Paul across several scriptures I mean about how all believers are like this not derived from not one gender deriving it from the other. It's not suddenly saying in this particular text everything I says in Jesus on well I said in 1 Corinthians 11 no 1 Corinthians then we explain this regulatory role something about practice and it's now given an explanation in this light and as we read the text it becomes obvious these has to be speaking with marital context in mind.
 

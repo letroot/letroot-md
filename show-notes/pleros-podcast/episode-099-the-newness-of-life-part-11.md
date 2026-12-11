@@ -56,7 +56,7 @@ The kinds of texts that make this clear is where we see that there is this contr
 
 ## Inheriting the Kingdom: Matthew 25
 
-Okay. So Mark 25 and in verse so verse 34 says it says come you blessed of my father inherit the kingdom prepared for you from the foundation of the world. Do you see that? Now I mean you could recall already now Matthew 19 that talks about that you may inherit eternal life. Right? But here it says inherit the kingdom prepared for you from the foundation of the world.
+Okay. So Matthew 25 and in verse so verse 34 says it says come you blessed of my father inherit the kingdom prepared for you from the foundation of the world. Do you see that? Now I mean you could recall already now Matthew 19 that talks about that you may inherit eternal life. Right? But here it says inherit the kingdom prepared for you from the foundation of the world.
 
 Now I want you to see verse 46 of say Matthew 25. It says this will go away. He's talking about those who are not of faith and that are not of righteousness. And it was seen in their conducts as well. So he says, "This will go away into everlasting punishment, but the righteous into eternal life."
 
@@ -70,7 +70,7 @@ Then you have the proper understanding of life as a whole. Which means you under
 
 ## The Present Reality of Newness of Life
 
-Now let's proceed from there. So when he speaks of this way as a future reality and yet something already present in us as we have seen several texts do you know John chapter 5:39 says we have passed from death to life you know John chapter 1 John 3:14 says life abides in us so it's definitely an internal reality that is there are internal conditions of this life so life abides in us 1 John 3:24.
+Now let's proceed from there. So when he speaks of this way as a future reality and yet something already present in us as we have seen several texts do you know John chapter 5:24 says we have passed from death to life you know John chapter 1 John 3:14 says life abides in us so it's definitely an internal reality that is there are internal conditions of this life so life abides in us 1 John 3:24.
 
 There's this question we have if we have entered into life we have passed from death to life and we know we have not entered into life in the in the full sense. What is available of that life today? Because this is important. When Paul says we have been raised to walk in the newness of life, he's saying there's a present reality of the newness of life available for us to walk in.
 

@@ -16,7 +16,7 @@ All right, welcome back to the Plurals podcast. This is your daily dose of God's
 
 And there's so much to unpack there. I just wanted us to go through the rigors of seeing that that biblical submission. So I wanted us to see thoroughly. Scripture does present the workings of these things and so that by that we can then build upon it to what it implies for our walk you know our walk our growth as we walk in God's purpose and fulfill the same. 
 
-We saw that when we hear things they are like seed planted on our heart they can grow you know those seeds will grow into trees bringing forth fruits that we can partake of by our words when we speak but let me just do a rundown a very quick rundown to what led There we have seen Peter in 1 Peter 3:4 tell us to had done the eating man whilst Paul in Ephesians 3:16 says to strengthen the inner man. In Ephesians 4:204 it will say to put off and put on which is to renew the spirit of the mind. 
+We saw that when we hear things they are like seed planted on our heart they can grow you know those seeds will grow into trees bringing forth fruits that we can partake of by our words when we speak but let me just do a rundown a very quick rundown to what led There we have seen Peter in 1 Peter 3:4 tell us to had done the eating man whilst Paul in Ephesians 3:16 says to strengthen the inner man. In Ephesians 4:20-24 it will say to put off and put on which is to renew the spirit of the mind. 
 
 ## Defining the Inner Man and Growth
 
@@ -26,7 +26,7 @@ So there is your spirit man. There is your nature in Christ. You're a partic of 
 
 ## The Tree and Fruit Description
 
-Now we zoomed our attention into the Lord's own description of this reality. That is the Lord Jesus's description of this reality. particularly looking at Matthew 12:33-37 then Matthew 15 from 10 to 20 but again majorly you see it in verse 10 and then verse 18 to 20 now in Matthew 33 the Lord said you either make the tree good or and its fruit good or else you make the tree bad and its fruit bad it says a tree is known by its fruit okay so of making a tree good and it fruit good is a question of the seed is concerned is not for a physical tree and physical fruit because the immediate statement following from that is brood of vipers. 
+Now we zoomed our attention into the Lord's own description of this reality. That is the Lord Jesus's description of this reality. particularly looking at Matthew 12:33-37 then Matthew 15 from 10 to 20 but again majorly you see it in verse 10 and then verse 18 to 20 now in Matthew 12:33 the Lord said you either make the tree good or and its fruit good or else you make the tree bad and its fruit bad it says a tree is known by its fruit okay so of making a tree good and it fruit good is a question of the seed is concerned is not for a physical tree and physical fruit because the immediate statement following from that is brood of vipers. 
 
 How can you being evil speak good things out of the abundance of the heart the mouth speak? So all he was talking about was about the heart as the tree and the mouth or the words you speak as the fruit. But in Matthew 15's account the fruit was not just the words we speak. The fruit includes the life we live, the activities, conducts, behaviors, attitudes etc that come forth from us. 
 
@@ -34,7 +34,7 @@ And he will switch descriptions. He will move from the tree and fruit descriptio
 
 ## The Concept of Spiritual Seeds
 
-So you are only going to be able to spend from the deposits that you have made. What are you depositing on your heart? Is out of that deposit that you are going to spend. That's so important. You remember this same idea is seen in that Matthew 15 text. Now in Genesis 1, this seed concept or which extends to the tree concept and the fruit concept is seen in Genesis 1 11 and 12. 
+So you are only going to be able to spend from the deposits that you have made. What are you depositing on your heart? Is out of that deposit that you are going to spend. That's so important. You remember this same idea is seen in that Matthew 15 text. Now in Genesis 1, this seed concept or which extends to the tree concept and the fruit concept is seen in Genesis 1:11 and 12. 
 
 So he talked about out of the ground there should come forth fruit trees bearing fruit. And it's not like it's the ground itself producing the fruit trees is that there is a seed. So he said the ground should bring forth fruit trees bearing fruit whose seed is in itself. And that's just tell you that the seed must be in the ground to bring forth the tree, bringing for the fruit and then there's the seed in itself on and on and on. 
 
@@ -44,7 +44,7 @@ Now what he said there also explains why sometimes people will say when you are 
 
 So I'm sowing the seed of God's word on your heart. And I trust you know that if you agree with it, you are conceiving it and you are speaking it as well. The seed leads to the tree and it brings forth the fruits that has seed in itself. The reason why what was said in Genesis 1 is important is because it's built upon in Genesis 2. In Genesis 2, we see the reference to natural trees and it says there were all sort of trees in the garden. 
 
-But there was also the tree of life and the tree of knowledge of good and evil which definitely are not natural trees. So the tree of life and tree of knowledge of good cannot be natural trees because knowledge is a matter of the mind and the tree of life itself is called wisdom. In Proverbs 39:E8 it says wisdom or understanding is a tree of life to those who take hold of her and happy are those who retain her. 
+But there was also the tree of life and the tree of knowledge of good and evil which definitely are not natural trees. So the tree of life and tree of knowledge of good cannot be natural trees because knowledge is a matter of the mind and the tree of life itself is called wisdom. In Proverbs 3:18 it says wisdom or understanding is a tree of life to those who take hold of her and happy are those who retain her. 
 
 So we need to have that recognition that okay God planted the seed of the truth on man's heart but man by having free will also has the seed of contrary beliefs found on his heart at the same time. Now the whichever one he partakes of is his choice but this is the reality of man. If the truth is on his heart, there will always be the reasoning and consideration of other possibilities which is falsehood. Okay. 
 

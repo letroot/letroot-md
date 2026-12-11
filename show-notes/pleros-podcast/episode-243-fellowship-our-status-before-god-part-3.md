@@ -10,15 +10,13 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome and Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our study on fellowship, our status before God. Fellowship, our status before God.
 
-## Now, you recall that from the getgo on the podcast, one of...
+## Sonship Before Creation
 
 Now, you recall that from the getgo on the podcast, one of the major themes and continues to be is what God's purpose for our life is and how we can walk in that purpose and fulfill sin. We've established what God's purpose is. We don't want to go the whole journey of how we got there.
-
-## I think we did that some episodes before seeing that prior to...
 
 I think we did that some episodes before seeing that prior to creation, God desired sunship. And we've explained what sunship is or as some translations will use the word adoption. But we clarify that we must be careful with our understanding of that word adoption today cuz their perception was taking someone to be your hair is essentially what we say adoption is placing someone as your hair or placing someone as your son which meant hair to them. The person that is going to hone and use or manage what is yours. And the ordinary understanding was the person who is your child usually your first child is the one that you appoint to you take to be your son or your Paul explains how this works in redemption.
 
@@ -28,23 +26,21 @@ He wants us to have his life, his nature in us. And then he also wants us as his
 
 It won't make sense of why that is at all. But when we look at what scripture says and then look at what we can see by natural truth, it makes sense that oh, he calls us to sunship, not just to be his children in fellowship with him, but to also be imposes of things he tells us he would judge us on. All right? He's going to judge us on what we do in our spiritual assignment. is going to judge us on what we do in our natural assignment. And so we must be very well aware and passionate about going this journey of God's purpose in all its ramifications. Right?
 
-## We must desire to walk genuinely as children of God, walking in...
+## Walking as Children of God
 
 We must desire to walk genuinely as children of God, walking in devotion and fellowship with our father, you know, walking in our nature and character in the character of righteousness and the character of love, but must also desire to pursue the assignment that he has called us with maximum ambition. We're going to see later when we put more focus on our assignments. But right now, we are looking at that reality of being children of God. And we can focus on the fact that, oh, as children of God, we have a new nature and a new character. And we might miss the fact that just being a child of God is a status on its own.
 
 There is the status you have when you are someone's child because of the status of the person, the family that you come from, the son that you bear, if you do bear one. There's just a status that comes with it, right? So if you are born into like a royal family, then there's status that comes with that. You are royalty as well. Certain privileges will be accorded to you. There are certain things that would pertain to you just as a result. And the status we have as children of God cuts across our status before God, our status over darkness, and even our status amongst men that we're going to come to at a later time.
 
-## Now, presently seeing our status before God
+## Our Status as Creatures Before God
 
 Now, presently seeing our status before God. And we said for us to have an appreciation of our status before God today which we are describing as fellowship. The status that we have before God we have to begin with our status prior to the new creation prior to redemption. And the first standing that we have before God is as creatures as part of his creation. That's our first standing and it has an implication on us.
 
 There ought to be the of the fact that we are created by God. The one who is selfexistence. You might say the one who is almighty. That means we can't even comprehend the greatness and vastness of his person from our own limited prison.
 
-## We see that in Romans 1, especially in Romans chapter 1
+## Romans 1 and Creation Revealing God
 
 We see that in Romans 1, especially in Romans chapter 1. Don't forget it's also in Romans that Paul tells us that we have received the spirit of sunship. Yet at the very beginning of this material when he was laying out the truth of our existence or the truth of the Christian faith, he shows us that one of the first things we have to realize is the reality of a creator to this world that we are in. This world is testifying of the necessity of a creator.
-
-## Romans 1:20 says, "For since the creation of the world, his invisible...
 
 Romans 1:20 says, "For since the creation of the world, his invisible attributes are clearly seen, being understood by the things that are made, even his eternal power and godhead." So when we look at the world, some things are clearly seen and understandable. That means observation and reason solves that problem for us. If someone should ask you how many cards are on that table, you might know the table the person is talking about. So immediately you look at the table observation and then you reason about it. There's the reasoning going on your mind.
 
@@ -68,7 +64,7 @@ So the reason why this particular status on sin is important is because many peo
 
 as a result of the reign of sin and death. We understandably as creatures, we look at God with such awe. He's so far beyond. And that's true. We are always going to hold that view and estimation of him as our cradle. But we mustn't hold a condemning and a negating view of ourselves because of the status that we once had under sin.
 
-## We mustn't call ourselves by names that we do not bear anymore
+## Our Status Under Sin and Death
 
 We mustn't call ourselves by names that we do not bear anymore. Under sin and death, I mean, we are supposed to entirely be damned. We are condemned unworthy people. But something has changed. There is a description of our status under sin.
 
@@ -84,7 +80,7 @@ With their tongues they have practiced deceit. The poison of harps are under the
 
 And the way of peace they have not known. There's no fear of God before their eyes. And this is true of both Jews and Gentiles.
 
-## Now, we know that whatever the law says, he says to those...
+## The Need for Redemption
 
 Now, we know that whatever the law says, he says to those who are under the law that every mouth may be stopped. So, he's deliberately cutting the law here to include the Jews in the condemnation that he had already said the Gentiles were under. That every mouth may be stopped and the whole world may become guilty before God. Therefore, by the deeds of the law, no flesh shall be justified. for by the law is the knowledge of sin.
 
@@ -92,10 +88,8 @@ All of humanity is bound up under this reign of sin and death with a status that
 
 And that's why we need redemption. And 21 then tells us that now the righteousness of God apart from the law is revealed being witnessed by the law of the prophet. That's what we're going to get into in the next episode seeing how we move from the status we have as creation to the status we have under sin to the status that we now have in redemption.
 
-## For now thank you God bless you fulfill God's purpose and see...
+## Closing Charge
 
 For now thank you God bless you fulfill God's purpose and see you on the next one.  We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp, and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

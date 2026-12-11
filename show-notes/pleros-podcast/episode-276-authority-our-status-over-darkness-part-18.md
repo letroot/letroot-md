@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Introduction to the Pleros Podcast
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are looking at and concluding our study on authority. Our status over darkness. Authority.
 
@@ -28,7 +28,7 @@ They are seeing everything through the lens of an enemy. They so enemy conscious
 
 and they more focused on fighting an enemy which again is exact point. The devil gives people that deception so that they can waste their life. Now we saw the primary work of the enemy is deception then oppression and orchestrations and orchestrations is primary orchestrations of deception orchestrations of oppression then maybe you could see of events as well you know so that's the picture that we have of that in God's word by revelation also by experiences we can tell now having settled the reality of darkness we moved on to freedom from darkness freedom from darkness is first in our beliefs And that's why we saw the Lord Jesus say in Luke chapter 4 that he came to preach deliverance not to minister but to preach because is in the preaching of the gospel that people receive that deliverance. And when people believe the gospel they see the freedom that has been wrought by our redemption. Right? Once they see the freedom that has been wrought by redemption when once they see that freedom and they receive it then they are delivered from the power of darkness. So Colossians 1:13 requires no no no no ministry, no no gymnastics if you understand what I mean.
 
-## Colossians 1:13 is once you believe the gospel, you have been delivered...
+## Authority Begins with Dealing with Deception
 
 Colossians 1:13 is once you believe the gospel, you have been delivered from the power of darkness and have been translated already into the kingdom of the son of his love. So not can be translated, might be translated, could be translated, but you are translated into the kingdom of you have been delivered. So he's done just at the instance of faith. So at the instance of faith there's not just change in belief there's change in reign change in the authority that is over you and there's change in nature as well. So this is what freedom from darkness looks like but then you know at that instance it doesn't automatically mean a change in character in works sometime doesn't mean a change in experience particularly where there's an oppression of the enemy that people have allowed the deception they have allowed on their mind and the experiences that follow that disruption.
 
@@ -50,7 +50,7 @@ And that happens even in healing. There will be bodily cases that only by revela
 
 So that's just how it is. You have to discern. In fact, to be fair, more cases than not may not necessarily involve a demon. Yet, some cases than not may involve that. It just was each case on its own merits. It's difficult to tell except addressing it.
 
-## So, but what is most important is to know that when we...
+## Exercising Authority over the Enemy
 
 So, but what is most important is to know that when we take authority over the enemy, it is authority over deception first. And that's receiving the knowledge of God's word. By entrenching, establishing the knowledge of God's word on their mind, we are displacing the hold of the enemy. By entrenching God's word on our heart, by receiving God's word, we are displacing the enemy. So the role of God's word on our hearts can be seen in texts like first Peter even a text like a chance for give no place to the devil.
 
@@ -82,7 +82,7 @@ So this is a chase that was caused by a demon. And it came out of him and the ch
 
 Bible is already clear that they are all under our feet. We have authority over all the power of the devil. So here is a weakness in their faith that we should point to as the cause of this situation. But eventually it makes no difference if there are situations that that will require more of your faith and it is caused by certain entities you don't have say those entities themselves but it means that there are times where you are just low your spiritual battery your battery your faith in terms of ministering this situation and that's where you could get help as well. So he said it's because of your unbelief that you were ineffective. Therefore, we see that it's by a command of faith that we address this issue. And there's a need for us to always stay strong in faith to minister more and more to stay strong in faith.
 
-## Now, in Mark 11:22, the Lord answered and said, "Have faith in...
+## Faith in Mark 11:22
 
 Now, in Mark 11:22, the Lord answered and said, "Have faith in God. Whosoever shall say to this mountain, be thou removed and be thou cast into the sea and shall not doubt in his heart, but believe that the things which is shall come to pass or will be done. He will have whatever he says." Look at that. So once he ministers, he believes the things he says will be done. You can say he takes it as done and then it will be done.
 
@@ -92,18 +92,16 @@ Minister about that situation and stand your ground on it. Of course, if you kne
 
 Second by faith stand growing in our in our faith developing the Eden man inner man growing in our consciousness of who we are in Christ. Then thirdly, by the command of faith both for ourselves and for others. That's how we take authority over darkness. That's how we walk in the light, whether in our character, whether relative to the supernatural, whether concerning any oppression of the devil. So yes, we have authority over darkness, not just freedom from darkness.
 
-## We must exercise that authority by the knowledge of God's word, by...
+## Summary of Exercising Authority
 
 We must exercise that authority by the knowledge of God's word, by faith stand, and by the command of faith. Well, I'm just going to minister as we wrap up this teaching where there is anyone that has a need that pertains to an oppression of the enemy right now in the name of the Lord Jesus. All such oppression of the devil, any spirit causing it. You have no choice but to leave at this moment be gone now in the name of the Lord Jesus is fully done now in Jesus name and amen. All right.
 
 Glory to God. You're free. Walk in that freedom. Receive the knowledge of the word. Stand your ground by faith. Walk on in the light and keep exercising the authority over darkness for yourself and others.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

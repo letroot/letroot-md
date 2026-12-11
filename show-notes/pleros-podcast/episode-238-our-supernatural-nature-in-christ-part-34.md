@@ -10,13 +10,13 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome and Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We're still studying our supernatural nature in Christ. We're about concluding on this study. We've already seen a number of very important things.
 
 One of which is that we all as believers have a supernatural nature as one of the realities of the new life in Christ. And particularly the words of the Lord Jesus helped to establish this very clearly when he said in John 14:12 that he that believes on me the works I do he will do also and greater works than the shall he do because I go unto my father and the very context of his discussion there was about supernatural or miraculous works. So he's saying the individual who believes on him will do the supernatural or miraculous works that he does and even greater. And from there we began to study how did he do these works because he said we'll do the works he does and then greater when or because he goes to the father. So we saw he did these works by the spirit which is exactly what will happen when he goes to the father he will give to us the spirit to be in us. And we then saw the interaction between the lord and the spirit at conception at baptism in his ministry his delegation to his disciples and in his teaching as well. From his teaching, we saw the text that told us that we as well would be able to function by the spirit.
 
-## We'll be able to speak by the spirit
+## Receiving the Spirit Internally and Externally
 
 We'll be able to speak by the spirit. We'll be able to know things by the spirit and we'll be able to do the miraculous or power demonstrations of power, miracles by the spirit. Now with that in mind, our concern then looking at the teaching of the Lord as well as of the apostles is okay when he sends the spirit to us, how do we receive the spirit? We saw two receptions of the spirit. One that happens at the instance of salvific faith and another that happens after that.
 
@@ -38,7 +38,7 @@ It seems more definitive. Therefore making what happened in Acts 2 where we can 
 
 He keeps piling on it. In fact, first verse one sets the context for it when he says, "I want you to prophesy because you know tongues, you are not speaking to men, you are speaking to God." That is definitive and not descriptive. If you think he's merely descriptive of a specific context in Corinth, I really don't know how you want to survive the rest of the chapter when he keeps piling on that same conception that he has.
 
-## Verse three says, "You who prophesies, speaks edification, exultation, comfort to men."...
+## Prophecy and Tongues in 1 Corinthians 14
 
 Verse three says, "You who prophesies, speaks edification, exultation, comfort to men." Very clear distinction. But he who speaks in tong edifies himself. These are all very definitive statements, not current specific statements. But either prophesies, edifies the church. Now you cannot imagine a conception of tongues as seen in acts 2 that is for edifying yourself.
 
@@ -48,7 +48,7 @@ But here it says songs is edifying yourself. He that speaks in tongues edifies h
 
 None of these carry a current specific tone caveat clause they are all simply factually definitive. And the fact that tongues is directed towards God just keeps being piled on the rest of the chapter. When you get to where it talks about blessing with the spirit, giving thanks, well, we can see it's directed towards God. when he gets to 1 Corinthians 14:28 and if there is no interpreter, let him speak to himself and to God consistently.
 
-## So, so we've arrived at the conclusion that the primary conception of...
+## Why Tongues Exist
 
 So, so we've arrived at the conclusion that the primary conception of tongues in scripture is towards God and as nonhuman language directed towards God as well. But we must we must reckon a secondary conception of songs that is supernaturally speaking human language by the spirit to serve a prophetic purpose that is to prophesy to people. So very important to have that wholesome view and not try to cherish scripture or make it make it fit into one or the other but allow it to entirely speak for itself. The scripture should just speak for itself. That's what he says that's what we accept and that's what it is.
 
@@ -56,7 +56,7 @@ Period. That being the case we then had to do a kind of study to find out why to
 
 It's more of like an inference to the best explanation. Like with all the data that we have, what can we infer about why we have tongues? And that is part of faithful reasoning of on scripture and faithful interpretation of scripture to be able to infer what is best possible where you have to make an abductive case in places where you don't have deductive or inductive cases enough to help. So in looking at why do we have tongues we saw if it's unique to the resurrection of the Lord Jesus then it is serving the things that pertain to the resurrection which is the completion perfection and fullness of God's purpose God's intention from the beginning so when we have regeneration at the resurrection regeneration is reflecting the fullness the completion or the perfection of God's purpose you know from the from inception what God initially offered man that was rejected but was made available in an incomplete imperfect not full form prior to the resurrection. So people had the spirit with them that were faith. They were called just but they were not made perfect.
 
-## Hebrews 11:39:40 then Hebrews 12:23 says the spirits of these just men...
+## Perfection and Praying by the Spirit
 
 Hebrews 11:39:40 then Hebrews 12:23 says the spirits of these just men were now made perfect. We now know that they were regenerated. They were born of the spirit. That work that was intended at the beginning was available in a way, shape and form before resurrection has now been perfected or completed by the resurrection of the Lord Jesus. Now why then is thongs also uniquely post-resurrection uniquely post fulfillment of redemption.
 
@@ -68,16 +68,14 @@ How we pray is fully effective by the spirit. And how well we pray is also fully
 
 God has poured out his spirit. We are we receive the spirit poured out in faith. And when we receive the spirit poured out in faith, we have an impulse to speak. We can say with tongues, an impulse to prophesy, an impulse to have outward manifestation. But primarily, as we have already argued, an impulse to speak with tongues, which is the primary manifestation of the empowering work of the spirit today, there is a good case to be made for that.
 
-## I think is the best explanation, best case in terms of what...
+## The Supernatural as Our Nature
 
 I think is the best explanation, best case in terms of what the Lord was trying to work out and has fulfilled with redemption. So when God has poured out his spirit, we receive the spirit in faith for the empowering work of the spirit. And when we receive the spirit in faith, we have an impulse, an impulse for an outward manifestation or demonstration of the spirit primarily to speak with tongues. And it's up to us to take initiative on that impulse to then speak with tongues as asked to fores began to speak with other tongues and spirit gave them. Now the next question we need to answer in terms of how we do the supernatural is what's our conception of our relationship with the supernatural.
 
 Do we see the supernatural as who we are? That is this is part of our nature, our makeup and therefore by the impulse of the spirit we can do it whether is the natural impulse of the spirit or the discretionary impulse of the spirit or do we see the supernatural as not being part of who we are at all and then God simply makes available at different moments an impulse or a charisma for us to then be able to do things here and there. This matters a lot because it affects how much we expect of the supernatural, how we position ourselves to function in the same. And it's something we're going to have to answer in the next couple of episodes as we wrap up our supernatural nature in Christ. And with that, we see how tongues would also lead to every other possible demonstration or ministry of the spirit and we see how to be effective with that. So for now, thank you.
 
-## God bless you
+## Closing Charge
 
 God bless you. Fulfill God's purpose and see you on the next one.  We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

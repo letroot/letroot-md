@@ -100,7 +100,7 @@ It rejoices in truth, does not rejoice in iniquity. Give us an awesome view of l
 
 ## Loving Enemies
 
-But, we'll start first with first Matthew 5, which is loving our enemies. Very important. Matthew chapter 5 1:43.
+But, we'll start first with first Matthew 5, which is loving our enemies. Very important. Matthew chapter 5:43.
 
 You have heard that it was said, "You shall love your neighbors and hate your enemies." So, you will notice if you have a text that does that that they would quote they would put love your neighbors in quotes, then hate your enemies is not in quotes, because hating your enemies was a conclusion they made from the fact that they needed to bring justice to certain people who were regarded as oppressive. And that's a an entirely different subject in its own right, where what they should do about working in righteousness as a matter of justice was now taken as, "Oh, so we are just supposed to love our neighbor and then hate our enemies." And the Lord had to correct this, you might say, interpretative error that had happened in their mind.
 

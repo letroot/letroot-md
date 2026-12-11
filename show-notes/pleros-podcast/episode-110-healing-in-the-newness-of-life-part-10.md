@@ -37,4 +37,4 @@ The crippled man in Acts 14 got faith *by listening* to the word being preached.
 
 ## Resources
 *   [The Pleros Podcast](https://pleros.org) - Official Website
-*   **Bible References**: Romans 6:4, Romans 8:11, Philippians 3:20, 2 Corinthians 5:4-5, Ephesians 3:20, 1 Corinthians 3:21, Psalm 104:4-16, Acts 14:7-9, Mark 9:2, Mark 5:34
+*   **Bible References**: Romans 6:4, Romans 8:11, Philippians 3:20, 2 Corinthians 5:4-5, Ephesians 3:20, 1 Corinthians 3:21, Psalm 104:4-16, Acts 14:7-9, Matthew 9:2, Mark 5:34

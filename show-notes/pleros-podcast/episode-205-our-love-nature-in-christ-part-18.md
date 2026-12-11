@@ -128,7 +128,7 @@ I'm going to send some money to you to get everybody on the same page. So love w
 
 You see, knowledge is first and all discernment. All right, this is recognition. So this is about knowledge, conviction, that you may approve the things that are excellent, that you may be sincere and without offense. This is what love would be in expression till the day of Christ, being filled with the fruits of righteousness, which are by Jesus Christ to the praise and the glory of God.
 
-So I'm praying that your love would abound. You see that what would abound? How do we abound, Colossians 2 and verse 8? In thanksgiving, that's when we are reckoning, affirming, presenting ourselves.
+So I'm praying that your love would abound. You see that what would abound? How do we abound, Colossians 2 and verse 7? In thanksgiving, that's when we are reckoning, affirming, presenting ourselves.
 
 So your love is going to be found abounding, you know, by faith. I'm praying that for you in knowledge and in all discernment, as you know, as you have recognition, your love would be abounding as you are strengthened. So people can pray that for you. And majorly, that prayer is to get used to it as well, to take your own stand of faith because it's your responsibility.
 

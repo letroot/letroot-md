@@ -60,7 +60,7 @@ Righteousness would have been by the law. So was the law righteous? No.
 
 No way. You see it said that the law is holy, good, righteous, is spiritual. So the law is righteous but it is instructing righteousness not giving righteousness or giving life that would have caused people to walk in righteousness.
 
-Now therefore we are told that love is the fulfillment of the law. We are seeing this relationship between love and righteousness that we ought to pay attention to if we are going to understand what love is. And we see love as the forment of the law in Romans 138 downwards I believe to about like 10 or 11.
+Now therefore we are told that love is the fulfillment of the law. We are seeing this relationship between love and righteousness that we ought to pay attention to if we are going to understand what love is. And we see love as the forment of the law in Romans 13:8 downwards I believe to about like 10 or 11.
 
 It says, "Oh, no one anything but to love one another. He who loves has fulfilled. For he who loves another has fulfilled the law.
 

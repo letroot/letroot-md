@@ -10,11 +10,11 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Recap of Our Status Before God
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word, transforming you to fulfill God's purpose for your life. In this episode, we are concluding our study on fellowship, our status before God.
 
-## So, we're seeing that at salvation, upon entering into the newness of...
+## Ontological and Relational Fellowship
 
 So, we're seeing that at salvation, upon entering into the newness of life, into God's purpose, the first reality that done on us is the status we have as children of God, where we now see God as our father. And to appreciate that status, we have seen the status we have as creatures of God where we hold him in the whole reverence that he naturally inspires in our hearts because he's far beyond the self-existence. Then we have seen the status we had under sin, death and darkness. And by redemption, we have now entered into a new standing before him. And we can speak of that new standing on three levels.
 
@@ -34,7 +34,7 @@ Now we know it's even far bigger than that because we don't share self-existent 
 
 There is that relationship we have been called into. We have access by faith into this grace by what has been done. We have access to now interact with God. And our question moved from all right we can fellowship with God on these grounds of shared nature as his children and he being our father. can fellowship from that sense not only from being creatures. So this access we're given is to who is to God as father but then this action is this access is to where that's the question we have had to grapple with for a while and you know you might say oh it's to where it's to god where he is you know god is in heaven and then we have access to we then have to explain the concept of heaven.
 
-## So when we say our father who art in heaven, we can...
+## Our Father Who Art in Heaven
 
 So when we say our father who art in heaven, we can know what we are speaking of for us today. When we say our father who in heaven, we are speaking of God in his self-existent authority being above all. So heaven as his throne, that will be the first sense we are speaking of. But when we say our father who was in heaven, we're also speaking of God in his dwelling in his church, in his dwelling amongst his people, in his dwelling in his family, which is his desired dwelling place. So and here is near to us.
 
@@ -52,7 +52,7 @@ We also as living stones are built up a spiritual house to offer spiritual sacri
 
 God makes his own with us. Because if he's dwelling in that house, then with each of us as individuals, he's making with own with us as individuals. And that's how we ought to function with him. That's how we ought to walk with him as present with us in our walk with him. So John 14:23 we say if anyone loves me who keep my word and my father will love him I will come to him and make our home with him. So what he has believed you know upon his believing and him becoming part of the church becoming part of this building we make our home with him.
 
-## Ephesians 2 will say the same thing when it says we have...
+## We Make Up God's Dwelling Place
 
 Ephesians 2 will say the same thing when it says we have access to him by one spirit. It then shows us where that access is to Ephesians 2:18 into 19. For through him we both have access by one spirit to the father. Therefore you are no longer strangers nor foreigners but fellow citizens with the saints and members of the household of God. So yeah you might say okay I'm part of God's family but that's not all.
 
@@ -68,9 +68,9 @@ So this is what fellowship with God is like today. This is what relational fello
 
 And notice that I'm using the word our hearts and mind because our worship of God requires our hearts and mind as much as it does our mouth. Now our mouths are a very important part of our worship. But without your heart and mind, you are not walking in genuine relational fellowship with God. And this is an issue where people can be singing, can be active, can be doing a lot of activities, but their minds are something else. Sometimes even on natural things, sometimes distracted by other things.
 
-And in Matthew chapter 15, we need to be aware of the role that our heart and our minds play in our worship of God. So there's a way we can be taught to worship God that puts attention more on natural things than on the reality of where God actually is in the spirit, his home that he makes with us or his house that we make up. In Mark 15 and in verse 7, the Lord said hypocrites and you should remember the context of this is the washing of hands, their attention to traditions pertaining to things they do externally. And he says, "Hypocrites, well did Isaiah prophesy about you, saying, these people draw near to me with their mouth. Honor me with their lips, but their heart is far from me." Now heart being far might also mean what they believe being right or being wrong on one hand, but also can be the presence of their heart and mind at the instance of the use of their mouth and their lips. And this is something that we ought to be aware of. Our fellowship with God involves not just our words but our hearts.
+And in Matthew chapter 15, we need to be aware of the role that our heart and our minds play in our worship of God. So there's a way we can be taught to worship God that puts attention more on natural things than on the reality of where God actually is in the spirit, his home that he makes with us or his house that we make up. In Matthew 15 and in verse 7, the Lord said hypocrites and you should remember the context of this is the washing of hands, their attention to traditions pertaining to things they do externally. And he says, "Hypocrites, well did Isaiah prophesy about you, saying, these people draw near to me with their mouth. Honor me with their lips, but their heart is far from me." Now heart being far might also mean what they believe being right or being wrong on one hand, but also can be the presence of their heart and mind at the instance of the use of their mouth and their lips. And this is something that we ought to be aware of. Our fellowship with God involves not just our words but our hearts.
 
-## We must be present to what we are doing at the moment
+## Heart and Mind in Worship and Prayer
 
 We must be present to what we are doing at the moment. He said in vain they worship me teaching as doctrine the commandments of men. So they are seeing that the heart can be what they believe is far apart from what is true about me and they are just having external acknowledgements of me. But it also means that the instance where we are using our mouth what we believe ought to be present with us at that moment that the father is with us you know and that we are interacting with him that's how we can now listen in to what he's saying we can hear what he's saying we can engage with what he's saying to us even as we engage with him as we speak to him and more so relational fellowship with God involves your heart and your mouth just like faith right you know what you believe in your heart then what you say with your mouth. But in this case our hearts being present towards God.
 
@@ -80,7 +80,7 @@ So how do we fellowship with God? Of course it's in prayer. We use our words but
 
 If you pray in tongues there is the argument that it could be repetitive as well. And if we are going that route we would be very wrong because the scripture endorses repetitive prayer. People did have repetitive prayer in scripture. So the mention of vim bablings here is not for repetitive prayer is more for mindless prayer that is focused on the mechanism of just praying. So if I say everything I need to say then I'll get the result or the outcome that I'm seeking.
 
-So there's no presence of mind to the prayer. There's no sense of relationship to the prayer. So the Lord told them in Mark chapter 6 and in verse 6, "But when you pray, go into your room and when you have shut the door, pray to your father who is in the secret. And your father who sees in secret will reward you openly. And when you pray, do not use vain repetition or vain bablings as did even do for they think they will be heard for their many words." So you can see that in their mind it is what they say that they are concerned about.
+So there's no presence of mind to the prayer. There's no sense of relationship to the prayer. So the Lord told them in Matthew chapter 6 and in verse 6, "But when you pray, go into your room and when you have shut the door, pray to your father who is in the secret. And your father who sees in secret will reward you openly. And when you pray, do not use vain repetition or vain bablings as did even do for they think they will be heard for their many words." So you can see that in their mind it is what they say that they are concerned about.
 
 They think that's their mind. That's their thought. That's why it's vain bablings. They think they will be heard for their many words. But when we in prayer, we are thinking that we are talking to God and therefore interacting with him, supplying power, his power as we are with him in prayer, you know, and engaging.
 
@@ -88,16 +88,12 @@ So we are not thinking that we'll be heard for many words and just engaging pray
 
 Our minds are on who we are praying to. Again what we have on our minds is a very important part of prayer. The presence of our mind towards God. Our minds being on the father is a very core part of prayer.
 
-## So when he give us the example of prayer and he says...
-
 So when he give us the example of prayer and he says our father who art in heaven hallowed be your name. It shows where our mind is. We are talking to God as father. Our minds must be present with him in relational fellowship. Not just our words being active.
 
 Our minds, our heart must be present with him, must be put on him in the place of prayer. So that's how we relate and fellowship with God. Very important to note. We are bringing this to a close and I believe it's clear what scriptures to choose on heaven where the father is in relation to us and how we now fellowship with God regularly in prayer which we can do in our known language as well as in tongues. All right on that note, thank you.
 
-## God bless you
+## Closing Charge
 
 God bless you. Fulfill God's purpose and see you on the next one.  We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

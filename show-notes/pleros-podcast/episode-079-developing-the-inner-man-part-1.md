@@ -76,7 +76,7 @@ Someone might be giving you certain evidence on the same subject matter and you 
 
 What makes for my actual believing? All those things would have been cleared out by then. That's the intent in this seemingly overdetailed explanations that I have been making. All right.
 
-Now, in Mark 12 and Matthew 15, we see this concept of the tree and its fruit, which I told you is about the seed at its core. Because the moment you're talking about a tree, then a seed must have been planted leading up to the tree and then bearing its fruit. And the Lord uses that to talk about how our lives as humans are. That a good man out of the good treasure of his heart brings forth good things.
+Now, in Matthew 12 and Matthew 15, we see this concept of the tree and its fruit, which I told you is about the seed at its core. Because the moment you're talking about a tree, then a seed must have been planted leading up to the tree and then bearing its fruit. And the Lord uses that to talk about how our lives as humans are. That a good man out of the good treasure of his heart brings forth good things.
 
 And he was comparing that with that idea of a tree and its fruits. So the good things the man is bringing forth, you know, are the fruits. The treasure is the tree but the treasure the word treasure there is that word I think theorus which is the a deposit place like a bank.
 

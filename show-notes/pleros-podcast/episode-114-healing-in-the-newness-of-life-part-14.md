@@ -38,7 +38,7 @@ All right, welcome back to the Plus podcast. This is your daily dose of God's wo
 
 We have established boundaries of the newness of life in this age, which is everything available in the new life. everything available in the age to come except for immortality and incorruption which is immortality of our body and incorruption of matter. Now with the exception of those two our question was how would immortality be affected in our body so that we can know what is available to our body today. 
 
-We saw that immortality will be affected in our bodies by the spirit. We looked at a number of texts Romans chapter 8:11. We saw 2 Corinthians 5 4 and 5. We could also include Ephesians 1:13:14, Ephesians 4:14. All of these texts tell us that it is by the spirit that immortality will be affected in our body. 
+We saw that immortality will be affected in our bodies by the spirit. We looked at a number of texts Romans chapter 8:11. We saw 2 Corinthians 5 4 and 5. We could also include Ephesians 1:13-14, Ephesians 4:30. All of these texts tell us that it is by the spirit that immortality will be affected in our body. 
 
 ## The Power of the Spirit to Heal
 

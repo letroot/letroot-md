@@ -74,7 +74,7 @@ So every other detail is necessary but there is this one particular truth that i
 
 ## Renewing the Mind and Putting on the New Man
 
-You know, this faith of our Lord Jesus Christ should affect your walk. Okay? So, walk this way, don't walk the other way. And having said that, in Ephesians 4 and:e 17, how it should affect our walk, he tells us that he doesn't want us to walk like the rest of the Gentiles do. 
+You know, this faith of our Lord Jesus Christ should affect your walk. Okay? So, walk this way, don't walk the other way. And having said that, in Ephesians 4:17, how it should affect our walk, he tells us that he doesn't want us to walk like the rest of the Gentiles do. 
 
 And he gives us one reason why the Gentiles are walking the way they do, the state of their mind. He describes the state of their mind in four different ways. Now he also gives us another reason which is the state of their spirit when he says they are alienated from the life of God. But immediately focuses his attention on the state of their mind. 
 
@@ -98,7 +98,7 @@ That's it. His focus is on this one thing. Putting off the old and putting on th
 
 ## Walking in Redemption and Purpose
 
-I mean, think about that. And again, time has run on me here, but I believe it's for good. I've extended the my foundation in explanation and in the next episode we'll continue again from Romans 6:4 where we take the u where we take the title of these particular episodes that we'll be having in Romans 64 it says therefore we were buried with him through baptism into death. 
+I mean, think about that. And again, time has run on me here, but I believe it's for good. I've extended the my foundation in explanation and in the next episode we'll continue again from Romans 6:4 where we take the u where we take the title of these particular episodes that we'll be having in Romans 6:4 it says therefore we were buried with him through baptism into death. 
 
 Showing us what redemption has done and how in our union with Christ we share in what redemption did. That just as Christ was raised from the dead by the glory of the father, even so you should walk in the newness of life. Wow. So we're looking at the newness of life. 
 

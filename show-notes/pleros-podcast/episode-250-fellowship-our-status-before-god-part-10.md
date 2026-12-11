@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Recap of Our Status Before God
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We continue our study on fellowship, our status before God. We've seen already that in the newness of life or in God's purpose, the primary reality we ought to come in contact with is the fact that we are children of God. Is the fact that we have God's life and nature.
 
@@ -26,11 +26,9 @@ So redemption has not just fixed a judicial status for us. It has given us an on
 
 So it's not just a case that we are right before God, but the sense of estrangement that was present as a result of sin is now entirely taken away. But whenever that reality of peace with God, reconciled to God is spoken of, we see a very important word which is access. So this is not just we're on good terms is that we have access to relate. So there's a relational implication of what God has done in Christ. We are called to relate with him.
 
-## Romans 5:2 showed us that from verse one
+## Access in Romans 5 and Ephesians 2
 
 Romans 5:2 showed us that from verse one. And he said, "Therefore, being justified by faith, we have peace with God through our Lord Jesus Christ in whom we have access." Right? So we have peace with God through our Lord Jesus Christ through whom we have access by faith into this grace in which we stand. We also saw Ephesians chapter 2 talking about his access as well.
-
-## In Ephesians 2 and in verse se and verse 16 it says...
 
 in Ephesians 2 and in verse se and verse 16 it says and he and that he might reconcile that's talking about the Lord Jesus that he might reconcile both to God in one body through the cross thereby putting to death the enemity so we see by the work he has done he has reconciled both Jews and Gentiles to God putting to death the eneity that exist between us and God as much as he did the enemity that exist in the law between Jews and Gentiles. So the kind of separation that the law made between Jews and Gentiles for the sake of picturing God's purpose, then he has ended that that enmity by what he has accomplished. So we find that both Jews and Gentiles are in reality part and parcel of God's purpose. We are fellow hearers of what God wants. Then from his redemptive work, we don't only see that reconciliation between Jews and Gentiles in from the standpoint of God's purpose, but we also see a reconciliation between humanity and God.
 
@@ -48,9 +46,9 @@ The word mansion there is monet for men to abide. So a place where people abide 
 
 But imagine a house with many rooms. So if it were not so I would have told you I go to prepare a place for you. Now what he's saying here prepare a place for us should make us think about the father's house in a different way because he's speaking as though the father's house is a project not completed. It's like an architectural plan and in the architectural plan there are many spaces and now I want to go prepare the place for you.
 
-## I want to go make it ready in actuality
+## Preparing a Place in the Father's House
 
-I want to go make it ready in actuality. Are you seeing that? So there's a thought that I there's this plan, you know, where the father wants to dwell is a place with many spaces and now I'm going to fix it up so that it can be in actuality. And this idea of the father's house being a plan before it's a reality is in tandem with what we see in John 21:15. He made a whip of cords and he drove them all out of the temple with the sheep and the oxen and poured out the changers money and overturned tables.
+I want to go make it ready in actuality. Are you seeing that? So there's a thought that I there's this plan, you know, where the father wants to dwell is a place with many spaces and now I'm going to fix it up so that it can be in actuality. And this idea of the father's house being a plan before it's a reality is in tandem with what we see in John 2:15. He made a whip of cords and he drove them all out of the temple with the sheep and the oxen and poured out the changers money and overturned tables.
 
 And he said to those who sold doves, "Take these things away. Do not make my father's house a house of merchandise." He was calling the physical temple at the time the father's house. He said, "Don't make my father's house a house of merchandise." But later on they asked him, "What sign are you going to show us since you do these things? You are acting the imageries. you are acting out the imageries we have in scripture of the one who is the Christ.
 
@@ -62,11 +60,9 @@ Now understandably his position and self-existence itself is called his house. H
 
 The earth is my foot soul. So his very own authority can be called heaven. But now we are saying that there is a desired house that he has a place where he wants to dwell. This is not an eternal house. This is that is this not a self-existent house.
 
-## I should say it's not a house that has always been is...
-
 I should say it's not a house that has always been is dwelling in. is his desired house where he wants to dwell. They have symbolized it through the physical temple and the Lord is saying that's not the real one.
 
-## I want to go and build the real one and it's going...
+## The Real House Jesus Will Build
 
 I want to go and build the real one and it's going to take me 3 days. This idea of a different place where we interact with God that the Lord Jesus will build is also referenced in John chapter 4 when the woman at the well in Samaria asked him the question where are we supposed to worship God? In John 4 and verse 19, the woman said to him, "Sir, I perceive that you're a prophet. Our fathers worshiped on this mountain, and you Jews say that in Jerusalem is the place where one not to worship." So, you're seeing that there's a question of where to contact God. And in verse 21, the Lord Jesus answered her saying, "Woman, believe me, the hour is coming when you were neither on this mountain nor in Jerusalem worship the father." Wow.
 
@@ -74,7 +70,7 @@ So this father's house, physical temple is not the real desired father's house. 
 
 You worship what you do not know. We know what we worship for salvation is of the Jews. That is the revelation of what God wants is found with them completely at least at the time to the degree of that time.
 
-## Verse 23 it says but the hour is coming and now is...
+## Worship in Spirit and Truth
 
 Verse 23 it says but the hour is coming and now is when true worshippers will worship the father in spirit and in truth. That means the actual place of worship when he uses the word in truth there in reality not figuratively is in the spirit. All right. He says our worship is to be in the spirit. That's the real true genuine place to worship him.
 
@@ -82,7 +78,7 @@ That is what he always sought for the father is seeking s to worship him. God is
 
 So this father's house at this point we can tell is going to be in the spirit. It's not something physical. What is this father's house and where is it?
 
-## Ephesians 2 is the place where we're going to find the clearest...
+## The Church as God's House
 
 Ephesians 2 is the place where we're going to find the clearest answer. I could have taken some time from John 14 to explain but because we are wrapping up this episode I'll take us to Ephesians 2 straight then in subsequent episodes will bring this to a close how we relate with God today how our relational fellowship with God happens remember our ontological fellowship where we have the same nature life spirit is already a fulfilled thing and it has given us access to have relational fellowship with him where he abides where does he abide Ephesians 2, we read from 18 downwards. It says, "For through him we have access by one spirit to the father." Look at verse 19. Now therefore, you're no longer strangers nor foreigners, but fellow citizens with the saints and members of the house of household of God having been built. He's talking about people.
 
@@ -94,12 +90,10 @@ That is where he always wanted. That is what he always desired. That's what was 
 
 So every believer makes up the home of God collectively. Individually, as we are going to see, he is with us. Collectively, we make up his house. He is in us. All these and more we are going to explain better in the subsequent episode.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about how you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

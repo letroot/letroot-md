@@ -22,7 +22,7 @@ Welcome back to the Pleros podcast. This is your daily dose of God's word transf
 
 ## The Fellowship of the Mystery
 
-But then we've come a long way. We've seen how that Paul had this burden to help people see the fellowship in God's purpose that we have amongst ourselves, what we have in common amongst ourselves. We saw this Galatians chapter 3 and verse 8 where he said to me who I'm less than the least of all the saints, this grace was given that I should preach among the Gentiles the unsearchable riches of Christ and make all see what is the fellowship of the mystery which from the beginning of ages has been hidden.
+But then we've come a long way. We've seen how that Paul had this burden to help people see the fellowship in God's purpose that we have amongst ourselves, what we have in common amongst ourselves. We saw this Ephesians chapter 3 and verse 8 where he said to me who I'm less than the least of all the saints, this grace was given that I should preach among the Gentiles the unsearchable riches of Christ and make all see what is the fellowship of the mystery which from the beginning of ages has been hidden.
 
 What is the fellowship of the mystery which from the beginning of ages has been hidden in God who created all things through Jesus Christ. And we see this idea of fellowship used by him a number of times like Ephesians 3 and verse 6 it says Gentiles are fellow heirs of the same body, Ephesians 2:19 it says we are fellow citizens with the and members of the household of God. It simply showing us that in the church, the church makes known to the principal and powers in heavenly places which by extension includes principal and powers in the natural which by extension includes all the world within all the world.
 

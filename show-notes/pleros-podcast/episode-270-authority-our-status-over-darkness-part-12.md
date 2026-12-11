@@ -10,15 +10,13 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome Back and Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we are continue our study on authority, our status over darkness.
 
-## Now, we've already seen the reality of darkness and we've established that...
+## Recap of Darkness's Effects
 
 Now, we've already seen the reality of darkness and we've established that darkness can readily be seen in beliefs, in nature, in conduct, you know, but we spoke about the fact that the reign of darkness is accounted to man. Is the reality of darkness is accounted to man is put in man's accounts as responsible for the same because of his rejection of God's purpose, truth and nature. So we see the reign of sin, death and darkness.
-
-## Romans 5:12 being one example
 
 Romans 5:12 being one example. But then we see that when the man rejects God's purpose, the reign of death is the authority of death and darkness is taken by the devil and his court, right? Because man himself becomes a victim in death and darkness. Now they are victims as well, but more in this age you find that man is at the bigger losing end of the stick. And so we find the devil and his squad take authority in death and darkness.
 
@@ -32,7 +30,7 @@ Then we saw darkness in supernatural works of darkness. When it comes to superna
 
 You might speak of Simon Maggus in this regard. We saw that he believed the gospel afterwards. You know, even though he still things to renew his mind on, but the man in Limas is one of an example of like a reprobate or unrepentant kind of person in the works of darkness and there are people like that, right? Unfortunately, so there are some that are not of that kind and there are some that are that kind. There are some that are evil oppressed.
 
-## So, we must put that in mind
+## The Devil's Authority and Activities
 
 So, we must put that in mind. Then the last thing we saw is the authority and the activities of the devil and his squad who are the spiritual intelligence behind the operation of evil. And the primary work of the devil and his courts is deception. There's a mistake to think their primary work is oppression. But it takes deception for them to be able to oppress.
 
@@ -40,11 +38,11 @@ Because when people let down their guard, fail to exercise their authority, then
 
 That is the primary thing he does. Now oppression follows after and we can add orchestrations. Orchestration is we can say the means by which he's able to execute both the deception and the oppression. Now having said that I want us to pay attention to the role of the devil in deception. So we run through couple of text and this is where we have to be careful of what we are learning what we are hearing what we are being taught you know and we can't say oh just what we are being taught outside of the Bible not just what we are being taught outside of the Christian faith but today well unfortunately there are times that those who speak in the name of Christ might inadvantly be sponsoring belief systems that of the devil Unfortunately, that's the case. They might be sponsoring belief systems that devil because they themselves might be under such an influence, you know, having their mind unrenewed, their mind unenlightened and then unrenewed and then they are propagating the same things and so they having this damaging effect upon people by the beliefs or the deceptions that they are holding on to. Okay.
 
-## So, we have to be very careful what we believe
+## Guarding What We Believe
 
 So, we have to be very careful what we believe. Are we upholding truth, which is what God sponsors, or are we upholding error, deception, which is what the enemy sponsors? So in Ephesians 4, for example, when he speaks about the work of the leaders of the church, he says they are to perfect the saints till the saints come to the unity of the faith. That's the entire framework of doctrine, the knowledge of the son of God, the perfect man, the measure of the stature of the fullness of Christ. Now verse 14 says that we should no longer be children tossed to and fro.
 
-## So when we are taught God's word is saying we will no...
+## No Longer Tossed by Deception
 
 So when we are taught God's word is saying we will no longer be in a state where we can be deceived. This is very concerning if you think about it. It means there are people who are prone to deception. They are not welldeveloped to resist deception. They are still children with the capacity to be tossed to and fro and carried about by every wind of doctrine by the trickery of men in conning craftiness of deceitful plotting.
 
@@ -66,17 +64,15 @@ Only he who restrains will do so until he was taken out of the way." This is an 
 
 Then he has verse 9 and the coming or the presence of the lawless one. So that that individual entity or you know category class of people that will be so exposed you know the lawless one will be exposed. The presence of the lawless one is according to the working of Satan with all power, signs and wonders of the lie and with all unrighteous deception.
 
-## So when the lawless people are present, what are they doing
+## The Lawless Ones Deceiving
 
 So when the lawless people are present, what are they doing? They are deceiving. That's not going to happen later. That's happening right now. You see, he says, "And with all unrighteous deception amongst those who perish because they do not receive the love of the truth that they might be saved." Paul will talk about that.
 
 2 Timothy 3:13, he talked about Timothy holding fast to doctrine because evil men and imposters will grow worse and worse, deceiving and being deceived. 2 Timothy 3 and verse 13. But evil men and imposters will grow worse and worse. So he's saying those who will try to preach in the name of Christ, but they impostors, they will grow worse and worse, deceiving and being deceived.
 
-## We must be concerned because this is a problem and it's...
-
 We must be concerned because this is a problem and it's happening and we can sometimes be more focused on the oppression of the enemy and forget about the deception of the enemy. I think people have been damaged by deception than have been damaged by oppression. I mean oppression is terrible as well. you know, all kinds of things that have happened. People also because of the deception, they their failure to take authority, almost being moved to all kinds of terrible things. But there is nothing worse than the deception people have been under that both allows the oppression or allows them to self-destruct. All right?
 
-## So, deception is the major work of the enemy
+## Deception as the Major Work
 
 So, deception is the major work of the enemy. And for some people, this deception is a stronghold. We warned about we spoke about three categories of what people can believe. The world view that people can hold about darkness that can be damaging or that can well two are two of them are damaging and one is right. There's a world view of there is nothing like the devil and his squad is almost as good as saying there's nothing like evil and then you mean there's no objective morality.
 
@@ -92,7 +88,7 @@ Freedom from darkness does not ex exempt you from authority over darkness and th
 
 You now have to take authority over darkness. Sin shall not reign in your mortal body. He says Romans 6:12. Therefore, do not le your mortal body that you obey in his laws. We have to stand our ground.
 
-That means we now have to renew our mind. We have to affirm what is true about us and walk in the life and light that we have. So 2 Corinthians will show us the kind of work we have to do. 2 Corinthians 10 and3 for we do not walk for though walk in the flesh flesh here is the natural not not the conduct not the nature of sin we do not war after the flesh for the weapons of our warfare are not canal but and he spoke about the old weapon the old armor the word weapon here opon and the old armor is just from the word pass and oplon panopia so the old armor is seen in Ephesians 6 so the weapons are not limitless where we now start talking about oh tons of weapons no they are very specific we see them in Ephesians And we can sum them up as the as all of God's word, you know, is what we use to combat the falsehood, the deception with the element, all of God's word in all it lights. So the weapons of our warfare are not cannal but mighty in God for pulling down stronghold casting down arguments.
+That means we now have to renew our mind. We have to affirm what is true about us and walk in the life and light that we have. So 2 Corinthians will show us the kind of work we have to do. 2 Corinthians 10:3 for we do not walk for though walk in the flesh flesh here is the natural not not the conduct not the nature of sin we do not war after the flesh for the weapons of our warfare are not canal but and he spoke about the old weapon the old armor the word weapon here opon and the old armor is just from the word pass and oplon panopia so the old armor is seen in Ephesians 6 so the weapons are not limitless where we now start talking about oh tons of weapons no they are very specific we see them in Ephesians And we can sum them up as the as all of God's word, you know, is what we use to combat the falsehood, the deception with the element, all of God's word in all it lights. So the weapons of our warfare are not cannal but mighty in God for pulling down stronghold casting down arguments.
 
 This will be contrary logic and every item against the knowledge of God and bringing his captivity every thought to the obedience of Christ. Now notice the stronghold here is not something as central on your father's house. In fact, that logic itself can be the stronghold you are under because you are now empowering the enemy to act by holding on to that belief system. You have already been freed. You are a new creation.
 
@@ -100,12 +96,10 @@ If there was any such thing indeed which people have allowed themselves to go th
 
 That is where your stand of faith should be. Well, we're going to wrap it here. We're going to pick it up in the next episode where we now start to focus more on the freedom and the authority we have over darkness, over deception, over oppression, and over the orchestrations of the enemy.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

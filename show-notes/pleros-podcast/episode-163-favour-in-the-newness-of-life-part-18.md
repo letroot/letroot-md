@@ -111,7 +111,7 @@ You can credit all of your life to God's favor. You won't be wrong as long as yo
 
 Again, God's favor cuts across all areas of our life. Our spiritual assignment is a major area where we should expect the favor of God. As we preach and teach, there is God's orchestration beyond our speaking or even the demonstration of the spirit. Events happening before we go preach can set somebody up to be more receptive.
 
-Events happening alongside our preaching can set people up to be more receptive. Sometimes people are just not receptive and it's part of why we are told to pray for the ministry of the word to be accepted, for it to have a free course. 2 Corinthians 1 and 2, Romans chapter 15 30 to 32. So, by faith stand for growth, by faith in prayer for favor, by praying, supplicating for different things like the reception of our ministry, the free course of God's word, is our working of God's favor in our spiritual assignment.
+Events happening alongside our preaching can set people up to be more receptive. Sometimes people are just not receptive and it's part of why we are told to pray for the ministry of the word to be accepted, for it to have a free course. 2 Thessalonians 3:1-2, Romans chapter 15 30 to 32. So, by faith stand for growth, by faith in prayer for favor, by praying, supplicating for different things like the reception of our ministry, the free course of God's word, is our working of God's favor in our spiritual assignment.
 
 And by walking in the spirit, when we are growing spiritually and walking in the spirit, our character, persona attracts and compliments the supernatural working of angels. Now, it attracts the favor of men, but also compliments the working of angels in our favor. Diligence does do that. Hospitality does that.
 

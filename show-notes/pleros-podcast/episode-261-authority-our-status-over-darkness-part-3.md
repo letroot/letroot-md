@@ -10,19 +10,17 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome Back and Series Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are continuing our study on authority. Our status over darkness. Authority.
 
 Our status over darkness. We've established that when we enter into the newness of life coming from the oldness of death, we can describe where we are coming from as the authority of darkness. So when Paul was speaking about our entrance into the newness of life, he was doing so on the background of the things he had said about the reign of sin and death. So in Romans 5 and verse 12, you will see him talk about the reign of sin and death. When he says, "Through one man sin entered into the world, and death by sin, and thus death spread upon all men because all have sinned. For until the law sin was in the world, the sin was not imputed where there was no Lord. Nevertheless, death reigned from Adam to Moses, even over those who had not sinned according to the likeness of Adam's transgression, who is the type of reign to come.
 
-## So, we see the background on the reign of sin and death...
-
 So, we see the background on the reign of sin and death leading up to chapter 6 when it then tells us that if we're buried with him, we're buried into his death. As many of you as were buried with him through baptism into death, that just as Christ was raised from the dead by the blood of father, even so should walk in the newness of life. We have been found under the reign of sin and death. We have been identified with the second death that Jesus suffered on our behalf and now we have legitimately entered into the newness of life. So that's the framework is giving us to work with.
 
 We have been under death now we're in life. But that description of being under death and now in life is also true of light and darkness. Light and darkness is also used to describe this same thing.
 
-## In Romans 7 and verse 6 it says you have been delivered...
+## Delivered from the Authority of Darkness
 
 In Romans 7 and verse 6 it says you have been delivered from the law having died to what you were held by that you should serve in the newness of the spirit not in the oldness of the letter. So this idea of old and new there's a contrast between that used to be under death and darkness and that which now presently is in God's life and light. And the text that best express this telling us what Christ has accomplished in redemption you know with respect to light and darkness is Colossians 1:13. And it's such an important text. He says he has delivered us from the power of darkness.
 
@@ -32,7 +30,7 @@ He has delivered us from the power of darkness. That's precisely because we were
 
 We can describe that as death. We can describe it as darkness. Death seems to be more actual while darkness seems to be more figurative. But we need to take note of that that there's that contradiction to God's own nature that began to reign and that humanity has now found itself under.
 
-## With that in mind, we need to take it a step further
+## Effects of Darkness on Humanity
 
 With that in mind, we need to take it a step further. When we're under darkness, what was the effect of darkness on humanity? Well, there's the effect of darkness in our nature. And that's why we find that many times when this reality of death and darkness is spoken of the change in nature is emphasized. But the first thing about the reign of darkness is the authority is ours.
 
@@ -40,27 +38,21 @@ The dominion is it has. We were under the dominion of darkness. We're under the 
 
 But it also means we have been set free from the nature of darkness that we used to have. You can see that in Ephesians chapter 5 and verse 8, Paul speaking. He says, "For you were once darkness, but now you are light in the Lord. Walk as children of light." When we're under darkness, we were under his dominion. You were slaves of servants of sin. We're slaves of servants under darkness. But also, we had the nature of darkness.
 
-## So, you were once darkness
+## A Change in Nature
 
 So, you were once darkness. Speaking in terms of nature, but now you are light in the Lord. Walk as children of light.
 
-## So, there's been a change in our nature
-
-So, there's been a change in our nature. You could also see this thought in 1 Thessalonians 5 and:4. But you, brethren, are not in darkness so that this day should overtake you as a thief. Then he says in verse 5, you are all sons of light and sons of the day. We are not of the night nor of darkness.
+So, there's been a change in our nature. You could also see this thought in 1 Thessalonians 5:4. But you, brethren, are not in darkness so that this day should overtake you as a thief. Then he says in verse 5, you are all sons of light and sons of the day. We are not of the night nor of darkness.
 
 We are sons of light, sons of the day. We are not of the night nor of darkness. But when we were under this bondage, this authority, this dominion of darkness, we had the nature of darkness. And we did the works of darkness. You'll find Ephesians 5 talk about that.
 
 Yeah. The works of darkness. We had the conducts and the works of darkness.
 
-## In Ephesians chapter 5 and in verse stopped at verse 9 earlier,...
-
 In Ephesians chapter 5 and in verse stopped at verse 9 earlier, it says, "Walk as children of light." In verse 8, for the fruit of the light is in all goodness, righteousness, and truth, finding out what is acceptable to the Lord. Now verse 11, have no fellowship with the unfruitful works of darkness, but rather expose them, the actions that pertain to the nature that we used to have, the unfruitful works of darkness. This can be character and this can be supernatural as well. There can be supernatural works of darkness to do evil, sorcery, all those type of things that the scriptures would talk about. We might get into them a little as much as we can but we are seeing here that there are works of darkness. It can be moral conducts of darkness and it can also be supernatural works of darkness. Romans chapter 13 we also talk about works of darkness.
 
-## Romans 13 and verse 11 into 12
+## Casting Off the Works of Darkness
 
 Romans 13 and verse 11 into 12. And do this knowing the time that now it is eye time to awake out of sleep for now our salvation is nearer than when we first believed. The night is far spent, the day is at hand. Therefore, let us cast off the works of darkness and put on the armor of light.
-
-## So, he's saying cast off the works of darkness
 
 So, he's saying cast off the works of darkness. Now, this is going to be a mind issue because he's speaking to people that are believers. Their nature has been changed. But he's saying you have to put off the works of darkness and put on the armor of light. You need to reckon who you are.
 
@@ -70,7 +62,7 @@ They can give themselves to cursing to things that are of darkness. And this wil
 
 So we are saying here that we were under the reign of darkness. We are the nature of darkness. We did the works of darkness. But even from these texts you can see not only did we have the nature of darkness we had the mindsets of darkness that led to the works of darkness.
 
-## So when we say we have been delivered from the authority of...
+## Freedom from the Reign of Darkness
 
 So when we say we have been delivered from the authority of darkness from the power of darkness what we have been delivered from is the rain. What we have been delivered from is the nature. We've been delivered from the authority of darkness. We have been set free from that reign. We no longer have that nature.
 
@@ -96,7 +88,7 @@ There is darkness as a result of sin. The rejection of God's purpose. We were in
 
 So under bondage there is a right of darkness over people. In his freedom there is no right of darkness over us. And so on account of redemption before Christ came and afterwards we see people insist that darkness have no right over them because of the redemption Christ has done. Is bearing the full consequences of sin, death and darkness. is the reason why we can say seeing dead darkness you have no right over me that's so important but when darkness was reigning when we're under his bondage one of the core things about the reign of darkness is that they are personalities under darkness that were exercising his rulership his authority there were personalities under darkness and under death that were exercising his authority and I want to establish that in this episode and we're going to pick picking it up going forward as well let's see Ephesians Eians 6 and in verse 12. Can we see another text in Hebrews to establish that?
 
-## In Ephesians 6 and verse 12, Paul says, "For we do not...
+## Rulers of the Darkness of This Age
 
 In Ephesians 6 and verse 12, Paul says, "For we do not wrestle against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this age." So we are seeing that there are persons that are reigning in darkness. Now darkness is an ontological state of his own. Man has rejected God's life. There is the reality of death and darkness. But they are persons, they are intelligent beings that are involved with the reign of darkness that orchestrate in the reign of darkness.
 
@@ -104,17 +96,13 @@ So he says they are rulers. You can almost use the idea of managers, orchestrato
 
 If you remember what we have seen about heaven when we look at our fellowship our status before God you realize heaven is described as the atmosphere around us. That's why you see Ephesians 2 talk about the prince of the power of the hair as the spiritual world that allowed the natural. We saw that from Genesis chapter one. So they are the rulers of the darkness of this age.
 
-## Ephesians 2 would call them the prince of the power of the...
-
 Ephesians 2 would call them the prince of the power of the here. The heaven we are talking about is the heaven that overlaps the material. Anywhere there's natural time, space matter, there's a spiritual time, space matter, there's a spiritual atmosphere here that overlaps it. So Ephesians 2:2 says in which you once walked according to the course of this world. So this is part of bondage to sin, death, and darkness.
 
 You'll be found walking according to the course of this world. We had been under that bondage before, according to the prince of the power of the here, the spirit that now works in the sons of disobedience. So that reign we find as personalities that manage it. Rulers of the darkness of this age.
 
-## Let's see Hebrews chapter 2
-
 Let's see Hebrews chapter 2. There are persons that are involved in managing it. And we are talking about the devil and his courts.
 
-## Hebrews 2 and verse 14
+## Hebrews 2:14 and the Power of Death
 
 Hebrews 2 and verse 14. It says in as much then as the children have partaken of flesh and blood. He himself likewise shared in the same. He became human that through death he might destroy him who had the power of death that is the devil. So death itself came in by man but we now see that someone had the power authority dominion of death that is the devil.
 
@@ -122,12 +110,10 @@ Someone took the management role, the leadership role under this state of death 
 
 Now we have freedom release. We know that death, darkness no longer has a right. But we now need to know what to do about that fact that we are free from dead darkness. We would see that we have authority that we must exercise to walk in freedom that is ours.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.  We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit clarose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_Hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

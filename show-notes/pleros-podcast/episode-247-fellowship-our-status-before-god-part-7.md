@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome and Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are continuing our study on fellowship our status before God. We've seen that in the newness of life or in God's purpose. There are different realities we have.
 
@@ -22,15 +22,13 @@ And we know for example is God the work of redemption he was supposed to accompl
 
 The second status we see is that status under sin we remember that we have been under the bondage of sin, death and darkness and that by the work of redemption that Christ has done we are now redeemed. We are saved. We are new by the work that he has done. We saw that Romans 3:9, Romans 3:20 all the way down.
 
-## So, and he spoke about it in many ways
+## Our Status Under Sin
 
 So, and he spoke about it in many ways. He said we have charged that we are all under sin. He said the whole world becomes guilty before God.
 
-## So, you are seeing a sense that is like bondage your state,...
-
 So, you are seeing a sense that is like bondage your state, your condition again for not to sound difficult but your this your ontology, the state of your being. Then he says that they are guilty before God. That's your judicial standing you know from a jeridical point of view. Then of course there's the relational standing where Romans 5 for example talk about being enemies before now being having peace with God being reconciled. So on all these grounds we had very bad standing before God under sin. And in that state, you know, in the first state, as creatures towards a creator, we are in awe of God. We glorify him.
 
-## Now, as under sin towards a just God, we were in condemnation
+## Condemnation and Justification
 
 Now, as under sin towards a just God, we were in condemnation. That was the state we were in. We were in condemnation. But something changes as a result of redemption. And our nature changes.
 
@@ -42,7 +40,7 @@ You'll notice in Romans 3 when it talks about the justification we have in Chris
 
 You'll see that issue, that word about boasting come up again in Romans 4:1. But then shall we say that Abraham as father has found according to the flesh. If Abraham was justified by works, he has something to boast about but not before God.
 
-## So when we talk about the boldness we have to approach God...
+## Boldness, Peace, and Fellowship
 
 So when we talk about the boldness we have to approach God is a boldness with humility that we didn't deserve this. You know it was the redemption that erupted and now we are now justified by what he has done but now we can boldly approach him. There is no basis of condemnation. We at peace. We are without condemnation.
 
@@ -54,7 +52,7 @@ We are now in fellowship with him. We are fellows with respect to his nature. An
 
 And that's what John was speaking to in 1 John chapter 1 from verse one to three. We've already seen that, but we're going to have to see it again and run through the other text that tell us about this ontological fellowship that we have with God. A fellowship in nature. First John one 1 and1 says, "That which was from the beginning, which we have heard, which we have seen with our eyes, which we have looked upon and our hands have handled concerning the word of life, the life that was manifested and we have seen and bear witness and declare to you that eternal life that was with the father and was manifested to us." Now remember that this life he's talking about which is God's very own nature is also what he offered to man at the beginning of Genesis to seen in the tree of life spoken of also several other texts after that Deuteronomy proverbs etc many texts so is the life he offered to man he wanted man to be his fellow in nature when we say fellow you'll be of the god kind we may say that right in nature not just of the god kind in capacity to interact with him Because you know non-living things don't interact with him then also other living things that are not metaphysical in nature do interact with him but man and angels do and there's a ground upon which because of that we can say man and angels are of the god kind and but this sense in which we speak of being of the god kind excludes angels as well right so there's a way angels we call sons of god it is not the way believers are called sons of god that will a real misunderstanding of sunship as taught by the apostles. Let's leave that.
 
-## So, but it's is important that we know that in this sense...
+## Fellowship by Nature, Not by Status
 
 So, but it's is important that we know that in this sense you might say, "Oh, being metaphysical beings created by God. We are fellows with him and that would inange us. They have the god kind in that sense. But in this sense, he has made us fellows with him with respect to nature. Please, we are not fellows with God in any way.
 
@@ -64,11 +62,11 @@ So because we have his life for his nature. Peter will say the same thing in sec
 
 All right. So we see partakers of the divine nature. You see the word in 1 Corinthians 1 and verse 9 when it says he has called us into the into fellowship with his son to share the same reality with his son. We are now in Christ. So he has called us into fellowship with his son.
 
-First John 1 Corinthians 1:9. 2 Corinthians 13 and verse14 would say that the grace of God, the grace of our Lord Jesus Christ which is love of God is that he has given us the fellowship of the spirit. He has given us the spirit to have in common has given us his life, his nature, his spirit, his seed to have in common. And he keeps emphasizing this truth right from the beginning of Genesis 2 because it ought to affect our status. It's not just to be written.
+1 Corinthians 1:9. 2 Corinthians 13 and verse14 would say that the grace of God, the grace of our Lord Jesus Christ which is love of God is that he has given us the fellowship of the spirit. He has given us the spirit to have in common has given us his life, his nature, his spirit, his seed to have in common. And he keeps emphasizing this truth right from the beginning of Genesis 2 because it ought to affect our status. It's not just to be written.
 
 Is not just to be known is supposed to affect our status, our estimation of ourel, our selfimage. We may also say our self-esteem is meant to be affected the way we esteem ourselves. And we're going to see self-esteem is a big deal in scripture.
 
-## We'll come to it in other parts of our status as new...
+## Fellowship of the Spirit and Access
 
 We'll come to it in other parts of our status as new creations. So he's meant to be seriously affected. All right. I read earlier 1 Corinthians 1:9 Paul says God is faithful by whom you were called into the fellowship of his son. So we have been called and brought into the fellowship of his son the a common state with the son.
 
@@ -82,32 +80,26 @@ The Gentiles being the far off and the Jews being the near. Then verse 18, for t
 
 So the issue of access to the father is relational. to relate with someone you are entering access now you can interact with someone if you don't have access to someone you can't relate you can know about the person we can know God as creator you know we can know him as judge but we might not have the access to interact so he's using access here as a relational dynamic all that God has done ontologically by the spirit is to bring about this relational effect we now have access so there's supposed to be an interaction as a result we have access by one spirit to the father and yeah there's a lot here from verse 19 that was now therefore you are no longer strangers nor foreigners but fellow citizens with the saints and members of the household of God having been built on the foundation of the apostles and prophets Jesus Christ himself being the chief cornerstone we're going to come back to all of this later you know the old building fitted together grows into an holy temple in the Lord you know we are joined together a dwelling place of God in the spirit so he's showing us where that access is exercised where God dwells that we now exercise that access with him. And that's something we're going to unpack. But for now, we're establishing that what Christ has done, this change in our nature, this ontological reality that affects us judicially is to create a relational effect, access interaction.
 
-## Let's see John chapter 14 and verse 6
+## Access Through Jesus in John 14:6
 
 Let's see John chapter 14 and verse 6. And John also talks about where this relationship happens, this interaction happens. But we cannot go into it today.
 
-## We'll get there
-
 We'll get there. How do we fellowship with God relationally? How does the ontological fellowship lead to the relational fellowship? What is the relational fellowship like?
-
-## John 14 and verse 6
 
 John 14 and verse 6. Lord Jesus said to him, I am the way, the truth, the life. No one comes to the father except through him. Through me. What's the question that was asked?
 
 Lord, we do not know where you are going. How can we know the way? And the place he was talking about is the father's house.
 
-## So, we're about to see where did he give us access to
+## Where Access Leads
 
 So, we're about to see where did he give us access to? Where have we entered into? Where do we have access to now interact with the father? Because you see text like Hebrews 4:16, Hebrews 10:19 talking about the access that we now have by what Christ has done. You know, where do we have access to and where do we interact with?
 
 Do we have access somewhere up? Do we have access somewhere where? Those and more we are going to see in the subsequent episodes as we see fellowship our status before God.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one.  We trust you are blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

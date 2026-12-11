@@ -90,7 +90,7 @@ What is your reading of it? " And he answered and said, "You shall love the Lord
 
 " But he, wanting to justify himself, said to Jesus, "And who is my neighbor? " So, you see the second part of the law, which is the part that defines love. We saw that already. "You shall love your neighbor as yourself.
 
-" Matthew 22, Matthew 7 and verse 14. "Do to others what you want them to do to you. " "Do unto them upon this This is the law and the prophets. " "Upon this hang all the law and the prophets.
+" Matthew 22, Matthew 7 and verse 12. "Do to others what you want them to do to you. " "Do unto them upon this This is the law and the prophets. " "Upon this hang all the law and the prophets.
 
 " Like Matthew 22 says. says. This issue of loving your neighbor, this love instruction that we have been given, hangs on that issue of having a neighbor. So, he says, "Love your neighbor as yourself.
 

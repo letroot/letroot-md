@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Introduction to the Pleros Podcast
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on our supernatural nature in Christ. We've already made certain conclusions in this teaching. One is that the supernatural nature is one of the realities we have in newness of life.
 
@@ -20,11 +20,9 @@ Then we have the external empowering reception of the spirit which is separately
 
 Whilst the empowerment of the spirit has other benefits to our life. The central reason the very reason he wants us empowered by the spirit is for the work of ministry the spiritual assignment he has given unto us. Now this empowerment is an empowerment in the preaching of the message itself right you'll see from the things we studied earlier where the lord said don't premeditate what to say the holy ghost to help you give you a mouth and a wisdom that he cannot resist so the empowerment of the spirit affects our preaching and teaching it affects our utrance and it also then affects the second thing it does the empowerment of the spirit is not just for our utrance it's also for the Ministry of the supernatural or the ministry of the miraculous carrying out miraculous or supernatural works.
 
-## All right, that's so important
+## Empowerment for the Work of Ministry
 
 All right, that's so important. We must recognize the primary reason the Lord wants us empowered by the spirit is to do the work of ministry and to do miraculous works as a sign as a witness to the message that he has sent us to preach. So the preaching of the gospel should be hed by the power of the spirit. The very preaching itself should be headed by sp of spirit.
-
-## We should preach with utrance, supernatural utterance
 
 We should preach with utrance, supernatural utterance. And as we preach with supernatural utterance, there should be miraculous works, supernatural works that accompany testifying of the message we are preaching, the supernatural nature of the message we are preaching, how Christ has been raised from the dead, how there is a God that made the world, how he has raised the Lord Jesus from the dead and how he has now called us to live out the life of his purpose in view of immortality at the end. Now when you realize that the message itself is supernatural, we cannot afford to be indifferent about the supernatural. The supernatural must be something we zealously pursue to testify of the message that we are preaching. Again, the reason for the empowering work of the spirit is for the preaching of the message itself and then for the demonstration of supernatural works as a testimony [snorts] as an as a witness to the message that we are preaching.
 
@@ -32,17 +30,17 @@ Now I haven't settled that our concern is this. How do we receive the baptism of
 
 We are thinking about the work of redemption that Christ has accomplished. And when we believe in that message we receive the spirit on the inside of us. But when it comes to the baptism of the spirit, we are thinking about the spirit. We are aware that the lord offered us this empowering work of the spirit and we want to receive it. That's why you see Paul asked did you receive the holy ghost when you believed? And when they retorted that we had not so much as heard about any holy ghost, he was surprised because he wanted to know how could you have believed the gospel and they didn't tell you subsequently about the holy ghost.
 
-## So when they told him they were wholly baptized into the baptism...
+## Paul and the Baptism of John
 
 So when they told him they were wholly baptized into the baptism of John, he didn't talk about the Holy Ghost first, but about Jesus, which gives them the regenerative work of the spirit. Then afterwards, he now ministers to them the spirit in this empowering sense. Now that shows us clearly that to receive the internal regenerative work of the spirit, all we do at that instance is believe in redemption. But when we receive the external empowering work of the spirit, we need to know about the Holy Ghost that the Lord Jesus who we have just believed in promised this outpouring of the spirit to empower us for our spiritual assignment, to empower us to do supernatural works and also to give us the other benefits of the supernatural in our lives. Now the other benefits are important.
 
-## We'll come to that later
+## Receiving the Empowerment by Faith
 
 We'll come to that later. But we must not lose sight of the priority what was clearly on the mind of the Lord. As we saw Luke chapter 24 44 down verse to 49 and then Acts chapter 1 from verse 4 downwards to 8. Our focus again is on the empowering work of the spirit. How do we receive the first one is by salvivic faith very clear.
 
 But this second work how do we receive the empowering work of the spirit? Clearly it is also by faith. We know our engagement with God in almost any regard is usually by faith and that's true also about receiving the spirit. One text we can go to that explains this is a text that we left hanging in earlier parts of this teaching which is Luke 11 and in verse 13 but I'll read it from verse 9.
 
-## In Luke 11 and in verse 9 the Lord was speaking and...
+## Luke 11 and Persistent Faith
 
 In Luke 11 and in verse 9 the Lord was speaking and he said so I say to you ask and it will be given to you. Seek and you'll find knock and it will be opened unto you. For everyone who asks receives, everyone who seeks finds, and everyone who knocks to be opened. If a son asks for bread from any father amongst you, will he give him a stone? Or if he asks for a fish, will he give him a serpent instead of a fish?
 
@@ -88,6 +86,6 @@ We teach the word there's knowledge on their hearts. They are firm with their mo
 
 This will take us to question of what is tongues itself? What happens at the baptism of the Holy Ghost? Why then the tongues come into the picture? All this and more we're going to answer in the next for ourselves by faith and the outward manifestation follows all the details of that what the outward manifestations are what they are not etc we look at in subsequent episodes for now thank you God bless you fulfill God's purpose and see you on the next one  we trust you are blessed by today's episode do stay in faith about all you've heard to walk in it to learn more of God's word visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
 
-## For now, stay blessed and keep walking in his purpose
+## Closing Charge
 
 For now, stay blessed and keep walking in his purpose.

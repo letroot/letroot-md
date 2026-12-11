@@ -62,14 +62,14 @@ It's something on spiritual warfare. We're going to look at it in due course, bu
 Now there's Luke 18:1 where the Lord said he told a parable to the end that men always ought to pray and not to faint and it was again to show the persistence of faith. So this is very important. If prayer is the major way we exercise faith for our transformation. Prayer is the major way we exercise faith for our transformation. 
 
 ## Praying in Tongues
-I want to add one more fact to this which is that praying in the spirit is one of the most potent way we can exercise faith for our transformation. praying in the spirit and by praying in the spirit in this context I will mean I do mean praying in tongues and I know here there might be those with questions and we'll see how far we can go in answering them but I'm going to make some very important points at least try to follow through with a open heart in Ephesians 6 and 18 Paul says praying always with all prayer and supplication in the spirit now of course we could make an argument for praying in the spirit that is not restrictedly praying in tongues 
+I want to add one more fact to this which is that praying in the spirit is one of the most potent way we can exercise faith for our transformation. praying in the spirit and by praying in the spirit in this context I will mean I do mean praying in tongues and I know here there might be those with questions and we'll see how far we can go in answering them but I'm going to make some very important points at least try to follow through with a open heart in Ephesians 6:18 Paul says praying always with all prayer and supplication in the spirit now of course we could make an argument for praying in the spirit that is not restrictedly praying in tongues 
 
 But there's no doubt that praying in tongues has a better case for being praying in the spirit than any other kind of prayer. Particularly because of 1 Corinthians chapter 14 from verse 14 to 15 where the contrast was made between praying with the spirit and praying with the understanding. Now we might want to you know create a fight over praying with the spirit is not necessarily praying in the spirit. 
 
 ## Speaking Mysteries to God
 But again in 1 Corinthians 14:2 when he spoke about praying in tongues he especially or particularly described it as something that happens in the spirit. So because the phrase in the spirit can mean you are in the spirit that means it's like saying you are intoxicated with the spirit be not drunk with wine but be filled with the spirit. You are in the spirit you are under the influence of the spirit. 
 
-It is possible one is praying in understanding and we say the person is in the spirit like revelation 1 and 10 John was in the spirit on the last day. If someone enters a state where the person is inspired by the holy ghost and is praying it should be right to say the person is praying in the spirit just based on biblical vocabulary. But praying in tongues is especially or particularly described as praying in the spirit. 
+It is possible one is praying in understanding and we say the person is in the spirit like Revelation 1:10 John was in the spirit on the last day. If someone enters a state where the person is inspired by the holy ghost and is praying it should be right to say the person is praying in the spirit just based on biblical vocabulary. But praying in tongues is especially or particularly described as praying in the spirit. 
 
 ## The Purpose of Tongues
 And if we are told to pray our prayers and supplication in the spirit, it would mean that praying for our growth or praying for our transformation which happens in this house of prayer. It's our logical worship which happens in this house of prayer. Presenting ourselves can be done in tongues and tonesues may be an especially effective way of doing it. 
@@ -107,7 +107,7 @@ And that word is notice is the conscience that becomes emboldened. Do you rememb
 It means our conscience can get edified and this is not knowledge or conviction. This is conscience. This is our consciousness. Our reckoning our inner man or hidden man can get o and it can get weak. It can get strong. It can get emboldening. 
 
 ## Prioritizing Prayer in the Spirit
-It can get so is it true when 1 Corinthians 14 and:3 says he that speaks and talks edifies himself. That edification there can be like charging up oneself becoming bold and stronger and it can mean someone can become weaker. It is true. 
+It can get so is it true when 1 Corinthians 14:3 says he that speaks and talks edifies himself. That edification there can be like charging up oneself becoming bold and stronger and it can mean someone can become weaker. It is true. 
 
 It won't just be knowledge. It will also be the response of faith to knowledge particularly because knowledge can be forgotten leading one not to do it according to James. So faith is very key in this edification. So praying in the spirit praying in tongues is an important way of building ourself of developing the haman. 
 

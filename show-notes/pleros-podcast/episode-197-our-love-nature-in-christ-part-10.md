@@ -46,7 +46,7 @@ But it's really about I'm living right towards people is the biggest part of kee
 
 This is the first and great commandment. The second is like unto you. Love your neighbor as yourself.
 
-Upon these hangs all the law and the prophet. Matthew 12 7:12, whatever you want others to do unto you, do unto them. This is the law and the prophet, which is the general expectation that we want people to do good or want people to do life towards us.
+Upon these hangs all the law and the prophet. Matthew 7:12, whatever you want others to do unto you, do unto them. This is the law and the prophet, which is the general expectation that we want people to do good or want people to do life towards us.
 
 So we said love is expressing life towards others and that's why the phrase neighbor is always found there to love your neighbor as yourself. Love is relational righteousness. You know Luke chapter 10 in the accounts given about the good Samaritan you know he showed love towards someone who was ordinarily ex estranged from his people in their cultural context.
 

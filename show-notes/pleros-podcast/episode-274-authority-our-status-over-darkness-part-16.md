@@ -10,11 +10,11 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Introduction to the Pleros Podcast
 
 Welcome back to the Pleros podcast. This is your the leaders of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, our status over darkness. We have already established the reality of darkness and we said that the reality of darkness can be established by observation and reason, not just revelation.
 
-## We can see it in our world that there is darkness
+## Recap of the Effects of Darkness
 
 We can see it in our world that there is darkness. We see it in the beliefs. The fact that people can hold falsehood, delusions, something is wrong, you might say, in our world or with humanity. by the capacity to hold contrary beliefs also we see it in conduct morality there's a contradiction that goes on there we see it in nature especially physical nature you could see it in mortality and corruption in our world so we then having established the reality of darkness we turned our focus to the effects of darkness and mentioned about seven effects or you might say realities of the reality of darkness and the first one is the fundamental salvific beliefs that people is where darkness is first seen. Then the second effect of darkness is the spiritual nature of people of man and angels.
 
@@ -42,11 +42,9 @@ Now I haven't said that much. We've seen the reality of darkness of darkness. Ou
 
 And when we do two we are out of the reign of darkness. Colossians 1:13 and three when we believe and we out of that rain we are out of that rain because there's also a change in our nature. So there's a change in our nature. We now become new creations. And that's exactly what leads us to authority over darkness. When we become new creations in the freedom from darkness, we have been given authority over darkness. Who we are made at that point where we are made alive in Christ is we are now made people that have authority over darkness.
 
-## We can see that from Ephesians chapter 1 when Paul was describing...
+## Redemption and Authority in Ephesians 1
 
 We can see that from Ephesians chapter 1 when Paul was describing redemption. It shows that the end point of redemption is authority. So not just the freedom from dead darkness but even authority over it.
-
-## In Ephesians [snorts] 1 and verse 19, he says, "What is the...
 
 In Ephesians [snorts] 1 and verse 19, he says, "What is the exacting greatness of his power? is praying for the folks in Ephesus to know what is the exuding greatness of his power towards us who believe according to the working of his mighty power which he worked in Christ when he raised him from the dead and seated him at his own right hand in heavenly places far above all so he raised him from the dead you can already see that but he seated him right he raised him from the dead and seated him at his right hand in heavenly places far above all principalities not some all principalities powers might dominion so he simply showing the government of darkness. The description principalities power my dominion was used in their own day and time for natural governments kind of the way we use federal government, state government and local governments today. Right? So it's the way we use the structure of authority in a place.
 
@@ -54,21 +52,15 @@ They are the they are the principalities powers and you can see how they'll be o
 
 It's just saying there's an orderly intelligence and working of darkness as there is of light behind the scenes. Let me show you one instance of the natural use of principalities and power. Titus chapter 3 and in verse one uses principalities and powers in the natural sense. some other text will change it like I think the NKD changed it but I don't know which one KJ or NK so I'm reading now from the NKD it says remind them to be subject to rulers and authorities but if you're using the KJV should say remind them to be subject to principalities and powers yeah so remind them to be subject to oh KBL is rulers and authorities but they no wrong his principal and powers in remind them to be subject to princes and powers to obey magistrates and to be ready to be ready for every good work or to every good work. So you can see the use of principles and powers for natural rulers.
 
-## I think there's one more text on that but don't want...
-
 I think there's one more text on that but don't want to take our time on it. So the principal and powers used for natural rulers. You can also see this in Daniel where he spoke about an angel that was the prince of Persia and another one that was the prince of Greece. So we are seeing spiritual beings behind the scenes and yet there was an actual ruler that was the prince or the leader of Greece or the prince of Pesia. So he uses that idea or that description for these spiritual beings behind the scenes.
 
 So far above all principalities, powers, might, dominion and every name that is named not only in this world but also in that which is to come. So the entire structure of rulership in the spiritual is what he's using here in Ephesians 3. Actually when he says the wisdom of God should be made known by the principles and powers in heavenly places.
 
-## We can see both spiritual and natural rulership there
-
 We can see both spiritual and natural rulership there. So they can see from the church the they can see from the church the wisdom of God how this is what God always intended humanity to be like. You can see that from the church. is saying the world and that's both spiritual and natural can witness God's purpose, God's intention by looking at the church, can witness God's wisdom by looking at the church. So but you see principality and powers again in the spiritual sense.
 
-## Ephesians 6:18, it says with not wrestle against flesh and blood, but...
+## The Armor of God and Spiritual Warfare
 
-Ephesians 6:18, it says with not wrestle against flesh and blood, but against principalities, powers, rulers of darkness of this, spiritual wickedness in heavenly places. This wrestle here is likely about the contradiction they have put on people's minds, the deception on people's minds. Because the whole ammo here in Ephesians 6:11, put on the holo there is one word in the Greek should be panogria something like that. I'm not pronouncing it right. But you'll find that it's from no panopia actually I missed it should be panopia and it's from two words the word pass and oplon oplon being the word weapon and pass for hall. So all all weapon is whole armor all weapon. So he's saying that I'm about to tell you the entirety of the weaponry, the entirety of the of what you need to defeat the enemy.
-
-## So when we read 2 Corinthians 10 and it says the weapons...
+Ephesians 6:12, it says with not wrestle against flesh and blood, but against principalities, powers, rulers of darkness of this, spiritual wickedness in heavenly places. This wrestle here is likely about the contradiction they have put on people's minds, the deception on people's minds. Because the whole ammo here in Ephesians 6:11, put on the holo there is one word in the Greek should be panogria something like that. I'm not pronouncing it right. But you'll find that it's from no panopia actually I missed it should be panopia and it's from two words the word pass and oplon oplon being the word weapon and pass for hall. So all all weapon is whole armor all weapon. So he's saying that I'm about to tell you the entirety of the weaponry, the entirety of the of what you need to defeat the enemy.
 
 So when we read 2 Corinthians 10 and it says the weapons of our warfare are not cannal but mighty through God to the pulling down of strongholds. We don't need to go and start searching for different weapons that oh you know what I've exhausted the name of Jesus. now I need to use you know the blood of Jesus or now I've exhausted the blood of Jesus I need to use no that's not what they're talking about if you want to sum it up you say the whole armor of God's word the whole armor of God is his word but in all its light right and you can see him describing the word in all its light as the entirety of the weapon and that's what we use in the battle so the preaching of God's word is called the sword of the spirit you find that in when he uses the word rama the preaching of the of the word. It says and the sword of the spirit which is the word of God and the word word is reign of god. So the preaching of the message is not the offensive part of the word.
 
@@ -80,7 +72,7 @@ So there's a defensive part of the preaching of the we of the armor of God which
 
 Allow it on your mind and stand on God's word. This is before you say in the name of Jesus come out or before you say I rebuke or before any other thing. This is the first part because a weak mind is not going to deliver the goods. Right? That is if your mind is in fear and you know you are in hesitation you have not renewed your mind you are still bound by the way you see things that they have told you over time know this family will go through this or that then you are not going to be able to make a confident firm stand and say that doesn't apply to me that's accepting the devil's deception and experiencing his oppression that just simply doesn't apply to me if you accept his deception you're going to experience oppression so the first thing you have to do is to def defeat the deception of the enemy taking the whole armor of God, receiving God's word and defeating the deception of the enemy.
 
-## Ephesians 4 shows the role of ministers of the gospel in this...
+## Ministers and Taking Authority by God's Word
 
 Ephesians 4 shows the role of ministers of the gospel in this regard. They are to perfect the saints till they come to the unity of the faith knowledge of the son of God. That we should no longer be children tossed to and fro by every wind of doctrine by the trickery of men in conning craftiness of deceitful plotting. So don't allow deception even if they come from men that are deceived or they are not. You shouldn't still allow the deception on your mind.
 
@@ -90,12 +82,10 @@ You take authority first by putting God's word on your mind. Removing falsehood,
 
 We take our faith stand in the supernatural. We take our faith. We exercise faith in the authority we have over the works of darkness. We're going to come to all that in the subsequent episodes.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

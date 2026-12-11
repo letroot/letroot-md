@@ -18,7 +18,7 @@ Welcome back to the Pleros podcast. This is your daily dose of God's word transf
 
 It's very important that we do pay attention in this session because we're getting further in the study. We've seen that every reality of the new life is powered by the Spirit. In fact, being in the new life is a matter of the work of the Spirit. Romans 6:4 says that Christ was raised from the dead by the glory of the Father. Even so, we should walk in newness of life.
 
-And we understand Romans 6:11 that Christ's resurrection was by the Spirit because that's also how we are going to be raised or quickened in our mortal body into immortality. Now, with that in mind, it means the newness of life is powered by the newness of the Spirit. And we need to find out what else is possible by the Spirit. We know we have the love nature by the Spirit. We know we have the righteous nature by the Spirit.
+And we understand Romans 8:11 that Christ's resurrection was by the Spirit because that's also how we are going to be raised or quickened in our mortal body into immortality. Now, with that in mind, it means the newness of life is powered by the newness of the Spirit. And we need to find out what else is possible by the Spirit. We know we have the love nature by the Spirit. We know we have the righteous nature by the Spirit.
 
 We know healing is effected in us by the Spirit. We know preservation is powered by the Spirit and the ministry of angels, favor as well. So, what else is possible by the Spirit? Now, interestingly, when the Lord began to focus more at the tail end of his ministry with his disciples on the Spirit. He was telling them about it.
 

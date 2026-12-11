@@ -12,7 +12,7 @@ Welcome to Pleros podcast. You are about to be blessed by the teaching ministry 
 
 Let's get right into it. Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. We are continuing our study on our love nature in Christ.
 
-And we've already established some things such as or including the fact that we have internal realities in the newness of life. One of which is the love nature. 1 John 3 and verse4 tells us that you know we know we have passed from death to life because we love the brethren. If anyone hates his brother in death we know that no murderer has life abiding in him.
+And we've already established some things such as or including the fact that we have internal realities in the newness of life. One of which is the love nature. 1 John 3 and verse 14 tells us that you know we know we have passed from death to life because we love the brethren. If anyone hates his brother in death we know that no murderer has life abiding in him.
 
 Okay. So he mentions eternal life abiding in al so showing us the life of God as an internal reality not as an external reality that we are dwelling in. But later on in verse 17, he's also going to add if anyone sees his brother having need and shuts up his and the person has this world's goods and shuts up his BS of compassion from him, how does the love of God abide in him? So he describes eternal life in us as including the love of God in us.
 
@@ -32,7 +32,7 @@ You are living repentantly in righteousness. Now, the moment we say living repen
 
 You know, is expected of believers. Now I haven't seen that love is our nature and we're expected to live that way. We also added that love isment of the law which is to show that when righteousness is spoken of in God's word which the law the law reflects righteousness. Love is actually at the heart the emphatic part of what is being said.
 
-So you could see texts like [snorts] Romans chapter 8 all the way down to 10 I believe talking about all the law all the commandments of the law are fulfilled in this one saying love your neighbor as yourself love does no harm to his neighbor therefore
+So you could see texts like [snorts] Romans 13:8 all the way down to 10 I believe talking about all the law all the commandments of the law are fulfilled in this one saying love your neighbor as yourself love does no harm to his neighbor therefore
 
 ## Love Fulfills the Law
 

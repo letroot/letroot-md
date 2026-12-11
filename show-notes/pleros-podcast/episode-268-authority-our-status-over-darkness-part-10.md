@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome Back and Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, over darkness. Authority, our status over darkness. We have seen that there is the reality of darkness and it has beset the world especially from man's rejection of God's purpose.
 
@@ -24,7 +24,7 @@ This one is a very important one and we're going to come back there. Then we see
 
 The first of which is deception. Second one is oppression and the third is orchestrations. And we often talk more about oppression orchestrations. When people do that they are sometimes even further foiling the deception of the enemy because they kind of doing his job for him. They making him look bigger than he is. You know they putting more fear on the hearts of people scaring out you know scaring the hell out of people. And that's something we have to be careful of because the only reason why the oppressions and the orchestrations of the devil have a greater effect is because of his deception.
 
-## So, we shouldn't then be partnering with his deception, making it bigger
+## Spiritual Warfare and Worldview
 
 So, we shouldn't then be partnering with his deception, making it bigger. Now, of course, it be also bad if someone is fooling around with the fact that, oh, there's nothing about the devil going on there. There nothing about darkness happening. It's all in people's heads and all. Well, like I said, we can always understand with people who say that that do not hold the Christian worldview because a believer holds this first as a matter of revelation.
 
@@ -48,11 +48,9 @@ The element of the element of salvation which is that expectation of the salvati
 
 So this is where our major work in spiritual warfare lies. When we use the authority that we have is to proclaim truth against falsehood that has been established on the minds of people. One of the huge falsehood on the mind of people is they have to battle the devil for what they just need to exercise authority over. So they are there fighting on something they just need to stand about. They are there struggling on something they just need to insist on. Just stand and insist on. All right.
 
-## Ephesians 4 will talk about how God wants us to come to...
+## Unity of the Faith and Sound Doctrine
 
-Ephesians 4 will talk about how God wants us to come to the unity of the faith which again is the entire framework of the doctrine to come to the knowledge of the son of God the perfect man the measure of the stature of the fullness of Christ. Now look at verse 14 that we be no longer children tossed to and fro by every wind of doctrine by the trickery of men in conning craftiness of deceitful plotting. So he's talking about being affected by falsehood lies that people tell some of them intentionally like he says here some of them intentionally some of them has been deceived themselves when Paul was talking to Timothy about the doctrine they are taught him he told him in 2 Timothy 3 and:10 he says you have fully known my doctrine manner of life purpose faith u longsuffering love perseverance persecution affliction that happened to me in Antioch Economium Illistra which persecution I endured and out of them all the Lord delivered me.
-
-## Now, so he's telling Timothy, you have fully known doctrine
+Ephesians 4 will talk about how God wants us to come to the unity of the faith which again is the entire framework of the doctrine to come to the knowledge of the son of God the perfect man the measure of the stature of the fullness of Christ. Now look at verse 14 that we be no longer children tossed to and fro by every wind of doctrine by the trickery of men in conning craftiness of deceitful plotting. So he's talking about being affected by falsehood lies that people tell some of them intentionally like he says here some of them intentionally some of them has been deceived themselves when Paul was talking to Timothy about the doctrine they are taught him he told him in 2 Timothy 3:10 he says you have fully known my doctrine manner of life purpose faith u longsuffering love perseverance persecution affliction that happened to me in Antioch Economium Illistra which persecution I endured and out of them all the Lord delivered me.
 
 Now, so he's telling Timothy, you have fully known doctrine. He said, those who believe godly in Christ just surely suffer persecution. But then he adds in verse 13, but evil men will grow worse and worse, deceiving and being deceived. So there are those who are deceived and deceiving others. There are those who are just intentionally deceiving others.
 
@@ -60,7 +58,7 @@ And is all the work of the enemy. And what is telling Paul Timothy, sorry, the s
 
 The things we hold on our mind not only as a matter of conviction but as a matter of consciousness. There are times where people can hear a particular truth in God's word and they are like, "Oh, I see it now." But seeing it is not enough. The things you have believed before could have become strong on your mind. The fact that you have already see it, seen it does not mean you don't have this job of reckoning it. You have to stand on God's word until you renew your mind and now becomes what you are living out, not just what you know. All right? The biggest work of the enemy is deception and deception that becomes stronghold.
 
-## So when we speak about the authority that we have, the freedom...
+## Freedom Received and Work Remaining
 
 So when we speak about the authority that we have, the freedom that we have and the authority that we have is going to be exercised by standing in what Christ has done to set ourselves free in our minds. And I'm already jumping the gun because don't forget our status over darkness starts with our status under darkness, bondage before now, which is why everybody has one thing or the other to deal with in terms of character works of darkness or for some people supernatural works of darkness. You know there's always one thing to deal with in terms of wrong belief systems that we have held. We were born into a world under the reign of darkness and we now have to renew our mind. All right.
 
@@ -78,13 +76,11 @@ And there are things that have not yet been done. And one of it is relative to o
 
 I'm going to read it in. Paul says, "I rejoice in my sufferings for you." Why are you rejoicing in your own sufferings and not the sufferings of Christ? He said, "I fill up in my flesh what is lacking in the afflictions of Christ." You could almost sound blasphemous, but I thought Jesus had done everything. How can you say something is lacking in what he has done? Well, he says something is lacking in the afflictions of Christ for the sake of his body, the church, of which I became a minister according to the stewardship from God given to me for you to make full the word of God.
 
-## So, I'm meant to now teach you that which has already been...
+## Colossians 1 and What Remains to Be Done
 
 So, I'm meant to now teach you that which has already been accomplished. Glory to God. You are saved. You have been delivered from the power of darkness. You are now in the kingdom of his son.
 
 But there are some things lacking that are meant to do to make fool the word of God. the mystery which was hidden from ages and generation, but has now been revealed to his saints. To them, God willed to make known the riches of the glory of this mystery among the Gentiles, which is Christ in you, the hope of glory. I now have to teach you what is true about you. And I don't need to just teach you for you to know. You need to grow in the light of it.
-
-## Verse 28
 
 Verse 28. Him we preach, warning every man and teaching every man in all wisdom that we may present every man perfect in Christ. to this end I labor striving according to the working of God that walketh in me mightily. So brothers and sisters, there's this truth that we have been delivered. And yes, there's this truth that we need to walk in the light of the freedom that we have.
 
@@ -92,18 +88,14 @@ And that's why what Christ has done, you know, calling us to be in him, he dwell
 
 That is work that must be done. And we must recognize that we don't just have freedom from darkness. We have authority over it.
 
-## We must exercise that authority
+## Exercising Authority over Darkness
 
 We must exercise that authority. We will now be able to make sense of text like Romans 6:12 that says, "Do not let sin reign in your mortal body. But I thought I'm already freed from the old man. Why do I have to not let sin reign? You must exercise your authority over the works of darkness both in character and in the supernatural." Do not let sin reign in your mortal body that you should obey it in his laws. All these are more we are going to open up as we see authority and status over darkness. Not just the freedom we have from darkness, but the authority we have that must be exercised by faith for us to walk in victory over sin, death, and darkness to fulfill God's purpose for our lives.
 
-## For now, for our lives
+## Closing Charge
 
 For now, for our lives. For now, thank you. God bless you.
 
-## Fulfill God's purpose
-
 Fulfill God's purpose. And see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

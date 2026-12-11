@@ -80,7 +80,7 @@ We have that nature of God in us. Having escaped the corruption that is in the w
 
 Said we have escaped that corruption. We have come out of the reign of death and darkness. So corruption is simply another word to describe death darkness. And it says it is in the world through lust of course through man yielding to sin through man sin enter the world dead by sin.
 
-Romans 5:12. So we have escaped the corruption that is in the world through lust. Okay, I don't want to take us to other text on that. There second Peter 21:9 where he showed people walking in corruption.
+Romans 5:12. So we have escaped the corruption that is in the world through lust. Okay, I don't want to take us to other text on that. There second Peter 2:19 where he showed people walking in corruption.
 
 They are slaves of corruption. So we could say that we were slaves of sin, we were slaves of corruption. Romans 6 also has the same idea. But we have escaped that in terms of our spirits being changed.
 

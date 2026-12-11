@@ -10,7 +10,7 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Welcome Back and Recap
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on authority, our status over darkness. Authority, our status over darkness. We've already established that there is the reality of darkness.
 
@@ -20,7 +20,7 @@ Man could accept that life or reject it and bring darkness to be. So at this poi
 
 Bondage under darkness. So we say the very first status we had with respect to darkness is being under the bondage of darkness. And what we have done for a while now is to establish all the effects of the bondage of darkness. All the things that darkness looks like in this world. How do we see darkness in the world? We said we see darkness first in beliefs. And we can speak of darkness in beliefs in two ways.
 
-## We can see darkness in the fundamental salvific beliefs that people hold...
+## Darkness in Beliefs and Nature
 
 We can see darkness in the fundamental salvific beliefs that people hold where they reject the reality of God or they reject the reality of redemption in Christ Jesus. So this is the first place where we see darkness. You will see Paul talk about this Romans 1 and verse 21. Their foolish hearts became darkened. And we see the other one where it says darkness in your world view.
 
@@ -32,7 +32,7 @@ We're going to do that a whole lot here because many of the things we have seen 
 
 We have seen how that supernatural operations can be done in darkness just as they can be done in light. We saw text like second Thessalonians where it spoke about the mystery of lawlessness which is already at work that will be exposed at the end. Let's go to that text and then make some explanation there.
 
-## We'll still come back to what we are seeing here about darkness...
+## The Lawless One Already at Work
 
 We'll still come back to what we are seeing here about darkness in one's complete worldview. Not only darkness in your fundamental beliefs but in one's worldview. And it's a very huge one. But first 2 Thessalonians and in chapter 2 Paul speaking there he says do you not remember that when I was still with you I told you these things verse 6 and now you know what is restraining that it may be revealed in his time. Now the word revealed here is typical word for revelation apocalypsis apocalyptto and there are many ways you could use that word and it can have this negative connotation of exposing something.
 
@@ -42,19 +42,15 @@ So if the lawless one is already active, this is something we must then be caref
 
 We saw it with the lady in Acts chapter 16 who had the spirit of divination. So there is the presence of lawlessness. You can say sin because it's the same thing. You see first John say sin is lawlessness. Paul talk about who were slaves of lawlessness.
 
-## Romans 6
-
 Romans 6. So it's exactly the same point. Part of the reality of sin. You could even say death. You could say darkness.
 
 Darkness is already working but he's going to be exposed at the end and then he's going to be judged when he's exposed. And the presence of darkness, the presence of sin, the presence of lawlessness is according to the working of Satan with all power signs and wonders of the light and with all unrighteous deception among those who perish. So it's all present tense these things are going on. So we don't just have character works of darkness, we do have supernatural works of darkness as part of the effect of darkness in our world today. So I'm going to try to count down again the different ways we have seen the works of darkness. Fundamental scific beliefs we see darkness there.
-
-## Romans 1:21 especially we see it in the spiritual nature of men...
 
 Romans 1:21 especially we see it in the spiritual nature of men and angels. We see it in the physical nature of the human body and of matter corruption in matter. We see darkness there. We see darkness in the complete worldview beliefs that people hold. The world view people hold.
 
 I'm just adding beliefs there. It's kind of tautological to draw the contrast between fundamental salvific beliefs and then the complete worldview beliefs that people hold. We see darkness there. Now we'll see that one especially in Ephesians 4. But there are some other very vital texts there.
 
-## In Ephesians 4, Paul was saying we should no longer walk as...
+## Worldview as a Core Domain of Darkness
 
 In Ephesians 4, Paul was saying we should no longer walk as the rest of the Gentiles do in the futility of their mind. So this is not just their unbelief but in the persuasion that they hold, the world view that they have that leads to them to walk that way. So it says in the futility of their mind having their understanding darkened. You see that their understanding is darkened. So darkness is seen not just in fundamental servific beliefs but in the overall or complete worldview that people hold being alienated from the life of God because of the ignorance that is in them because of the blindness of their hearts which again is a description of darkness.
 
@@ -64,7 +60,7 @@ Number three, physical nature, mortality and corruption is part of darkness. Num
 
 And we have seen that the way supernatural works of darkness work is very similar to the way supernatural works in the light. People fellowship the same way you can say you fellowship with God. You pray and you know things see things by the spirit. People that give themsel over to spiritual activities you would say fellowship in that way would also have this supernatural dimension to their work to their activities.
 
-## I think sometimes people exaggerate what the effect is
+## Supernatural Works in Darkness
 
 I think sometimes people exaggerate what the effect is. That is the same way you function in the supernatural in the light and then you can have revelation, you can heal the sick, the power of God can be at work in all these ways is the same way that can also be done from the point of darkness. But sometimes the effect is usually exaggerated and this then leads to people completely disregarding the reality of darkness and the operations thereof because all kinds of silly things that people say upon all kinds of things that some of it you should question and not just accept. But it doesn't change the fact that there are supernatural works of darkness inclusive of the ability to function in revelation from darkness. The ability to have effects of power from darkness or transances as well from darkness.
 
@@ -74,13 +70,13 @@ First is the authority. They have taken the reign or the authority in the realit
 
 The first of which is deception. We often jump to the second which is oppression. But the very first thing that they do is deception. Then the second one is oppression. Oppression of the body and the mind. Sometimes people make a distinction, you know, for the body, the mind.
 
-## I think we must be careful not to say some other things...
+## Oppression and Demon Possession
 
 I think we must be careful not to say some other things like they take over people's spirits. That's not well grounded in God's word. But when we speak about the oppression of the devil, it includes the oppression of the body and the mind. And we can label it in different ways. And there can be all kinds of arguments.
 
 Can believers be affected by the oppression that the devil does? Absolutely. Yes. Can he be described as being demonpossessed? The word demon possess itself is a very weird word today in English compared to the Greek which is just demonized. And if the idea is being affected by demons that is demonized means being affected by demons then absolutely here is both believers and non-believers can be affected by demons if they permit it.
 
-## We must be careful there
+## Deception as the Devil's Primary Work
 
 We must be careful there. I know there are ways we can try to spin around it but it is still just the case that both believers and unbelievers alike in the gospel can be affected by demons. So we see deception being the major activity they do, oppression being the next activity and the last one being orchestrations. And this one is seen from just the fact that they angels what we established when we taught favor and the newness of life. Orchestration is a major major work that goes on behind the scenes where we find those angels and demons involved.
 
@@ -102,18 +98,16 @@ Here there is atmosphere. The idea is heavenly. The heavenly world overlapping t
 
 And it's the same thoughts in Ephesians 6 when it says we wrestle not against flesh and blood. We are not dealing with just the people we are talking to when we go and preach the gospel. Remember the whole armor of God there was about our spiritual assignment, the work of ministry. Which is why he said let your feet be shaw with the preparation of the gospel of peace. Then he said the sword of the spirit is the rama the rama of god the word of god the preaching of the message of the gospel.
 
-So is the sword of the spirit. So Ephesians 6 context is about what happens when we go preach the gospel. It's not wrestling about things happening in your family and all those type of things but about what happens when we go preach the gospel. We are not contending against natural human forces. also even when we suffer persecution which is a matter of orchestration but he's saying more that there's a deception we are dealing with when we go and preach the gospel that is there by the enemy that is sponsored by the enemy and the text we're going to wrap up with on this which we'll pick up from in the next episode is 2 Corinthians 10 and in verse three for though we walk in the flesh we do not war according to the flesh for the weapons of our warfare are not cannal but mighty in God or through God for the pulling down of strongholds casting down argument or imagination and every eye thing that exhausts itself against the knowledge of God bringing into captivity every thought to the obedience of Christ. Wow, there's so much to unpack here because we are seeing one of the major things the devil does deception when it takes his full hold on someone it becomes a stronghold on the heart or the mind of the person and then it is our work in warfare to pull down the effect of that deception. We see it also Ephesians 4 and:14.
+So is the sword of the spirit. So Ephesians 6 context is about what happens when we go preach the gospel. It's not wrestling about things happening in your family and all those type of things but about what happens when we go preach the gospel. We are not contending against natural human forces. also even when we suffer persecution which is a matter of orchestration but he's saying more that there's a deception we are dealing with when we go and preach the gospel that is there by the enemy that is sponsored by the enemy and the text we're going to wrap up with on this which we'll pick up from in the next episode is 2 Corinthians 10 and in verse three for though we walk in the flesh we do not war according to the flesh for the weapons of our warfare are not cannal but mighty in God or through God for the pulling down of strongholds casting down argument or imagination and every eye thing that exhausts itself against the knowledge of God bringing into captivity every thought to the obedience of Christ. Wow, there's so much to unpack here because we are seeing one of the major things the devil does deception when it takes his full hold on someone it becomes a stronghold on the heart or the mind of the person and then it is our work in warfare to pull down the effect of that deception. We see it also Ephesians 4:14.
 
-## We must dismantle these beliefs that the devil puts on people's mind
+## Dismantling the Devil's Beliefs
 
 We must dismantle these beliefs that the devil puts on people's mind. And this is a huge part of what happens in our contestations against darkness. For now, we're going to take a pause here, but I hope you get the direction we are going and we'll pick it up from here.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about all you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsAles at Plurose_hog.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

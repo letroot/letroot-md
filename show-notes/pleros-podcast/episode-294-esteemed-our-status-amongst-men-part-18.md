@@ -126,7 +126,7 @@ In Titus 2:5 he said be discreet chased homemakers good obedient to their own me
 
 So both the example were shown as being of the word of God. Titus 25 being from the Old Testament text is not submission to every man is to their own man which is to their husband.
 
-And if that is the context of 1 Corinthians 11 and:3, we have to be careful how we read going forward. 
+And if that is the context of 1 Corinthians 11:3, we have to be careful how we read going forward. 
 
 ## Marriage and Congregational Worship
 

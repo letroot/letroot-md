@@ -10,11 +10,11 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome back to the Pleros podcast
+## Introduction
 
 Welcome back to the Pleros podcast. This is your daily dose of God's word transforming you to fulfill God's purpose for your life. In this episode, we continue our study on our supernatural nature in Christ. We have seen that it's one of the realities we have in the newness of life. We said every reality of the newness of life is enabled and powered by the spirit. Also, the supernatural nature is enabled and powered by the spirit.
 
-## Now, we are not just saying we have access to do the...
+## A Supernatural Nature, Not Just Access
 
 Now, we are not just saying we have access to do the supernatural. But we are making a stronger case by saying we have a supernatural nature, a nature that does and can do the supernatural. And we see this because the spirit that enables every reality of the new life, when that spirit was spoken of by the Lord Jesus in John 14, he said that with a strong claim that we would be able to do the supernatural because of that spirit being in us, we be able to do the supernatural. He was talking to people who had already done the supernatural. his disciples or apostles and he still says you know what you'll be able to do the works I do and greater this time around because I go to the father when I now send the spirit to be in you and on that premise you'll be able to function with the supernatural that is John 14:11 and 12 so our concern has been that all right if we're going to function with the supernatural because we are going to have the spirits that will be sent to us when Jesus goes to the father how did the lord Jesus himself interact with these spirits and work supernatural works in his life and ministry.
 
@@ -24,17 +24,15 @@ In the book of John we saw him teach how we can be born of the spirit. John chap
 
 So there is this water flowing out from the Lord that we can drink of. And when that water is in us, it becomes a fountaining of water springing up into everlasting life. We can drink of the spirit. We can be born of the spirit.
 
-## In John 14, we see not only can we describe the Lord...
+## John 14 and the Giver of the Spirit
 
 In John 14, we see not only can we describe the Lord Jesus as the one who gives the spirit, which he said in John 4 and John 7. We can also see the father gives the spirit. But the most accurate description is to say because the father in that sense is the indirect giver of the spirit. The direct giver of the spirit will be the Lord Jesus. The one who carries out that work of redemption, God become man.
 
 The father is described as the origin and source of the spirit. You might want to say and the Lord Jesus is described as the giver of the spirit with respect to redemption. So John 14:16, I'll pray the father and I'll give you another comforter.
 
-## John 14:26, the spirit whom the father will send in my name
-
 John 14:26, the spirit whom the father will send in my name. The comforter whom will send in my name. But back in John 15:26, it says, "The spirit that will sent to you from the father, the spirit that proceeds from the father." Then John 16:7 said, "If I do not go away, he cannot send the helper to us. But if he departs, then he will send him to us." He is the one who gives the spirit. He's the one who pours out the spirit. There are many texts that speak of the Lord Jesus as the one pouring out the spirit or giving the spirit. We have seen a number of them.
 
-## Titus 3 also mentions that God gives us the spirit through Jesus...
+## Titus 3 and Luke 24 on the Giving of the Spirit
 
 Titus 3 also mentions that God gives us the spirit through Jesus Christ. Luke 24, it says the promise of the father which I will send to you. Same thing in Acts chapter 1. Having said all of that, at least one thing is clear and without question. There is an outpouring of the spirit from God.
 
@@ -42,15 +40,15 @@ There's an outpouring of the spirit by the Lord Jesus to us. But when that spiri
 
 We also have the imagery that we are baptized with the spirit. And these are two separate things. Drinking of water is one thing. Being baptized which can mean being dipped or drenched in water is another thing entirely. And both imageries matter and we need to examine them because on the natural standpoint of course if water was pouring out like a very a waterfall might not suffice but let's use the description of a waterfall like was pouring out like a waterfall on you and you drink it already you have been baptized with it to drink it but in this spiritual sense we must be careful that we don't push every description and illustration that way. There's a separation between drinking of that water that is poured out and being drenched by that water, being baptized with that water. Of course, also with the waterfall, you might not be directly under the water.
 
-## So, you could just move close enough to drink and then move...
+## Drinking and Being Baptized in the Spirit
 
 So, you could just move close enough to drink and then move all the way to be baptized or to be drenched by that water. Let's make that distinction as we think of the imageries given us in scripture in this regard. But we have already settled that the first reception of the spirit happens at the instance of faith. We have run through several texts of scripture to establish that.
 
-## John 14:12 all the way to 17
+## John 14:12-17
 
 John 14:12 all the way to 17. He that believes on me will do these works because I go to my father. And what will happen when I go to my father is I will pray him and he will give you another comforter that he may abide with you forever. And he will not just be abiding with you as you already have. He will be in you.
 
-So this is a reality for he that believes on him. If we read it from John 12 all the way to 17, we are saying the person who believes on him will have the spirit in him. That person will have the spirit in him. You could also read it from John 14 and verse 15-17. If you love me, you keep my commandments.
+So this is a reality for he that believes on him. If we read it from John 14:12 all the way to 17, we are saying the person who believes on him will have the spirit in him. That person will have the spirit in him. You could also read it from John 14 and verse 15-17. If you love me, you keep my commandments.
 
 And we know that that commandment is faith which has the subsequent effect of righteous works and love work. This idea is also seen in 1 John 3 that we receive the spirit at the instance of faith that has subsequent effect of righteous works and the love walk in 1 John chapter 3 and in verse 22 whatever we ask of him we receive because we keep his commandments and do the things that are pleasing in his sight. Now verse 23 and this is his commandment that we should believe on the name of his son Jesus Christ and love one another as he gave us commandments. Now he who keeps his commandment abides in him and he in him and by this we know that he abides in him by the spirit whom he has given unto us. You know some texts will say that when you keep his commandments then he will give you the spirit.
 
@@ -58,7 +56,7 @@ And now imagine for one second that you think keeping his commandments is your w
 
 You'll be persuaded of me, you would have seen it and you are going to believe in me. Then you would have the spirit in you and then the other commandments, your walk in righteousness and love would follow. He that keeps his commandment advising him and he in him that means that the instance of faith God has given him his spirit and therefore he is now ongoing keeping his commandment. But there's something he did first. Faith kept that commandment that leads to him keeping the commandment as ongoing reality because of the spirit that is in him. Well, I don't want us to dwell too much on that because we've already established that first fact that the first reception of the spirit is at the instance of faith. So many texts have seen on that.
 
-## Romans 8:9, he that has not the spirit of Christ is none...
+## Romans 8:9 and 1 Corinthians 6:11
 
 Romans 8:9, he that has not the spirit of Christ is none of it. 1 Corinthians 6:11, we were washed, sanctified, justified in the name of our Lord Jesus by the spirit of our God. 1 Corinthians 6:17, that is joined to the Lord is one spirit within. 1 Corinthians 6:19, your body is temple of the Holy Ghost which is in you. Galatians 3:2, did you receive the spirit by the works of the law by the hearing of faith?
 
@@ -74,7 +72,7 @@ That is not the baptism of the holy ghost spoken of by the Lord Jesus. This is j
 
 And let's see the text that speak to that in Luke chapter 24. Those texts are not speaking of the effecting of salvation but an endument with power. That means functioning with charismatic power, supernatural power, miraculous power, you might say for the sake of God's purpose and particularly our spiritual assignment.
 
-## In Luke 24 from verse 26, after the Lord had taught them...
+## Luke 24 and the Promise of the Father
 
 In Luke 24 from verse 26, after the Lord had taught them the scripture, he said to them in verse 46, "Thus it is written, and thus it was necessary for Christ to suffer and rise again from the dead the third day." Then verse 47, "And that repentance and the remission of sins should be preached in his name to all nations beginning at Jerusalem." Then verse 48, you are witnesses of these things. I mean, the witnesses are people who are saved, right? They are supposed to be saved. Then verse 49, behold I send the promise of my father upon you. I send the promise of my father upon you.
 
@@ -86,20 +84,16 @@ In this case the spirit is not the agent. The spirit is the means by which we ar
 
 They cannot be the same. They are definitely not the same. Again, let's just see Acts chapter one because we have to wrap this up because time has run on us.
 
-## In Acts chapter one, the Lord said in verse 4, "And being...
+## Acts 1:4 and Waiting for the Promise
 
 In Acts chapter one, the Lord said in verse 4, "And being assembled together with them, he commanded them not to depart from Jerusalem, but to wait for the promise of the father, which he said, you have heard from me, for John truly baptized with water, but you shall be baptized with the Holy Ghost not many days from now." We have good reason to believe that they have received the spirit unto salvation. We could even read John 20 when he says, "Receive the spirit and he breathe on them as I have now poured out the spirit and now you can receive." and they did receive unto salvation, but for reasons of God's own plan, times, and seasons, he reserves the reception of the spirit unto endurement for power until Pentecost. And there's the case to be made for that, but not here. We can take it that they are saved. And yet, they are to be baptized with the spirit not many days from now for end of power.
 
 Which is why verse 8 will say you shall receive power after that the Holy Ghost has come upon you or when the Holy Ghost has come upon you and you shall be witnesses of me in Jerusalem, Judea, Samaria and to the uttermost parts of the earth. Within scripture, we see at least two receptions of the spirit. Within the history of church, we see that there was such an understanding. There might be a change in what happened when practice of the second reception of the spirit is done. There's a second reception of the spirit. What happens there?
 
-## We'll be looking at all of that, you know, in the next...
+## Closing Charge
 
 We'll be looking at all of that, you know, in the next episode. For now, thank you. God bless you.
 
-## Fulfill God's purpose and see you on the next one
-
 Fulfill God's purpose and see you on the next one.  We trust you were blessed by today's episode. Do stay in faith about how you've heard to walk in it. To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_HOG.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.

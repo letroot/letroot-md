@@ -10,17 +10,15 @@ type: solo
 
 Welcome to Pleros podcast. You are about to be blessed by the teaching ministry of Pastor Akim. It is going to be an enlightening time in God's word, renewing your mind and transforming your life to fulfill God's purpose. We pray for you that you are established in all the truths of God's word taught today. Let's get right into it.
 
-## Welcome to Pleros podcast
+## Introduction to the Pleros Podcast
 
 Welcome to Pleros podcast. This is your daily doses of God's word transforming you to fulfill God's purpose for your life. We began a new series in the last episode looking at esteemed our status amongst men and this is such an important subject matter because it affects our confidence and our attitude in the pursuit of God's purpose. It affects our confidence personally to pursue God's purpose. Then it also affects our attitude amongst men in our interactions and relationships with people in the pursuit of God's purpose.
 
 As we go further, you're going to appreciate how a lot of people have been significantly affected in the extent of what they see possible through them of what they believe they can do or what they believe they should pursue because of the estimation that they have of themsel. And this is not a truth that is ignored by scripture and left to maybe motivational speakers or you know just general encouragement and exhortation. This is an issue that goes down to doctrine that goes down to metaphysical beliefs that goes down to what is existentially true about us. How do we see ourself? Not as a matter of hyping ourel, you know, whining ourself into it, but as a matter of who we truly are, what truly is our status amongst men. How do we see oursel with respect to others? How do we how do we view ourself in comparison?
 
-## Now, we're not talking about comparison in accomplishment in all those...
-
 Now, we're not talking about comparison in accomplishment in all those regards, but how do we see oursel you know comparably with other humans? Is there something fundamentally wrong with us? Are we of the same worth and value?
 
-## So, there are real questions to ask here about oursel because when...
+## Who We Are and How We Treat Others
 
 So, there are real questions to ask here about oursel because when we talk about who we are in Christ, we are talking about a person and what that person is worth and what that person is worth before God. What that person is worth with respect to darkness, which is a place of authority over darkness, but what that person is worth amongst other men. And there are there are vital details to see here because the truth of the estimation that the righteous estimation of who we are in Christ affects how we esteem oursel amongst other new creations. It affects how we esteem oursel in humanity itself. that is how we then see every other human being, how we value other human beings and how we treat and regard other human beings because of what we now understand about what God intended from the start.
 
@@ -28,11 +26,9 @@ So it affects how we treat other believers in the gospel of Christ. It affects h
 
 But as his hearers we are meant to pursue our assignment. Now a lot of things get affected in our walk in our character as well as in our pursuit of our assignment by how we value ourselves. So and how we value other people as well. If we have a wrong estimation of ourel and a wrong estimation of other people is going to affect our either it's going to affect our confidence in our interaction or it's going to affect our attitude towards others. We either treat people as superior where we shouldn't or as inferior where we shouldn't. And both of these both of these sides are a problem. Now there's the place of treating people with honor which we are surely getting to you know treating people with honor because of responsibilities the old offices you know these are things that are layered on they are layered on top of this truth.
 
-## We'll get to those ones later
-
 We'll get to those ones later. But we are focused here on who we are fundamentally and how we also view other people fundamentally before we layer things like responsibilities that people have by assignments which God wants us to recognize and honor people for on and on and on like that. For now, we're answering that question. Who is the new creation? Beyond just the nature the new creation has, beyond the character that the new creature has, beyond the supernatural abilities that the new creature has, who is the new creation amongst men?
 
-## Now, who is the new creation amongst other new creations
+## Our Status Among Other New Creations
 
 Now, who is the new creation amongst other new creations? Who is new creation amongst men? What does this mean for how humanity should be? Now the reason why we are we are mentioning what this should mean for how humanity should function as well is because Paul made this point in Ephesians 3 when he was talking about how that the church is meant to reflect God's intention to the world. So the way we act in church amongst ourel ought to send a message to the world about how things ought to be based on what God's original intention was and is till date.
 
@@ -40,19 +36,19 @@ So but the primary reason why we have to pay attention to this teaching is the d
 
 Is it something that is commented on at all, you know, how are we supposed to think about ourselves as being new creation in how we interact with other people? So not to dwell so much on that. As the church we are meant to reflect God's intention and purpose to the world. I'll read that again. Ephesians chapter 3 and in verse 9 it says to make all see what is the fellowship of the mystery which in the beginning of the ages has been hidden in God who created all things through Jesus Christ.
 
-Now the use of the word fellowship already shows that there is something about this mystery that makes people fellows that makes people common of equal kind. you know the word fellowship where you have the word word coonia from coinos which is common but I think there are some other texts that use a different word and fellowship in this instance but notwithstanding whatever the case he uses that same idea of fellows with respect to what he's revealing in verse 6 of chapter 3 of Ephesians when he says that the gentiles will be fellow hearers you even see the same word as well the same idea in Ephesians 21:19 that they are no longer strangers nor foreigners but fellow citizens. So there's something about what he's about to reveal that has to do with being fellows, being people that have things in common. Think about the fact that God even wants us to have fellowship with him, quote and to like be fellows of his kind, you know, of his class, to be like in the same class in the taxonomical sense. And please to be clear taxonomy is not restricted to one use of taxonomy like maybe the use of taxonomy within a particular field and a clear example of use of taxonomies in biology but taxonomy is an existential thing.
+Now the use of the word fellowship already shows that there is something about this mystery that makes people fellows that makes people common of equal kind. you know the word fellowship where you have the word word coonia from coinos which is common but I think there are some other texts that use a different word and fellowship in this instance but notwithstanding whatever the case he uses that same idea of fellows with respect to what he's revealing in verse 6 of chapter 3 of Ephesians when he says that the gentiles will be fellow hearers you even see the same word as well the same idea in Ephesians 2:19 that they are no longer strangers nor foreigners but fellow citizens. So there's something about what he's about to reveal that has to do with being fellows, being people that have things in common. Think about the fact that God even wants us to have fellowship with him, quote and to like be fellows of his kind, you know, of his class, to be like in the same class in the taxonomical sense. And please to be clear taxonomy is not restricted to one use of taxonomy like maybe the use of taxonomy within a particular field and a clear example of use of taxonomies in biology but taxonomy is an existential thing.
 
 So God wants us to be in his in his class. You could all we could say this way we are in God's class taxonomically is existential taxonomy. We're going to explain if there is a way you could say all created things are in God's class right in the sense that if we imagine a world where they are created sorry all yeah all created things are in God's class imagine a world of things that exist and things that don't exist so in a taxonomy that we create of things that exist and things that don't exist you can say a unicorn is under the category of things that don't exist but cars and stones and birds are things that exist including the fact that the self-existent exist. So in that class, but you could go further and say, oh, metaphysical beings since God is a metaphysical being and we had a class which we see angels for which reason we saw them use the term sons of God for angels because they looking at this seem like a similar class you know to the selfexistence himself in the fact that they are metaphysical beings but even more we can now say with man not just metaphysical beings but having his nature even just in a qualitative sense creates another class and that's the sense in which the scriptures uses that sense of a taxonomy for angels and for man as well. But this idea of people being fellows is an important one.
 
 We have fellowship the fellowship of the mystery. He says and he's revealing this so that the to the and now the manifold wisdom of God might be made known by the church to the principalities and powers in heavenly places. So both in the spiritual and natural world people can see what God's purpose is.
 
-## Verse 11, according to the eternal purpose which was accomplished in Christ...
+## Eternal Purpose in Ephesians 3
 
 Verse 11, according to the eternal purpose which was accomplished in Christ Jesus our Lord. So what he has accomplished in Christ when we witness the church not just the individual believer but when witness believers as a collective we start to see oh this is what he wanted right this is how people should relate. This is how people should interact and we should be very concerned if we don't see some of these things at play. And it boils down to our understanding of who the new creation is. Not just in character and in ability but in his status amongst men and it's an important part of the understanding of the new creation.
 
 Oh, I'm a child of God before God. Fine. I've been raised up far. That's an important one. But there's a status that you have amongst men. And it goes on in chapter 4, you know, in this same vein.
 
-## In chapter 4 and verse one, it says, I therefore, prisoner of...
+## Walking Worthy and Unity of the Spirit
 
 In chapter 4 and verse one, it says, I therefore, prisoner of the Lord beseech you to walk worthy of the calling wherewith you were called. And you know the funny part the reason why he's using calling in chapter 4 and verse one is because he has spoken about church in the earlier verse chapter 3 and verse 21. He says to him be the glory in the church which is ecclesia by Jesus Christ to all generations forever and ever. Amen. But then it now says you should walk worthy of the calling because it says you in the church you people called out.
 
@@ -64,7 +60,7 @@ Keep the unity or sameness of the spirit in the bond of peace. Even though there
 
 All right? So the new creation, the man who has become a son of God, sunship being God's purpose, that reality of sunship, Galatians and chapter 4, is that we all now have the same reality. So in Galatians 4, I'll start from Galatians 3 and verse 26 because of our time. It says, "For you are all sons of God through faith in Christ Jesus." We are all sons of God. We are found having the same estimation. We are all sons of God through faith in Christ Jesus.
 
-## Verse 27, for as many of you as were baptized into Christ...
+## One in Christ in Galatians 3:27-28
 
 Verse 27, for as many of you as were baptized into Christ have put on Christ. We have that same reality. We are sons of God. But also the substance that we have, we have put on Christ. There is neither Jew nor Greek.
 
@@ -78,12 +74,10 @@ So the reality of the new creation and the estimation it gives to us causes us t
 
 They are gloring in the new creation. They are gloring in the shared reality of being sons of God, of having the spirit. They are not boasting in anything in the natural. This is so important that we have God's own value and estimation of ourel. We are esteemed, equally esteemed and that's our status amongst ourel as new creation affects how we see ourel amongst men and [snorts] even the differences we make naturally and spiritually.
 
-## For now, thank you
+## Closing Charge
 
 For now, thank you. God bless you. Fulfill God's purpose and see you on the next one. We trust you were blessed by today's episode. Do stay in faith about how you've heard to walk in it.
 
 To learn more of God's word, visit pleose.org. You will find answers to your questions on the gospel, God, his purpose, and how to fulfill it. Whilst on our website, don't forget to join the Pleros community channel on WhatsApp and follow us on all our social media handles at Plurose_HOG.
-
-## For now, stay blessed and keep walking in his purpose
 
 For now, stay blessed and keep walking in his purpose.
