@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-15",
+  "updated_at": "2026-12-28",
   "exclusions": [
     "show-notes/pleros-podcast",
     "show-notes/CHT-1st-Century",
@@ -1760,6 +1760,14 @@
         "avoid-low-conviction-tinkering"
       ],
       "summary": "Pabrai's Buffett example shows that a small number of high-impact choices can drive long-term results; founders should maintain a sound, evidence-based decision rather than constantly switching for the feeling of activity."
+    },
+    {
+      "date": "2026-12-28",
+      "concept_lane": "Discipline/focus/inner life",
+      "source_paths": ["show-notes/mike-israetel/1-stop-pressuring-yourself.md"],
+      "source_folders": ["show-notes/mike-israetel"],
+      "concept_tags": ["creation-vs-vetting", "perfectionism", "separate-review", "creative-pressure"],
+      "summary": "Separate creating a rough draft from evaluating it to reduce unnecessary pressure while maintaining a clear quality standard."
     }
   ]
 }
