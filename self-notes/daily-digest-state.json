@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "exclusions": [
     "show-notes/pleros-podcast",
     "show-notes/CHT-1st-Century",
@@ -1821,6 +1821,29 @@
         "reliability-tradeoffs"
       ],
       "summary": "Geometric Power’s Aba project is presented as integrating critical links from gas supply through distribution; the founder lesson is to assess whether controlling or redesigning a bottleneck is worth the cost, rather than reflexively owning every layer."
+    },
+    {
+      "date": "2027-01-01",
+      "concept_lane": "Weekly synthesis",
+      "source_paths": [
+        "self-notes/daily-digest/2026-11-13.md",
+        "self-notes/daily-digest/2026-11-14.md",
+        "self-notes/daily-digest/2026-11-15.md",
+        "self-notes/daily-digest/2026-12-28.md",
+        "self-notes/daily-digest/2026-12-30.md",
+        "self-notes/daily-digest/2026-12-31.md"
+      ],
+      "source_folders": [
+        "synthesis"
+      ],
+      "concept_tags": [
+        "clarity-before-action",
+        "critical-dependencies",
+        "evidence-before-change",
+        "separate-creating-from-review",
+        "environment-over-resolve"
+      ],
+      "summary": "The prior six lanes converge on defining the real job and critical dependencies first, using customer evidence, and giving sound decisions time, with systems rather than resolve carrying the work."
     }
   ]
 }
