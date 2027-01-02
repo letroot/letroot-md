@@ -1844,6 +1844,23 @@
         "environment-over-resolve"
       ],
       "summary": "The prior six lanes converge on defining the real job and critical dependencies first, using customer evidence, and giving sound decisions time, with systems rather than resolve carrying the work."
+    },
+    {
+      "date": "2027-01-02",
+      "concept_lane": "Founder/operator",
+      "source_paths": [
+        "article-notes/jason-cohen/extreme-questions.md"
+      ],
+      "source_folders": [
+        "article-notes/jason-cohen"
+      ],
+      "concept_tags": [
+        "extreme-constraints",
+        "tiny-thinking",
+        "one-thing-focus",
+        "10x-pricing-prompt"
+      ],
+      "summary": "Jason Cohen's extreme brainstorming prompts (10x price, only one thing this year) break incremental thinking and surface real strategic moves."
     }
   ]
 }
